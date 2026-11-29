@@ -9,34 +9,6 @@
  "etapa": "mídias",
  "pendencias": [
   {
-   "texto": "Falta: clipe do anime — Naruto sozinho no balanço (Naruto clássico ep. 1), 2 s",
-   "ok": false
-  },
-  {
-   "texto": "Falta: clipe — Naruto formando o Rasengan (arco Tsunade), 2 s",
-   "ok": false
-  },
-  {
-   "texto": "Falta: clipe — Sasuke usando o Rendan do Leão contra o Yoroi (exame chunin), 3 s",
-   "ok": false
-  },
-  {
-   "texto": "Falta: clipe — Chidori do Sasuke contra o Gaara, 3 s",
-   "ok": false
-  },
-  {
-   "texto": "Falta: clipe — Clone das Sombras contra o Mizuki (ep. 1), 3 s",
-   "ok": false
-  },
-  {
-   "texto": "Falta: clipes do Boruto — luva no exame e Naruto desclassificando (filme 2015 ou arco chunin), 2 s cada",
-   "ok": false
-  },
-  {
-   "texto": "Falta: clipe — corvo do Itachi no Naruto (Shippuden ~297-299), 2 s",
-   "ok": false
-  },
-  {
    "texto": "Conferir fatos marcados como não conferidos em naruto/fila/01_e-se-o-naruto-aprendesse-como-um-uchiha/roteiro_completo.md (seção PENDÊNCIAS)",
    "ok": false
   }
@@ -56,6 +28,11 @@
    "txt": "Storyboard montado: 28 cenas",
    "ok": true,
    "hora": "20:53"
+  },
+  {
+   "txt": "Você liberou: tudo com imagens (sem clipes do anime)",
+   "ok": true,
+   "hora": "20:55"
   }
  ],
  "storyboard": [
@@ -64,28 +41,28 @@
    "trecho": "Hook \"O último da turma\" (0-2 s)",
    "midia": "Clipe do anime (2 s) — Naruto sozinho no balanço da Academia, os colegas comemorando ao fundo",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 2,
    "trecho": "Hook \"aprendeu em uma semana\" (2-4 s)",
    "midia": "Clipe do anime (2 s) — Naruto formando o Rasengan pela primeira vez; texto na tela \"1 SEMANA\"",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 3,
    "trecho": "Hook \"o Quarto Hokage levou anos\" (4-6 s)",
    "midia": "Clipe do anime (2 s) ou imagem — Minato com o Rasengan, ou o rosto do Quarto no monumento; texto \"ANOS\"",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 4,
    "trecho": "Hook \"por que achavam o Naruto burro?\" (6-9 s)",
    "midia": "Clipe do anime + zoom — Colegas/adultos olhando torto pro Naruto, zoom lento no rosto dele; silêncio curto antes do Ato 1",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 5,
@@ -106,7 +83,7 @@
    "trecho": "Sasuke copia o Lee",
    "midia": "Clipe do anime (3 s) — Sasuke usando o Rendan do Leão contra o Yoroi",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 8,
@@ -120,14 +97,14 @@
    "trecho": "Naruto reprova / clone ruim",
    "midia": "Clipe do anime (2 s) — O clone mole e caído do Naruto no exame",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 10,
    "trecho": "\"pintava a cara dos Hokages\"",
    "midia": "Clipe do anime (2 s) — Naruto pintando o monumento",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 11,
@@ -148,7 +125,7 @@
    "trecho": "Sasuke e o Chidori",
    "midia": "Clipe do anime (3 s) — Chidori na arena contra o Gaara",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 14,
@@ -183,7 +160,7 @@
    "trecho": "Clone das Sombras na noite do pergaminho",
    "midia": "Clipe do anime (3 s) — Naruto cercado de clones contra o Mizuki",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 19,
@@ -197,7 +174,7 @@
    "trecho": "Treino com o Kakashi",
    "midia": "Clipe do anime (2 s) — Treino de vento com os clones",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 21,
@@ -211,7 +188,7 @@
    "trecho": "Modo Sábio / Jiraiya",
    "midia": "Clipe do anime (2 s) ou imagem — Olhos do Modo Sábio",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 23,
@@ -225,7 +202,7 @@
    "trecho": "Boruto",
    "midia": "Clipe do filme (2-3 s) — Boruto com a luva (Kote) no exame",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 25,
@@ -239,7 +216,7 @@
    "trecho": "Corvo do Itachi",
    "midia": "Clipe do anime (2 s) ou banco — Corvo saindo do Naruto; ou corvo de banco",
    "img": "",
-   "status": "precisa do seu clipe"
+   "status": "eu faço com imagem (IA/arte) + movimento"
   },
   {
    "n": 27,
@@ -258,7 +235,7 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "Confirme o storyboard: confira as cenas e mande os clipes marcados",
+ "aguardando": "Confirme o storyboard: agora todas as 28 cenas serão imagens com movimento",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
