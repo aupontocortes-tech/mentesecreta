@@ -1,0 +1,114 @@
+{
+ "titulo": "Em 1961, 65% obedeceram até o último botão #Shorts",
+ "capa": [
+  "65% OBEDECERAM",
+  "ATÉ O FIM"
+ ],
+ "descricao": "Nos experimentos de Stanley Milgram em Yale, vinte e seis de quarenta homens deram o choque máximo só porque alguém de jaleco mandou continuar. O ator não levava choque de verdade.\n\nVocê já fez algo errado só porque mandaram?\n\nSegue o @mentesecreta. Mentalidade, poder e o lado oculto das pessoas.",
+ "tags": [
+  "obediência",
+  "milgram",
+  "autoridade",
+  "psicologia",
+  "poder",
+  "trabalho"
+ ],
+ "hashtags": "#psicologia #poder #mentesecreta",
+ "fontes": [
+  "Milgram, S. (1963). Behavioral Study of Obedience. Journal of Abnormal and Social Psychology, 67(4), 371-378. (26 de 40 participantes foram até 450 volts) https://www.psy.miami.edu/_assets/pdf/rpo-articles/milgram-1963.pdf"
+ ],
+ "scenes": [
+  {
+   "text": "Em 1961, um homem de jaleco mandou um desconhecido dar choques em outra pessoa.",
+   "visual": "realistic photo set in 1961, close up of a nervous man in a white shirt with his hand on a row of switches, a man in a grey lab coat standing behind him",
+   "emocao": "poder",
+   "destaque": [
+    "JALECO"
+   ]
+  },
+  {
+   "text": "E a maioria obedeceu. Até o último botão.",
+   "visual": "close up of a finger pressing the last switch on a vintage electric panel labeled with volts",
+   "emocao": "medo",
+   "destaque": [
+    "ÚLTIMO"
+   ]
+  },
+  {
+   "text": "O psicólogo Stanley Milgram, da Universidade Yale, queria saber até onde alguém vai só porque mandaram.",
+   "visual": "realistic photo of a 1960s university laboratory, a man in a suit taking notes behind a glass window",
+   "emocao": "mente",
+   "destaque": [
+    "YALE"
+   ]
+  },
+  {
+   "text": "Do outro lado da parede, um ator fingia sentir dor. Gritava. Pedia pra parar.",
+   "visual": "realistic 1960s photo of a man strapped to a chair shouting, seen through a small window in a wall",
+   "emocao": "medo",
+   "destaque": [
+    "ATOR"
+   ]
+  },
+  {
+   "text": "Toda vez que o voluntário hesitava, o homem de jaleco dizia, calmo: continue.",
+   "visual": "a calm man in a grey lab coat looking down at a hesitant volunteer sitting at a switch panel",
+   "emocao": "poder",
+   "destaque": [
+    "CONTINUE"
+   ]
+  },
+  {
+   "text": "Vinte e seis de quarenta homens foram até o fim. Quatrocentos e cinquenta volts.",
+   "visual": "close up of a sweating man in 1960s clothes with his eyes shut, hand on the last switch",
+   "emocao": "medo",
+   "destaque": [
+    "ATÉ O FIM"
+   ]
+  },
+  {
+   "text": "Não eram pessoas más. Eram pessoas obedecendo.",
+   "visual": "ordinary men in 1960s suits leaving a university building with their heads down",
+   "emocao": "grupo",
+   "destaque": [
+    "OBEDECENDO"
+   ]
+  },
+  {
+   "text": "Hoje o jaleco virou crachá. Chefe, cliente, qualquer um que fala firme.",
+   "visual": "a modern office manager wearing a badge leaning over an employee's desk and giving an order",
+   "emocao": "poder",
+   "destaque": [
+    "CRACHÁ"
+   ]
+  },
+  {
+   "text": "Pede uma coisa errada com tom de quem tem certeza. E você faz, pra não criar clima.",
+   "visual": "a young employee hesitating before signing a document while her manager watches over her shoulder",
+   "emocao": "engano",
+   "destaque": [
+    "CLIMA"
+   ]
+  },
+  {
+   "text": "Antes de obedecer, pergunte: eu faria isso se ninguém tivesse mandado?",
+   "visual": "a woman in an office putting down her pen and looking up firmly at her boss",
+   "emocao": "olhar",
+   "destaque": [
+    "PERGUNTE"
+   ]
+  },
+  {
+   "text": "A ordem vem de quem está de jaleco. Mas o dedo no botão é sempre o seu.",
+   "visual": "close up of a man in a suit pulling his hand back from a button on a desk, serious face",
+   "emocao": "poder",
+   "destaque": [
+    "SEU"
+   ]
+  }
+ ],
+ "pron": {
+  "Milgram": "Mílgram",
+  "Yale": "Iêil"
+ }
+}
