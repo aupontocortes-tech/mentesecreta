@@ -30,3 +30,6 @@ Regra: o texto enviado à voz usa a grafia fonética abaixo; na tela/legenda val
 | Uchiha | Uchirra |
 | Uzumaki | Uzumaqui |
 Atualizar esta tabela a cada nome novo; antes de gerar a voz, ouvir os nomes e corrigir.
+
+## Do roteirista (vídeo 1) — prevalecem
+Itachi = i-TÁ-tchi · Sasuke = SÁS-kê · Chidori = tchi-DÔ-ri · Rasengan = ra-SÊN-gan · Shisui = XI-su-i · Kishimoto = ki-xi-MÔ-to · Uzumaki = u-zu-MÁ-ki · chunin = TCHU-nin · Rendan = RÊN-dan. Pausa curta antes de "Mas espera." e antes de "O Naruto."
