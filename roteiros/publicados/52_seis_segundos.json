@@ -24,7 +24,9 @@
    "emocao": "olhar",
    "destaque": [
     "NEM ABRIU"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia00.jpg",
+   "credito": "IA"
   },
   {
    "text": "Não pelo que você fala. Pelo jeito que você entra.",
@@ -32,7 +34,9 @@
    "emocao": "olhar",
    "destaque": [
     "ENTRA"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia01.jpg",
+   "credito": "IA"
   },
   {
    "text": "Em 1993, dois psicólogos de Harvard, Nalini Ambady e Robert Rosenthal, filmaram professores dando aula.",
@@ -40,7 +44,9 @@
    "emocao": "mente",
    "destaque": [
     "HARVARD"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia02.jpg",
+   "credito": "IA"
   },
   {
    "text": "Cortaram trechos de poucos segundos. E tiraram o som.",
@@ -48,7 +54,9 @@
    "emocao": "segredo",
    "destaque": [
     "SEM SOM"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia03.jpg",
+   "credito": "IA"
   },
   {
    "text": "Desconhecidos avaliaram cada professor só pelo jeito: postura, olhar, gestos.",
@@ -56,7 +64,9 @@
    "emocao": "grupo",
    "destaque": [
     "JEITO"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia04.jpg",
+   "credito": "IA"
   },
   {
    "text": "Depois, compararam com a nota que os alunos de verdade deram no fim do semestre.",
@@ -64,7 +74,9 @@
    "emocao": "mente",
    "destaque": [
     "FIM DO SEMESTRE"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia05.jpg",
+   "credito": "IA"
   },
   {
    "text": "As notas bateram muito. E com trechos de só seis segundos, o resultado quase não mudou.",
@@ -72,7 +84,9 @@
    "emocao": "segredo",
    "destaque": [
     "SEIS SEGUNDOS"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia06.jpg",
+   "credito": "IA"
   },
   {
    "text": "Seu corpo fala antes de você. Ombro caído diz uma coisa. Olhar fugindo diz outra.",
@@ -80,7 +94,9 @@
    "emocao": "medo",
    "destaque": [
     "CORPO"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia07.jpg",
+   "credito": "IA"
   },
   {
    "text": "E todo mundo lê isso. Mesmo sem saber que está lendo.",
@@ -88,7 +104,9 @@
    "emocao": "olhar",
    "destaque": [
     "LÊ"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia08.jpg",
+   "credito": "IA"
   },
   {
    "text": "Então entra sem pressa. Olha nos olhos. Ocupa o seu espaço.",
@@ -96,7 +114,9 @@
    "emocao": "poder",
    "destaque": [
     "OLHA"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia09.jpg",
+   "credito": "IA"
   },
   {
    "text": "Você não controla o julgamento deles. Mas controla os seis segundos que eles usam pra julgar.",
@@ -104,11 +124,14 @@
    "emocao": "poder",
    "destaque": [
     "SEIS SEGUNDOS"
-   ]
+   ],
+   "src": "/home/runner/work/mentesecreta/mentesecreta/out/ia10.jpg",
+   "credito": "IA"
   }
  ],
  "pron": {
   "Ambady": "Ambádi",
   "Rosenthal": "Rôzental"
- }
+ },
+ "video_id": "LmtTEo9K0ok"
 }
