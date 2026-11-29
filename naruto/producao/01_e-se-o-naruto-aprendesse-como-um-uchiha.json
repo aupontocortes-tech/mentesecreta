@@ -53,12 +53,209 @@
    "hora": "20:53"
   },
   {
-   "txt": "Storyboard montado: 0 cenas",
+   "txt": "Storyboard montado: 28 cenas",
    "ok": true,
    "hora": "20:53"
   }
  ],
- "storyboard": [],
+ "storyboard": [
+  {
+   "n": 1,
+   "trecho": "Hook \"O último da turma\" (0-2 s)",
+   "midia": "Clipe do anime (2 s) — Naruto sozinho no balanço da Academia, os colegas comemorando ao fundo",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 2,
+   "trecho": "Hook \"aprendeu em uma semana\" (2-4 s)",
+   "midia": "Clipe do anime (2 s) — Naruto formando o Rasengan pela primeira vez; texto na tela \"1 SEMANA\"",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 3,
+   "trecho": "Hook \"o Quarto Hokage levou anos\" (4-6 s)",
+   "midia": "Clipe do anime (2 s) ou imagem — Minato com o Rasengan, ou o rosto do Quarto no monumento; texto \"ANOS\"",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 4,
+   "trecho": "Hook \"por que achavam o Naruto burro?\" (6-9 s)",
+   "midia": "Clipe do anime + zoom — Colegas/adultos olhando torto pro Naruto, zoom lento no rosto dele; silêncio curto antes do Ato 1",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 5,
+   "trecho": "Ato 1 \"a distância\"",
+   "midia": "Infográfico — Duas fichas lado a lado: \"ITACHI 7 ANOS, 1º DA TURMA\" x \"NARUTO 12 ANOS, ÚLTIMO\"",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 6,
+   "trecho": "\"A distância\"",
+   "midia": "Infográfico (linha do tempo) — Linha do tempo do Itachi: 7 Academia, 8 Sharingan, 10 chunin, 13 capitão ANBU",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 7,
+   "trecho": "Sasuke copia o Lee",
+   "midia": "Clipe do anime (3 s) — Sasuke usando o Rendan do Leão contra o Yoroi",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 8,
+   "trecho": "\"O Lee treinou a vida toda\"",
+   "midia": "Vídeo de banco — Pessoa treinando socos de madrugada, saco de pancada",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 9,
+   "trecho": "Naruto reprova / clone ruim",
+   "midia": "Clipe do anime (2 s) — O clone mole e caído do Naruto no exame",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 10,
+   "trecho": "\"pintava a cara dos Hokages\"",
+   "midia": "Clipe do anime (2 s) — Naruto pintando o monumento",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 11,
+   "trecho": "O experimento",
+   "midia": "Vídeo de banco + overlay — Pergaminho, laboratório estilizado, partículas; texto na tela \"E SE...\"",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 12,
+   "trecho": "Cenas \"apagadas\" (Iruka, árvore, Neji)",
+   "midia": "Motion — Frames das cenas como fotos que se queimam/somem (efeito de dissolver)",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 13,
+   "trecho": "Sasuke e o Chidori",
+   "midia": "Clipe do anime (3 s) — Chidori na arena contra o Gaara",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 14,
+   "trecho": "\"o atalho tinha nome: Orochimaru\"",
+   "midia": "Imagem + zoom — Silhueta escura com olhos amarelos, fumaça",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 15,
+   "trecho": "Itachi carregou o segredo",
+   "midia": "Vídeo de banco — Chuva noturna, lua, corvos voando",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 16,
+   "trecho": "\"Percebe o padrão?\"",
+   "midia": "Infográfico — Duas setas: GÊNIO → SOZINHO → DECIDE SOZINHO",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 17,
+   "trecho": "VIRADA \"Mas espera\"",
+   "midia": "Silêncio 0,5 s + tela preta com flash — Quebra de padrão",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 18,
+   "trecho": "Clone das Sombras na noite do pergaminho",
+   "midia": "Clipe do anime (3 s) — Naruto cercado de clones contra o Mizuki",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 19,
+   "trecho": "Clone que volta com experiência",
+   "midia": "Infográfico — 1 Naruto (silhueta) → 100 silhuetas → setas de volta; texto \"SEMANAS → 1 TARDE\"",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 20,
+   "trecho": "Treino com o Kakashi",
+   "midia": "Clipe do anime (2 s) — Treino de vento com os clones",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 21,
+   "trecho": "Rasengan",
+   "midia": "Infográfico — \"QUARTO HOKAGE: ANOS\" x \"NARUTO: ~1 SEMANA\"",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 22,
+   "trecho": "Modo Sábio / Jiraiya",
+   "midia": "Clipe do anime (2 s) ou imagem — Olhos do Modo Sábio",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 23,
+   "trecho": "\"chakra do Uzumaki e da raposa\"",
+   "midia": "Vídeo de banco + overlay — Fogo laranja, brasas",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 24,
+   "trecho": "Boruto",
+   "midia": "Clipe do filme (2-3 s) — Boruto com a luva (Kote) no exame",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 25,
+   "trecho": "Naruto desclassifica",
+   "midia": "Clipe (2 s) — Naruto tirando a bandana do Boruto",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 26,
+   "trecho": "Corvo do Itachi",
+   "midia": "Clipe do anime (2 s) ou banco — Corvo saindo do Naruto; ou corvo de banco",
+   "img": "",
+   "status": "precisa do seu clipe"
+  },
+  {
+   "n": 27,
+   "trecho": "Fechamento",
+   "midia": "Vídeo de banco — Pôr do sol sobre floresta, folhas caindo",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  },
+  {
+   "n": 28,
+   "trecho": "CTA final",
+   "midia": "Tela final — Card do próximo vídeo + assinatura do canal",
+   "img": "",
+   "status": "eu monto (banco/IA/motion)"
+  }
+ ],
  "frames": [],
  "previewVideo": "",
  "aguardando": "Confirme o storyboard: confira as cenas e mande os clipes marcados",
