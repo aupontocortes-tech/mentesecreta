@@ -1,0 +1,5 @@
+{
+  "cenas": [
+    {"n": 1, "trecho": "frase da narração", "midia": "anime|imagem|video|infografico", "fonte": "link ou descrição", "pronto": true}
+  ]
+}

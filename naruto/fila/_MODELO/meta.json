@@ -1,0 +1,9 @@
+{
+  "numero": "01",
+  "titulo": "",
+  "descricao": "",
+  "tags": [],
+  "capa": {"texto": "", "prompt_imagem": "", "personagens": []},
+  "tema": "",
+  "duracao_alvo_min": 8
+}
