@@ -1,0 +1,31 @@
+name: Naruto - gerar imagem IA
+on:
+  workflow_dispatch:
+    inputs:
+      prompt: {description: 'prompt em inglês', required: true}
+      saida: {description: 'caminho de saída', required: true}
+      cartum: {description: 'estilo cartum (1) ou foto (0)', default: '1'}
+      estilo: {description: 'estilo livre (opcional, substitui os outros)', default: ''}
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install pillow
+      - env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          PROMPT: ${{ inputs.prompt }}
+          SAIDA: ${{ inputs.saida }}
+          CARTUM: ${{ inputs.cartum }}
+          ESTILO_CUSTOM: ${{ inputs.estilo }}
+        run: |
+          mkdir -p "$(dirname "$SAIDA")"
+          if [ "$CARTUM" = "1" ]; then export ESTILO_CARTUM=1; fi
+          for s in 1 2 3; do python3 naruto/ia/gerar_img.py "$PROMPT" "${SAIDA%.jpg}_$s.jpg" $s || true; done
+          git config user.name github-actions; git config user.email actions@github.com
+          git add naruto/midia && git commit -qm "imagens IA geradas" && git push || true
