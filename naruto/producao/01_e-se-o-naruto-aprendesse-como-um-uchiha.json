@@ -33,6 +33,11 @@
    "txt": "Você liberou: tudo com imagens (sem clipes do anime)",
    "ok": true,
    "hora": "20:55"
+  },
+  {
+   "txt": "Imagem da cena 1 (balanço) recebida",
+   "ok": true,
+   "hora": "21:01"
   }
  ],
  "storyboard": [
@@ -40,8 +45,8 @@
    "n": 1,
    "trecho": "Hook \"O último da turma\" (0-2 s)",
    "midia": "Clipe do anime (2 s) — Naruto sozinho no balanço da Academia, os colegas comemorando ao fundo",
-   "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01_e-se-o-naruto-aprendesse-como-um-uchiha/cena01_balanco.jpg",
+   "status": "imagem sua recebida (usar com zoom lento)"
   },
   {
    "n": 2,
