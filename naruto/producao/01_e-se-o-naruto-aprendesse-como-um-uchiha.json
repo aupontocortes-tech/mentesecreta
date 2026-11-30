@@ -38,6 +38,11 @@
    "txt": "Imagem da cena 1 (balanço) recebida",
    "ok": true,
    "hora": "21:01"
+  },
+  {
+   "txt": "Gerando imagens das cenas (estilo da referência) e montando em quadros de mangá com movimento",
+   "ok": false,
+   "hora": "21:05"
   }
  ],
  "storyboard": [
@@ -240,9 +245,9 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "Confirme o storyboard: agora todas as 28 cenas serão imagens com movimento",
+ "aguardando": "",
  "feedback": [],
- "liberado": false,
+ "liberado": true,
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": true,
