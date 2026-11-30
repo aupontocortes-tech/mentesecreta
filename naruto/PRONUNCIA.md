@@ -25,7 +25,7 @@ Regra: o texto enviado à voz usa a grafia fonética abaixo; na tela/legenda val
 | Mangekyo | Mangekiô |
 | Akatsuki | Acatsuki |
 | Konoha | Conoha |
-| Hokage | Rocagê |
+| Hokage | Rocágue (plural Rocágues; som "ro-CÁ-gue") |
 | Jinchuriki | Jinchuriqui |
 | Uchiha | Uchirra |
 | Uzumaki | Uzumaqui |

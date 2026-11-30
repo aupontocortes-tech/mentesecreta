@@ -8,7 +8,7 @@ if os.path.exists(CA): C.SSL_CTX.load_verify_locations(CA)
 SR = 48000
 FON = [('Itachi','Itátchi'),('Sasuke','Sáskê'),('Chidori','tchidôri'),('Rasengan','rassêngan'),('Shisui','Xíssui'),
  ('Kishimoto','Quiximôto'),('Uzumaki','Uzumáqui'),('chunin','tchúnin'),('Rendan','Rêndan'),('Kakashi','Cacáchi'),
- ('Jiraiya','Jiráia'),('Sharingan','Charíngan'),('Hokages','Rocagês'),('Hokage','Rocagê'),('Uchiha','Uchirra'),
+ ('Jiraiya','Jiráia'),('Sharingan','Charíngan'),('Hokages','Rocágues'),('Hokage','Rocágue'),('Uchiha','Uchirra'),
  ('ANBU','Ambú'),('Mizuki','Mizúqui'),('Iruka','Irúca'),('Rock Lee','Róqui Li'),('Lee','Li'),('Neji','Nêdji'),
  ('Gaara','Gaára'),('Shippuden','Chipúden'),('jutsu','djútsu')]
 def fala(t):
