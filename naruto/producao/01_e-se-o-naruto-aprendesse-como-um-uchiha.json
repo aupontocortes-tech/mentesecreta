@@ -51,196 +51,252 @@
    "trecho": "Hook \"O último da turma\" (0-2 s)",
    "midia": "Clipe do anime (2 s) — Naruto sozinho no balanço da Academia, os colegas comemorando ao fundo",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01_e-se-o-naruto-aprendesse-como-um-uchiha/cena01_balanco.jpg",
-   "status": "imagem sua recebida (usar com zoom lento)"
+   "status": "imagem sua recebida (usar com zoom lento)",
+   "pedido": "CENA 1 — Hook \"O último da turma\" (0-2 s)\nMostrar: Naruto sozinho no balanço da Academia, os colegas comemorando ao fundo\nOnde achar: Naruto clássico ep. 1 (cena do balanço); gravar a tela pela Crunchyroll",
+   "prompt": "Naruto sozinho no balanço da Academia, os colegas comemorando ao fundo. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 2,
    "trecho": "Hook \"aprendeu em uma semana\" (2-4 s)",
    "midia": "Clipe do anime (2 s) — Naruto formando o Rasengan pela primeira vez; texto na tela \"1 SEMANA\"",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 2 — Hook \"aprendeu em uma semana\" (2-4 s)\nMostrar: Naruto formando o Rasengan pela primeira vez; texto na tela \"1 SEMANA\"\nOnde achar: Naruto clássico, arco da busca pela Tsunade (eps. ~90-94)",
+   "prompt": "Naruto formando o Rasengan pela primeira vez; texto na tela \"1 SEMANA\". Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 3,
    "trecho": "Hook \"o Quarto Hokage levou anos\" (4-6 s)",
    "midia": "Clipe do anime (2 s) ou imagem — Minato com o Rasengan, ou o rosto do Quarto no monumento; texto \"ANOS\"",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 3 — Hook \"o Quarto Hokage levou anos\" (4-6 s)\nMostrar: Minato com o Rasengan, ou o rosto do Quarto no monumento; texto \"ANOS\"\nOnde achar: Naruto Shippuden (flashbacks do Minato) ou print do monumento (ep. 1)",
+   "prompt": "Minato com o Rasengan, ou o rosto do Quarto no monumento; texto \"ANOS\". Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 4,
    "trecho": "Hook \"por que achavam o Naruto burro?\" (6-9 s)",
    "midia": "Clipe do anime + zoom — Colegas/adultos olhando torto pro Naruto, zoom lento no rosto dele; silêncio curto antes do Ato 1",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 4 — Hook \"por que achavam o Naruto burro?\" (6-9 s)\nMostrar: Colegas/adultos olhando torto pro Naruto, zoom lento no rosto dele; silêncio curto antes do Ato 1\nOnde achar: Naruto clássico ep. 1",
+   "prompt": "Colegas/adultos olhando torto pro Naruto, zoom lento no rosto dele; silêncio curto antes do Ato 1. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 5,
    "trecho": "Ato 1 \"a distância\"",
    "midia": "Infográfico — Duas fichas lado a lado: \"ITACHI 7 ANOS, 1º DA TURMA\" x \"NARUTO 12 ANOS, ÚLTIMO\"",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 5 — Ato 1 \"a distância\"\nMostrar: Duas fichas lado a lado: \"ITACHI 7 ANOS, 1º DA TURMA\" x \"NARUTO 12 ANOS, ÚLTIMO\"\nOnde achar: Fazer no CapCut/Canva, fonte do canal, ciano e laranja",
+   "prompt": "Duas fichas lado a lado: \"ITACHI 7 ANOS, 1º DA TURMA\" x \"NARUTO 12 ANOS, ÚLTIMO\". Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 6,
    "trecho": "\"A distância\"",
    "midia": "Infográfico (linha do tempo) — Linha do tempo do Itachi: 7 Academia, 8 Sharingan, 10 chunin, 13 capitão ANBU",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 6 — \"A distância\"\nMostrar: Linha do tempo do Itachi: 7 Academia, 8 Sharingan, 10 chunin, 13 capitão ANBU\nOnde achar: Motion próprio",
+   "prompt": "Linha do tempo do Itachi: 7 Academia, 8 Sharingan, 10 chunin, 13 capitão ANBU. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 7,
    "trecho": "Sasuke copia o Lee",
    "midia": "Clipe do anime (3 s) — Sasuke usando o Rendan do Leão contra o Yoroi",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 7 — Sasuke copia o Lee\nMostrar: Sasuke usando o Rendan do Leão contra o Yoroi\nOnde achar: Naruto clássico, preliminares do exame chunin (ep. ~35)",
+   "prompt": "Sasuke usando o Rendan do Leão contra o Yoroi. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 8,
    "trecho": "\"O Lee treinou a vida toda\"",
    "midia": "Vídeo de banco — Pessoa treinando socos de madrugada, saco de pancada",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 8 — \"O Lee treinou a vida toda\"\nMostrar: Pessoa treinando socos de madrugada, saco de pancada\nOnde achar: Pexels: \"martial arts training night\", \"punching bag dark\"",
+   "prompt": "Pessoa treinando socos de madrugada, saco de pancada. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 9,
    "trecho": "Naruto reprova / clone ruim",
    "midia": "Clipe do anime (2 s) — O clone mole e caído do Naruto no exame",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 9 — Naruto reprova / clone ruim\nMostrar: O clone mole e caído do Naruto no exame\nOnde achar: Naruto clássico ep. 1",
+   "prompt": "O clone mole e caído do Naruto no exame. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 10,
    "trecho": "\"pintava a cara dos Hokages\"",
    "midia": "Clipe do anime (2 s) — Naruto pintando o monumento",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 10 — \"pintava a cara dos Hokages\"\nMostrar: Naruto pintando o monumento\nOnde achar: Naruto clássico ep. 1",
+   "prompt": "Naruto pintando o monumento. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 11,
    "trecho": "O experimento",
    "midia": "Vídeo de banco + overlay — Pergaminho, laboratório estilizado, partículas; texto na tela \"E SE...\"",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 11 — O experimento\nMostrar: Pergaminho, laboratório estilizado, partículas; texto na tela \"E SE...\"\nOnde achar: Pexels/Pixabay: \"ancient scroll\", \"particles glow\"",
+   "prompt": "Pergaminho, laboratório estilizado, partículas; texto na tela \"E SE...\". Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 12,
    "trecho": "Cenas \"apagadas\" (Iruka, árvore, Neji)",
    "midia": "Motion — Frames das cenas como fotos que se queimam/somem (efeito de dissolver)",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 12 — Cenas \"apagadas\" (Iruka, árvore, Neji)\nMostrar: Frames das cenas como fotos que se queimam/somem (efeito de dissolver)\nOnde achar: Prints dos episódios: ep. 1 (Iruka), ep. ~12-13 (árvore), ep. 59-60 aprox. (Neji); efeito \"film burn\" do CapCut",
+   "prompt": "Frames das cenas como fotos que se queimam/somem (efeito de dissolver). Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 13,
    "trecho": "Sasuke e o Chidori",
    "midia": "Clipe do anime (3 s) — Chidori na arena contra o Gaara",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 13 — Sasuke e o Chidori\nMostrar: Chidori na arena contra o Gaara\nOnde achar: Naruto clássico, final do exame chunin (ep. ~65-66)",
+   "prompt": "Chidori na arena contra o Gaara. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 14,
    "trecho": "\"o atalho tinha nome: Orochimaru\"",
    "midia": "Imagem + zoom — Silhueta escura com olhos amarelos, fumaça",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 14 — \"o atalho tinha nome: Orochimaru\"\nMostrar: Silhueta escura com olhos amarelos, fumaça\nOnde achar: Banco: \"snake dark smoke\"; ou 1 frame do Orochimaru",
+   "prompt": "Silhueta escura com olhos amarelos, fumaça. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 15,
    "trecho": "Itachi carregou o segredo",
    "midia": "Vídeo de banco — Chuva noturna, lua, corvos voando",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 15 — Itachi carregou o segredo\nMostrar: Chuva noturna, lua, corvos voando\nOnde achar: Pexels: \"crows flying night\", \"rain moon\"",
+   "prompt": "Chuva noturna, lua, corvos voando. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 16,
    "trecho": "\"Percebe o padrão?\"",
    "midia": "Infográfico — Duas setas: GÊNIO → SOZINHO → DECIDE SOZINHO",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 16 — \"Percebe o padrão?\"\nMostrar: Duas setas: GÊNIO → SOZINHO → DECIDE SOZINHO\nOnde achar: Motion próprio",
+   "prompt": "Duas setas: GÊNIO → SOZINHO → DECIDE SOZINHO. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 17,
    "trecho": "VIRADA \"Mas espera\"",
    "midia": "Silêncio 0,5 s + tela preta com flash — Quebra de padrão",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 17 — VIRADA \"Mas espera\"\nMostrar: Quebra de padrão\nOnde achar: Edição",
+   "prompt": "Quebra de padrão. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 18,
    "trecho": "Clone das Sombras na noite do pergaminho",
    "midia": "Clipe do anime (3 s) — Naruto cercado de clones contra o Mizuki",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 18 — Clone das Sombras na noite do pergaminho\nMostrar: Naruto cercado de clones contra o Mizuki\nOnde achar: Naruto clássico ep. 1",
+   "prompt": "Naruto cercado de clones contra o Mizuki. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 19,
    "trecho": "Clone que volta com experiência",
    "midia": "Infográfico — 1 Naruto (silhueta) → 100 silhuetas → setas de volta; texto \"SEMANAS → 1 TARDE\"",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 19 — Clone que volta com experiência\nMostrar: 1 Naruto (silhueta) → 100 silhuetas → setas de volta; texto \"SEMANAS → 1 TARDE\"\nOnde achar: Motion próprio",
+   "prompt": "1 Naruto (silhueta) → 100 silhuetas → setas de volta; texto \"SEMANAS → 1 TARDE\". Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 20,
    "trecho": "Treino com o Kakashi",
    "midia": "Clipe do anime (2 s) — Treino de vento com os clones",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 20 — Treino com o Kakashi\nMostrar: Treino de vento com os clones\nOnde achar: Naruto Shippuden, arco do treino do Rasenshuriken (eps. ~55-60)",
+   "prompt": "Treino de vento com os clones. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 21,
    "trecho": "Rasengan",
    "midia": "Infográfico — \"QUARTO HOKAGE: ANOS\" x \"NARUTO: ~1 SEMANA\"",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 21 — Rasengan\nMostrar: \"QUARTO HOKAGE: ANOS\" x \"NARUTO: ~1 SEMANA\"\nOnde achar: Motion próprio",
+   "prompt": "\"QUARTO HOKAGE: ANOS\" x \"NARUTO: ~1 SEMANA\". Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 22,
    "trecho": "Modo Sábio / Jiraiya",
    "midia": "Clipe do anime (2 s) ou imagem — Olhos do Modo Sábio",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 22 — Modo Sábio / Jiraiya\nMostrar: Olhos do Modo Sábio\nOnde achar: Naruto Shippuden, arco do Pain",
+   "prompt": "Olhos do Modo Sábio. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 23,
    "trecho": "\"chakra do Uzumaki e da raposa\"",
    "midia": "Vídeo de banco + overlay — Fogo laranja, brasas",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 23 — \"chakra do Uzumaki e da raposa\"\nMostrar: Fogo laranja, brasas\nOnde achar: Pexels: \"orange fire embers slow motion\"",
+   "prompt": "Fogo laranja, brasas. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 24,
    "trecho": "Boruto",
    "midia": "Clipe do filme (2-3 s) — Boruto com a luva (Kote) no exame",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 24 — Boruto\nMostrar: Boruto com a luva (Kote) no exame\nOnde achar: Boruto: Naruto the Movie (2015) ou anime Boruto (eps. 55-66, arco do exame chunin)",
+   "prompt": "Boruto com a luva (Kote) no exame. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 25,
    "trecho": "Naruto desclassifica",
    "midia": "Clipe (2 s) — Naruto tirando a bandana do Boruto",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 25 — Naruto desclassifica\nMostrar: Naruto tirando a bandana do Boruto\nOnde achar: Mesmo filme/arco",
+   "prompt": "Naruto tirando a bandana do Boruto. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 26,
    "trecho": "Corvo do Itachi",
    "midia": "Clipe do anime (2 s) ou banco — Corvo saindo do Naruto; ou corvo de banco",
    "img": "",
-   "status": "eu faço com imagem (IA/arte) + movimento"
+   "status": "eu faço com imagem (IA/arte) + movimento",
+   "pedido": "CENA 26 — Corvo do Itachi\nMostrar: Corvo saindo do Naruto; ou corvo de banco\nOnde achar: Naruto Shippuden, corvo e conversa com o Itachi (eps. ~297-299); banco: \"black crow close up\"",
+   "prompt": "Corvo saindo do Naruto; ou corvo de banco. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 27,
    "trecho": "Fechamento",
    "midia": "Vídeo de banco — Pôr do sol sobre floresta, folhas caindo",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 27 — Fechamento\nMostrar: Pôr do sol sobre floresta, folhas caindo\nOnde achar: Pexels: \"sunset forest leaves falling\"",
+   "prompt": "Pôr do sol sobre floresta, folhas caindo. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   },
   {
    "n": 28,
    "trecho": "CTA final",
    "midia": "Tela final — Card do próximo vídeo + assinatura do canal",
    "img": "",
-   "status": "eu monto (banco/IA/motion)"
+   "status": "eu monto (banco/IA/motion)",
+   "pedido": "CENA 28 — CTA final\nMostrar: Card do próximo vídeo + assinatura do canal\nOnde achar: YouTube Studio, tela final",
+   "prompt": "Card do próximo vídeo + assinatura do canal. Clean colored anime illustration, bold ink outlines, cel shading, warm orange-yellow-green palette, soft light, no red tones, 16:9, dynamic composition. Do not use character names."
   }
  ],
  "frames": [],
