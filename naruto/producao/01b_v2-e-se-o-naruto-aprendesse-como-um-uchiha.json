@@ -29,6 +29,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "13:19"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "13:21"
   }
  ],
  "storyboard": [
@@ -214,13 +219,12 @@
    "n": 15,
    "trecho": "Na missão da Terra das Ondas, ele sobe na árvore na primeira tentativa. Na prova dos chunin, o Neji não tem nem tempo de começar o discurso sobre destino.",
    "midia": "Imagens propostas p/ esta fala (10s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/15_18_05_04.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena15_1000620832.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/15_18_05_04.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/15_u12.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena15_1000620832.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "ok": null,
+   "status": "imagem sua recebida",
+   "ok": true,
    "virada": false
   },
   {
