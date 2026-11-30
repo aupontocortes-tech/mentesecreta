@@ -1,0 +1,30 @@
+name: Análise Shinobi - publicar short
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+    inputs:
+      short:
+        description: 'id do short (ex.: 02) para publicar agora; vazio = só os que já passaram do horário'
+        required: false
+        default: ''
+concurrency: naruto-short
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q google-api-python-client google-auth google-auth-httplib2
+      - name: publicar
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          MS_CHANNEL_ID: ${{ secrets.MS_CHANNEL_ID }}
+        run: python3 naruto/publicar_short.py "${{ github.event.inputs.short }}"
+      - name: gravar estado
+        run: |
+          git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A naruto/shorts && (git commit -qm "Análise Shinobi: short publicado" && for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; done) || true
