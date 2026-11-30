@@ -28,4 +28,5 @@ jobs:
           if [ "$CARTUM" = "1" ]; then export ESTILO_CARTUM=1; fi
           for s in 1 2 3; do python3 naruto/ia/gerar_img.py "$PROMPT" "${SAIDA%.jpg}_$s.jpg" $s || true; done
           git config user.name github-actions; git config user.email actions@github.com
-          git add naruto/midia && git commit -qm "imagens IA geradas" && git push || true
+          git add naruto/midia && git commit -qm "imagens IA geradas"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && break; sleep $((RANDOM%8+2)); done
