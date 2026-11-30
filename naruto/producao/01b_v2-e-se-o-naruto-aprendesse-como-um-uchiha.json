@@ -19,6 +19,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "13:16"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "13:17"
   }
  ],
  "storyboard": [
@@ -76,12 +81,12 @@
    "n": 5,
    "trecho": "Isso é um menino pulando a infância inteira.",
    "midia": "Imagens propostas p/ esta fala (3s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/05_550_04_04.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena05_1000620830.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/05_550_04_04.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena05_1000620830.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "ok": null,
+   "status": "imagem sua recebida",
+   "ok": true,
    "virada": false
   },
   {
