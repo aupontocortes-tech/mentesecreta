@@ -2,7 +2,7 @@
 Regra: o texto enviado à voz usa a grafia fonética abaixo; na tela/legenda vale a grafia oficial.
 | Oficial | Falar (texto p/ voz) |
 |---|---|
-| Kakashi | Cacáxi |
+| Kakashi | Cacáchi (com "x" a voz lê "cacaksi") |
 | Naruto | Naruto |
 | Sasuke | Sasuquê |
 | Sakura | Sacura |
