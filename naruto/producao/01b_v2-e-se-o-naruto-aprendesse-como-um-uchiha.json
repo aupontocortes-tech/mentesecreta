@@ -14,6 +14,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "13:15"
+  },
+  {
+   "txt": "Imagem da cena 4 recebida",
+   "ok": true,
+   "hora": "13:16"
   }
  ],
  "storyboard": [
@@ -59,13 +64,12 @@
    "n": 4,
    "trecho": "Vira chunin com dez. Com treze, já é capitão da ANBU. Isso não é um aluno bom.",
    "midia": "Imagens propostas p/ esta fala (7s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/04_552_04_01.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena04_1000620829.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/04_552_04_01.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/04_552_06_04.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena04_1000620829.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "ok": null,
+   "status": "imagem sua recebida",
+   "ok": true,
    "virada": false
   },
   {
