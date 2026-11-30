@@ -24,6 +24,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "13:17"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "13:19"
   }
  ],
  "storyboard": [
@@ -197,13 +202,12 @@
    "n": 14,
    "trecho": "Logo de cara, ele se forma em primeiro. O Iruka nunca precisa correr atrás dele na floresta naquela noite, porque não existe aluno reprovado pra ser enganado pelo Mizuki.",
    "midia": "Imagens propostas p/ esta fala (10s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/14_1_17_04.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena14_1000620831.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/14_1_17_04.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/14_1_11_01.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena14_1000620831.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "ok": null,
+   "status": "imagem sua recebida",
+   "ok": true,
    "virada": false
   },
   {
