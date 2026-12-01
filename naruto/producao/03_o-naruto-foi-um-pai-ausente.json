@@ -233,6 +233,11 @@
    "txt": "Imagem da cena 44 recebida",
    "ok": true,
    "hora": "19:13"
+  },
+  {
+   "txt": "Imagem da cena 52 recebida",
+   "ok": true,
+   "hora": "19:17"
   }
  ],
  "storyboard": [
@@ -815,13 +820,14 @@
    "n": 52,
    "trecho": "Depois, o Kawaki, o garoto que o Naruto acolheu dentro de casa, sela o Naruto e a Hinata em outra dimensão.",
    "midia": "Tela cheia com zoom e movimento · arte IA (8s) · Melhor se tiver: Kawaki selando o Naruto e a Hinata",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/selo_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena52_62410_1000621618.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/selo_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena52_62410_1000621618.png"
    ],
-   "status": "imagem provisória, aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "pedido": "Kawaki selando o Naruto e a Hinata",
-   "prompt": "a dark void dimension with a huge floating cyan crystal cube wrapped in glowing seal circles, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "prompt": "a dark void dimension with a huge floating cyan crystal cube wrapped in glowing seal circles, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 53,
