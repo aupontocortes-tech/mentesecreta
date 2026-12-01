@@ -118,6 +118,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "17:47"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "17:48"
   }
  ],
  "storyboard": [
@@ -125,12 +130,13 @@
    "n": 1,
    "trecho": "O Naruto mandou um clone pro aniversário da própria filha. Faltou tempo... ou faltou vontade?",
    "midia": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (anime, episódio 53, \"Himawari's Birthday\")",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c01_1.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena01_1000621559.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c01_1.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena01_1000621559.jpg"
    ],
-   "status": "arte provisória (IA), aguardando sua aprovação",
-   "pedido": "Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (anime, episódio 53, \"Himawari's Birthday\")"
+   "status": "imagem sua recebida",
+   "pedido": "Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (anime, episódio 53, \"Himawari's Birthday\")",
+   "ok": true
   },
   {
    "n": 2,
