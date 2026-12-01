@@ -113,6 +113,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "17:47"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "17:47"
   }
  ],
  "storyboard": [
@@ -131,9 +136,9 @@
    "n": 2,
    "trecho": "Essa cena é real. Tá no filme do Boruto. O pai chega com o bolo, a Himawari sorri, e no meio da festa... puf.",
    "midia": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo (anime, episódio 53, \"Himawari's Birthday\")",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena02_1000621559.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena02_1000621558.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena02_1000621559.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena02_1000621558.jpg"
    ],
    "status": "imagem sua recebida",
    "pedido": "Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo (anime, episódio 53, \"Himawari's Birthday\")",
