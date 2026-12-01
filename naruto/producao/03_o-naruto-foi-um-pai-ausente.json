@@ -253,6 +253,11 @@
    "txt": "Imagem da cena 57 recebida",
    "ok": true,
    "hora": "19:19"
+  },
+  {
+   "txt": "Imagem da cena 59 recebida",
+   "ok": true,
+   "hora": "19:20"
   }
  ],
  "storyboard": [
@@ -917,13 +922,14 @@
    "n": 59,
    "trecho": "E o anime vai e volta: num arco, o Naruto aprende a estar presente; no outro, volta a dizer \"agora não\". Essa conversa merecia um capítulo inteiro. Nunca ganhou.",
    "midia": "2 painéis de mangá em diagonal + zoom · arte IA (11s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena59_20788_1000621603.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena59_20788_1000621603.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/desenho_3.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a comic artist drawing desk with blank manga pages, ink bottle, dip pens, top view, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a comic artist drawing desk with blank manga pages, ink bottle, dip pens, top view, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 60,
