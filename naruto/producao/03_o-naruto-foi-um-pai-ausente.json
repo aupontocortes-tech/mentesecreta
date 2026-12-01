@@ -203,6 +203,11 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "19:06"
+  },
+  {
+   "txt": "Imagem da cena 33 recebida",
+   "ok": true,
+   "hora": "19:07"
   }
  ],
  "storyboard": [
@@ -574,13 +579,14 @@
    "n": 33,
    "trecho": "Um clone pra festa da Himawari. Ele tentava estar nos dois lugares.",
    "midia": "2 painéis de mangá em diagonal + zoom · arte IA (4s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/bolo_2.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena33_36913_1000621575.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/bolo_2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena33_36913_1000621575.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/torre_3.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "a birthday cake with lit candles falling to a wooden floor, a big burst of white smoke, paper party decorations, cozy living room, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "a birthday cake with lit candles falling to a wooden floor, a big burst of white smoke, paper party decorations, cozy living room, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 34,
