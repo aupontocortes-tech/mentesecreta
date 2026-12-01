@@ -308,6 +308,11 @@
    "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "20:45"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "20:46"
   }
  ],
  "storyboard": [
@@ -523,12 +528,13 @@
    "n": 19,
    "trecho": "E pede pro Boruto aguentar a distância. Pode parecer desculpa. Mas pensa em quem tá falando.",
    "midia": "Tela cheia com zoom e movimento (6s) · Melhor se tiver: Anime Boruto: Naruto Hokage de frente, sério",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena19_12879_1000621640.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena19_12879_1000621640.jpg"
    ],
-   "status": "imagem provisória, aguardando sua aprovação",
-   "pedido": "Anime Boruto: Naruto Hokage de frente, sério"
+   "status": "imagem sua recebida",
+   "pedido": "Anime Boruto: Naruto Hokage de frente, sério",
+   "ok": true
   },
   {
    "n": 20,
