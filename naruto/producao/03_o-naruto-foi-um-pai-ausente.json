@@ -168,6 +168,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "19:00"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "19:03"
   }
  ],
  "storyboard": [
@@ -369,12 +374,13 @@
    "n": 18,
    "trecho": "No anime, depois da pichação, ele senta com o filho e explica: como Hokage, a vila inteira é como se fosse a família dele.",
    "midia": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c18_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena18_18014_1000621601.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c18_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena18_18014_1000621601.png"
    ],
-   "status": "arte provisória (IA), aguardando sua aprovação",
-   "pedido": "Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação"
+   "status": "imagem sua recebida",
+   "pedido": "Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação",
+   "ok": true
   },
   {
    "n": 19,
