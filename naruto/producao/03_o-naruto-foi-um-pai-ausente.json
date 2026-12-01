@@ -143,6 +143,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "18:48"
   }
  ],
  "storyboard": [
@@ -175,9 +180,9 @@
    "n": 3,
    "trecho": "Fumaça. O bolo cai no chão. O Naruto de verdade ainda estava na torre do Hokage.",
    "midia": "2 painéis de mangá em diagonal + zoom · arte IA (6s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_1000621576.png",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_87065_1000621575.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_1000621576.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_87065_1000621575.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_69923_1000621575.png"
    ],
    "status": "imagem sua recebida",
