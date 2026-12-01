@@ -213,6 +213,11 @@
    "txt": "Imagem da cena 33 recebida",
    "ok": true,
    "hora": "19:07"
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "19:07"
   }
  ],
  "storyboard": [
@@ -600,10 +605,11 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena34_65951_1000621596.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "family dinner table with four bowls of food, one chair pushed back and empty, warm evening light in a wooden japanese home, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "family dinner table with four bowls of food, one chair pushed back and empty, warm evening light in a wooden japanese home, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 35,
