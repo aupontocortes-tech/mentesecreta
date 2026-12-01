@@ -198,6 +198,11 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "19:06"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "19:06"
   }
  ],
  "storyboard": [
@@ -537,7 +542,7 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_9299_1000621576.png",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_9299_1000621576.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_13597_1000621604.jpg"
    ],
    "status": "imagem sua recebida",
    "prompt": "a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
