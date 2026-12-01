@@ -318,6 +318,11 @@
    "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "20:47"
+  },
+  {
+   "txt": "Imagem da cena 40 recebida",
+   "ok": true,
+   "hora": "20:49"
   }
  ],
  "storyboard": [
@@ -772,12 +777,13 @@
    "n": 40,
    "trecho": "Minutos depois, o Momoshiki ataca. O Naruto se coloca na frente de todos e é levado.",
    "midia": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c40_1.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena40_95576_1000621644.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c40_1.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena40_95576_1000621644.jpg"
    ],
-   "status": "arte provisória (IA), aguardando sua aprovação",
-   "pedido": "Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos"
+   "status": "imagem sua recebida",
+   "pedido": "Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos",
+   "ok": true
   },
   {
    "n": 41,
