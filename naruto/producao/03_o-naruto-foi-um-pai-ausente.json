@@ -303,6 +303,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "20:44"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "20:45"
   }
  ],
  "storyboard": [
@@ -470,13 +475,14 @@
    "n": 15,
    "trecho": "E repara numa coisa: em nenhuma dessas cenas falta amor. O Naruto não esquece os filhos, não é frio, não maltrata ninguém.",
    "midia": "Tela cheia com zoom e movimento · arte IA (8s) · Melhor se tiver: Naruto adulto sorrindo com o Boruto e a Himawari",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/silhuetas_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena15_10824_1000621621.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/silhuetas_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena15_10824_1000621621.jpg"
    ],
-   "status": "imagem provisória, aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "pedido": "Naruto adulto sorrindo com o Boruto e a Himawari",
-   "prompt": "dark silhouettes of a father and his small child holding hands seen from behind, orange sunset over rooftops, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "prompt": "dark silhouettes of a father and his small child holding hands seen from behind, orange sunset over rooftops, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 16,
