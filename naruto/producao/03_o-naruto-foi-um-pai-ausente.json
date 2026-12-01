@@ -278,6 +278,11 @@
    "txt": "Imagem da cena 63 recebida",
    "ok": true,
    "hora": "19:23"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "19:31"
   }
  ],
  "storyboard": [
@@ -1041,5 +1046,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "criado": "2026-12-01T18:55:01.566758Z"
+ "criado": "2026-12-01T18:55:01.566758Z",
+ "prontoParaVideo": true,
+ "prontoEm": "2026-12-01T22:31:18.814Z"
 }
