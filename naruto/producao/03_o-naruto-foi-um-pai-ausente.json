@@ -293,6 +293,11 @@
    "txt": "Prévia pronta (6:27, 720p, trilha Kevin MacLeod \"Volatile Reaction\"). Confirme a prévia",
    "ok": true,
    "hora": "22:31"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "20:44"
   }
  ],
  "storyboard": [
@@ -349,12 +354,13 @@
    "n": 5,
    "trecho": "E é olhando pra ela inteira que dá pra responder: o Naruto foi um pai ausente? E se foi, foi por escolha?",
    "midia": "2 painéis de mangá em diagonal + zoom (8s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_62300_1000621639.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_62300_1000621639.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_jovem.jpg"
    ],
-   "status": "aguardando sua aprovação"
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 6,
