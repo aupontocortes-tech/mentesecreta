@@ -193,6 +193,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "19:06"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "19:06"
   }
  ],
  "storyboard": [
@@ -529,13 +534,14 @@
    "n": 30,
    "trecho": "Ou seja: o clone ajudaria, mas não tiraria o Hokage da torre. Isso é o máximo que a obra deixa afirmar.",
    "midia": "2 painéis de mangá em diagonal + zoom · arte IA (8s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/torre_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_9299_1000621576.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/torre_3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_9299_1000621576.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 31,
