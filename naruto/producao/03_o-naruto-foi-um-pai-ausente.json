@@ -153,6 +153,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "18:48"
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
+   "ok": true,
+   "hora": "18:51"
   }
  ],
  "storyboard": [
@@ -284,12 +289,13 @@
    "n": 12,
    "trecho": "Num jantar em casa, o Naruto senta à mesa e logo levanta pra atender um alerta.",
    "midia": "Tela cheia com zoom e movimento · arte IA (6s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena12_7989_1000621596.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena12_7989_1000621596.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "family dinner table with four bowls of food, one chair pushed back and empty, warm evening light in a wooden japanese home, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "family dinner table with four bowls of food, one chair pushed back and empty, warm evening light in a wooden japanese home, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 13,
