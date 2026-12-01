@@ -183,6 +183,11 @@
    "txt": "Imagem da cena 23 recebida",
    "ok": true,
    "hora": "19:05"
+  },
+  {
+   "txt": "Imagem da cena 27 recebida",
+   "ok": true,
+   "hora": "19:06"
   }
  ],
  "storyboard": [
@@ -486,12 +491,13 @@
    "n": 27,
    "trecho": "Não existe cena, nem fala do Kishimoto, explicando por que ele não deixava um clone no escritório e ia pra casa.",
    "midia": "Tela cheia com zoom e movimento · arte IA (8s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena27_79414_1000621603.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena27_79414_1000621603.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "wooden office desk at night buried under tall stacks of paperwork and scrolls, desk lamp, large round window, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 28,
