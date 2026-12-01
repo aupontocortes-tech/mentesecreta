@@ -248,6 +248,11 @@
    "txt": "Imagem da cena 56 recebida",
    "ok": true,
    "hora": "19:19"
+  },
+  {
+   "txt": "Imagem da cena 57 recebida",
+   "ok": true,
+   "hora": "19:19"
   }
  ],
  "storyboard": [
@@ -890,12 +895,13 @@
    "n": 57,
    "trecho": "Segundo os bastidores do filme, o Kishimoto achava que um pai perfeito não renderia história, e quis um pai que erra. E se inspirou na relação com os próprios filhos.",
    "midia": "Tela cheia com zoom e movimento · arte IA (11s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/desenho_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena57_89200_1000621604.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/desenho_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena57_89200_1000621604.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "a comic artist drawing desk with blank manga pages, ink bottle, dip pens, top view, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "a comic artist drawing desk with blank manga pages, ink bottle, dip pens, top view, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 58,
