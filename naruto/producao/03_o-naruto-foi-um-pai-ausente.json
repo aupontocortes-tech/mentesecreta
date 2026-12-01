@@ -243,6 +243,11 @@
    "txt": "Imagem da cena 55 recebida",
    "ok": true,
    "hora": "19:18"
+  },
+  {
+   "txt": "Imagem da cena 56 recebida",
+   "ok": true,
+   "hora": "19:19"
   }
  ],
  "storyboard": [
@@ -874,11 +879,12 @@
    "n": 56,
    "trecho": "Então, foi falha do Naruto ou da história? Eu acho que é um pouco dos dois.",
    "midia": "Tela cheia com zoom e movimento (6s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_jovem.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena56_63596_1000621619.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_jovem.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena56_63596_1000621619.jpg"
    ],
-   "status": "aguardando sua aprovação"
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 57,
