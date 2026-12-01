@@ -138,6 +138,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "18:38"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "18:47"
   }
  ],
  "storyboard": [
@@ -172,7 +177,8 @@
    "midia": "2 painéis de mangá em diagonal + zoom · arte IA (6s)",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_1000621576.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_1000621576.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_1000621576.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_69923_1000621575.png"
    ],
    "status": "imagem sua recebida",
    "prompt": "a birthday cake with lit candles falling to a wooden floor, a big burst of white smoke, paper party decorations, cozy living room, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
