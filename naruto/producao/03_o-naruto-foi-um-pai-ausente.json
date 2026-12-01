@@ -238,6 +238,11 @@
    "txt": "Imagem da cena 52 recebida",
    "ok": true,
    "hora": "19:17"
+  },
+  {
+   "txt": "Imagem da cena 55 recebida",
+   "ok": true,
+   "hora": "19:18"
   }
  ],
  "storyboard": [
@@ -858,11 +863,12 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/torre_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena55_5815_1000621560.jpg"
    ],
-   "status": "imagem provisória, aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "pedido": "Two Blue Vortex: a Himawari no jantar",
-   "prompt": "family dinner table with four bowls of food, one chair pushed back and empty, warm evening light in a wooden japanese home, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "prompt": "family dinner table with four bowls of food, one chair pushed back and empty, warm evening light in a wooden japanese home, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark | a lone round office tower with one lit window at night above rooftops of a small fantasy town, big moon, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 56,
