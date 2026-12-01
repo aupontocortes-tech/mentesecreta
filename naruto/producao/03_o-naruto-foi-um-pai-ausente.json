@@ -268,6 +268,11 @@
    "txt": "Imagem da cena 61 recebida",
    "ok": true,
    "hora": "19:22"
+  },
+  {
+   "txt": "Imagem da cena 62 recebida",
+   "ok": true,
+   "hora": "19:23"
   }
  ],
  "storyboard": [
@@ -971,9 +976,10 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_sorri.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_sorri.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_jovem.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena62_91282_1000621619.jpg"
    ],
-   "status": "aguardando sua aprovação"
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 63,
