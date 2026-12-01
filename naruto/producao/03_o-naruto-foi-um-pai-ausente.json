@@ -188,6 +188,11 @@
    "txt": "Imagem da cena 27 recebida",
    "ok": true,
    "hora": "19:06"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "19:06"
   }
  ],
  "storyboard": [
@@ -480,12 +485,13 @@
    "n": 26,
    "trecho": "Aqui eu preciso ser honesto contigo: a obra nunca responde essa pergunta.",
    "midia": "Tela cheia com zoom e movimento · arte IA (4s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/desenho_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena26_96038_1000621605.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/desenho_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena26_96038_1000621605.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "a comic artist drawing desk with blank manga pages, ink bottle, dip pens, top view, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "a comic artist drawing desk with blank manga pages, ink bottle, dip pens, top view, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 27,
