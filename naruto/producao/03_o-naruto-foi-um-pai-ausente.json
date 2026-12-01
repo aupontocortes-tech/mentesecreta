@@ -298,6 +298,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "20:44"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "20:44"
   }
  ],
  "storyboard": [
@@ -357,7 +362,7 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_62300_1000621639.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_62300_1000621639.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_jovem.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_75637_1000621619.jpg"
    ],
    "status": "imagem sua recebida",
    "ok": true
