@@ -323,6 +323,11 @@
    "txt": "Imagem da cena 40 recebida",
    "ok": true,
    "hora": "20:49"
+  },
+  {
+   "txt": "Pronto desfeito",
+   "ok": true,
+   "hora": "20:52"
   }
  ],
  "storyboard": [
@@ -1092,6 +1097,6 @@
  "publicar7h": false,
  "link": "",
  "criado": "2026-12-01T18:55:01.566758Z",
- "prontoParaVideo": true,
- "prontoEm": "2026-12-01T22:31:18.814Z"
+ "prontoParaVideo": false,
+ "prontoEm": ""
 }
