@@ -223,6 +223,11 @@
    "txt": "Imagem da cena 36 recebida",
    "ok": true,
    "hora": "19:08"
+  },
+  {
+   "txt": "Imagem da cena 43 recebida",
+   "ok": true,
+   "hora": "19:11"
   }
  ],
  "storyboard": [
@@ -706,12 +711,13 @@
    "n": 43,
    "trecho": "E terminam a luta com um Rasengan gigante, feito por pai e filho juntos.",
    "midia": "Tela cheia com zoom e movimento (5s) · Melhor se tiver: Filme do Boruto: o Rasengan gigante de pai e filho",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/rasengan.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena43_96740_1000621607.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/rasengan.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena43_96740_1000621607.png"
    ],
-   "status": "imagem provisória, aguardando sua aprovação",
-   "pedido": "Filme do Boruto: o Rasengan gigante de pai e filho"
+   "status": "imagem sua recebida",
+   "pedido": "Filme do Boruto: o Rasengan gigante de pai e filho",
+   "ok": true
   },
   {
    "n": 44,
