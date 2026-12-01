@@ -9,35 +9,35 @@
  "etapa": "storyboard",
  "pendencias": [
   {
-   "texto": "Falta: Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (cena 1)",
+   "texto": "Opcional, troca a provisória: Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (anime, episódio 53, \"Himawari's Birthday\") (cena 1)",
    "ok": false
   },
   {
-   "texto": "Falta: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo (cena 2)",
+   "texto": "Opcional, troca a provisória: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo (anime, episódio 53, \"Himawari's Birthday\") (cena 2)",
    "ok": false
   },
   {
-   "texto": "Falta: Filme do Boruto: o clone sumindo em fumaça na festa (cena 13)",
+   "texto": "Opcional, troca a provisória: Filme do Boruto: o clone sumindo em fumaça na festa (anime, episódio 53, \"Himawari's Birthday\") (cena 13)",
    "ok": false
   },
   {
-   "texto": "Falta: Filme do Boruto: o Boruto bravo discutindo com o Naruto (cena 14)",
+   "texto": "Opcional, troca a provisória: Filme do Boruto: o Boruto bravo discutindo com o Naruto (cena 14)",
    "ok": false
   },
   {
-   "texto": "Falta: Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação (cena 18)",
+   "texto": "Opcional, troca a provisória: Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação (cena 18)",
    "ok": false
   },
   {
-   "texto": "Falta: Família reunida: Hinata, Boruto e Himawari (cena 22)",
+   "texto": "Opcional, troca a provisória: Família reunida: Hinata, Boruto e Himawari (cena 22)",
    "ok": false
   },
   {
-   "texto": "Falta: Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos (cena 40)",
+   "texto": "Opcional, troca a provisória: Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos (cena 40)",
    "ok": false
   },
   {
-   "texto": "Falta: Filme do Boruto: pai e filho conversando no meio da batalha (cena 42)",
+   "texto": "Opcional, troca a provisória: Filme do Boruto: pai e filho conversando no meio da batalha (cena 42)",
    "ok": false
   },
   {
@@ -103,26 +103,35 @@
    "txt": "Storyboard montado: 66 cenas, 58 com imagem proposta, 8 faltando",
    "ok": true,
    "hora": "15:55"
+  },
+  {
+   "txt": "Artes provisórias (IA, sem personagens) nas cenas 1, 2, 13, 14, 18, 22, 40, 42",
+   "ok": true,
+   "hora": "16:13"
   }
  ],
  "storyboard": [
   {
    "n": 1,
    "trecho": "O Naruto mandou um clone pro aniversário da própria filha. Faltou tempo... ou faltou vontade?",
-   "midia": "Falta imagem (6s) · Falta: Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
-   "pedido": "Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari"
+   "midia": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (anime, episódio 53, \"Himawari's Birthday\")",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c01_1.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c01_1.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
+   "pedido": "Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (anime, episódio 53, \"Himawari's Birthday\")"
   },
   {
    "n": 2,
    "trecho": "Essa cena é real. Tá no filme do Boruto. O pai chega com o bolo, a Himawari sorri, e no meio da festa... puf.",
-   "midia": "Falta imagem (9s) · Falta: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
-   "pedido": "Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo"
+   "midia": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo (anime, episódio 53, \"Himawari's Birthday\")",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c02_corte.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c02_corte.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
+   "pedido": "Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo (anime, episódio 53, \"Himawari's Birthday\")"
   },
   {
    "n": 3,
@@ -236,19 +245,23 @@
   {
    "n": 13,
    "trecho": "No aniversário da irmã, vem o clone.",
-   "midia": "Falta imagem (3s) · Falta: Filme do Boruto: o clone sumindo em fumaça na festa",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
-   "pedido": "Filme do Boruto: o clone sumindo em fumaça na festa"
+   "midia": "Tela cheia com zoom e movimento · arte IA (3s) · Melhor se tiver: Filme do Boruto: o clone sumindo em fumaça na festa (anime, episódio 53, \"Himawari's Birthday\")",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c13_3.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c13_3.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
+   "pedido": "Filme do Boruto: o clone sumindo em fumaça na festa (anime, episódio 53, \"Himawari's Birthday\")"
   },
   {
    "n": 14,
    "trecho": "No filme, o Boruto explode e joga na cara do pai que ele vive pelo trabalho e nunca parou pra conhecer o próprio filho.",
-   "midia": "Falta imagem (9s) · Falta: Filme do Boruto: o Boruto bravo discutindo com o Naruto",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
+   "midia": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Filme do Boruto: o Boruto bravo discutindo com o Naruto",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c14_2.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c14_2.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
    "pedido": "Filme do Boruto: o Boruto bravo discutindo com o Naruto"
   },
   {
@@ -288,10 +301,12 @@
   {
    "n": 18,
    "trecho": "No anime, depois da pichação, ele senta com o filho e explica: como Hokage, a vila inteira é como se fosse a família dele.",
-   "midia": "Falta imagem (9s) · Falta: Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
+   "midia": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c18_3.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c18_3.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
    "pedido": "Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação"
   },
   {
@@ -329,10 +344,12 @@
   {
    "n": 22,
    "trecho": "E dentro dessa Konoha moravam a Hinata, o Boruto e a Himawari.",
-   "midia": "Falta imagem (4s) · Falta: Família reunida: Hinata, Boruto e Himawari",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
+   "midia": "Tela cheia com zoom e movimento · arte IA (4s) · Melhor se tiver: Família reunida: Hinata, Boruto e Himawari",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c22_1.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c22_1.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
    "pedido": "Família reunida: Hinata, Boruto e Himawari"
   },
   {
@@ -523,10 +540,12 @@
   {
    "n": 40,
    "trecho": "Minutos depois, o Momoshiki ataca. O Naruto se coloca na frente de todos e é levado.",
-   "midia": "Falta imagem (6s) · Falta: Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
+   "midia": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c40_1.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c40_1.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
    "pedido": "Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos"
   },
   {
@@ -543,10 +562,12 @@
   {
    "n": 42,
    "trecho": "No meio da batalha, os dois param. E cada um admite a sua parte da culpa.",
-   "midia": "Falta imagem (6s) · Falta: Filme do Boruto: pai e filho conversando no meio da batalha",
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem: envie por aqui",
+   "midia": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: pai e filho conversando no meio da batalha",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c42_1.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c42_1.jpg"
+   ],
+   "status": "arte provisória (IA), aguardando sua aprovação",
    "pedido": "Filme do Boruto: pai e filho conversando no meio da batalha"
   },
   {
@@ -816,7 +837,7 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "Confirme o storyboard: em Edição, aprove ou troque as imagens e envie as que faltam (cenas 1, 2, 13, 14, 18, 22, 40, 42)",
+ "aguardando": "Confirme o storyboard: em Edição, aprove ou troque as imagens e depois toque em “Está bom, pode seguir”",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
