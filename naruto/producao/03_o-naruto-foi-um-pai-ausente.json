@@ -228,6 +228,11 @@
    "txt": "Imagem da cena 43 recebida",
    "ok": true,
    "hora": "19:11"
+  },
+  {
+   "txt": "Imagem da cena 44 recebida",
+   "ok": true,
+   "hora": "19:13"
   }
  ],
  "storyboard": [
@@ -723,13 +728,14 @@
    "n": 44,
    "trecho": "Depois disso, o Naruto passa a reservar tempo pra família.",
    "midia": "Tela cheia com zoom e movimento · arte IA (4s) · Melhor se tiver: Final do filme: o Naruto com a família",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/silhuetas_3.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena44_13284_1000621609.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/silhuetas_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena44_13284_1000621609.png"
    ],
-   "status": "imagem provisória, aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "pedido": "Final do filme: o Naruto com a família",
-   "prompt": "dark silhouettes of a father and his small child holding hands seen from behind, orange sunset over rooftops, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "prompt": "dark silhouettes of a father and his small child holding hands seen from behind, orange sunset over rooftops, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 45,
