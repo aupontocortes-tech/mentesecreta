@@ -273,6 +273,11 @@
    "txt": "Imagem da cena 62 recebida",
    "ok": true,
    "hora": "19:23"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "19:23"
   }
  ],
  "storyboard": [
@@ -988,10 +993,11 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/silhuetas_3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena63_22086_1000621596.jpg"
    ],
-   "status": "aguardando sua aprovação",
-   "prompt": "dark silhouettes of a father and his small child holding hands seen from behind, orange sunset over rooftops, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark"
+   "status": "imagem sua recebida",
+   "prompt": "dark silhouettes of a father and his small child holding hands seen from behind, orange sunset over rooftops, colorful anime manga style illustration, clean ink line art, no red, no people, no text, no watermark",
+   "ok": true
   },
   {
    "n": 64,
