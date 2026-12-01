@@ -313,6 +313,11 @@
    "txt": "Imagem da cena 19 recebida",
    "ok": true,
    "hora": "20:46"
+  },
+  {
+   "txt": "Imagem da cena 35 recebida",
+   "ok": true,
+   "hora": "20:47"
   }
  ],
  "storyboard": [
@@ -713,11 +718,12 @@
    "n": 35,
    "trecho": "Então não era falta de vontade. Era um homem tentando dividir o que não se divide.",
    "midia": "Tela cheia com zoom e movimento (6s)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena35_42538_1000621639.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena35_42538_1000621639.jpg"
    ],
-   "status": "aguardando sua aprovação"
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 36,
