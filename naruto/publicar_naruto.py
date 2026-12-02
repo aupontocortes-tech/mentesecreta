@@ -27,6 +27,7 @@ if not r.get('titulo') or not r.get('descricao'): sys.exit('ERRO: meta.json sem 
 body = {'snippet': {'title': r['titulo'][:100], 'description': r['descricao'][:4900], 'tags': r.get('tags', []),
                     'categoryId': '24', 'defaultLanguage': 'pt-BR', 'defaultAudioLanguage': 'pt-BR'},
         'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False}}
+if r.get('publicarEm'): body['status'].update(privacyStatus='private', publishAt=r['publicarEm'])
 v = yt.videos().insert(part='snippet,status', body=body, media_body=MediaFileUpload(mp4, chunksize=-1, resumable=True)).execute()
 print('VIDEO_ID=' + v['id'])
 if os.path.exists(capa):
@@ -35,6 +36,6 @@ if os.path.exists(capa):
     except Exception as e:
         print('AVISO: capa não enviada:', str(e)[:200])
 os.makedirs(os.path.join('naruto', 'publicados'), exist_ok=True)
-json.dump({'titulo': r['titulo'], 'video_id': v['id'], 'link': 'https://youtu.be/' + v['id'], 'estado': 'publicado'},
+json.dump({'titulo': r['titulo'], 'video_id': v['id'], 'link': 'https://youtu.be/' + v['id'], 'estado': 'agendado' if r.get('publicarEm') else 'publicado', 'publicarEm': r.get('publicarEm', '')},
           open(os.path.join('naruto', 'publicados', N + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 shutil.rmtree(D)
