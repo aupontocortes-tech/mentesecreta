@@ -333,6 +333,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "20:52"
+  },
+  {
+   "txt": "Pronto desfeito",
+   "ok": true,
+   "hora": "21:06"
   }
  ],
  "storyboard": [
@@ -1102,6 +1107,6 @@
  "publicar7h": false,
  "link": "",
  "criado": "2026-12-01T18:55:01.566758Z",
- "prontoParaVideo": true,
- "prontoEm": "2026-12-01T23:52:16.794Z"
+ "prontoParaVideo": false,
+ "prontoEm": ""
 }
