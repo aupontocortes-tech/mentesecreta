@@ -1,0 +1,45 @@
+# Regras de edição — Análise Shinobi (Naruto)
+
+Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Shorts, só se couber e com o OK do Thiago.
+
+## Estilo aprovado (vídeo "pai ausente")
+- Horizontal 16:9, telas divididas de mangá (2 a 4 painéis diagonais), imagens escolhidas no app.
+- Imagem inteira (não cortar o que importa); a sobra vira fundo desfocado.
+- Nenhuma imagem repetida no vídeo.
+- Legenda embaixo: branca, com a palavra falada em amarelo.
+- Voz Antonio pt-BR, com pronúncia brasileira dos nomes (Hokage = "Okágue").
+- Música "Volatile Reaction" (Kevin MacLeod) bem baixa; crédito na descrição.
+- Abertura de 7 a 10 s: frase-gancho forte e quadros trocando a cada frase. Nunca imagem parada. Sem onomatopeia.
+- Quando ele pede para corrigir uma parte, mudar só aquela parte.
+
+## Ritmo visual (aulas)
+- Algo muda na tela a cada 3 a 5 s: corte, zoom suave, texto entrando, leve movimento.
+- Trecho de 20 s com uma imagem só: pelo menos 4 variações (zoom em detalhes, corte, texto).
+- Uma imagem pode virar 2 ou 3 planos com zoom em pontos diferentes (aberto → detalhe → outro detalhe).
+- Zoom suave, nunca brusco.
+
+## Texto na tela
+- Só para números, nomes, datas e frases de impacto. Não repete a narração inteira.
+- Curto: 3 a 5 palavras por vez, grande e no meio da tela.
+- Mesma fonte e mesma animação de entrada em todo o canal.
+
+## Cortes e transições
+- 80% cortes secos.
+- Transição só na troca de bloco, na mudança de assunto ou na virada da história.
+- Ter uma transição "assinatura" do canal, sempre a mesma nos momentos importantes.
+
+## Sound design (poucos e bem colocados)
+- Woosh em cortes ou movimentos importantes.
+- Impacto (batida grave) em revelações.
+- Riser (som que cresce) antes de uma revelação.
+- Ambiente sutil de fundo quando fizer sentido.
+- Menos é mais: 2 a 5 efeitos por vídeo, soando natural.
+
+## Material
+- Evitar imagens e clipes genéricos que todo mundo usa.
+- IA só para preencher lacunas, sempre editada e com a cor do canal.
+
+## Shorts
+- Gancho falado no começo e título TÊM que bater com o que o Short mostra.
+- Títulos chamativos.
+- Final direcionando para o vídeo completo, com o link na descrição.
