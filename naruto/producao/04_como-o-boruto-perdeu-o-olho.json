@@ -1,0 +1,643 @@
+{
+ "id": "04_como-o-boruto-perdeu-o-olho",
+ "num": 4,
+ "titulo": "Como o Boruto perdeu o olho",
+ "descricao": "",
+ "capaTexto": "",
+ "roteiro": "",
+ "aprovado": true,
+ "etapa": "storyboard",
+ "pendencias": [
+  {
+   "texto": "Colar o roteiro completo (narração) de \"Como o Boruto perdeu o olho\"",
+   "ok": false
+  },
+  {
+   "texto": "Cena 17 (2:25) – GERAR: Close bem fechado no rosto do Kawaki, olhar frio e sério, metade do rosto na sombra. Na mão dele, um cubinho preto pequeno flutuando (o Daikokuten). Clima frio e ameaçador.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 20 (3:05) – GERAR: Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Clima pesado, sem volta.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 30 (4:31) – PROCURAR: Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, travado no meio do movimento. Clima tenso, terreno rochoso.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 38 (5:25) – PROCURAR: Boruto de pé com o olho direito fechado e um pouco de sangue, ao lado do Sasuke de capa escura e espada. Os dois parados e calados na encosta depois da luta. Clima silencioso e pesado.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 41 (5:55) – GERAR: Boruto pequeno no centro e, em volta, 4 ícones (pai, mãe, casa, vila) se desfazendo um por um. Atrás dele sobe uma silhueta alta e pálida com chifres (o Momoshiki). Fundo azul escuro, ciano e amarelo, sem vermelho.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 42 (6:05) – PROCURAR: Eida (moça de cabelo longo e claro, enfeite branco na cabeça, corpo meio robótico) com os olhos brilhando. Uma onda de luz se espalha por cima da vila da Folha e muda a memória de todo mundo. Moradores olhando pro céu, confusos.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 43 (6:15) – PROCURAR: Boruto mais velho: cabelo loiro mais comprido, cicatriz vertical em cima do olho direito, capa cinza com capuz, espada nas costas. Expressão calma e confiante, vento no cabelo e na capa.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 45 (6:45) – GERAR: Kawaki sozinho no alto de um morro, de costas, olhando a vila da Folha no fim da tarde. Postura caída, clima triste e arrependido, céu laranja e azul.",
+   "ok": false
+  },
+  {
+   "texto": "Cena 46 (6:51) – FAZER NA EDIÇÃO: Capa do vídeo \"Naruto foi um pai ausente por escolha?\" na tela final, para a pessoa clicar.",
+   "ok": false
+  }
+ ],
+ "log": [
+  {
+   "txt": "Quadros do Boruto cap. 78 (coloridos) organizados nas 46 cenas, na ordem do roteiro. 9 cenas precisam de imagem gerada/procurada.",
+   "ok": true,
+   "hora": "09:20"
+  }
+ ],
+ "storyboard": [
+  {
+   "n": 1,
+   "tempo": "0:00",
+   "trecho": "O golpe... nem era pra ele",
+   "midia": "Gancho: o impacto e o olho sangrando",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q1.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 2,
+   "tempo": "0:04",
+   "trecho": "Quem mais ganhou... dentro dele",
+   "midia": "Momoshiki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q6.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q6.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 3,
+   "tempo": "0:07",
+   "trecho": "Capítulo 78: Grande Idiota",
+   "midia": "Capa colorida do capítulo",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p02.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p02.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 4,
+   "tempo": "0:18",
+   "trecho": "O chakra some. Shikamaru",
+   "midia": "Shikamaru e a sala",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 5,
+   "tempo": "0:30",
+   "trecho": "Móvel quebrado. Himawari",
+   "midia": "Mesa quebrada e “Papai... mamãe?”",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q5.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 6,
+   "tempo": "0:45",
+   "trecho": "Os sensores e o chakra do Kawaki",
+   "midia": "Ninja sensor",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 7,
+   "tempo": "0:52",
+   "trecho": "A Ada vê o vórtice",
+   "midia": "Olho da Ada e a sala",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q5.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q3.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 8,
+   "tempo": "1:00",
+   "trecho": "O garoto que o Naruto tirou...",
+   "midia": "Naruto, Hinata e Kawaki à mesa",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q5.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 9,
+   "tempo": "1:05",
+   "trecho": "Planejar matar o Boruto. Outra vez.",
+   "midia": "Ada e Sarada",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p08_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p08_q7.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p08_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 10,
+   "tempo": "1:12",
+   "trecho": "A Sarada descobre",
+   "midia": "Shikamaru conta; olhos da Sarada",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q5.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q6.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p10_q5.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p10_q7.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q3.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 11,
+   "tempo": "1:35",
+   "trecho": "Não posso ficar parada",
+   "midia": "Sarada decide",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 12,
+   "tempo": "1:45",
+   "trecho": "É uma ordem! / Ela vai",
+   "midia": "Shikamaru grita, Sarada sai",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 13,
+   "tempo": "1:49",
+   "trecho": "O Boruto corre pra casa",
+   "midia": "Boruto na encosta",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p12_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p12_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 14,
+   "tempo": "2:00",
+   "trecho": "Indo pra casa, né?",
+   "midia": "Kawaki chega",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 15,
+   "tempo": "2:08",
+   "trecho": "O que você fez com os meus pais?",
+   "midia": "Boruto ao fundo",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 16,
+   "tempo": "2:15",
+   "trecho": "Daikokuten, os cubos",
+   "midia": "Cubo, mão, cubos sobre o Boruto",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 17,
+   "tempo": "2:25",
+   "trecho": "Nunca mais vai ver os dois",
+   "midia": "Olho do Kawaki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q1.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q1.jpg",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 1 (GERAR): Close bem fechado no rosto do Kawaki, olhar frio e sério, metade do rosto na sombra. Na mão dele, um cubinho preto pequeno flutuando (o Daikokuten). Clima frio e ameaçador.",
+   "prompt": "Extreme close-up of Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit), cold serious stare, half of his face in shadow, a small black cube floating above his open palm, ominous mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 18,
+   "tempo": "2:30",
+   "trecho": "Porque você é um Ootsutsuki",
+   "midia": "Kawaki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p18_q3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p18_q3.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 19,
+   "tempo": "2:33",
+   "trecho": "O lado do Kawaki",
+   "midia": "“Só o que tinha que ser feito” + marca",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q6.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 20,
+   "tempo": "3:05",
+   "trecho": "Não há mais volta... pra mim",
+   "midia": "Kawaki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q1.jpg",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 2 (GERAR): Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Clima pesado, sem volta.",
+   "prompt": "Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit) standing in dust after a clash, fist clenched, looking down with a determined, resigned face, Boruto Uzumaki (13 years old, spiky blond hair, blue eyes, black jacket with white details, Konoha headband) small and blurred in the background, heavy mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 21,
+   "tempo": "3:08",
+   "trecho": "Seu idiota! / ...irmão",
+   "midia": "Os dois rostos",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 22,
+   "tempo": "3:15",
+   "trecho": "Eles brigam",
+   "midia": "Montagem rápida de luta",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p20_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p20_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p23_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p23_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p24_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 23,
+   "tempo": "3:25",
+   "trecho": "A Sarada aparece",
+   "midia": "Sarada no alto",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p26_q1.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 24,
+   "tempo": "3:30",
+   "trecho": "Pretende ser Hokage",
+   "midia": "Sarada com a kunai",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p27_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p27_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 25,
+   "tempo": "3:35",
+   "trecho": "Destinados a morrer cedo",
+   "midia": "Kawaki com o braço-lâmina",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 26,
+   "tempo": "3:40",
+   "trecho": "Virada: o alvo é a Sarada",
+   "midia": "Olhos da Sarada, depois o GKK",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q1.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q3.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 27,
+   "tempo": "3:48",
+   "trecho": "O Boruto se joga",
+   "midia": "Boruto derruba a Sarada",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q5.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 28,
+   "tempo": "3:55",
+   "trecho": "Seu olho! / Apenas corre",
+   "midia": "Página 30 quadro a quadro",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 29,
+   "tempo": "4:08",
+   "trecho": "Repara no que isso significa",
+   "midia": "Sarada abraça o Boruto, Kawaki atrás",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p31_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p31_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p31_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 30,
+   "tempo": "4:31",
+   "trecho": "Shikamaru e Sasuke",
+   "midia": "Sasuke aponta a espada",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q1.jpg",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 3 (PROCURAR): Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, travado no meio do movimento. Clima tenso, terreno rochoso.",
+   "prompt": "Shikamaru Nara (adult, goatee, black ponytail, white haori) making a hand seal, his long black shadow stretching across rocky ground and binding Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit), frozen mid-motion, tense mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 31,
+   "tempo": "4:45",
+   "trecho": "Pelo Nanadaime e por Konoha",
+   "midia": "Shikamaru e Kawaki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 32,
+   "tempo": "4:50",
+   "trecho": "Você é um grande idiota",
+   "midia": "Shikamaru",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q5.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q5.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 33,
+   "tempo": "4:55",
+   "trecho": "Fim? Quase.",
+   "midia": "Rosto do Boruto escondido",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q6.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q6.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 34,
+   "tempo": "5:00",
+   "trecho": "O Momoshiki assume",
+   "midia": "A marca se abre: “Momoshiki!!”",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q5.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q6.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q4.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 35,
+   "tempo": "5:10",
+   "trecho": "O Karma quebra a sombra",
+   "midia": "Shikamaru: “solta”",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p37_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p37_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p37_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 36,
+   "tempo": "5:15",
+   "trecho": "O Kawaki escapa",
+   "midia": "Sasuke corta; Kawaki encolhe",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p38_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q5.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q6.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p38_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 37,
+   "tempo": "5:20",
+   "trecho": "Você quer me matar, não é?",
+   "midia": "Momoshiki-Boruto",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 38,
+   "tempo": "5:25",
+   "trecho": "A última página dá uma pista",
+   "midia": "Boruto de olho fechado com o Sasuke",
+   "imgs": [],
+   "img": "",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 4 (PROCURAR): Boruto de pé com o olho direito fechado e um pouco de sangue, ao lado do Sasuke de capa escura e espada. Os dois parados e calados na encosta depois da luta. Clima silencioso e pesado.",
+   "prompt": "Boruto Uzumaki (13 years old, spiky blond hair, blue eyes, black jacket with white details, Konoha headband) with his right eye closed and a little blood, standing next to Sasuke Uchiha (black hair covering one eye, dark cloak, katana), rocky hillside after battle, quiet heavy mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 39,
+   "tempo": "5:29",
+   "trecho": "Clímax: o Momoshiki na mente",
+   "midia": "“Você perdeu o seu olho azul”",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q1.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 40,
+   "tempo": "5:45",
+   "trecho": "Você vai perder tudo",
+   "midia": "Olho do Boruto e Momoshiki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q5.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q3.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 41,
+   "tempo": "5:55",
+   "trecho": "Junta as peças",
+   "midia": "Infográfico (não é página do mangá)",
+   "imgs": [],
+   "img": "",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 5 (GERAR): Boruto pequeno no centro e, em volta, 4 ícones (pai, mãe, casa, vila) se desfazendo um por um. Atrás dele sobe uma silhueta alta e pálida com chifres (o Momoshiki). Fundo azul escuro, ciano e amarelo, sem vermelho.",
+   "prompt": "Minimalist infographic background, small silhouette of a boy with spiky hair in the center, four faded circular icons around him dissolving into particles, a tall pale ghostly silhouette with two small horns rising behind him, dark navy background with cyan and yellow accents, flat vector style, no text, 16:9 aspect ratio"
+  },
+  {
+   "n": 42,
+   "tempo": "6:05",
+   "trecho": "Eida, Omnipotência, fugitivo",
+   "midia": "Por ora: Boruto segurando o olho",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q5.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q5.jpg",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 6 (PROCURAR): Eida (moça de cabelo longo e claro, enfeite branco na cabeça, corpo meio robótico) com os olhos brilhando. Uma onda de luz se espalha por cima da vila da Folha e muda a memória de todo mundo. Moradores olhando pro céu, confusos.",
+   "prompt": "Eida (young woman, long pale pink hair, white headpiece, cybernetic body, gentle face) with glowing eyes, a giant wave of light spreading over Konoha village, villagers looking up confused, surreal mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 43,
+   "tempo": "6:15",
+   "trecho": "A cicatriz no Two Blue Vortex",
+   "midia": "Arte do Boruto adulto",
+   "imgs": [],
+   "img": "",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 7 (PROCURAR): Boruto mais velho: cabelo loiro mais comprido, cicatriz vertical em cima do olho direito, capa cinza com capuz, espada nas costas. Expressão calma e confiante, vento no cabelo e na capa.",
+   "prompt": "Boruto Uzumaki at 16 (Two Blue Vortex), longer spiky blond hair, vertical scar over his right eye, gray hooded cloak, katana on his back, calm confident expression, wind blowing, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 44,
+   "tempo": "6:24",
+   "trecho": "Quem é o grande idiota?",
+   "midia": "Kawaki, “não é sua culpa, Sarada”, Momoshiki",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q4.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q2.jpg",
+   "status": "aguardando sua aprovação"
+  },
+  {
+   "n": 45,
+   "tempo": "6:45",
+   "trecho": "Errou por amor",
+   "midia": "“...irmão”",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 8 (GERAR): Kawaki sozinho no alto de um morro, de costas, olhando a vila da Folha no fim da tarde. Postura caída, clima triste e arrependido, céu laranja e azul.",
+   "prompt": "Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit) alone on a hilltop seen from behind, looking at Konoha village at dusk, slumped shoulders, sad regretful mood, orange and blue sky, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio"
+  },
+  {
+   "n": 46,
+   "tempo": "6:51",
+   "trecho": "Convite final",
+   "midia": "Tela final com o vídeo do pai ausente",
+   "imgs": [],
+   "img": "",
+   "status": "aguardando sua aprovação",
+   "falta": "VAZIO 9 (FAZER NA EDIÇÃO): Capa do vídeo \"Naruto foi um pai ausente por escolha?\" na tela final, para a pessoa clicar."
+  }
+ ],
+ "frames": [],
+ "previewVideo": "",
+ "aguardando": "Adicionar imagens das cenas vazias e marcar pronto",
+ "feedback": [],
+ "liberado": false,
+ "aprovadoFinal": false,
+ "pedirPublicar": false,
+ "publicar7h": false,
+ "link": "",
+ "criado": "2026-12-03T12:04:30.359725Z",
+ "prontoParaVideo": false
+}
