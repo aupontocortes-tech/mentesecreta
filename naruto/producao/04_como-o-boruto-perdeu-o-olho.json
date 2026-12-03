@@ -159,6 +159,11 @@
    "txt": "Imagem da cena 27 recebida",
    "ok": true,
    "hora": "16:28"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "16:42"
   }
  ],
  "storyboard": [
@@ -169,7 +174,7 @@
    "midia": "Gancho: o impacto e o olho sangrando",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q1.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena01_25449_1000622318.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena01_28450_1000622640.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q1.jpg",
    "status": "imagem sua recebida",
