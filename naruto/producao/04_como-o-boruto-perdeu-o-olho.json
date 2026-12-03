@@ -149,6 +149,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "16:22"
+  },
+  {
+   "txt": "Imagem da cena 23 recebida",
+   "ok": true,
+   "hora": "16:25"
   }
  ],
  "storyboard": [
@@ -454,10 +459,11 @@
    "midia": "Sarada no alto",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q4.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p26_q1.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena23_57058_1000622616.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q4.jpg",
-   "status": "aguardando sua aprovação"
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 24,
