@@ -43,3 +43,7 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Gancho falado no começo e título TÊM que bater com o que o Short mostra.
 - Títulos chamativos.
 - Final direcionando para o vídeo completo, com o link na descrição.
+
+## Cenas sem imagem (app)
+- No storyboard, a cena que precisa de imagem gerada/procurada leva `falta` (o que tem que aparecer) e, se der, `prompt` (texto para a IA, em inglês).
+- O app mostra um espaço amarelo "COLE A IMAGEM AQUI" nessa cena, com o botão de copiar o prompt e de enviar. Ao enviar, fica verde.

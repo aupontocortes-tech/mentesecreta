@@ -46,7 +46,7 @@
   },
   {
    "texto": "Cena 46 (6:51) – FAZER NA EDIÇÃO: Capa do vídeo \"Naruto foi um pai ausente por escolha?\" na tela final, para a pessoa clicar.",
-   "ok": false
+   "ok": true
   }
  ],
  "log": [
@@ -626,7 +626,8 @@
    "imgs": [],
    "img": "",
    "status": "aguardando sua aprovação",
-   "falta": "VAZIO 9 (FAZER NA EDIÇÃO): Capa do vídeo \"Naruto foi um pai ausente por escolha?\" na tela final, para a pessoa clicar."
+   "falta": "Tela final do canal: eu faço na edição, não precisa enviar nada.",
+   "faltaOk": true
   }
  ],
  "frames": [],
