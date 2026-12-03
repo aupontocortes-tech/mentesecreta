@@ -18,7 +18,7 @@
   },
   {
    "texto": "Cena 20 (3:05) – GERAR: Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Clima pesado, sem volta.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 30 (4:31) – PROCURAR: Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, travado no meio do movimento. Clima tenso, terreno rochoso.",
@@ -54,6 +54,11 @@
    "txt": "Quadros do Boruto cap. 78 (coloridos) organizados nas 46 cenas, na ordem do roteiro. 9 cenas precisam de imagem gerada/procurada.",
    "ok": true,
    "hora": "09:20"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "12:36"
   }
  ],
  "storyboard": [
@@ -298,13 +303,16 @@
    "midia": "Kawaki",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q1.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena20_84759_1000622302.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q1.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "falta": "Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Clima pesado, sem volta.",
    "prompt": "Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit) standing in dust after a clash, fist clenched, looking down with a determined, resigned face, Boruto Uzumaki (13 years old, spiky blond hair, blue eyes, black jacket with white details, Konoha headband) small and blurred in the background, heavy mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Kawaki \"não há mais volta\" Boruto capítulo 78 colorido"
+   "busca": "Kawaki \"não há mais volta\" Boruto capítulo 78 colorido",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 21,
