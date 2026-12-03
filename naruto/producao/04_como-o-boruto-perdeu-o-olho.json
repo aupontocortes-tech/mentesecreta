@@ -139,6 +139,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "16:15"
+  },
+  {
+   "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "16:20"
   }
  ],
  "storyboard": [
@@ -276,10 +281,11 @@
    "trecho": "Não posso ficar parada",
    "midia": "Sarada decide",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena11_40558_1000622609.png"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q2.jpg",
-   "status": "aguardando sua aprovação"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena11_40558_1000622609.png",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 12,
