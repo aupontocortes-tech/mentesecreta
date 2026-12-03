@@ -109,6 +109,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "13:38"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "13:40"
   }
  ],
  "storyboard": [
@@ -131,10 +136,11 @@
    "trecho": "Quem mais ganhou... dentro dele",
    "midia": "Momoshiki",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q6.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena02_5996_1000622338.png"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q6.jpg",
-   "status": "aguardando sua aprovação"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena02_5996_1000622338.png",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 3,
