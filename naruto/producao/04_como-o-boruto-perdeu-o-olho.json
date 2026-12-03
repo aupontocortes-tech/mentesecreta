@@ -42,7 +42,7 @@
   },
   {
    "texto": "Cena 45 (6:45) – GERAR: Kawaki sozinho no alto de um morro, de costas, olhando a vila da Folha no fim da tarde. Postura caída, clima triste e arrependido, céu laranja e azul.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 46 (6:51) – FAZER NA EDIÇÃO: Capa do vídeo \"Naruto foi um pai ausente por escolha?\" na tela final, para a pessoa clicar.",
@@ -94,6 +94,11 @@
    "txt": "Imagem da cena 43 recebida",
    "ok": true,
    "hora": "12:54"
+  },
+  {
+   "txt": "Imagem da cena 45 recebida",
+   "ok": true,
+   "hora": "12:55"
   }
  ],
  "storyboard": [
@@ -683,13 +688,16 @@
    "trecho": "Errou por amor",
    "midia": "“...irmão”",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena45_54459_1000622316.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "falta": "Kawaki sozinho no alto de um morro, de costas, olhando a vila da Folha no fim da tarde. Postura caída, clima triste e arrependido, céu laranja e azul.",
    "prompt": "Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit) alone on a hilltop seen from behind, looking at Konoha village at dusk, slumped shoulders, sad regretful mood, orange and blue sky, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Kawaki sozinho olhando Konoha pôr do sol"
+   "busca": "Kawaki sozinho olhando Konoha pôr do sol",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 46,
