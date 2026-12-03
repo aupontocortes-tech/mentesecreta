@@ -134,6 +134,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "16:14"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "16:15"
   }
  ],
  "storyboard": [
@@ -244,7 +249,7 @@
    "midia": "Ada e Sarada",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena09_2764_1000622352.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena09_92669_1000622591.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena09_39187_1000622595.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena09_2764_1000622352.png",
    "status": "imagem sua recebida",
