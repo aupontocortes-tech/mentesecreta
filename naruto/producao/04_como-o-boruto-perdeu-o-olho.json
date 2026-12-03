@@ -169,6 +169,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "16:42"
+  },
+  {
+   "txt": "Imagens marcadas como prontas, mas o roteiro está vazio: a prévia aguarda a narração",
+   "ok": false,
+   "hora": "17:04"
   }
  ],
  "storyboard": [
@@ -792,7 +797,7 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "Adicionar imagens das cenas vazias e marcar pronto",
+ "aguardando": "Falta o roteiro completo (narração): cole no campo do roteiro para eu gerar a voz e a prévia",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
