@@ -38,7 +38,7 @@
   },
   {
    "texto": "Cena 43 (6:15) – PROCURAR: Boruto mais velho: cabelo loiro mais comprido, cicatriz vertical em cima do olho direito, capa cinza com capuz, espada nas costas. Expressão calma e confiante, vento no cabelo e na capa.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 45 (6:45) – GERAR: Kawaki sozinho no alto de um morro, de costas, olhando a vila da Folha no fim da tarde. Postura caída, clima triste e arrependido, céu laranja e azul.",
@@ -89,6 +89,11 @@
    "txt": "Imagem da Eida (IA) colocada na cena 42",
    "ok": true,
    "hora": "12:50"
+  },
+  {
+   "txt": "Imagem da cena 43 recebida",
+   "ok": true,
+   "hora": "12:54"
   }
  ],
  "storyboard": [
@@ -648,12 +653,16 @@
    "tempo": "6:15",
    "trecho": "A cicatriz no Two Blue Vortex",
    "midia": "Arte do Boruto adulto",
-   "imgs": [],
-   "img": "",
-   "status": "aguardando sua aprovação",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena43_65119_1000622312.png"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena43_65119_1000622312.png",
+   "status": "imagem sua recebida",
    "falta": "Boruto mais velho: cabelo loiro mais comprido, cicatriz vertical em cima do olho direito, capa cinza com capuz, espada nas costas. Expressão calma e confiante, vento no cabelo e na capa.",
    "prompt": "Boruto Uzumaki at 16 (Two Blue Vortex), longer spiky blond hair, vertical scar over his right eye, gray hooded cloak, katana on his back, calm confident expression, wind blowing, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Boruto Two Blue Vortex cicatriz no olho colorido"
+   "busca": "Boruto Two Blue Vortex cicatriz no olho colorido",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 44,
