@@ -144,6 +144,11 @@
    "txt": "Imagem da cena 11 recebida",
    "ok": true,
    "hora": "16:20"
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "16:22"
   }
  ],
  "storyboard": [
@@ -415,12 +420,13 @@
    "trecho": "Seu idiota! / ...irmão",
    "midia": "Os dois rostos",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena21_70535_1000622614.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q2.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q1.jpg",
-   "status": "aguardando sua aprovação"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena21_70535_1000622614.png",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 22,
