@@ -104,6 +104,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "13:07"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "13:38"
   }
  ],
  "storyboard": [
@@ -161,13 +166,14 @@
    "trecho": "Móvel quebrado. Himawari",
    "midia": "Mesa quebrada e “Papai... mamãe?”",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena05_85276_1000622336.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q3.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q4.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q5.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q2.jpg",
-   "status": "aguardando sua aprovação"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena05_85276_1000622336.png",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 6,
