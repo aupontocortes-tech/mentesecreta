@@ -34,7 +34,7 @@
   },
   {
    "texto": "Cena 42 (6:05) – PROCURAR: Eida (moça de cabelo longo e claro, enfeite branco na cabeça, corpo meio robótico) com os olhos brilhando. Uma onda de luz se espalha por cima da vila da Folha e muda a memória de todo mundo. Moradores olhando pro céu, confusos.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 43 (6:15) – PROCURAR: Boruto mais velho: cabelo loiro mais comprido, cicatriz vertical em cima do olho direito, capa cinza com capuz, espada nas costas. Expressão calma e confiante, vento no cabelo e na capa.",
@@ -84,6 +84,11 @@
    "txt": "Imagem da cena 41 recebida",
    "ok": true,
    "hora": "12:48"
+  },
+  {
+   "txt": "Imagem da Eida (IA) colocada na cena 42",
+   "ok": true,
+   "hora": "12:50"
   }
  ],
  "storyboard": [
@@ -627,13 +632,16 @@
    "trecho": "Eida, Omnipotência, fugitivo",
    "midia": "Por ora: Boruto segurando o olho",
    "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena42_eida_ia.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q5.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q5.jpg",
-   "status": "aguardando sua aprovação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena42_eida_ia.jpg",
+   "status": "imagem sua recebida",
    "falta": "Eida (moça de cabelo longo e claro, enfeite branco na cabeça, corpo meio robótico) com os olhos brilhando. Uma onda de luz se espalha por cima da vila da Folha e muda a memória de todo mundo. Moradores olhando pro céu, confusos.",
    "prompt": "Eida (young woman, long pale pink hair, white headpiece, cybernetic body, gentle face) with glowing eyes, a giant wave of light spreading over Konoha village, villagers looking up confused, surreal mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Eida Onipotência Konoha Boruto capítulo 80 colorido"
+   "busca": "Eida Onipotência Konoha Boruto capítulo 80 colorido",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 43,
