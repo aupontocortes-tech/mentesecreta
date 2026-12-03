@@ -14,7 +14,7 @@
   },
   {
    "texto": "Cena 17 (2:25) – GERAR: Close bem fechado no rosto do Kawaki, olhar frio e sério, metade do rosto na sombra. Na mão dele, um cubinho preto pequeno flutuando (o Daikokuten). Clima frio e ameaçador.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 20 (3:05) – GERAR: Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Clima pesado, sem volta.",
@@ -59,6 +59,11 @@
    "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "12:36"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "12:38"
   }
  ],
  "storyboard": [
@@ -265,13 +270,16 @@
    "trecho": "Nunca mais vai ver os dois",
    "midia": "Olho do Kawaki",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q1.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena17_30312_1000622302.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q1.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "falta": "Close bem fechado no rosto do Kawaki, olhar frio e sério, metade do rosto na sombra. Na mão dele, um cubinho preto pequeno flutuando (o Daikokuten). Clima frio e ameaçador.",
    "prompt": "Extreme close-up of Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit), cold serious stare, half of his face in shadow, a small black cube floating above his open palm, ominous mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Kawaki Daikokuten cubo close Boruto mangá colorido"
+   "busca": "Kawaki Daikokuten cubo close Boruto mangá colorido",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 18,
