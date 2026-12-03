@@ -124,6 +124,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "14:05"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "14:06"
   }
  ],
  "storyboard": [
@@ -286,10 +291,11 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q2.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p12_q1.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p12_q4.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena13_71455_1000622354.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q2.jpg",
-   "status": "aguardando sua aprovação"
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 14,
