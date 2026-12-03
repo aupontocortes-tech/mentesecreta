@@ -26,7 +26,7 @@
   },
   {
    "texto": "Cena 38 (5:25) – PROCURAR: Boruto de pé com o olho direito fechado e um pouco de sangue, ao lado do Sasuke de capa escura e espada. Os dois parados e calados na encosta depois da luta. Clima silencioso e pesado.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 41 (5:55) – GERAR: Boruto pequeno no centro e, em volta, 4 ícones (pai, mãe, casa, vila) se desfazendo um por um. Atrás dele sobe uma silhueta alta e pálida com chifres (o Momoshiki). Fundo azul escuro, ciano e amarelo, sem vermelho.",
@@ -74,6 +74,11 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "12:43"
+  },
+  {
+   "txt": "Imagem da cena 38 recebida",
+   "ok": true,
+   "hora": "12:45"
   }
  ],
  "storyboard": [
@@ -559,12 +564,16 @@
    "tempo": "5:25",
    "trecho": "A última página dá uma pista",
    "midia": "Boruto de olho fechado com o Sasuke",
-   "imgs": [],
-   "img": "",
-   "status": "aguardando sua aprovação",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena38_7733_1000622308.png"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena38_7733_1000622308.png",
+   "status": "imagem sua recebida",
    "falta": "Boruto de pé com o olho direito fechado e um pouco de sangue, ao lado do Sasuke de capa escura e espada. Os dois parados e calados na encosta depois da luta. Clima silencioso e pesado.",
    "prompt": "Boruto Uzumaki (13 years old, spiky blond hair, blue eyes, black jacket with white details, Konoha headband) with his right eye closed and a little blood, standing next to Sasuke Uchiha (black hair covering one eye, dark cloak, katana), rocky hillside after battle, quiet heavy mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Boruto olho fechado sangrando com Sasuke Boruto capítulo 78"
+   "busca": "Boruto olho fechado sangrando com Sasuke Boruto capítulo 78",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 39,
