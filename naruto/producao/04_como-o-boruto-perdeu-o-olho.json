@@ -6,7 +6,7 @@
  "capaTexto": "",
  "roteiro": "",
  "aprovado": true,
- "etapa": "pronto",
+ "etapa": "agendado",
  "pendencias": [
   {
    "texto": "Colar o roteiro completo (narração) de \"Como o Boruto perdeu o olho\"",
@@ -179,6 +179,11 @@
    "txt": "Vídeo final pronto (7:42). Agendado para amanhã 07:00; falta a capa.",
    "ok": true,
    "hora": "19:00"
+  },
+  {
+   "txt": "Enviado ao YouTube: sai amanhã 07:00. Falta só a capa.",
+   "ok": true,
+   "hora": "19:20"
   }
  ],
  "storyboard": [
@@ -808,7 +813,7 @@
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": true,
- "link": "",
+ "link": "https://youtu.be/5PTu_3eZTTs",
  "criado": "2026-12-03T12:04:30.359725Z",
  "prontoParaVideo": true,
  "prontoEm": "2026-12-03T19:42:34.964Z"
