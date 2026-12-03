@@ -164,6 +164,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "16:42"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "16:42"
   }
  ],
  "storyboard": [
@@ -795,5 +800,6 @@
  "publicar7h": false,
  "link": "",
  "criado": "2026-12-03T12:04:30.359725Z",
- "prontoParaVideo": false
+ "prontoParaVideo": true,
+ "prontoEm": "2026-12-03T19:42:34.964Z"
 }
