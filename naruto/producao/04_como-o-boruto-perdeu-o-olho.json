@@ -22,7 +22,7 @@
   },
   {
    "texto": "Cena 30 (4:31) – PROCURAR: Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, travado no meio do movimento. Clima tenso, terreno rochoso.",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 38 (5:25) – PROCURAR: Boruto de pé com o olho direito fechado e um pouco de sangue, ao lado do Sasuke de capa escura e espada. Os dois parados e calados na encosta depois da luta. Clima silencioso e pesado.",
@@ -69,6 +69,11 @@
    "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "12:40"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "12:43"
   }
  ],
  "storyboard": [
@@ -454,13 +459,16 @@
    "midia": "Sasuke aponta a espada",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q1.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena30_92760_1000622305.png"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q1.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "falta": "Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, travado no meio do movimento. Clima tenso, terreno rochoso.",
    "prompt": "Shikamaru Nara (adult, goatee, black ponytail, white haori) making a hand seal, his long black shadow stretching across rocky ground and binding Kawaki (15 years old, spiky black hair, blue eyes, dark karma marks on face and left hand, black and white outfit), frozen mid-motion, tense mood, Boruto manga scene, fully colored in modern anime style, clean ink lines, cel shading, cool blue sky lighting, saturated colors, no text, no speech bubbles, 16:9 aspect ratio",
-   "busca": "Shikamaru prende Kawaki com a sombra Boruto capítulo 78"
+   "busca": "Shikamaru prende Kawaki com a sombra Boruto capítulo 78",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 31,
