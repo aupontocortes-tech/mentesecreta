@@ -179,6 +179,11 @@
    "txt": "Imagem da cena 32 recebida",
    "ok": true,
    "hora": "16:38"
+  },
+  {
+   "txt": "Artes da edição (selo, textos, infográficos, tela final) colocadas nas 15 cenas que estavam sem imagem. Todas as 57 cenas têm imagem.",
+   "ok": true,
+   "hora": "16:50"
   }
  ],
  "storyboard": [
@@ -252,10 +257,12 @@
    "tempo": "0:35",
    "trecho": "Uma coisa que só ia aparecer muitos anos depois.",
    "midia": "Motion + [RISER] curto — Selo espiral girando no escuro, um ponto de luz ciano e outro laranja dentro",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g05.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g05.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Selo espiral girando no escuro, um ponto de luz ciano e outro laranja dentro",
+   "falta": "Arte do canal (feita na edição): Selo espiral girando no escuro, um ponto de luz ciano e outro laranja dentro",
    "faltaOk": true
   },
   {
@@ -263,10 +270,12 @@
    "tempo": "0:46",
    "trecho": "Pra entender a escolha, primeiro tem que entender a noite. A raposa não era um problema novo.",
    "midia": "[WHOOSH] + título do capítulo — \"A NOITE\"",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g06.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g06.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: \"A NOITE\"",
+   "falta": "Arte do canal (feita na edição): \"A NOITE\"",
    "faltaOk": true
   },
   {
@@ -305,10 +314,12 @@
    "tempo": "1:05",
    "trecho": "o parto. Por isso",
    "midia": "[TEXTO: SELO MAIS FRACO: PARTO] — Selo rachando com luz vazando",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g09.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g09.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Selo rachando com luz vazando",
+   "falta": "Arte do canal (feita na edição): Selo rachando com luz vazando",
    "faltaOk": true
   },
   {
@@ -453,10 +464,12 @@
    "tempo": "1:56",
    "trecho": "Uma criatura dessas não morre de verdade. Sem alguém segurando, ela volta a se formar com o tempo.",
    "midia": "Motion — Partículas de chakra laranja se juntando de novo numa raposa, em loop",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g19.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g19.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Partículas de chakra laranja se juntando de novo numa raposa, em loop",
+   "falta": "Arte do canal (feita na edição): Partículas de chakra laranja se juntando de novo numa raposa, em loop",
    "faltaOk": true
   },
   {
@@ -480,10 +493,12 @@
    "tempo": "2:12",
    "trecho": "o primeiro motivo, e é estratégico. O segundo é mais estranho. O Minato lembra de",
    "midia": "Infográfico — Contador \"MOTIVO 1: ESTRATÉGIA\" (ciano)",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g21.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g21.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Contador \"MOTIVO 1: ESTRATÉGIA\" (ciano)",
+   "falta": "Arte do canal (feita na edição): Contador \"MOTIVO 1: ESTRATÉGIA\" (ciano)",
    "faltaOk": true
   },
   {
@@ -551,10 +566,12 @@
    "tempo": "2:50",
    "trecho": "cobra a vida de quem usa. A outra metade vai pro Naruto. E o terceiro motivo é o mais simples de todos. Quando a Kushina hesita, o Minato fala:",
    "midia": "[TEXTO: CUSTO: A VIDA] — Texto seco sobre preto",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g26.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g26.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Texto seco sobre preto",
+   "falta": "Arte do canal (feita na edição): Texto seco sobre preto",
    "faltaOk": true
   },
   {
@@ -578,10 +595,12 @@
    "tempo": "3:04",
    "trecho": "Agora, repara no que ficou de fora.",
    "midia": "Quebra de padrão — Corta trilha; tela limpa com \"A OBRA NÃO EXPLICA\"",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g28.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g28.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Corta trilha; tela limpa com \"A OBRA NÃO EXPLICA\"",
+   "falta": "Arte do canal (feita na edição): Corta trilha; tela limpa com \"A OBRA NÃO EXPLICA\"",
    "faltaOk": true
   },
   {
@@ -619,10 +638,12 @@
    "tempo": "3:28",
    "trecho": "Ele tinha minutos, não dias. O único bebê ali era o dele.",
    "midia": "Motion — Ampulheta com areia quase no fim",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g31.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g31.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Ampulheta com areia quase no fim",
+   "falta": "Arte do canal (feita na edição): Ampulheta com areia quase no fim",
    "faltaOk": true
   },
   {
@@ -646,10 +667,12 @@
    "tempo": "3:42",
    "trecho": "E aqui a história vira. Porque a Kushina não aceita fácil.",
    "midia": "[STINGER] + 0,5 s tela preta — Virada",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g33.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g33.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Virada",
+   "falta": "Arte do canal (feita na edição): Virada",
    "faltaOk": true
   },
   {
@@ -732,10 +755,12 @@
    "tempo": "4:15",
    "trecho": "deu ao Naruto o sobrenome da mãe, Uzumaki, pra esconder dos inimigos que ele era filho do Quarto. Resultado: um menino órfão, sem saber quem eram os pais, sendo",
    "midia": "Infográfico — \"NAMIKAZE\" apagando, \"UZUMAKI\" acendendo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g39.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g39.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: \"NAMIKAZE\" apagando, \"UZUMAKI\" acendendo",
+   "falta": "Arte do canal (feita na edição): \"NAMIKAZE\" apagando, \"UZUMAKI\" acendendo",
    "faltaOk": true
   },
   {
@@ -774,10 +799,12 @@
    "tempo": "4:35",
    "trecho": "Então ele errou? Calma. Lembra que eu falei que tinha mais uma coisa dentro do selo? O Minato não selou só a raposa.",
    "midia": "Flash — Volta 1 s do selo do 0:35",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g42.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g42.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Volta 1 s do selo do 0:35",
+   "falta": "Arte do canal (feita na edição): Volta 1 s do selo do 0:35",
    "faltaOk": true
   },
   {
@@ -785,10 +812,12 @@
    "tempo": "4:41",
    "trecho": "Ele selou um pedaço do chakra dele. E um pedaço do chakra da Kushina. Anos depois,",
    "midia": "Motion + [RISER] — Dentro do selo: luz ciano e luz laranja acendendo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g43.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g43.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Dentro do selo: luz ciano e luz laranja acendendo",
+   "falta": "Arte do canal (feita na edição): Dentro do selo: luz ciano e luz laranja acendendo",
    "faltaOk": true
   },
   {
@@ -904,10 +933,12 @@
    "tempo": "5:43",
    "trecho": "Aquele selo não guardava só um monstro. Guardava os pais dele, esperando o momento certo de aparecer. E tem um último detalhe que nem o Minato previu.",
    "midia": "Motion — Selo espiral se abrindo e revelando as duas luzes",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g51.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g51.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Selo espiral se abrindo e revelando as duas luzes",
+   "falta": "Arte do canal (feita na edição): Selo espiral se abrindo e revelando as duas luzes",
    "faltaOk": true
   },
   {
@@ -978,10 +1009,12 @@
    "tempo": "6:28",
    "trecho": "no lugar do Minato, teria feito a mesma escolha? Me conta aí.",
    "midia": "[TEXTO: VOCÊ FARIA IGUAL?] — Tela dividida: ciano (pai) / laranja (filho)",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g56.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g56.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Tela dividida: ciano (pai) / laranja (filho)",
+   "falta": "Arte do canal (feita na edição): Tela dividida: ciano (pai) / laranja (filho)",
    "faltaOk": true
   },
   {
@@ -989,10 +1022,12 @@
    "tempo": "6:35",
    "trecho": "E se quiser ver o outro lado dessa história, o Naruto já adulto tentando ser pai, o vídeo tá aí na tela.",
    "midia": "Tela final — Card do vídeo \"Naruto foi um pai ausente por escolha?\"",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g57.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g57.jpg",
    "status": "aguardando sua aprovação",
-   "falta": "Eu faço na edição: Card do vídeo \"Naruto foi um pai ausente por escolha?\"",
+   "falta": "Arte do canal (feita na edição): Card do vídeo \"Naruto foi um pai ausente por escolha?\"",
    "faltaOk": true
   }
  ],
