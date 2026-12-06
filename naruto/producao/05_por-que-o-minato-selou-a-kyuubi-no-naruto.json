@@ -497,9 +497,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "trocar imagem",
    "falta": "Eu faço na edição: Raposa dividida ao meio: YIN (escuro) → pai · YANG (laranja) → bebê",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": false
   },
   {
    "n": 25,
