@@ -164,6 +164,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "16:31"
+  },
+  {
+   "txt": "Imagem da cena 8 recebida",
+   "ok": true,
+   "hora": "16:36"
   }
  ],
  "storyboard": [
@@ -277,12 +282,13 @@
    "midia": "Infográfico — Linha: MITO → KUSHINA → ? (jinchuurikis da raposa)",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f03.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f04.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena08_80480_1000624714.webp"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f03.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "imagem sua recebida",
    "falta": "Eu faço na edição: Linha: MITO → KUSHINA → ? (jinchuurikis da raposa)",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 9,
