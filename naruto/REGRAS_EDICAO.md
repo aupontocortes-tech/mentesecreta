@@ -47,3 +47,13 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 ## Cenas sem imagem (app)
 - No storyboard, a cena que precisa de imagem gerada/procurada leva `falta` (o que tem que aparecer, em português), `busca` (termos para achar na internet) e, se der, `prompt` (texto para a IA gerar, em inglês). Isso é padrão em todo roteiro novo.
 - O app mostra um espaço amarelo "COLE A IMAGEM AQUI" nessa cena, com a descrição, a busca (copiar ou abrir no Google Imagens), o prompt para gerar e o botão de enviar. Cena sem nenhuma imagem também aparece amarela, mesmo sem `falta`. Ao enviar, fica verde.
+
+## Erros que não podem se repetir (vídeo do Minato, 06/12)
+- Mesma imagem rodando muito tempo ou repetida: cada imagem fica no máximo ~3 s. Cena longa ganha mais imagens (do banco, da internet ou IA no estilo do anime); só repete a mesma imagem se estiver em movimento de profundidade (zoom/pan contínuo).
+- Nada parado: imagem sozinha tem zoom contínuo; quadros encaixados também se movem de leve.
+- Fala robótica: a voz é gerada por PARÁGRAFO inteiro (nunca frase cortada no meio), com pausas dramáticas onde o roteiro pede. Legenda e troca de imagem seguem o tempo real de cada palavra.
+- Antes de mandar: rodar a checagem automática (checkrep) no vídeo inteiro: nenhum trecho com imagem parada > 2 s nem mesma imagem > 3,6 s (exceto tela final).
+
+## Acertos (referência)
+- Vídeo do olho do Boruto: o padrão de qualidade (muitos quadros por cena, telas divididas, transição só nas trocas de parte, frases de impacto, efeitos sonoros, trilha baixa).
+- Pai ausente: abertura dinâmica, imagens inteiras sem cortar, sem repetir.
