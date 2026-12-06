@@ -154,6 +154,11 @@
    "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "16:00"
+  },
+  {
+   "txt": "Imagem da cena 24 recebida",
+   "ok": true,
+   "hora": "16:27"
   }
  ],
  "storyboard": [
@@ -494,13 +499,13 @@
    "trecho": "A raposa era grande demais pra um recém-nascido. Então o Minato divide ela em duas. Usa uma técnica proibida,",
    "midia": "Infográfico — Raposa dividida ao meio: YIN (escuro) → pai · YANG (laranja) → bebê",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena24_25888_1000624710.webp"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg",
-   "status": "trocar imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena24_25888_1000624710.webp",
+   "status": "imagem sua recebida",
    "falta": "Eu faço na edição: Raposa dividida ao meio: YIN (escuro) → pai · YANG (laranja) → bebê",
    "faltaOk": true,
-   "ok": false
+   "ok": true
   },
   {
    "n": 25,
