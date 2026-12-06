@@ -169,6 +169,11 @@
    "txt": "Imagem da cena 8 recebida",
    "ok": true,
    "hora": "16:36"
+  },
+  {
+   "txt": "Imagem da cena 55 recebida",
+   "ok": true,
+   "hora": "16:37"
   }
  ],
  "storyboard": [
@@ -949,14 +954,15 @@
    "trecho": "quem pagou a infância foi o Naruto. As duas coisas são verdade. E você,",
    "midia": "Clipe (2 s) — Naruto criança sozinho",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s55_1.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena55_52063_1000620509.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s55_1.jpg",
-   "status": "aguardando sua aprovação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena55_52063_1000620509.jpg",
+   "status": "imagem sua recebida",
    "falta": "Naruto criança sozinho",
    "busca": "Naruto criança sozinho Naruto Naruto clássico",
    "prompt": "Naruto criança sozinho. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 56,
