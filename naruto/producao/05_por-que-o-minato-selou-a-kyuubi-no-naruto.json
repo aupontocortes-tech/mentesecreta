@@ -159,6 +159,11 @@
    "txt": "Imagem da cena 24 recebida",
    "ok": true,
    "hora": "16:27"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "16:31"
   }
  ],
  "storyboard": [
@@ -168,14 +173,15 @@
    "trecho": "A mãe tem minutos de vida. O pai vai dar a dele.",
    "midia": "Vídeo IA — Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f37.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena01_68605_1000624713.webp"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f37.jpg",
-   "status": "aguardando sua aprovação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena01_68605_1000624713.webp",
+   "status": "imagem sua recebida",
    "falta": "Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar",
    "busca": "Kushina após o parto Kyuubi anime",
    "prompt": "Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 2,
