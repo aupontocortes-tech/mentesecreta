@@ -87,7 +87,7 @@
   },
   {
    "texto": "Cena 32 (3:35) – Mão grande de adulto segurando a mãozinha de um bebê, luz quente",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 34 (3:43) – Kushina chorando",
@@ -174,6 +174,11 @@
    "txt": "Imagem da cena 55 recebida",
    "ok": true,
    "hora": "16:37"
+  },
+  {
+   "txt": "Imagem da cena 32 recebida",
+   "ok": true,
+   "hora": "16:38"
   }
  ],
  "storyboard": [
@@ -625,12 +630,16 @@
    "tempo": "3:35",
    "trecho": "E a profecia, pra ele, já tinha um rosto.",
    "midia": "Vídeo IA — Mão grande de adulto segurando a mãozinha de um bebê, luz quente",
-   "imgs": [],
-   "img": "",
-   "status": "aguardando sua aprovação",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena32_12447_1000624715.webp"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena32_12447_1000624715.webp",
+   "status": "imagem sua recebida",
    "falta": "Mão grande de adulto segurando a mãozinha de um bebê, luz quente",
    "busca": "Mão grande de adulto segurando a mãozinha de um bebê Naruto anime",
-   "prompt": "Mão grande de adulto segurando a mãozinha de um bebê, luz quente. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Mão grande de adulto segurando a mãozinha de um bebê, luz quente. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 33,
