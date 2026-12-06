@@ -214,6 +214,11 @@
    "txt": "Mais imagens nas cenas longas para trocar a cada 3 s.",
    "ok": true,
    "hora": "18:30"
+  },
+  {
+   "txt": "Imagens novas adicionadas pelo Claude em 16 cenas: marcadas com ⚠️ para você conferir.",
+   "ok": true,
+   "hora": "18:50"
   }
  ],
  "storyboard": [
@@ -279,11 +284,16 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f06.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c001_22_01.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Vila oriental à noite, janelas acesas, sombras de famílias, câmera aérea lenta",
    "busca": "Konoha à noite ataque da Kyuubi anime",
    "prompt": "Vila oriental à noite, janelas acesas, sombras de famílias, câmera aérea lenta. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "manga_c002_13_01",
+    "manga_c001_22_02",
+    "anime_f06"
+   ]
   },
   {
    "n": 5,
@@ -308,9 +318,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f70.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g06.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): \"A NOITE\"",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f70"
+   ]
   },
   {
    "n": 7,
@@ -412,11 +425,14 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f47.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f07.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Mão de mulher apertando a terra, respiração visível no frio, close lento",
    "busca": "Kushina — Mão de mulher apertando a terra anime",
    "prompt": "Mão de mulher apertando a terra, respiração visível no frio, close lento. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f47"
+   ]
   },
   {
    "n": 14,
@@ -445,11 +461,15 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f71.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f19.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Teleporte com o sapo gigante",
    "busca": "Teleporte com o sapo gigante Naruto Shippuden ep. 249",
    "prompt": "Teleporte com o sapo gigante. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f44",
+    "anime_f71"
+   ]
   },
   {
    "n": 16,
@@ -506,9 +526,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f76.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g19.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Partículas de chakra laranja se juntando de novo numa raposa, em loop",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f76"
+   ]
   },
   {
    "n": 20,
@@ -520,12 +543,15 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f72.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena20_31_1000624702.webp",
-   "status": "imagem sua recebida",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
    "busca": "Minato mascarado — Máscara laranja em espiral caída no chão anime",
    "prompt": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
    "faltaOk": true,
-   "ok": true
+   "ok": true,
+   "revisar": [
+    "anime_f72"
+   ]
   },
   {
    "n": 21,
@@ -537,9 +563,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f77.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g21.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Contador \"MOTIVO 1: ESTRATÉGIA\" (ciano)",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f77"
+   ]
   },
   {
    "n": 22,
@@ -566,11 +595,14 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f60.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f28.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro",
    "busca": "Minato Naruto — Pergaminho antigo se abrindo com luz dourada anime",
    "prompt": "Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f60"
+   ]
   },
   {
    "n": 24,
@@ -582,10 +614,13 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena24_25888_1000624710.webp",
-   "status": "imagem sua recebida",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Eu faço na edição: Raposa dividida ao meio: YIN (escuro) → pai · YANG (laranja) → bebê",
    "faltaOk": true,
-   "ok": true
+   "ok": true,
+   "revisar": [
+    "anime_f20"
+   ]
   },
   {
    "n": 25,
@@ -613,9 +648,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f39.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g26.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Texto seco sobre preto",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f39"
+   ]
   },
   {
    "n": 27,
@@ -715,9 +753,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s34_1.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g33.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Virada",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "ia_s34_1"
+   ]
   },
   {
    "n": 34,
@@ -804,9 +845,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f61.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g39.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): \"NAMIKAZE\" apagando, \"UZUMAKI\" acendendo",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f61"
+   ]
   },
   {
    "n": 40,
@@ -849,9 +893,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f62.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g42.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Volta 1 s do selo do 0:35",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f62"
+   ]
   },
   {
    "n": 43,
@@ -863,9 +910,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f35.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g43.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Dentro do selo: luz ciano e luz laranja acendendo",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f35"
+   ]
   },
   {
    "n": 44,
@@ -925,11 +975,14 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s47_2.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f25.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Minato sorrindo, refazendo o selo",
    "busca": "Minato sorrindo Naruto Shippuden ep. 168",
    "prompt": "Minato sorrindo, refazendo o selo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "ia_s47_2"
+   ]
   },
   {
    "n": 48,
@@ -988,9 +1041,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f73.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/edicao_g51.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Arte do canal (feita na edição): Selo espiral se abrindo e revelando as duas luzes",
-   "faltaOk": true
+   "faltaOk": true,
+   "revisar": [
+    "anime_f73"
+   ]
   },
   {
    "n": 52,
