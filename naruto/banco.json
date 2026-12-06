@@ -1,0 +1,4169 @@
+{
+"total": 272,
+"imagens": [
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (7s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 11
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/silhuetas_3.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/02_552_01_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/02_552_06_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/07_66_08_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/07_70_06_00.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/10_1_07_00.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (9s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/10_1_15_02.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (9s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/10_u17.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (9s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/11_1_10_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (3s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 11
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/13_1_13_03.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/13_1_15_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/17_1_36_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (4s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/18_111_04_03.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 18
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/18_552_05_02.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 18
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/22_111_04_04.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (4s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/24_552_07_00.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 24
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/25_551_09_05.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (2s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 25
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/26_550_04_02.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (9s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/26_550_08_05.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (9s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/27_1_31_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/29_1_23_03.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/29_1_26_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/29_u15.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/30_1_26_00.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/30_u9.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/31_1_27_00.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 31
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/31_u14.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 31
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/39_1_22_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 39
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/39_245_13_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 39
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/41_1_25_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 41
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/41_u16.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 41
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/45_700_01_04.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 45
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/45_700_05_02.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 45
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/46_700_03_01.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 46
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/46_u5.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 46
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/47_700_04_04.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 47
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/52_550_08_05.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (4s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 52
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/52_552_04_04.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (4s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 52
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/57_550_03_03.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (2s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 57
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/59_3_01_00.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (3s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 59
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena04_1000620829.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 4
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena05_1000620830.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (3s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena15_1000620832.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 15
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_fala.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento (7s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 45
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_sala.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "2 painéis de mangá em diagonal + zoom (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena23_7686_1000621576.png",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (5s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 23
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena26_96038_1000621605.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena27_79414_1000621603.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena35_42538_1000621639.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 35
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena36_889_1000621600.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena57_89200_1000621604.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento · arte IA (11s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 57
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/choro.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "2 painéis de mangá em diagonal + zoom (7s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 49
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/clones_floresta2.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento (9s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/corda.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "2 painéis de mangá em diagonal + zoom (7s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 49
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_surpreso.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento (3s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 47
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/sabio.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Tela cheia com zoom e movimento (3s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 31
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila2.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "2 painéis de mangá em diagonal + zoom (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p02.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Capa colorida do capítulo",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q1.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q2.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p17_q3.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p20_q1.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p20_q2.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q2.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Os dois rostos",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 21
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p23_q1.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p23_q3.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p24_q3.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q2.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Montagem rápida de luta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q1.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Página 30 quadro a quadro",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q2.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Página 30 quadro a quadro",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q3.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Página 30 quadro a quadro",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q4.jpg",
+"tipo": "mangá",
+"tags": [],
+"desc": "Página 30 quadro a quadro",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena01_28450_1000622640.png",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Gancho: o impacto e o olho sangrando",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena21_70535_1000622614.png",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Os dois rostos",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 21
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Ada"
+],
+"desc": "Olho da Ada e a sala",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Ada"
+],
+"desc": "Olho da Ada e a sala",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p05_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Ada"
+],
+"desc": "Olho da Ada e a sala",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena09_2764_1000622352.png",
+"tipo": "enviada por você",
+"tags": [
+"Ada",
+"Boruto",
+"Sarada"
+],
+"desc": "Ada e Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena09_39187_1000622595.png",
+"tipo": "enviada por você",
+"tags": [
+"Ada",
+"Boruto",
+"Sarada"
+],
+"desc": "Ada e Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c14_2.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Filme do Boruto: o Boruto bravo discutindo com o Naruto",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/c42_1.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: pai e filho conversando no meio da batalha",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 42
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/44_700_01_01.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 44
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/44_700_04_03.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 44
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/48_u4.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (12s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 48
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/balanco.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 20
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 46
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 66
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_rua.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto"
+],
+"desc": "Tela cheia com zoom e movimento (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 7
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_serio.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (13s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 6
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 16
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 41
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 65
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/boruto_sorri.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Kurama",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (11s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 4
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 32
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 48
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 62
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena01_1000621559.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Himawari",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: o Naruto (clone) na festa de aniversário da Himawari (ani",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena02_1000621558.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Himawari",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (9s) · Melhor se tiver: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo ",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena02_1000621559.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Himawari",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (9s) · Melhor se tiver: Filme do Boruto: o Naruto chegando com o bolo e a Himawari sorrindo ",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena13_66452_1000621598.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Himawari"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (3s) · Melhor se tiver: Filme do Boruto: o clone sumindo em fumaça na festa (anime, episódio 53, \"",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena15_10824_1000621621.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Himawari",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (8s) · Melhor se tiver: Naruto adulto sorrindo com o Boruto e a Himawari",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 15
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena16_38515_1000621553.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA + sua imagem (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena18_18014_1000621601.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Hokage",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (9s) · Melhor se tiver: Anime Boruto: o Naruto sentado conversando com o Boruto depois da pichação",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 18
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena19_12879_1000621640.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Hokage",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (6s) · Melhor se tiver: Anime Boruto: Naruto Hokage de frente, sério",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 19
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena22_93362_1000621602.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Himawari",
+"Hinata",
+"Konoha"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (4s) · Melhor se tiver: Família reunida: Hinata, Boruto e Himawari",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena40_95576_1000621644.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Momoshiki",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (6s) · Melhor se tiver: Filme do Boruto: ataque do Momoshiki e o Naruto protegendo todos",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 40
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena43_96740_1000621607.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto"
+],
+"desc": "Tela cheia com zoom e movimento (5s) · Melhor se tiver: Filme do Boruto: o Rasengan gigante de pai e filho",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 43
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena62_91282_1000621619.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 62
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/clones_floresta.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (9s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 25
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 32
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 58
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/luva.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto"
+],
+"desc": "Tela cheia com zoom e movimento (7s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 38
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/monumento.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto"
+],
+"desc": "Tela cheia com zoom e movimento (4s) · Melhor se tiver: Anime Boruto: o Boruto pichando o monumento dos Hokages",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 8
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 64
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_olhos.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (13s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 6
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 50
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila_olhando.jpg",
+"tipo": "outra",
+"tags": [
+"Boruto",
+"Eida"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 20
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 53
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Boruto na encosta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p12_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Boruto na encosta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Boruto ao fundo",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 15
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Cubo, mão, cubos sobre o Boruto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Cubo, mão, cubos sobre o Boruto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p15_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Cubo, mão, cubos sobre o Boruto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Cubo, mão, cubos sobre o Boruto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Kawaki"
+],
+"desc": "Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Cli",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p19_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Kawaki"
+],
+"desc": "Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Cli",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Boruto derruba a Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Boruto derruba a Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Boruto derruba a Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p31_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Kawaki",
+"Sarada"
+],
+"desc": "Sarada abraça o Boruto, Kawaki atrás",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p31_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Kawaki",
+"Sarada"
+],
+"desc": "Sarada abraça o Boruto, Kawaki atrás",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q6.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto"
+],
+"desc": "Rosto do Boruto escondido",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 33
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Momoshiki"
+],
+"desc": "Momoshiki-Boruto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Momoshiki"
+],
+"desc": "Momoshiki-Boruto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Eida"
+],
+"desc": "Eida (moça de cabelo longo e claro, enfeite branco na cabeça, corpo meio robótico) com os olhos brilhando. Uma onda de luz se espalha por ci",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 42
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Momoshiki"
+],
+"desc": "Olho do Boruto e Momoshiki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 40
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Momoshiki"
+],
+"desc": "Olho do Boruto e Momoshiki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 40
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Boruto",
+"Momoshiki"
+],
+"desc": "Olho do Boruto e Momoshiki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 40
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena13_71455_1000622354.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto"
+],
+"desc": "Boruto na encosta",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena20_45926_1000622304.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Kawaki"
+],
+"desc": "Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Cli",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena20_84759_1000622302.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Kawaki"
+],
+"desc": "Kawaki de pé no meio da poeira da luta, punho fechado, olhando pro chão com cara de quem já decidiu. Boruto pequeno ao fundo, desfocado. Cli",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena27_93589_1000622619.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Boruto derruba a Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena38_7733_1000622308.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Sasuke"
+],
+"desc": "Boruto de pé com o olho direito fechado e um pouco de sangue, ao lado do Sasuke de capa escura e espada. Os dois parados e calados na encost",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 38
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena41_83243_1000622309.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Momoshiki"
+],
+"desc": "Boruto pequeno no centro e, em volta, 4 ícones (pai, mãe, casa, vila) se desfazendo um por um. Atrás dele sobe uma silhueta alta e pálida co",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 41
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena42_eida_ia.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Eida"
+],
+"desc": "Eida (moça de cabelo longo e claro, enfeite branco na cabeça, corpo meio robótico) com os olhos brilhando. Uma onda de luz se espalha por ci",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 42
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena43_65119_1000622312.png",
+"tipo": "enviada por você",
+"tags": [
+"Boruto"
+],
+"desc": "Boruto mais velho: cabelo loiro mais comprido, cicatriz vertical em cima do olho direito, capa cinza com capuz, espada nas costas. Expressão",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 43
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/19_70_02_04.jpg",
+"tipo": "outra",
+"tags": [
+"Gaara",
+"Kakashi",
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 19
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/19_u11.jpg",
+"tipo": "outra",
+"tags": [
+"Gaara",
+"Kakashi",
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 19
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg",
+"tipo": "outra",
+"tags": [
+"Himawari"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (10s) · Melhor se tiver: Two Blue Vortex: a Himawari no jantar",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 55
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena33_36913_1000621575.png",
+"tipo": "enviada por você",
+"tags": [
+"Himawari"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 33
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena33_54223_1000621576.png",
+"tipo": "enviada por você",
+"tags": [
+"Himawari"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 33
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena55_5815_1000621560.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Himawari"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (10s) · Melhor se tiver: Two Blue Vortex: a Himawari no jantar",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 55
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Himawari"
+],
+"desc": "Mesa quebrada e “Papai... mamãe?”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p04_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Himawari"
+],
+"desc": "Mesa quebrada e “Papai... mamãe?”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena05_73596_1000622350.png",
+"tipo": "enviada por você",
+"tags": [
+"Himawari"
+],
+"desc": "Mesa quebrada e “Papai... mamãe?”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena05_85276_1000622336.png",
+"tipo": "enviada por você",
+"tags": [
+"Himawari"
+],
+"desc": "Mesa quebrada e “Papai... mamãe?”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena52_62410_1000621618.png",
+"tipo": "enviada por você",
+"tags": [
+"Hinata",
+"Kawaki",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (8s) · Melhor se tiver: Kawaki selando o Naruto e a Hinata",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 52
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Hinata",
+"Kawaki",
+"Naruto"
+],
+"desc": "Naruto, Hinata e Kawaki à mesa",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 8
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p07_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Hinata",
+"Kawaki",
+"Naruto"
+],
+"desc": "Naruto, Hinata e Kawaki à mesa",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 8
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/escritorio_3.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA + sua imagem (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 24
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/01_3_11_02.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/01_cena01_balanco.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/35_1_05_00.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 35
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/35_245_09_00.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 35
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_679_1000621576.png",
+"tipo": "enviada por você",
+"tags": [
+"Hokage",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena03_87065_1000621575.png",
+"tipo": "enviada por você",
+"tags": [
+"Hokage",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_13597_1000621604.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Hokage"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena30_9299_1000621576.png",
+"tipo": "enviada por você",
+"tags": [
+"Hokage"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena61_50660_1000621620.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Hokage"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 61
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena61_57329_1000621622.png",
+"tipo": "enviada por você",
+"tags": [
+"Hokage"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 61
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/torre_hokage.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA + sua imagem (4s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 24
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p27_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Hokage",
+"Sarada"
+],
+"desc": "Sarada com a kunai",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 24
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/54_1_19_04.jpg",
+"tipo": "outra",
+"tags": [
+"Iruka",
+"Jiraiya",
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 54
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/54_93_02_03.jpg",
+"tipo": "outra",
+"tags": [
+"Iruka",
+"Jiraiya",
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 54
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena14_1000620831.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Iruka"
+],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/kurama.jpg",
+"tipo": "outra",
+"tags": [
+"Isshiki",
+"Kurama",
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (11s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 4
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 51
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/20_111_08_00.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/20_70_02_03.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/23_550_02_03.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 23
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/23_552_05_02.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 23
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/49_550_01_00.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 49
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/56_552_06_00.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 56
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha/cena03_1000620828.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Itachi"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/37_u6.jpg",
+"tipo": "outra",
+"tags": [
+"Jiraiya"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/37_u7.jpg",
+"tipo": "outra",
+"tags": [
+"Jiraiya"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/33_245_12_00.jpg",
+"tipo": "outra",
+"tags": [
+"Kakashi"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 33
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/33_245_13_03.jpg",
+"tipo": "outra",
+"tags": [
+"Kakashi"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 33
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Ninja sensor",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 6
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Kawaki chega",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p14_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Kawaki chega",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p16_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Close bem fechado no rosto do Kawaki, olhar frio e sério, metade do rosto na sombra. Na mão dele, um cubinho preto pequeno flutuando (o Daik",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p18_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Kawaki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 18
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p21_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Os dois rostos",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 21
+},
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 45
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Kawaki com o braço-lâmina",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 25
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki"
+],
+"desc": "Kawaki com o braço-lâmina",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 25
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Sasuke",
+"Shikamaru"
+],
+"desc": "Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, tra",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p34_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Sasuke",
+"Shikamaru"
+],
+"desc": "Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, tra",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Konoha",
+"Shikamaru"
+],
+"desc": "Shikamaru e Kawaki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 31
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Konoha",
+"Momoshiki",
+"Sarada",
+"Shikamaru"
+],
+"desc": "“Só o que tinha que ser feito” + marca",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 19
+},
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 31
+},
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 44
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q6.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Momoshiki"
+],
+"desc": "“Só o que tinha que ser feito” + marca",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 19
+},
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 34
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p38_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Sasuke"
+],
+"desc": "Sasuke corta; Kawaki encolhe",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Sasuke"
+],
+"desc": "Sasuke corta; Kawaki encolhe",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p39_q6.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Sasuke"
+],
+"desc": "Sasuke corta; Kawaki encolhe",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p41_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Momoshiki",
+"Sarada"
+],
+"desc": "Kawaki, “não é sua culpa, Sarada”, Momoshiki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 44
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Kawaki",
+"Momoshiki",
+"Sarada"
+],
+"desc": "“Você perdeu o seu olho azul”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 39
+},
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 44
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena17_30312_1000622302.png",
+"tipo": "enviada por você",
+"tags": [
+"Kawaki"
+],
+"desc": "Close bem fechado no rosto do Kawaki, olhar frio e sério, metade do rosto na sombra. Na mão dele, um cubinho preto pequeno flutuando (o Daik",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena30_92760_1000622305.png",
+"tipo": "enviada por você",
+"tags": [
+"Kawaki",
+"Sasuke",
+"Shikamaru"
+],
+"desc": "Shikamaru adulto (cavanhaque, rabo de cavalo) faz o selo de mão do jutsu de sombra. A sombra corre pelo chão de pedra e prende o Kawaki, tra",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena45_54459_1000622316.png",
+"tipo": "enviada por você",
+"tags": [
+"Kawaki"
+],
+"desc": "Kawaki sozinho no alto de um morro, de costas, olhando a vila da Folha no fim da tarde. Postura caída, clima triste e arrependido, céu laran",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 45
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/vila.jpg",
+"tipo": "outra",
+"tags": [
+"Konoha",
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (3s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 21
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 34
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 63
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/12_1_17_00.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/12_1_22_00.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Momoshiki"
+],
+"desc": "A marca se abre: “Momoshiki!!”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 34
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p36_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Momoshiki"
+],
+"desc": "A marca se abre: “Momoshiki!!”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 34
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Momoshiki"
+],
+"desc": "“Você perdeu o seu olho azul”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 39
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena02_5996_1000622338.png",
+"tipo": "enviada por você",
+"tags": [
+"Momoshiki"
+],
+"desc": "Momoshiki",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/desenho_3.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (11s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 59
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/selo_3.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (9s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 54
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/09_3_09_01.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/09_u18.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/16_1_19_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (12s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/16_1_19_03.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (12s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/28_245_10_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/28_245_11_05.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/32_u8.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 32
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/34_245_11_02.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 34
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/34_u13.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 34
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/36_245_11_04.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/36_93_01_02.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/38_1_46_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto",
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 38
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/38_66_07_02.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto",
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (10s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 38
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/40_1_49_01.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 40
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/40_70_04_03.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 40
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/42_700_00_02.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 42
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/42_700_01_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 42
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/43_700_00_03.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (5s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 43
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/50_552_07_01.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 50
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/50_u2.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 50
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/51_550_05_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto",
+"Shisui"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 51
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/51_u1.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto",
+"Shisui"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 51
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/51_u3.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto",
+"Shisui"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 51
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/53_245_08_03.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 53
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/53_245_12_03.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 53
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/55_1_34_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 55
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/55_1_45_00.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 55
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/58_3_12_02.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Imagens propostas p/ esta fala (7s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 58
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/bandana.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (5s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 39
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_62300_1000621639.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena05_75637_1000621619.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena12_7989_1000621596.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena34_65951_1000621596.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA + sua imagem (7s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 34
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena44_13284_1000621609.png",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento · arte IA (4s) · Melhor se tiver: Final do filme: o Naruto com a família",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 44
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena56_63596_1000621619.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 56
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena59_20788_1000621603.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA (11s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 59
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/cena63_22086_1000621596.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom · arte IA + sua imagem (8s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 63
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/clones_kakashi.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (9s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 25
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_olhar.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/naruto_serio.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (6s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 60
+},
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 65
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/pichacao.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "Tela cheia com zoom e movimento (5s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/03_o-naruto-foi-um-pai-ausente/rasengan2.jpg",
+"tipo": "outra",
+"tags": [
+"Naruto"
+],
+"desc": "2 painéis de mangá em diagonal + zoom (11s)",
+"usos": [
+{
+"video": "03_o-naruto-foi-um-pai-ausente",
+"titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
+"cena": 66
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/21_66_06_00.jpg",
+"tipo": "outra",
+"tags": [
+"Orochimaru"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 21
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/21_u10.jpg",
+"tipo": "outra",
+"tags": [
+"Orochimaru"
+],
+"desc": "Imagens propostas p/ esta fala (8s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 21
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru conta; olhos da Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru conta; olhos da Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q6.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru conta; olhos da Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p10_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru conta; olhos da Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p10_q7.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru conta; olhos da Sarada",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru grita, Sarada sai",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p11_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada",
+"Shikamaru"
+],
+"desc": "Shikamaru grita, Sarada sai",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p25_q4.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada"
+],
+"desc": "Sarada no alto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 23
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p28_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada"
+],
+"desc": "Olhos da Sarada, depois o GKK",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p29_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Sarada"
+],
+"desc": "Gancho: o impacto e o olho sangrando",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 1
+},
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena11_40558_1000622609.png",
+"tipo": "enviada por você",
+"tags": [
+"Sarada"
+],
+"desc": "Sarada decide",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 11
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cena23_57058_1000622616.png",
+"tipo": "enviada por você",
+"tags": [
+"Sarada"
+],
+"desc": "Sarada no alto",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 23
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/06_3_05_02.jpg",
+"tipo": "outra",
+"tags": [
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 6
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/06_3_06_02.jpg",
+"tipo": "outra",
+"tags": [
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (6s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 6
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/08_66_01_03.jpg",
+"tipo": "outra",
+"tags": [
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (5s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 8
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/08_70_06_01.jpg",
+"tipo": "outra",
+"tags": [
+"Sasuke"
+],
+"desc": "Imagens propostas p/ esta fala (5s)",
+"usos": [
+{
+"video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
+"titulo": "E se o Naruto aprendesse como um Uchiha?",
+"cena": 8
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Shikamaru"
+],
+"desc": "Shikamaru e a sala",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 4
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Shikamaru"
+],
+"desc": "Shikamaru e a sala",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 4
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p03_q3.jpg",
+"tipo": "mangá",
+"tags": [
+"Shikamaru"
+],
+"desc": "Shikamaru e a sala",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 4
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p35_q5.jpg",
+"tipo": "mangá",
+"tags": [
+"Shikamaru"
+],
+"desc": "Shikamaru",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 32
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p37_q1.jpg",
+"tipo": "mangá",
+"tags": [
+"Shikamaru"
+],
+"desc": "Shikamaru: “solta”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 35
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p37_q2.jpg",
+"tipo": "mangá",
+"tags": [
+"Shikamaru"
+],
+"desc": "Shikamaru: “solta”",
+"usos": [
+{
+"video": "04_como-o-boruto-perdeu-o-olho",
+"titulo": "O golpe que tirou o olho do Boruto NEM ERA PRA ELE",
+"cena": 35
+}
+]
+}
+]
+}
