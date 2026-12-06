@@ -51,7 +51,7 @@
   },
   {
    "texto": "Cena 17 (1:51) – Balança de pedra equilibrada, uma vela apagando de um lado",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 18 (1:54) – Rosto do Minato sério",
@@ -59,7 +59,7 @@
   },
   {
    "texto": "Cena 20 (2:04) – Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 22 (2:17) – Jiraiya escrevendo",
@@ -79,11 +79,11 @@
   },
   {
    "texto": "Cena 29 (3:06) – Berçário vazio de madeira, vários berços, luz de lua, câmera passando devagar",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 30 (3:12) – Porta de uma casa vizinha fechada, luz acesa por dentro, ninguém bate, câmera passa direto",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 32 (3:35) – Mão grande de adulto segurando a mãozinha de um bebê, luz quente",
@@ -91,7 +91,7 @@
   },
   {
    "texto": "Cena 34 (3:43) – Kushina chorando",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 44 (4:49) – Naruto com oito caudas",
@@ -103,7 +103,7 @@
   },
   {
    "texto": "Cena 46 (5:04) – O soco",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 47 (5:09) – Minato sorrindo, refazendo o selo",
@@ -119,7 +119,7 @@
   },
   {
    "texto": "Cena 50 (5:32) – Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) c",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 52 (5:51) – Naruto e Kurama batendo os punhos",
@@ -131,7 +131,7 @@
   },
   {
    "texto": "Cena 55 (6:20) – Naruto criança sozinho",
-   "ok": false
+   "ok": true
   }
  ],
  "log": [
@@ -144,6 +144,11 @@
    "txt": "+37 imagens do anime (Narutopedia) colocadas. Faltam 9 cenas.",
    "ok": true,
    "hora": "16:10"
+  },
+  {
+   "txt": "8 imagens geradas por IA no estilo do anime colocadas. Falta só a cena 32 (mão do adulto com a do bebê).",
+   "ok": true,
+   "hora": "16:20"
   }
  ],
  "storyboard": [
@@ -385,12 +390,15 @@
    "tempo": "1:51",
    "trecho": "Parece a solução perfeita, né? Ninguém mais sofre.",
    "midia": "Vídeo IA — Balança de pedra equilibrada, uma vela apagando de um lado",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s17_1.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s17_1.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Balança de pedra equilibrada, uma vela apagando de um lado",
    "busca": "Balança de pedra equilibrada Naruto anime",
-   "prompt": "Balança de pedra equilibrada, uma vela apagando de um lado. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Balança de pedra equilibrada, uma vela apagando de um lado. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 18,
@@ -423,12 +431,15 @@
    "tempo": "2:04",
    "trecho": "E o mascarado ia voltar também. O Minato tinha certeza disso. Quando ele voltasse, alguém ia precisar daquele poder. Esse é",
    "midia": "Vídeo IA — Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s20_2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s20_2.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
    "busca": "Minato mascarado — Máscara laranja em espiral caída no chão anime",
-   "prompt": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 21,
@@ -543,24 +554,30 @@
    "tempo": "3:06",
    "trecho": "Em momento nenhum o Minato pensa em outro bebê. Nenhuma lista, nenhuma dúvida.",
    "midia": "Vídeo IA — Berçário vazio de madeira, vários berços, luz de lua, câmera passando devagar",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s29_3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s29_3.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Berçário vazio de madeira, vários berços, luz de lua, câmera passando devagar",
    "busca": "Minato — Berçário vazio de madeira anime",
-   "prompt": "Berçário vazio de madeira, vários berços, luz de lua, câmera passando devagar. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Berçário vazio de madeira, vários berços, luz de lua, câmera passando devagar. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 30,
    "tempo": "3:12",
    "trecho": "Ele nem cogita pedir o filho de outra família. E dá pra entender.",
    "midia": "Vídeo IA — Porta de uma casa vizinha fechada, luz acesa por dentro, ninguém bate, câmera passa direto",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s30_3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s30_3.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Porta de uma casa vizinha fechada, luz acesa por dentro, ninguém bate, câmera passa direto",
    "busca": "Porta de uma casa vizinha fechada Naruto anime",
-   "prompt": "Porta de uma casa vizinha fechada, luz acesa por dentro, ninguém bate, câmera passa direto. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Porta de uma casa vizinha fechada, luz acesa por dentro, ninguém bate, câmera passa direto. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 31,
@@ -601,12 +618,15 @@
    "tempo": "3:43",
    "trecho": "Ela pergunta por que ele vai morrer, e por que vai jogar no filho uma vida tão solitária.",
    "midia": "Clipe (3 s) — Kushina chorando",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s34_3.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s34_3.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Kushina chorando",
    "busca": "Kushina chorando Naruto Shippuden ep. 249",
-   "prompt": "Kushina chorando. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Kushina chorando. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 35,
@@ -769,12 +789,15 @@
    "tempo": "5:04",
    "trecho": "Um soco. Por ter colocado a raposa no próprio filho. O Minato não se defende. Explica que fez isso porque",
    "midia": "Clipe (2 s) + som seco — O soco",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s46_2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s46_2.jpg",
    "status": "aguardando sua aprovação",
    "falta": "O soco",
    "busca": "O soco Naruto Shippuden ep. 168",
-   "prompt": "O soco. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "O soco. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 47,
@@ -827,12 +850,15 @@
    "tempo": "5:32",
    "trecho": "nunca soube como era o amor de um pai e de uma mãe. Mas que agora sabe que está cheio dele. Pensa nisso.",
    "midia": "Vídeo IA (clímax) — Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s50_2.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s50_2.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele",
    "busca": "Adolescente de costas numa luz branca Naruto anime",
-   "prompt": "Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 51,
@@ -897,12 +923,15 @@
    "tempo": "6:20",
    "trecho": "quem pagou a infância foi o Naruto. As duas coisas são verdade. E você,",
    "midia": "Clipe (2 s) — Naruto criança sozinho",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s55_1.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s55_1.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Naruto criança sozinho",
    "busca": "Naruto criança sozinho Naruto Naruto clássico",
-   "prompt": "Naruto criança sozinho. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Naruto criança sozinho. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 56,
