@@ -184,6 +184,11 @@
    "txt": "Artes da edição (selo, textos, infográficos, tela final) colocadas nas 15 cenas que estavam sem imagem. Todas as 57 cenas têm imagem.",
    "ok": true,
    "hora": "16:50"
+  },
+  {
+   "txt": "Imagem da cena 46 recebida",
+   "ok": true,
+   "hora": "17:07"
   }
  ],
  "storyboard": [
@@ -858,14 +863,15 @@
    "trecho": "Um soco. Por ter colocado a raposa no próprio filho. O Minato não se defende. Explica que fez isso porque",
    "midia": "Clipe (2 s) + som seco — O soco",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s46_2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena46_54624_1000624734.webp"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s46_2.jpg",
-   "status": "aguardando sua aprovação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena46_54624_1000624734.webp",
+   "status": "imagem sua recebida",
    "falta": "O soco",
    "busca": "O soco Naruto Shippuden ep. 168",
    "prompt": "O soco. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 47,
