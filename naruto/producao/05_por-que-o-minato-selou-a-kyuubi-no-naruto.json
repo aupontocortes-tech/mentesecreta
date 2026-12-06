@@ -11,43 +11,43 @@
  "pendencias": [
   {
    "texto": "Cena 1 (0:00) – Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 2 (0:04) – Mãos de homem com chakra ciano sobre um bebê enrolado num pano, olho gigante de raposa lar",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 7 (0:50) – Kushina com a raposa acorrentada (lembrança)",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 10 (1:09) – Caverna iluminada por lanternas, barreira de selos nas paredes, guardas mascarados do lado",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 11 (1:17) – Mascarado segurando o bebê",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 12 (1:22) – Extração da raposa",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 13 (1:25) – Mão de mulher apertando a terra, respiração visível no frio, close lento",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 14 (1:33) – Minato x mascarado, kunai de três pontas",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 15 (1:41) – Teleporte com o sapo gigante",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 16 (1:45) – Correntes da Kushina prendendo a raposa",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 17 (1:51) – Balança de pedra equilibrada, uma vela apagando de um lado",
@@ -55,7 +55,7 @@
   },
   {
    "texto": "Cena 18 (1:54) – Rosto do Minato sério",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 20 (2:04) – Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
@@ -63,19 +63,19 @@
   },
   {
    "texto": "Cena 22 (2:17) – Jiraiya escrevendo",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 23 (2:25) – Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 25 (2:44) – Shinigami atrás do Minato",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 27 (2:55) – Minato e Kushina olhando o bebê",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 29 (3:06) – Berçário vazio de madeira, vários berços, luz de lua, câmera passando devagar",
@@ -95,11 +95,11 @@
   },
   {
    "texto": "Cena 44 (4:49) – Naruto com oito caudas",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 45 (4:57) – Minato segurando a mão do Naruto no selo",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 46 (5:04) – O soco",
@@ -107,15 +107,15 @@
   },
   {
    "texto": "Cena 47 (5:09) – Minato sorrindo, refazendo o selo",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 48 (5:17) – Kushina abraçando o Naruto",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 49 (5:25) – Garra atravessando os dois",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 50 (5:32) – Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) c",
@@ -123,11 +123,11 @@
   },
   {
    "texto": "Cena 52 (5:51) – Naruto e Kurama batendo os punhos",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 53 (6:00) – Despedida do Kurama",
-   "ok": false
+   "ok": true
   },
   {
    "texto": "Cena 55 (6:20) – Naruto criança sozinho",
@@ -139,6 +139,11 @@
    "txt": "Roteiro v2 recebido. 57 cenas montadas; quadros do mangá (caps. 1 e 2) já colocados onde combinam. Faltam 31 imagens.",
    "ok": true,
    "hora": "15:50"
+  },
+  {
+   "txt": "+37 imagens do anime (Narutopedia) colocadas. Faltam 9 cenas.",
+   "ok": true,
+   "hora": "16:10"
   }
  ],
  "storyboard": [
@@ -147,24 +152,31 @@
    "tempo": "0:00",
    "trecho": "A mãe tem minutos de vida. O pai vai dar a dele.",
    "midia": "Vídeo IA — Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f37.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f37.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar",
    "busca": "Kushina após o parto Kyuubi anime",
-   "prompt": "Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Mulher de cabelo longo ruivo-alaranjado deitada no chão de pedra, exausta, luz fria de lua, câmera baixa se aproximando devagar, poeira no ar. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 2,
    "tempo": "0:04",
    "trecho": "E a raposa precisa ir pra algum lugar. Ele escolhe o filho recém-nascido.",
    "midia": "Vídeo IA + [TEXTO: ELE ESCOLHE O FILHO] — Mãos de homem com chakra ciano sobre um bebê enrolado num pano, olho gigante de raposa laranja abrindo ao fundo, câmera sobe",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f15.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f45.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f15.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Mãos de homem com chakra ciano sobre um bebê enrolado num pano, olho gigante de raposa laranja abrindo ao fundo, câmera sobe",
    "busca": "Minato selando Kyuubi no bebê Naruto anime",
-   "prompt": "Mãos de homem com chakra ciano sobre um bebê enrolado num pano, olho gigante de raposa laranja abrindo ao fundo, câmera sobe. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Mãos de homem com chakra ciano sobre um bebê enrolado num pano, olho gigante de raposa laranja abrindo ao fundo, câmera sobe. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 3,
@@ -173,7 +185,8 @@
    "midia": "Clipe (3 s) — Raposa de nove caudas sobre Konoha à noite",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c001_22_00.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c001_13_03.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c001_13_03.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f05.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c001_22_00.jpg",
    "status": "aguardando sua aprovação",
@@ -224,20 +237,27 @@
    "tempo": "0:50",
    "trecho": "Ela já morava dentro da Kushina, a mãe do Naruto. A Kushina era a jinchuuriki da Kyuubi,",
    "midia": "Clipe (3 s) — Kushina com a raposa acorrentada (lembrança)",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f00.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f02.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f00.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Kushina com a raposa acorrentada (lembrança)",
    "busca": "Kushina com a raposa acorrentada Naruto Shippuden ep. 246-247",
-   "prompt": "Kushina com a raposa acorrentada (lembrança). Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Kushina com a raposa acorrentada (lembrança). Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 8,
    "tempo": "0:58",
    "trecho": "escolhida ainda criança por causa do chakra especial do clã Uzumaki. E existe um momento em que esse tipo de selo fica mais fraco:",
    "midia": "Infográfico — Linha: MITO → KUSHINA → ? (jinchuurikis da raposa)",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f03.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f04.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f03.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Eu faço na edição: Linha: MITO → KUSHINA → ? (jinchuurikis da raposa)",
    "faltaOk": true
@@ -258,84 +278,107 @@
    "tempo": "1:09",
    "trecho": "o Naruto nasceu escondido, longe da vila, com o Minato segurando o selo e a ANBU vigiando lá fora. Não adiantou.",
    "midia": "Vídeo IA — Caverna iluminada por lanternas, barreira de selos nas paredes, guardas mascarados do lado de fora, chuva fina",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f23.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f24.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f23.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Caverna iluminada por lanternas, barreira de selos nas paredes, guardas mascarados do lado de fora, chuva fina",
    "busca": "Minato Naruto mascarado — Caverna iluminada por lanternas anime",
-   "prompt": "Caverna iluminada por lanternas, barreira de selos nas paredes, guardas mascarados do lado de fora, chuva fina. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Caverna iluminada por lanternas, barreira de selos nas paredes, guardas mascarados do lado de fora, chuva fina. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 11,
    "tempo": "1:17",
    "trecho": "Um homem de máscara aparece, mata os guardas, pega o bebê como refém e",
    "midia": "Clipe (2 s) — Mascarado segurando o bebê",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f08.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f08.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Mascarado segurando o bebê",
    "busca": "Mascarado segurando o bebê Naruto Shippuden ep. 248",
-   "prompt": "Mascarado segurando o bebê. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Mascarado segurando o bebê. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 12,
    "tempo": "1:22",
    "trecho": "arranca a raposa de dentro da Kushina.",
    "midia": "Clipe (2 s) — Extração da raposa",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f13.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f13.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Extração da raposa",
    "busca": "Extração da raposa Naruto Shippuden ep. 248",
-   "prompt": "Extração da raposa. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Extração da raposa. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 13,
    "tempo": "1:25",
    "trecho": "Qualquer pessoa morreria ali. A Kushina não morreu. A força do clã Uzumaki segurou ela viva. Mas por pouco tempo.",
    "midia": "Vídeo IA — Mão de mulher apertando a terra, respiração visível no frio, close lento",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f07.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f07.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Mão de mulher apertando a terra, respiração visível no frio, close lento",
    "busca": "Kushina — Mão de mulher apertando a terra anime",
-   "prompt": "Mão de mulher apertando a terra, respiração visível no frio, close lento. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Mão de mulher apertando a terra, respiração visível no frio, close lento. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 14,
    "tempo": "1:33",
    "trecho": "O Minato vai pra cima do mascarado, quebra o controle dele sobre a raposa e",
    "midia": "Clipe (3 s) — Minato x mascarado, kunai de três pontas",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f11.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f21.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f11.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Minato x mascarado, kunai de três pontas",
    "busca": "Minato x mascarado Naruto Shippuden ep. 248",
-   "prompt": "Minato x mascarado, kunai de três pontas. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Minato x mascarado, kunai de três pontas. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 15,
    "tempo": "1:41",
    "trecho": "tira a Kyuubi do meio da vila. Só que ela continua furiosa. E aí, já sem forças, a Kushina faz uma proposta:",
    "midia": "Clipe (2 s) — Teleporte com o sapo gigante",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f19.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f19.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Teleporte com o sapo gigante",
    "busca": "Teleporte com o sapo gigante Naruto Shippuden ep. 249",
-   "prompt": "Teleporte com o sapo gigante. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Teleporte com o sapo gigante. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 16,
    "tempo": "1:45",
    "trecho": "sela a raposa de volta em mim. Eu morro, e ela morre junto.",
    "midia": "Clipe (3 s) — Correntes da Kushina prendendo a raposa",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f01.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f01.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Correntes da Kushina prendendo a raposa",
    "busca": "Correntes da Kushina prendendo a raposa Naruto Shippuden ep. 249",
-   "prompt": "Correntes da Kushina prendendo a raposa. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Correntes da Kushina prendendo a raposa. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 17,
@@ -354,12 +397,15 @@
    "tempo": "1:54",
    "trecho": "O Minato diz não. E o motivo é frio.",
    "midia": "Silêncio 0,5 s + close — Rosto do Minato sério",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f46.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f46.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Rosto do Minato sério",
    "busca": "Rosto do Minato sério Naruto Shippuden ep. 249 (1 s)",
-   "prompt": "Rosto do Minato sério. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Rosto do Minato sério. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 19,
@@ -400,32 +446,40 @@
    "tempo": "2:17",
    "trecho": "uma coisa que o Jiraiya, o mestre dele, costumava dizer:",
    "midia": "Clipe (2 s) ou painel — Jiraiya escrevendo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f29.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f29.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Jiraiya escrevendo",
    "busca": "Jiraiya escrevendo Naruto Shippuden (lembranças do Jiraiya)",
-   "prompt": "Jiraiya escrevendo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Jiraiya escrevendo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 23,
    "tempo": "2:25",
    "trecho": "a profecia de uma criança que ia mudar o mundo. Naquela noite, o Minato decide que essa criança é o filho dele. E resolve dar pro Naruto a força da raposa pra ele usar quando chegar a hora. Só que tem um detalhe.",
    "midia": "Vídeo IA + [TEXTO: CRIANÇA DA PROFECIA] — Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f28.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f28.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro",
    "busca": "Minato Naruto — Pergaminho antigo se abrindo com luz dourada anime",
-   "prompt": "Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Pergaminho antigo se abrindo com luz dourada, silhueta de criança no centro. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 24,
    "tempo": "2:36",
    "trecho": "A raposa era grande demais pra um recém-nascido. Então o Minato divide ela em duas. Usa uma técnica proibida,",
    "midia": "Infográfico — Raposa dividida ao meio: YIN (escuro) → pai · YANG (laranja) → bebê",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f20.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Eu faço na edição: Raposa dividida ao meio: YIN (escuro) → pai · YANG (laranja) → bebê",
    "faltaOk": true
@@ -435,12 +489,16 @@
    "tempo": "2:44",
    "trecho": "o Selo do Ceifador, que leva metade da raposa pra dentro dele mesmo. E",
    "midia": "Clipe (2 s) — Shinigami atrás do Minato",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f14.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f16.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f14.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Shinigami atrás do Minato",
    "busca": "Shinigami atrás do Minato Naruto Shippuden ep. 249",
-   "prompt": "Shinigami atrás do Minato. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Shinigami atrás do Minato. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 26,
@@ -458,12 +516,16 @@
    "tempo": "2:55",
    "trecho": "vamos acreditar nesse menino. Ele é nosso filho.",
    "midia": "Clipe (3 s) — Minato e Kushina olhando o bebê",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f18.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f17.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f18.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Minato e Kushina olhando o bebê",
    "busca": "Minato e Kushina olhando o bebê Naruto Shippuden ep. 249",
-   "prompt": "Minato e Kushina olhando o bebê. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Minato e Kushina olhando o bebê. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 28,
@@ -675,24 +737,32 @@
    "tempo": "4:49",
    "trecho": "na luta contra o Pain, o Naruto está quase arrancando o selo e libertando a raposa. E",
    "midia": "Clipe (2 s) — Naruto com oito caudas",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f33.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f32.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f33.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Naruto com oito caudas",
    "busca": "Naruto com oito caudas Naruto Shippuden ep. 167",
-   "prompt": "Naruto com oito caudas. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Naruto com oito caudas. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 45,
    "tempo": "4:57",
    "trecho": "quem aparece pra impedir é o próprio pai. Primeira vez que os dois conversam. E sabe qual é a primeira reação do Naruto?",
    "midia": "Clipe (3 s) — Minato segurando a mão do Naruto no selo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f26.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f34.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f26.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Minato segurando a mão do Naruto no selo",
    "busca": "Minato segurando a mão do Naruto no selo Naruto Shippuden ep. 168",
-   "prompt": "Minato segurando a mão do Naruto no selo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Minato segurando a mão do Naruto no selo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 46,
@@ -711,36 +781,46 @@
    "tempo": "5:09",
    "trecho": "acreditava que o Naruto ia conseguir controlar aquele poder. E refaz o selo. Mais tarde, no treino pra domar a raposa,",
    "midia": "Clipe (3 s) — Minato sorrindo, refazendo o selo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f25.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f25.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Minato sorrindo, refazendo o selo",
    "busca": "Minato sorrindo Naruto Shippuden ep. 168",
-   "prompt": "Minato sorrindo, refazendo o selo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Minato sorrindo, refazendo o selo. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 48,
    "tempo": "5:17",
    "trecho": "quem aparece é a Kushina. É ela que conta a noite inteira. A proposta de morrer junto.",
    "midia": "Clipe (3 s) — Kushina abraçando o Naruto",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f36.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f38.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f36.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Kushina abraçando o Naruto",
    "busca": "Kushina abraçando o Naruto Naruto Shippuden ep. 246-247",
-   "prompt": "Kushina abraçando o Naruto. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Kushina abraçando o Naruto. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 49,
    "tempo": "5:25",
    "trecho": "A raposa tentando matar o bebê. E os dois se colocando na frente dele. E aí vem a resposta do Naruto. Ele diz que",
    "midia": "Clipe (3 s) — Garra atravessando os dois",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f22.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f22.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Garra atravessando os dois",
    "busca": "Garra atravessando os dois Naruto Shippuden ep. 249",
-   "prompt": "Garra atravessando os dois. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Garra atravessando os dois. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 50,
@@ -770,24 +850,31 @@
    "tempo": "5:51",
    "trecho": "A raposa que ele selou com tanto medo virou o melhor amigo do filho. O Kurama, que se chamava de ódio puro, terminou lutando lado a lado com o Naruto. E",
    "midia": "Clipe (3 s) — Naruto e Kurama batendo os punhos",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f40.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f42.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f40.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Naruto e Kurama batendo os punhos",
    "busca": "Naruto e Kurama batendo os punhos Naruto Shippuden (guerra, ep. ~329)",
-   "prompt": "Naruto e Kurama batendo os punhos. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Naruto e Kurama batendo os punhos. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 53,
    "tempo": "6:00",
    "trecho": "quando morreu, anos depois, no Boruto, morreu como parceiro.",
    "midia": "Clipe (3 s) — Despedida do Kurama",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f41.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f41.jpg",
    "status": "aguardando sua aprovação",
    "falta": "Despedida do Kurama",
    "busca": "Despedida do Kurama Naruto Boruto ep. 218",
-   "prompt": "Despedida do Kurama. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água."
+   "prompt": "Despedida do Kurama. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
+   "faltaOk": true
   },
   {
    "n": 54,
@@ -795,7 +882,8 @@
    "trecho": "Então, juntando tudo. O Minato não escolheu o Naruto porque era o bebê mais fácil. Ele escolheu porque acreditava no filho mais do que em qualquer plano. E pagou com a própria vida. Mas",
    "midia": "Vídeo IA — Mesma montanha com rostos, agora de manhã, luz clara",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c002_12_01.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c002_12_01.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f43.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c002_12_01.jpg",
    "status": "aguardando sua aprovação",
