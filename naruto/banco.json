@@ -1,5 +1,5 @@
 {
-"total": 363,
+"total": 365,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -3793,6 +3793,21 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s34_1.jpg",
+"tipo": "IA",
+"tags": [
+"Kushina"
+],
+"desc": "Arte do canal (feita na edição): Virada",
+"usos": [
+{
+"video": "05_por-que-o-minato-selou-a-kyuubi-no-naruto",
+"titulo": "Por que o Minato selou a Kyuubi no PRÓPRIO filho?",
+"cena": 33
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s34_3.jpg",
 "tipo": "IA",
 "tags": [
@@ -4221,6 +4236,22 @@
 "video": "05_por-que-o-minato-selou-a-kyuubi-no-naruto",
 "titulo": "Por que o Minato selou a Kyuubi no PRÓPRIO filho?",
 "cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s47_2.jpg",
+"tipo": "IA",
+"tags": [
+"Minato",
+"Naruto"
+],
+"desc": "Minato sorrindo, refazendo o selo",
+"usos": [
+{
+"video": "05_por-que-o-minato-selou-a-kyuubi-no-naruto",
+"titulo": "Por que o Minato selou a Kyuubi no PRÓPRIO filho?",
+"cena": 47
 }
 ]
 },
