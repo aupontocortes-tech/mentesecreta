@@ -189,6 +189,11 @@
    "txt": "Imagem da cena 46 recebida",
    "ok": true,
    "hora": "17:07"
+  },
+  {
+   "txt": "Imagem da cena 50 recebida",
+   "ok": true,
+   "hora": "17:10"
   }
  ],
  "storyboard": [
@@ -925,14 +930,15 @@
    "trecho": "nunca soube como era o amor de um pai e de uma mãe. Mas que agora sabe que está cheio dele. Pensa nisso.",
    "midia": "Vídeo IA (clímax) — Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s50_2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena50_8161_1000624735.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s50_2.jpg",
-   "status": "aguardando sua aprovação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena50_8161_1000624735.jpg",
+   "status": "imagem sua recebida",
    "falta": "Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele",
    "busca": "Adolescente de costas numa luz branca Naruto anime",
    "prompt": "Adolescente de costas numa luz branca, duas silhuetas brilhando (uma ciano, uma laranja) colocando a mão no ombro dele. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 51,
