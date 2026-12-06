@@ -149,6 +149,11 @@
    "txt": "8 imagens geradas por IA no estilo do anime colocadas. Falta só a cena 32 (mão do adulto com a do bebê).",
    "ok": true,
    "hora": "16:20"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "16:00"
   }
  ],
  "storyboard": [
@@ -432,14 +437,15 @@
    "trecho": "E o mascarado ia voltar também. O Minato tinha certeza disso. Quando ele voltasse, alguém ia precisar daquele poder. Esse é",
    "midia": "Vídeo IA — Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s20_2.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena20_31_1000624702.webp"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/ia_s20_2.jpg",
-   "status": "aguardando sua aprovação",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/cena20_31_1000624702.webp",
+   "status": "imagem sua recebida",
    "falta": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta",
    "busca": "Minato mascarado — Máscara laranja em espiral caída no chão anime",
    "prompt": "Máscara laranja em espiral caída no chão, chuva, rachadura, câmera lenta. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 21,
