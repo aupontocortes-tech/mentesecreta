@@ -204,11 +204,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/anime_f05.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/05_por-que-o-minato-selou-a-kyuubi-no-naruto/manga_c001_22_00.jpg",
-   "status": "aguardando sua aprovação",
+   "status": "aprovada por você",
    "falta": "Raposa de nove caudas sobre Konoha à noite",
    "busca": "Raposa de nove caudas sobre Konoha à noite Naruto Shippuden ep. 248",
    "prompt": "Raposa de nove caudas sobre Konoha à noite. Estilo anime Naruto, cores vivas e claras, sem vermelho, 16:9, sem texto, sem marca d'água.",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 4,
