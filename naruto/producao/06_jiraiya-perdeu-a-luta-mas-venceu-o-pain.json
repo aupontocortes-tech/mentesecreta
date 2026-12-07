@@ -262,6 +262,11 @@
    "txt": "Imagem da cena 95 recebida",
    "ok": true,
    "hora": "18:55"
+  },
+  {
+   "txt": "Imagem da cena 120 recebida",
+   "ok": true,
+   "hora": "18:56"
   }
  ],
  "storyboard": [
@@ -2148,12 +2153,15 @@
    "midia": "O Jiraiya (cabelo branco longo e espetado, roupa vermelha e verde) e o Kakashi (cabelo prateado, máscara, colete verde) de costas, lado a lado. Pode ser duas imagens separadas, uma de cada um de costas.",
    "busca": "jiraiya kakashi back view together",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem (cole a do GPT)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena120_3398_1000625336.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena120_3398_1000625336.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Jiraiya (cabelo branco longo e espetado, roupa vermelha e verde) e o Kakashi (cabelo prateado, máscara, colete verde) de costas, lado a lado. Pode ser duas imagens separadas, uma de cada um de costas.",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Jiraiya (cabelo branco longo e espetado, roupa vermelha e verde) e o Kakashi (cabelo prateado, máscara, colete verde) de costas, lado a lado.",
-   "faltaOk": false
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 121,
