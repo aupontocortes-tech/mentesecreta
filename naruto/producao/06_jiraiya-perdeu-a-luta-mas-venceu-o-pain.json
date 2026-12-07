@@ -217,6 +217,11 @@
    "txt": "Imagem da cena 37 recebida",
    "ok": true,
    "hora": "18:21"
+  },
+  {
+   "txt": "Imagem da cena 37 recebida",
+   "ok": true,
+   "hora": "18:21"
   }
  ],
  "storyboard": [
@@ -790,7 +795,8 @@
    "cena": 3,
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena37_96534_1000625309.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena37_96534_1000625309.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena37_96534_1000625309.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena37_628_1000625309.png"
    ],
    "status": "imagem sua recebida",
    "falta": "Jiraiya afundando de costas no lago escuro de Amegakure, olhos fechados, sorriso calmo, bolhas subindo, luz azul fraca vindo da superfície. Por cima, na edição, entra o título 'A HISTÓRIA DE NARUTO UZUMAKI' em letras grandes.",
