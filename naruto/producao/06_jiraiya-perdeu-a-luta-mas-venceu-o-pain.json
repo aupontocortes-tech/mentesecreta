@@ -427,6 +427,11 @@
    "txt": "Imagem da cena 323 recebida",
    "ok": true,
    "hora": "20:13"
+  },
+  {
+   "txt": "Imagem da cena 308 recebida",
+   "ok": true,
+   "hora": "20:15"
   }
  ],
  "storyboard": [
@@ -5311,11 +5316,15 @@
    "midia": "O Nagato chorando (lágrimas, cabelo vermelho, rosto magro) ao lembrar do livro do Jiraiya.",
    "busca": "nagato crying tears jiraiya book",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena308_20607_1000625378.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena308_20607_1000625378.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Nagato chorando (lágrimas, cabelo vermelho, rosto magro) ao lembrar do livro do Jiraiya.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Nagato chorando (lágrimas, cabelo vermelho, rosto magro) ao lembrar do livro do Jiraiya."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Nagato chorando (lágrimas, cabelo vermelho, rosto magro) ao lembrar do livro do Jiraiya.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 309,
