@@ -377,6 +377,11 @@
    "txt": "Imagem da cena 293 recebida",
    "ok": true,
    "hora": "19:56"
+  },
+  {
+   "txt": "Imagem da cena 294 recebida",
+   "ok": true,
+   "hora": "19:57"
   }
  ],
  "storyboard": [
@@ -5034,11 +5039,15 @@
    "midia": "O Naruto CRIANÇA (Naruto clássico) sozinho, com os moradores da vila olhando torto ou virando a cara para ele.",
    "busca": "young naruto villagers ignore him",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena294_36583_1000625366.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena294_36583_1000625366.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto CRIANÇA (Naruto clássico) sozinho, com os moradores da vila olhando torto ou virando a cara para ele.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto CRIANÇA (Naruto clássico) sozinho, com os moradores da vila olhando torto ou virando a cara para ele."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto CRIANÇA (Naruto clássico) sozinho, com os moradores da vila olhando torto ou virando a cara para ele.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 295,
