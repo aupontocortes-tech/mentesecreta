@@ -176,6 +176,10 @@
   {
    "texto": "Imagem 257 (13:27) – Linha ligando Nagato → livro → Naruto",
    "ok": false
+  },
+  {
+   "texto": "Imagem 306 (16:01) – O Fukasaku (sapo velho, pequeno, de capa) treinando o Naruto no Monte Myoboku, o Naruto sentado meditando ou levando bastonada.",
+   "ok": false
   }
  ],
  "log": [
@@ -5239,14 +5243,12 @@
    "midia": "O Fukasaku (sapo velho, pequeno, de capa) treinando o Naruto no Monte Myoboku, o Naruto sentado meditando ou levando bastonada.",
    "busca": "fukasaku training naruto sage mode",
    "cena": 18,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_306.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_306.jpg"
-   ],
-   "status": "⚠️ imagem nova do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem",
    "falta": "O Fukasaku (sapo velho, pequeno, de capa) treinando o Naruto no Monte Myoboku, o Naruto sentado meditando ou levando bastonada.",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Fukasaku (sapo velho, pequeno, de capa) treinando o Naruto no Monte Myoboku, o Naruto sentado meditando ou levando bastonada.",
-   "faltaOk": true
+   "faltaOk": false
   },
   {
    "n": 307,
