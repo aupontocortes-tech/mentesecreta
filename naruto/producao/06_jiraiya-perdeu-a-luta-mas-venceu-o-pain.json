@@ -402,6 +402,11 @@
    "txt": "Imagem da cena 309 recebida",
    "ok": true,
    "hora": "20:09"
+  },
+  {
+   "txt": "Imagem da cena 311 recebida",
+   "ok": true,
+   "hora": "20:09"
   }
  ],
  "storyboard": [
@@ -5332,11 +5337,15 @@
    "midia": "O Naruto e o Nagato frente a frente, plano mostrando os dois, momento do perdão.",
    "busca": "naruto forgives nagato",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena311_82378_1000625373.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena311_82378_1000625373.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto e o Nagato frente a frente, plano mostrando os dois, momento do perdão.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto e o Nagato frente a frente, plano mostrando os dois, momento do perdão."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto e o Nagato frente a frente, plano mostrando os dois, momento do perdão.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 312,
