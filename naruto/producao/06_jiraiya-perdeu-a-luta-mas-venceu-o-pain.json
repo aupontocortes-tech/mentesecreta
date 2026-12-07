@@ -227,6 +227,11 @@
    "txt": "Imagem da cena 37 recebida",
    "ok": true,
    "hora": "18:27"
+  },
+  {
+   "txt": "Imagem da cena 53 recebida",
+   "ok": true,
+   "hora": "18:44"
   }
  ],
  "storyboard": [
@@ -1054,11 +1059,15 @@
    "midia": "Close na mão do Naruto (Shippuden, roupa laranja e preta) segurando a METADE de um picolé azul daqueles de dividir em dois (dois palitos). Fim de tarde, luz alaranjada. Ele está sozinho no banco, depois de saber da morte do Jiraiya.",
    "busca": "naruto popsicle bench jiraiya death episode 153",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena53_61761_1000625323.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena53_61761_1000625323.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Close na mão do Naruto (Shippuden, roupa laranja e preta) segurando a METADE de um picolé azul daqueles de dividir em dois (dois palitos). Fim de tarde, luz alaranjada. Ele está sozinho no banco, depois de saber da morte do Jiraiya.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Close na mão do Naruto (Shippuden, roupa laranja e preta) segurando a METADE de um picolé azul daqueles de dividir em dois (dois palitos). Fim de tarde, luz alaranjada. Ele está sozinho no banco, depois de saber da morte do Jiraiya."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Close na mão do Naruto (Shippuden, roupa laranja e preta) segurando a METADE de um picolé azul daqueles de dividir em dois (dois palitos). Fim de tarde, luz alaranjada. Ele está sozinho no banco, depois de saber da morte do Jiraiya.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 54,
