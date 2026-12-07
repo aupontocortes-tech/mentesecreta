@@ -40,7 +40,13 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - IA só para preencher lacunas, sempre editada e com a cor do canal.
 - IA NUNCA desenha personagem (o Thiago reprovou: os personagens saem ruins). IA só para cenário e objeto (lago, chuva, livro, floresta, vila). Personagem = imagem real do anime/mangá.
 - Imagem com personagem que não existe pronta: o Thiago gera no GPT. Por isso o `prompt` de cada caixa amarela é escrito para o GPT, em português, com o nome dos personagens, estilo do anime Naruto Shippuden, 16:9, sem texto.
-- Fonte boa de imagens reais: busca no Bing Imagens (filtro horizontal) + Narutopedia (en/pt-br/es); escolher olhando a imagem, nunca só pelo nome do arquivo.
+- COMO ACHAR IMAGENS (o que funcionou no vídeo 06: de 90 para 285 de 327 cenas):
+  1. Wikis de Naruto em 8 idiomas: naruto.fandom.com + /pt-br /es /fr /it /de /pl /ru. Usar a API (api.php): `generator=search` no namespace 6 (arquivos) com nomes de personagens, técnicas e lugares (Jiraiya/Jiraya, Nagato, Pain, Hinata, Minato, Sennin/Sage, Shinra, Amegakure…) e `generator=images` nas páginas dos personagens/arcos. Script: naruto/ferramentas/busca_imagens_pool4.py.
+  2. Filtrar: só horizontal (largura ≥ 1,25 × altura, ≥ 480 px), tirar personagens de outros arcos/Boruto, jogos, rascunhos, logos; tirar imagens repetidas (hash da miniatura) e as que já estão no vídeo. Script: busca_imagens_th4.py.
+  3. Montar folhas de miniaturas numeradas (120 por folha), OLHAR todas e escolher cena por cena. Nunca escolher pelo nome do arquivo.
+  4. Baixar em tamanho cheio (path-prefix do idioma na URL), salvar em uploads/<projeto>/wiki_NNN.jpg, marcar ⚠️ para o Thiago conferir.
+  - Bing Imagens dá pouco resultado útil (retratos repetidos). Download de vídeos do anime é bloqueado e arrisca Content ID.
+  - Cena de texto (título, código, palavra) = frase de impacto feita na edição, não imagem.
 
 ## Shorts
 - Gancho falado no começo e título TÊM que bater com o que o Short mostra.
