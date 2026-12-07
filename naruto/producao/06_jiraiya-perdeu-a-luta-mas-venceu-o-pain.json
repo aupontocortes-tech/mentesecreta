@@ -347,6 +347,11 @@
    "txt": "Imagem da cena 133 recebida",
    "ok": true,
    "hora": "19:46"
+  },
+  {
+   "txt": "Imagem da cena 264 recebida",
+   "ok": true,
+   "hora": "19:50"
   }
  ],
  "storyboard": [
@@ -4523,11 +4528,15 @@
    "midia": "O Naruto calmo, olhar sereno e decidido, quase sorrindo, depois de decidir perdoar.",
    "busca": "naruto calm serene face shippuden",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena264_19955_1000625360.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena264_19955_1000625360.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto calmo, olhar sereno e decidido, quase sorrindo, depois de decidir perdoar.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto calmo, olhar sereno e decidido, quase sorrindo, depois de decidir perdoar."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto calmo, olhar sereno e decidido, quase sorrindo, depois de decidir perdoar.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 265,
