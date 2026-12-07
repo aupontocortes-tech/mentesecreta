@@ -382,6 +382,11 @@
    "txt": "Imagem da cena 294 recebida",
    "ok": true,
    "hora": "19:57"
+  },
+  {
+   "txt": "Imagem da cena 297 recebida",
+   "ok": true,
+   "hora": "20:02"
   }
  ],
  "storyboard": [
@@ -5087,11 +5092,15 @@
    "midia": "O Naruto sorrindo e sendo comemorado pelos moradores de Konoha, multidão em volta dele (ep. 175 / cap. 450).",
    "busca": "naruto hero konoha villagers cheer",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena297_54644_1000625367.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena297_54644_1000625367.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto sorrindo e sendo comemorado pelos moradores de Konoha, multidão em volta dele (ep. 175 / cap. 450).",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto sorrindo e sendo comemorado pelos moradores de Konoha, multidão em volta dele (ep. 175 / cap. 450)."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto sorrindo e sendo comemorado pelos moradores de Konoha, multidão em volta dele (ep. 175 / cap. 450).",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 298,
