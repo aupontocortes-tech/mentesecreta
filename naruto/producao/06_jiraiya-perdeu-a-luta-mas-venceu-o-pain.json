@@ -292,6 +292,11 @@
    "txt": "Imagem da cena 214 recebida",
    "ok": true,
    "hora": "19:07"
+  },
+  {
+   "txt": "Imagem da cena 222 recebida",
+   "ok": true,
+   "hora": "19:08"
   }
  ],
  "storyboard": [
@@ -3786,11 +3791,15 @@
    "midia": "A árvore gigante feita de papel dobrado da Konan, escondida no meio de uma floresta escura. Por fora parece uma árvore normal enorme. Esconderijo do Nagato.",
    "busca": "konan paper tree nagato hideout",
    "cena": 14,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena222_81647_1000625342.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena222_81647_1000625342.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "A árvore gigante feita de papel dobrado da Konan, escondida no meio de uma floresta escura. Por fora parece uma árvore normal enorme. Esconderijo do Nagato.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. A árvore gigante feita de papel dobrado da Konan, escondida no meio de uma floresta escura. Por fora parece uma árvore normal enorme. Esconderijo do Nagato."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. A árvore gigante feita de papel dobrado da Konan, escondida no meio de uma floresta escura. Por fora parece uma árvore normal enorme. Esconderijo do Nagato.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 223,
