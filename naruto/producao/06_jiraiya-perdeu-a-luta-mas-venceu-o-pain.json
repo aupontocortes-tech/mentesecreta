@@ -352,6 +352,11 @@
    "txt": "Imagem da cena 264 recebida",
    "ok": true,
    "hora": "19:50"
+  },
+  {
+   "txt": "Imagem da cena 272 recebida",
+   "ok": true,
+   "hora": "19:51"
   }
  ],
  "storyboard": [
@@ -4657,11 +4662,15 @@
    "midia": "O Kakashi sentado conversando com o pai, Sakumo, na frente de uma fogueira num lugar escuro (o 'outro lado'), cena de despedida (ep. 175).",
    "busca": "kakashi sakumo campfire farewell episode 175",
    "cena": 16,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena272_3167_1000625361.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena272_3167_1000625361.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Kakashi sentado conversando com o pai, Sakumo, na frente de uma fogueira num lugar escuro (o 'outro lado'), cena de despedida (ep. 175).",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Kakashi sentado conversando com o pai, Sakumo, na frente de uma fogueira num lugar escuro (o 'outro lado'), cena de despedida (ep. 175)."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Kakashi sentado conversando com o pai, Sakumo, na frente de uma fogueira num lugar escuro (o 'outro lado'), cena de despedida (ep. 175).",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 273,
