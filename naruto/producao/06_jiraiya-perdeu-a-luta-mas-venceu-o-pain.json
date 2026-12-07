@@ -417,6 +417,11 @@
    "txt": "Imagem da cena 313 recebida",
    "ok": true,
    "hora": "20:11"
+  },
+  {
+   "txt": "Imagem da cena 321 recebida",
+   "ok": true,
+   "hora": "20:12"
   }
  ],
  "storyboard": [
@@ -5510,11 +5515,15 @@
    "midia": "O Naruto chorando (lágrimas) pela morte do Jiraiya, no banco ou sozinho (ep. 152-153).",
    "busca": "naruto crying jiraiya death",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena321_64853_1000625376.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena321_64853_1000625376.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto chorando (lágrimas) pela morte do Jiraiya, no banco ou sozinho (ep. 152-153).",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto chorando (lágrimas) pela morte do Jiraiya, no banco ou sozinho (ep. 152-153)."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto chorando (lágrimas) pela morte do Jiraiya, no banco ou sozinho (ep. 152-153).",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 322,
