@@ -432,6 +432,11 @@
    "txt": "Imagem da cena 308 recebida",
    "ok": true,
    "hora": "20:15"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "20:16"
   }
  ],
  "storyboard": [
@@ -5645,7 +5650,8 @@
  "publicar7h": false,
  "link": "",
  "criado": "2026-12-07T18:50:16.696352Z",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "capa": "",
- "videoFeito": false
+ "videoFeito": false,
+ "prontoEm": "2026-12-07T23:16:17.104Z"
 }
