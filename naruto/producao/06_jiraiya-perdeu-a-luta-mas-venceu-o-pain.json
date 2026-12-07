@@ -968,6 +968,11 @@
    "txt": "16 imagens de IA (estilo anime) colocadas. Confira as marcadas com ⚠️.",
    "ok": true,
    "hora": "16:45"
+  },
+  {
+   "txt": "Storyboard montado: 90 imagens colocadas, 236 faltando. Aguardando sua confirmação.",
+   "ok": true,
+   "hora": "16:04"
   }
  ],
  "storyboard": [
@@ -5422,7 +5427,7 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "",
+ "aguardando": "Confirme o storyboard: confira as 90 imagens com ⚠️. Ainda faltam 236 de 327 (lista nas pendências).",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
