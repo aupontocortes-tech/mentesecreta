@@ -332,6 +332,11 @@
    "txt": "Imagem da cena 261 recebida",
    "ok": true,
    "hora": "19:21"
+  },
+  {
+   "txt": "Imagem da cena 263 recebida",
+   "ok": true,
+   "hora": "19:23"
   }
  ],
  "storyboard": [
@@ -4483,11 +4488,15 @@
    "midia": "O Naruto dizendo firme ao Nagato que não vai matá-lo. Close no rosto decidido, olhar sereno (ep. 174).",
    "busca": "naruto won't kill nagato decision",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena263_83123_1000625354.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena263_83123_1000625354.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto dizendo firme ao Nagato que não vai matá-lo. Close no rosto decidido, olhar sereno (ep. 174).",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto dizendo firme ao Nagato que não vai matá-lo. Close no rosto decidido, olhar sereno (ep. 174)."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto dizendo firme ao Nagato que não vai matá-lo. Close no rosto decidido, olhar sereno (ep. 174).",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 264,
