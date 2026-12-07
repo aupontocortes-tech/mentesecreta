@@ -327,6 +327,11 @@
    "txt": "Imagem da cena 255 recebida",
    "ok": true,
    "hora": "19:16"
+  },
+  {
+   "txt": "Imagem da cena 261 recebida",
+   "ok": true,
+   "hora": "19:21"
   }
  ],
  "storyboard": [
@@ -4445,11 +4450,15 @@
    "midia": "O Jiraiya sorrindo, com o Nagato criança de um lado e o Naruto do outro. Montagem na edição: basta achar o Jiraiya sorrindo de frente.",
    "busca": "jiraiya smiling front face",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena261_13383_1000625353.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena261_13383_1000625353.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Jiraiya sorrindo, com o Nagato criança de um lado e o Naruto do outro. Montagem na edição: basta achar o Jiraiya sorrindo de frente.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Jiraiya sorrindo, com o Nagato criança de um lado e o Naruto do outro. Montagem na edição: basta achar o Jiraiya sorrindo de frente."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Jiraiya sorrindo, com o Nagato criança de um lado e o Naruto do outro. Montagem na edição: basta achar o Jiraiya sorrindo de frente.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 262,
