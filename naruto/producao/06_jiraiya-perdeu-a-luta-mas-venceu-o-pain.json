@@ -337,6 +337,11 @@
    "txt": "Imagem da cena 263 recebida",
    "ok": true,
    "hora": "19:23"
+  },
+  {
+   "txt": "Imagem da cena 125 recebida",
+   "ok": true,
+   "hora": "19:45"
   }
  ],
  "storyboard": [
@@ -2302,11 +2307,15 @@
    "midia": "Flashback do Sakumo Hatake (pai do Kakashi: cabelo branco preso, colete verde antigo, espada curta brilhando) em missão, escolhendo salvar os companheiros feridos em vez de terminar a missão.",
    "busca": "sakumo hatake saves comrades flashback",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena125_21935_1000625358.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena125_21935_1000625358.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Flashback do Sakumo Hatake (pai do Kakashi: cabelo branco preso, colete verde antigo, espada curta brilhando) em missão, escolhendo salvar os companheiros feridos em vez de terminar a missão.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Flashback do Sakumo Hatake (pai do Kakashi: cabelo branco preso, colete verde antigo, espada curta brilhando) em missão, escolhendo salvar os companheiros feridos em vez de terminar a missão."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Flashback do Sakumo Hatake (pai do Kakashi: cabelo branco preso, colete verde antigo, espada curta brilhando) em missão, escolhendo salvar os companheiros feridos em vez de terminar a missão.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 126,
