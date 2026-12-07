@@ -272,6 +272,11 @@
    "txt": "Imagem da cena 126 recebida",
    "ok": true,
    "hora": "18:57"
+  },
+  {
+   "txt": "Imagem da cena 134 recebida",
+   "ok": true,
+   "hora": "18:58"
   }
  ],
  "storyboard": [
@@ -2374,11 +2379,15 @@
    "midia": "Texto (feito na edição): 'PERDÃO'. Imagem de fundo: uma fogueira acesa à noite num lugar escuro (a fogueira onde o Kakashi encontra o pai).",
    "busca": "kakashi sakumo campfire afterlife",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena134_3581_1000625338.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena134_3581_1000625338.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Texto (feito na edição): 'PERDÃO'. Imagem de fundo: uma fogueira acesa à noite num lugar escuro (a fogueira onde o Kakashi encontra o pai).",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. 'PERDÃO'. Imagem de fundo: uma fogueira acesa à noite num lugar escuro (a fogueira onde o Kakashi encontra o pai)."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. 'PERDÃO'. Imagem de fundo: uma fogueira acesa à noite num lugar escuro (a fogueira onde o Kakashi encontra o pai).",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 135,
