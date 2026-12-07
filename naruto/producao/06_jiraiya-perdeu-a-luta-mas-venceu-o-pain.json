@@ -277,6 +277,11 @@
    "txt": "Imagem da cena 134 recebida",
    "ok": true,
    "hora": "18:58"
+  },
+  {
+   "txt": "Imagem da cena 181 recebida",
+   "ok": true,
+   "hora": "19:04"
   }
  ],
  "storyboard": [
@@ -3120,12 +3125,15 @@
    "midia": "Montagem (feita na edição com 3 imagens): o Jiraiya decidido, o Naruto decidido e a Hinata decidida, cada um com a mesma expressão de 'não vou desistir'. Basta achar um rosto determinado de cada.",
    "busca": "jiraiya determined face / naruto determined face / hinata determined face",
    "cena": 11,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem (cole a do GPT)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena181_60005_1000625339.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena181_60005_1000625339.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Montagem (feita na edição com 3 imagens): o Jiraiya decidido, o Naruto decidido e a Hinata decidida, cada um com a mesma expressão de 'não vou desistir'. Basta achar um rosto determinado de cada.",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Montagem (feita na edição com 3 imagens): o Jiraiya decidido, o Naruto decidido e a Hinata decidida, cada um com a mesma expressão de 'não vou desistir'.",
-   "faltaOk": false
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 182,
