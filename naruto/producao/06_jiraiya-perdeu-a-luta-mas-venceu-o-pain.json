@@ -322,6 +322,11 @@
    "txt": "Imagem da cena 257 recebida",
    "ok": true,
    "hora": "19:15"
+  },
+  {
+   "txt": "Imagem da cena 255 recebida",
+   "ok": true,
+   "hora": "19:16"
   }
  ],
  "storyboard": [
@@ -4342,11 +4347,15 @@
    "midia": "A capa do primeiro livro do Jiraiya, 'Conto de um Shinobi Destemido': livro antigo, capa simples com desenho de um ninja. Pode ser o livro na mão do Naruto ou do Minato.",
    "busca": "tale of the utterly gutsy shinobi book cover",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena255_76992_1000625352.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena255_76992_1000625352.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "A capa do primeiro livro do Jiraiya, 'Conto de um Shinobi Destemido': livro antigo, capa simples com desenho de um ninja. Pode ser o livro na mão do Naruto ou do Minato.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. A capa do primeiro livro do Jiraiya, 'Conto de um Shinobi Destemido': livro antigo, capa simples com desenho de um ninja."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. A capa do primeiro livro do Jiraiya, 'Conto de um Shinobi Destemido': livro antigo, capa simples com desenho de um ninja.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 256,
