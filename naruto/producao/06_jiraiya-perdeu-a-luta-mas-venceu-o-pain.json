@@ -956,6 +956,38 @@
   {
    "texto": "Imagem 327 (17:08) – Logo do canal / tela final",
    "ok": false
+  },
+  {
+   "texto": "Imagem 24 (1:15) – Split: Nagato criança | Pain adulto; texto grande",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 63 (3:15) – Split: Shikamaru vingança | Naruto diante do Nagato",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 120 (6:21) – Jiraiya e Kakashi de costas, lado a lado; texto grande",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 155 (8:12) – Silhueta do Jiraiya atrás do Naruto",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 181 (9:34) – Montagem Jiraiya → Naruto → Hinata; texto grande",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 220 (11:38) – Split: Nagato chorando | Naruto chorando",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 257 (13:27) – Linha ligando Nagato → livro → Naruto",
+   "ok": false
+  },
+  {
+   "texto": "Imagem 319 (16:42) – Jiraiya vivo ao lado do Naruto (cena imaginada)",
+   "ok": false
   }
  ],
  "log": [
@@ -973,6 +1005,11 @@
    "txt": "Storyboard montado: 90 imagens colocadas, 236 faltando. Aguardando sua confirmação.",
    "ok": true,
    "hora": "16:04"
+  },
+  {
+   "txt": "Prompts das imagens que faltam reescritos para colar no GPT (com nome dos personagens). IA do Claude não desenha mais personagem.",
+   "ok": true,
+   "hora": "16:10"
   }
  ],
  "storyboard": [
@@ -1002,7 +1039,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain (Caminho Deva) olhando de cima, chuva caindo (ep. 133)",
-   "prompt": "Pain (Caminho Deva) olhando de cima, chuva caindo (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain (Caminho Deva) olhando de cima, chuva caindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"num lago. Só que foi ali,\""
   },
   {
    "n": 3,
@@ -1061,7 +1098,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya diante do Pain Deva no alto da torre (ep. 130 / cap. 373)",
-   "prompt": "Jiraiya diante do Pain Deva no alto da torre (ep. 130 / cap. 373). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya diante do Pain Deva no alto da torre. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E achou. Só que não era um homem só.\""
   },
   {
    "n": 7,
@@ -1119,7 +1156,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Caminho Animal preso no sapo e atingido por Rasengan (ep. 132 / cap. 381)",
-   "prompt": "Caminho Animal preso no sapo e atingido por Rasengan (ep. 132 / cap. 381). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Caminho Animal preso no sapo e atingido por Rasengan. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Derruba um dos corpos e manda o cadáver pra Konoha com\""
   },
   {
    "n": 11,
@@ -1132,7 +1169,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Shima partindo com o cadáver; outros Caminhos chegando (ep. 133)",
-   "prompt": "Shima partindo com o cadáver; outros Caminhos chegando (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shima partindo com o cadáver; outros Caminhos chegando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"a Shima. Mas os outros continuam vindo.\""
   },
   {
    "n": 12,
@@ -1160,7 +1197,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close do Jiraiya reconhecendo os rostos (ep. 133 / cap. 382)",
-   "prompt": "Close do Jiraiya reconhecendo os rostos (ep. 133 / cap. 382). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Jiraiya reconhecendo os rostos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele percebe. Ele conhecia aqueles rostos.\""
   },
   {
    "n": 14,
@@ -1188,7 +1225,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: Jiraiya com Nagato, Yahiko e Konan crianças (ep. 128 / cap. 372)",
-   "prompt": "Flashback: Jiraiya com Nagato, Yahiko e Konan crianças (ep. 128 / cap. 372). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Jiraiya com Nagato, Yahiko e Konan crianças. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"treinou ali mesmo, anos antes. O Pain não era nenhum daqueles\""
   },
   {
    "n": 16,
@@ -1201,7 +1238,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hastes pretas cravadas num corpo, close (ep. 133)",
-   "prompt": "Hastes pretas cravadas num corpo, close (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hastes pretas cravadas num corpo, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"corpos. O Pain era quem controlava todos eles.\""
   },
   {
    "n": 17,
@@ -1214,7 +1251,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato criança com o Rinnegan (flashback ep. 128)",
-   "prompt": "Nagato criança com o Rinnegan (flashback ep. 128). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança com o Rinnegan (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Era o Nagato. Outro aluno dele.\""
   },
   {
    "n": 18,
@@ -1227,7 +1264,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya jovem observando o Nagato treinar (flashback ep. 128)",
-   "prompt": "Jiraiya jovem observando o Nagato treinar (flashback ep. 128). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya jovem observando o Nagato treinar (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E aqui já tem uma coisa que pouca gente para pra\""
   },
   {
    "n": 19,
@@ -1240,7 +1277,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close no Rinnegan do Nagato criança",
-   "prompt": "Close no Rinnegan do Nagato criança. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Rinnegan do Nagato criança. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pensar. Quando o Jiraiya cuidou daquelas crianças,\""
   },
   {
    "n": 20,
@@ -1283,7 +1320,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain Deva de pé sobre o Jiraiya ferido (ep. 133)",
-   "prompt": "Pain Deva de pé sobre o Jiraiya ferido (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva de pé sobre o Jiraiya ferido. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ou seja, o homem que estava matando o Jiraiya era o\""
   },
   {
    "n": 23,
@@ -1307,14 +1344,12 @@
    "midia": "Split: Nagato criança | Pain adulto; texto grande",
    "busca": "nagato child vs pain comparison",
    "cena": 2,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_024.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_024.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Split: Nagato criança | Pain adulto; texto grande",
-   "prompt": "Naruto anime style split screen, left: shy red-haired boy with ringed purple eyes in the rain, right: orange-haired man with piercings and the same ringed eyes, dramatic contrast, cel-shaded",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Nagato criança | Pain adulto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele estava perdendo pro próprio sonho.\"",
+   "faltaOk": false
   },
   {
    "n": 25,
@@ -1327,7 +1362,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya tentando falar com o Fukasaku (ep. 133 / cap. 382)",
-   "prompt": "Jiraiya tentando falar com o Fukasaku (ep. 133 / cap. 382). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya tentando falar com o Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele tenta avisar o Fukasaku. Não dá tempo.\""
   },
   {
    "n": 26,
@@ -1340,7 +1375,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Caminho Preta agarrando a garganta do Jiraiya (cap. 382)",
-   "prompt": "Caminho Preta agarrando a garganta do Jiraiya (cap. 382). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Caminho Preta agarrando a garganta do Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um dos corpos esmaga a garganta dele.\""
   },
   {
    "n": 27,
@@ -1353,7 +1388,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya atravessado pelas hastes, caindo (ep. 133)",
-   "prompt": "Jiraiya atravessado pelas hastes, caindo (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya atravessado pelas hastes, caindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Logo depois, várias hastes atravessam as costas. O Jiraiya cai.\""
   },
   {
    "n": 28,
@@ -1381,7 +1416,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya gravando o código nas costas do Fukasaku (cap. 383)",
-   "prompt": "Jiraiya gravando o código nas costas do Fukasaku (cap. 383). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya gravando o código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Sem voz, grava um código nas costas do Fukasaku com o\""
   },
   {
    "n": 30,
@@ -1394,7 +1429,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fukasaku fugindo pela água (ep. 133)",
-   "prompt": "Fukasaku fugindo pela água (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fukasaku fugindo pela água. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dedo. E manda o velho embora.\""
   },
   {
    "n": 31,
@@ -1407,7 +1442,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya começando a afundar (ep. 133)",
-   "prompt": "Jiraiya começando a afundar (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya começando a afundar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Então ele afunda. Nos últimos segundos,\""
   },
   {
    "n": 32,
@@ -1450,7 +1485,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto com o polegar pra cima (memória do Jiraiya, ep. 133)",
-   "prompt": "Naruto com o polegar pra cima (memória do Jiraiya, ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto com o polegar pra cima (memória do Jiraiya, ep. 133). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E pensa: se aquele moleque nunca desiste,\""
   },
   {
    "n": 35,
@@ -1478,7 +1513,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya imaginando o próximo livro (cap. 383)",
-   "prompt": "Jiraiya imaginando o próximo livro (cap. 383). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya imaginando o próximo livro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Até escolhe o título do próximo livro.\""
   },
   {
    "n": 37,
@@ -1491,7 +1526,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Título do livro em texto grande sobre a água",
-   "prompt": "Título do livro em texto grande sobre a água. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Título do livro em texto grande sobre a água. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A História de Naruto Uzumaki.\""
   },
   {
    "n": 38,
@@ -1519,7 +1554,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya largado, sem tentar fugir",
-   "prompt": "Jiraiya largado, sem tentar fugir. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya largado, sem tentar fugir. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"vida. Não tenta se salvar. Não tenta fugir.\""
   },
   {
    "n": 40,
@@ -1532,7 +1567,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya escrevendo um livro na mesa (flashback qualquer)",
-   "prompt": "Jiraiya escrevendo um livro na mesa (flashback qualquer). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya escrevendo um livro na mesa (flashback qualquer). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele escreve. Um escritor morrendo do único jeito que sabia:\""
   },
   {
    "n": 41,
@@ -1545,7 +1580,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close nos números do código nas costas do Fukasaku (ep. 152)",
-   "prompt": "Close nos números do código nas costas do Fukasaku (ep. 152). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nos números do código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"deixando um texto pra alguém ler.\""
   },
   {
    "n": 42,
@@ -1558,7 +1593,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sozinho, olhando pro papel (ep. 154)",
-   "prompt": "Naruto sozinho, olhando pro papel (ep. 154). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sozinho, olhando pro papel. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E esse texto só funcionava pra um leitor no mundo inteiro.\""
   },
   {
    "n": 43,
@@ -1571,7 +1606,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Montagem: código + Naruto; texto grande",
-   "prompt": "Montagem: código + Naruto; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Montagem: código + Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A última página do Jiraiya foi escrita pro Naruto.\""
   },
   {
    "n": 44,
@@ -1584,7 +1619,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya afundando, quadro final (ep. 133)",
-   "prompt": "Jiraiya afundando, quadro final (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya afundando, quadro final. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É assim que o Jiraiya morre.\""
   },
   {
    "n": 45,
@@ -1613,7 +1648,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain indo embora na chuva (ep. 133)",
-   "prompt": "Pain indo embora na chuva (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain indo embora na chuva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ou pelo menos, é isso que parece.\""
   },
   {
    "n": 47,
@@ -1626,7 +1661,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fukasaku no escritório da Tsunade (ep. 152 / cap. 404)",
-   "prompt": "Fukasaku no escritório da Tsunade (ep. 152 / cap. 404). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fukasaku no escritório da Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Konoha. O Fukasaku dá a notícia ao Naruto sem rodeio:\""
   },
   {
    "n": 48,
@@ -1639,7 +1674,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close no Naruto em choque (ep. 152)",
-   "prompt": "Close no Naruto em choque (ep. 152). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Naruto em choque. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Jiraiya morreu lutando contra o Pain.\""
   },
   {
    "n": 49,
@@ -1667,7 +1702,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto gritando com a Tsunade (ep. 152 / cap. 405)",
-   "prompt": "Naruto gritando com a Tsunade (ep. 152 / cap. 405). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto gritando com a Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele explode. Culpa a Tsunade por ter deixado o mestre ir\""
   },
   {
    "n": 51,
@@ -1680,7 +1715,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto saindo do escritório (ep. 152)",
-   "prompt": "Naruto saindo do escritório (ep. 152). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto saindo do escritório. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sozinho. E vai embora.\""
   },
   {
    "n": 52,
@@ -1693,7 +1728,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sentado sozinho num banco ao entardecer (ep. 153 / cap. 405)",
-   "prompt": "Naruto sentado sozinho num banco ao entardecer (ep. 153 / cap. 405). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sentado sozinho num banco ao entardecer. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Depois, ele senta num banco, sozinho,\""
   },
   {
    "n": 53,
@@ -1706,7 +1741,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Picolé de dividir na mão do Naruto (ep. 153)",
-   "prompt": "Picolé de dividir na mão do Naruto (ep. 153). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Picolé de dividir na mão do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"com um daqueles picolés de dividir no meio,\""
   },
   {
    "n": 54,
@@ -1719,7 +1754,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: Jiraiya dividindo o picolé com o Naruto (ep. 153)",
-   "prompt": "Flashback: Jiraiya dividindo o picolé com o Naruto (ep. 153). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Jiraiya dividindo o picolé com o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"igual fazia com o Jiraiya. Só que agora não tem com\""
   },
   {
    "n": 55,
@@ -1748,7 +1783,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Shikamaru chegando para falar com o Naruto (ep. 153 / cap. 406)",
-   "prompt": "Shikamaru chegando para falar com o Naruto (ep. 153 / cap. 406). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shikamaru chegando para falar com o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem tira o Naruto do buraco é o Shikamaru,\""
   },
   {
    "n": 57,
@@ -1806,7 +1841,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Split: Asuma | Jiraiya",
-   "prompt": "Split: Asuma | Jiraiya. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Asuma | Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os dois perderam o mestre pra Akatsuki.\""
   },
   {
    "n": 61,
@@ -1834,7 +1869,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sozinho, punho fechado",
-   "prompt": "Naruto sozinho, punho fechado. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sozinho, punho fechado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto, lá na frente, vai fazer a escolha oposta.\""
   },
   {
    "n": 63,
@@ -1843,14 +1878,12 @@
    "midia": "Split: Shikamaru vingança | Naruto diante do Nagato",
    "busca": "shikamaru revenge naruto forgiveness",
    "cena": 4,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_063.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_063.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Split: Shikamaru vingança | Naruto diante do Nagato",
-   "prompt": "Naruto anime style split screen, left: young ninja with spiky ponytail standing over a pit in a dark forest, right: blond ninja in orange calmly facing a frail red-haired man, contrasting cold and warm tones, cel-shaded",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Shikamaru vingança | Naruto diante do Nagato. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Kishimoto colocou os dois caminhos lado a lado.\"",
+   "faltaOk": false
   },
   {
    "n": 64,
@@ -1863,7 +1896,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Foto do código na mesa de decifração (ep. 154 / cap. 406)",
-   "prompt": "Foto do código na mesa de decifração (ep. 154 / cap. 406). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Foto do código na mesa de decifração. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O código é uma fileira de números,\""
   },
   {
    "n": 65,
@@ -1876,7 +1909,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Equipe de decifração (Shiho) travada (ep. 154)",
-   "prompt": "Equipe de decifração (Shiho) travada (ep. 154). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Equipe de decifração (Shiho) travada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e a equipe de decifração trava.\""
   },
   {
    "n": 66,
@@ -1889,7 +1922,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto arregalando os olhos ao ver o código (ep. 154 / cap. 407)",
-   "prompt": "Naruto arregalando os olhos ao ver o código (ep. 154 / cap. 407). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto arregalando os olhos ao ver o código. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Até que o Naruto vê o que ninguém viu.\""
   },
   {
    "n": 67,
@@ -1902,7 +1935,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close no \"9\" do código (ep. 154)",
-   "prompt": "Close no \"9\" do código (ep. 154). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no \"9\" do código. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O primeiro número não é um nove.\""
   },
   {
    "n": 68,
@@ -1915,7 +1948,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Painel do \"9\" que é a letra \"ta\" (cap. 407)",
-   "prompt": "Painel do \"9\" que é a letra \"ta\" (cap. 407). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Painel do \"9\" que é a letra \"ta\". Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É uma letra japonesa, escrita do jeito torto que só o\""
   },
   {
    "n": 69,
@@ -1943,7 +1976,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi lendo o Icha Icha pra equipe (ep. 154)",
-   "prompt": "Kakashi lendo o Icha Icha pra equipe (ep. 154). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi lendo o Icha Icha pra equipe. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os números eram páginas. E a mensagem dizia:\""
   },
   {
    "n": 71,
@@ -1956,7 +1989,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Mensagem decifrada; texto grande (ep. 154 / cap. 407)",
-   "prompt": "Mensagem decifrada; texto grande (ep. 154 / cap. 407). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mensagem decifrada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O verdadeiro não está entre eles.\""
   },
   {
    "n": 72,
@@ -1969,7 +2002,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Os seis Caminhos de novo",
-   "prompt": "Os seis Caminhos de novo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Os seis Caminhos de novo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Essa frase fala dos seis corpos,\""
   },
   {
    "n": 73,
@@ -1982,7 +2015,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close no Naruto pensativo",
-   "prompt": "Close no Naruto pensativo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Naruto pensativo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"claro. Mas pra mim ela tem um segundo sentido.\""
   },
   {
    "n": 74,
@@ -1995,7 +2028,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato criança sorrindo com o Jiraiya (flashback ep. 128)",
-   "prompt": "Nagato criança sorrindo com o Jiraiya (flashback ep. 128). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança sorrindo com o Jiraiya (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Pensa no Nagato de verdade. O menino que o Jiraiya criou,\""
   },
   {
    "n": 75,
@@ -2008,7 +2041,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129)",
-   "prompt": "Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que queria proteger os amigos. Esse Nagato também não estava entre\""
   },
   {
    "n": 76,
@@ -2052,7 +2085,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fukasaku propondo treinar o Naruto (ep. 154 / cap. 408)",
-   "prompt": "Fukasaku propondo treinar o Naruto (ep. 154 / cap. 408). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fukasaku propondo treinar o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Fukasaku então propõe ensinar ao Naruto o mesmo que ensinou\""
   },
   {
    "n": 79,
@@ -2080,7 +2113,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto meditando em pose de sapo (ep. 155-156)",
-   "prompt": "Naruto meditando em pose de sapo (ep. 155-156). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto meditando em pose de sapo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o treino é bruto. Se o Naruto puxar energia da natureza\""
   },
   {
    "n": 81,
@@ -2093,7 +2126,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto começando a virar sapo (ep. 155 / cap. 410)",
-   "prompt": "Naruto começando a virar sapo (ep. 155 / cap. 410). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto começando a virar sapo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"demais, o corpo vira sapo. E pode virar estátua de pedra\""
   },
   {
    "n": 82,
@@ -2106,7 +2139,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Estátuas de sapo de pedra no Monte Myoboku (ep. 155)",
-   "prompt": "Estátuas de sapo de pedra no Monte Myoboku (ep. 155). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Estátuas de sapo de pedra no Monte Myoboku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pra sempre. Por isso o velho fica do lado com um\""
   },
   {
    "n": 83,
@@ -2119,7 +2152,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fukasaku batendo no Naruto com o bastão (ep. 155)",
-   "prompt": "Fukasaku batendo no Naruto com o bastão (ep. 155). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fukasaku batendo no Naruto com o bastão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"bastão, batendo nele toda vez que a transformação começa.\""
   },
   {
    "n": 84,
@@ -2132,7 +2165,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close de olhos em Modo Sábio",
-   "prompt": "Close de olhos em Modo Sábio. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close de olhos em Modo Sábio. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E tem um detalhe que muita gente deixa passar.\""
   },
   {
    "n": 85,
@@ -2145,7 +2178,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya com os sapos fundidos nos ombros (ep. 131)",
-   "prompt": "Jiraiya com os sapos fundidos nos ombros (ep. 131). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya com os sapos fundidos nos ombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya nunca dominou o Modo Sábio sozinho.\""
   },
   {
    "n": 86,
@@ -2188,7 +2221,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fukasaku sendo repelido (cap. 425)",
-   "prompt": "Fukasaku sendo repelido (cap. 425). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fukasaku sendo repelido. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dá, a Kyuubi não deixa. Então o Naruto inventa o jeito\""
   },
   {
    "n": 89,
@@ -2216,7 +2249,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto desfazendo um clone e recarregando (ep. 164 / cap. 433)",
-   "prompt": "Naruto desfazendo um clone e recarregando (ep. 164 / cap. 433). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto desfazendo um clone e recarregando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"quando o modo acaba, desfaz um e recarrega.\""
   },
   {
    "n": 91,
@@ -2229,7 +2262,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Split: Jiraiya com sapos | Naruto sozinho",
-   "prompt": "Split: Jiraiya com sapos | Naruto sozinho. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Jiraiya com sapos | Naruto sozinho. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele pegou uma técnica que o mestre deixou pela metade e\""
   },
   {
    "n": 92,
@@ -2242,7 +2275,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto em Modo Sábio completo; texto grande",
-   "prompt": "Naruto em Modo Sábio completo; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Sábio completo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"terminou. O aluno completou o mestre.\""
   },
   {
    "n": 93,
@@ -2255,7 +2288,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto segurando um livro no Monte Myoboku (ep. 156 / cap. 416)",
-   "prompt": "Naruto segurando um livro no Monte Myoboku (ep. 156 / cap. 416). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto segurando um livro no Monte Myoboku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E no meio desse treino, o Naruto lê o primeiro livro\""
   },
   {
    "n": 94,
@@ -2283,7 +2316,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Herói do livro, ninja de capa (ilustração do anime)",
-   "prompt": "Herói do livro, ninja de capa (ilustração do anime). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Herói do livro, ninja de capa (ilustração do anime). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A história de um ninja que nunca desiste e jura quebrar\""
   },
   {
    "n": 96,
@@ -2296,7 +2329,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Imagem de guerra ninja e ódio (flashback)",
-   "prompt": "Imagem de guerra ninja e ódio (flashback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Imagem de guerra ninja e ódio (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o ciclo de ódio do mundo.\""
   },
   {
    "n": 97,
@@ -2324,7 +2357,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato e Kushina com o Jiraiya escolhendo o nome (cap. 382 / ep. 133)",
-   "prompt": "Minato e Kushina com o Jiraiya escolhendo o nome (cap. 382 / ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato e Kushina com o Jiraiya escolhendo o nome. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Foi daí que veio o nome dele.\""
   },
   {
    "n": 99,
@@ -2337,7 +2370,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Bebê Naruto",
-   "prompt": "Bebê Naruto. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Bebê Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato e a Kushina deram o nome do herói pro\""
   },
   {
    "n": 100,
@@ -2350,7 +2383,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto chorando com o livro (cap. 416)",
-   "prompt": "Naruto chorando com o livro (cap. 416). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto chorando com o livro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"filho. O Naruto chora sozinho, segurando aquelas páginas.\""
   },
   {
    "n": 101,
@@ -2394,7 +2427,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Seis Caminhos nos portões de Konoha (ep. 157 / cap. 418)",
-   "prompt": "Seis Caminhos nos portões de Konoha (ep. 157 / cap. 418). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Seis Caminhos nos portões de Konoha. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Pain já estava entrando em Konoha.\""
   },
   {
    "n": 104,
@@ -2452,7 +2485,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Shizune caída diante do Caminho Humano (ep. 160 / cap. 428)",
-   "prompt": "Shizune caída diante do Caminho Humano (ep. 160 / cap. 428). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shizune caída diante do Caminho Humano. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"morre. A Shizune é uma delas.\""
   },
   {
    "n": 108,
@@ -2480,7 +2513,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi com o Sharingan analisando o Shinra Tensei (ep. 159)",
-   "prompt": "Kakashi com o Sharingan analisando o Shinra Tensei (ep. 159). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi com o Sharingan analisando o Shinra Tensei. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e descobre o ponto fraco: depois de usar o poder,\""
   },
   {
    "n": 110,
@@ -2493,7 +2526,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Deva no intervalo de recarga (ep. 159 / cap. 423)",
-   "prompt": "Deva no intervalo de recarga (ep. 159 / cap. 423). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva no intervalo de recarga. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele precisa de uns segundos pra recarregar.\""
   },
   {
    "n": 111,
@@ -2536,7 +2569,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kamui salvando o Chouji (ep. 159 / cap. 424)",
-   "prompt": "Kamui salvando o Chouji (ep. 159 / cap. 424). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kamui salvando o Chouji. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Kakashi usa o que sobrou do Sharingan pra salvar o\""
   },
   {
    "n": 114,
@@ -2549,7 +2582,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Chouji chorando e correndo (ep. 159)",
-   "prompt": "Chouji chorando e correndo (ep. 159). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Chouji chorando e correndo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Chouji. Manda o garoto correr e levar o segredo pra Tsunade.\""
   },
   {
    "n": 115,
@@ -2562,7 +2595,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi morto, sentado nos escombros (ep. 159 / cap. 424)",
-   "prompt": "Kakashi morto, sentado nos escombros (ep. 159 / cap. 424). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi morto, sentado nos escombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi morre ali, sentado nos escombros.\""
   },
   {
    "n": 116,
@@ -2590,7 +2623,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Split: Jiraiya afundando | Kakashi nos escombros",
-   "prompt": "Split: Jiraiya afundando | Kakashi nos escombros. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Jiraiya afundando | Kakashi nos escombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Sem conseguir vencer, mas passando adiante uma informação que alguém mais\""
   },
   {
    "n": 118,
@@ -2603,7 +2636,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Código nas costas do Fukasaku",
-   "prompt": "Código nas costas do Fukasaku. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"novo vai usar. O Jiraiya deixou o código.\""
   },
   {
    "n": 119,
@@ -2616,7 +2649,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Chouji entregando o relatório à Tsunade (ep. 160 / cap. 427)",
-   "prompt": "Chouji entregando o relatório à Tsunade (ep. 160 / cap. 427). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Chouji entregando o relatório à Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Kakashi deixou o ponto fraco do Deva.\""
   },
   {
    "n": 120,
@@ -2625,14 +2658,12 @@
    "midia": "Jiraiya e Kakashi de costas, lado a lado; texto grande",
    "busca": "jiraiya kakashi masters",
    "cena": 8,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_120.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_120.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Jiraiya e Kakashi de costas, lado a lado; texto grande",
-   "prompt": "Naruto anime style, two ninja mentors seen from behind, one with long spiky white hair and one with silver hair and a headband, walking into a sunset, cel-shaded, nostalgic",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya e Kakashi de costas, lado a lado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Nesse arco, os mestres não vencem. Eles entregam.\"",
+   "faltaOk": false
   },
   {
    "n": 121,
@@ -2645,7 +2676,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi acordando diante de uma fogueira (ep. 160 / cap. 425)",
-   "prompt": "Kakashi acordando diante de uma fogueira (ep. 160 / cap. 425). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi acordando diante de uma fogueira. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quando abre os olhos, ele está diante de uma fogueira.\""
   },
   {
    "n": 122,
@@ -2688,7 +2719,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Sakumo em ação com a espada (flashback)",
-   "prompt": "Sakumo em ação com a espada (flashback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Sakumo em ação com a espada (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Canino Branco da Folha.\""
   },
   {
    "n": 125,
@@ -2701,7 +2732,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: Sakumo salvando companheiros (ep. 160)",
-   "prompt": "Flashback: Sakumo salvando companheiros (ep. 160). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Sakumo salvando companheiros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um ninja que escolheu salvar os companheiros em vez de cumprir\""
   },
   {
    "n": 126,
@@ -2714,7 +2745,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Sakumo criticado pela vila (flashback)",
-   "prompt": "Sakumo criticado pela vila (flashback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Sakumo criticado pela vila (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"a missão, foi tratado como fracassado pela vila e não aguentou\""
   },
   {
    "n": 127,
@@ -2757,7 +2788,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi e Sakumo sentados na fogueira (ep. 160)",
-   "prompt": "Kakashi e Sakumo sentados na fogueira (ep. 160). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo sentados na fogueira. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que o filho conte a história dele.\""
   },
   {
    "n": 130,
@@ -2770,7 +2801,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Konoha sendo atacada, plano aberto",
-   "prompt": "Konoha sendo atacada, plano aberto. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konoha sendo atacada, plano aberto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E olha a escolha do Kishimoto aqui.\""
   },
   {
    "n": 131,
@@ -2783,7 +2814,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Destruição no meio da vila",
-   "prompt": "Destruição no meio da vila. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Destruição no meio da vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"No meio de uma invasão, com a vila caindo,\""
   },
   {
    "n": 132,
@@ -2796,7 +2827,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi e Sakumo, plano fechado",
-   "prompt": "Kakashi e Sakumo, plano fechado. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo, plano fechado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele para tudo pra mostrar um filho conversando com o pai\""
   },
   {
    "n": 133,
@@ -2809,7 +2840,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi criança frio, seguindo as regras (Kakashi Gaiden)",
-   "prompt": "Kakashi criança frio, seguindo as regras (Kakashi Gaiden). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi criança frio, seguindo as regras (Kakashi Gaiden). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que um dia ele julgou. Isso não é enfeite.\""
   },
   {
    "n": 134,
@@ -2822,7 +2853,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Texto \"perdão\" sobre a fogueira",
-   "prompt": "Texto \"perdão\" sobre a fogueira. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Texto \"perdão\" sobre a fogueira. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Pra mim, esse arco inteiro é sobre perdão.\""
   },
   {
    "n": 135,
@@ -2835,7 +2866,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi sorrindo debaixo da máscara",
-   "prompt": "Kakashi sorrindo debaixo da máscara. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi sorrindo debaixo da máscara. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi é o primeiro a mostrar o caminho.\""
   },
   {
    "n": 136,
@@ -2848,7 +2879,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Deva parado no meio da vila (ep. 162 / cap. 429)",
-   "prompt": "Deva parado no meio da vila (ep. 162 / cap. 429). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva parado no meio da vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Enquanto isso, lá em cima, o Pain cansa de procurar.\""
   },
   {
    "n": 137,
@@ -2891,7 +2922,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fumaça na cratera, sapo gigante surgindo (ep. 162 / cap. 430)",
-   "prompt": "Fumaça na cratera, sapo gigante surgindo (ep. 162 / cap. 430). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fumaça na cratera, sapo gigante surgindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E foi exatamente nessa hora que o Naruto chegou.\""
   },
   {
    "n": 140,
@@ -2904,7 +2935,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto em cima dos sapos gigantes (ep. 162-163 / cap. 430)",
-   "prompt": "Naruto em cima dos sapos gigantes (ep. 162-163 / cap. 430). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em cima dos sapos gigantes. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele aparece em cima dos sapos gigantes,\""
   },
   {
    "n": 141,
@@ -2917,7 +2948,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto de olhos fechados sentindo o chakra (ep. 163)",
-   "prompt": "Naruto de olhos fechados sentindo o chakra (ep. 163). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto de olhos fechados sentindo o chakra. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"em Modo Sábio. Sente o chakra de todo mundo.\""
   },
   {
    "n": 142,
@@ -2930,7 +2961,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close triste do Naruto (ep. 163)",
-   "prompt": "Close triste do Naruto (ep. 163). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close triste do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Procura o do Kakashi. Não acha.\""
   },
   {
    "n": 143,
@@ -2943,7 +2974,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto dizendo \"entendi\" (ep. 163)",
-   "prompt": "Naruto dizendo \"entendi\" (ep. 163). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto dizendo \"entendi\". Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"\"Entendi\", é tudo que ele fala.\""
   },
   {
    "n": 144,
@@ -2956,7 +2987,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto partindo pra luta",
-   "prompt": "Naruto partindo pra luta. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto partindo pra luta. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E aí ele vai derrubando um por um.\""
   },
   {
    "n": 145,
@@ -3014,7 +3045,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto acertando o Naraka; corpos no chão; texto grande (cap. 433)",
-   "prompt": "Naruto acertando o Naraka; corpos no chão; texto grande (cap. 433). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto acertando o Naraka; corpos no chão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que consertava os outros. Cinco corpos. Cinco quedas.\""
   },
   {
    "n": 149,
@@ -3027,7 +3058,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto em Modo Sábio de pé entre os escombros",
-   "prompt": "Naruto em Modo Sábio de pé entre os escombros. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Sábio de pé entre os escombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora repara no que ele usou nessa luta.\""
   },
   {
    "n": 150,
@@ -3040,7 +3071,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya em Modo Sábio (comparação)",
-   "prompt": "Jiraiya em Modo Sábio (comparação). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya em Modo Sábio (comparação). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Modo Sábio veio dos sapos do Jiraiya.\""
   },
   {
    "n": 151,
@@ -3083,7 +3114,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close nas hastes pretas",
-   "prompt": "Close nas hastes pretas. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nas hastes pretas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"eram controlados de longe por aquelas hastes pretas.\""
   },
   {
    "n": 154,
@@ -3096,7 +3127,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Lugar vazio no campo de batalha, vento",
-   "prompt": "Lugar vazio no campo de batalha, vento. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Lugar vazio no campo de batalha, vento. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya não estava no campo de batalha.\""
   },
   {
    "n": 155,
@@ -3105,14 +3136,12 @@
    "midia": "Silhueta do Jiraiya atrás do Naruto",
    "busca": "jiraiya spirit behind naruto",
    "cena": 10,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_155.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_155.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Silhueta do Jiraiya atrás do Naruto",
-   "prompt": "Naruto anime style, faint translucent silhouette of a tall white-haired sage standing behind a blond ninja in sage mode amid ruins, warm light, cel-shaded, emotional",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Silhueta do Jiraiya atrás do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Mas estava em cada golpe.\"",
+   "faltaOk": false
   },
   {
    "n": 156,
@@ -3140,7 +3169,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Deva puxando o Naruto; Fukasaku morto (ep. 165 / cap. 435)",
-   "prompt": "Deva puxando o Naruto; Fukasaku morto (ep. 165 / cap. 435). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva puxando o Naruto; Fukasaku morto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele puxa o Naruto, o Fukasaku morre tentando ajudar,\""
   },
   {
    "n": 158,
@@ -3153,7 +3182,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close no Fukasaku caído",
-   "prompt": "Close no Fukasaku caído. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Fukasaku caído. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o mesmo sapo que viu o Jiraiya morrer.\""
   },
   {
    "n": 159,
@@ -3166,7 +3195,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto preso no chão pelas hastes (ep. 165 / cap. 436)",
-   "prompt": "Naruto preso no chão pelas hastes (ep. 165 / cap. 436). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto preso no chão pelas hastes. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Deva crava várias hastes no Naruto e deixa ele preso no chão.\""
   },
   {
    "n": 160,
@@ -3179,7 +3208,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close no rosto do Deva",
-   "prompt": "Close no rosto do Deva. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no rosto do Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E tem um detalhe cruel aqui.\""
   },
   {
    "n": 161,
@@ -3222,7 +3251,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Split: Yahiko sorrindo | Deva frio",
-   "prompt": "Split: Yahiko sorrindo | Deva frio. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Yahiko sorrindo | Deva frio. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato usa o rosto de quem ele mais amou pra\""
   },
   {
    "n": 164,
@@ -3235,7 +3264,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Deva de pé sobre o Naruto preso",
-   "prompt": "Deva de pé sobre o Naruto preso. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva de pé sobre o Naruto preso. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"espalhar a dor que ele mais sentiu.\""
   },
   {
    "n": 165,
@@ -3248,7 +3277,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata observando de longe, preocupada (ep. 165-166)",
-   "prompt": "Hinata observando de longe, preocupada (ep. 165-166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata observando de longe, preocupada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o pior ainda estava por vir.\""
   },
   {
    "n": 166,
@@ -3261,7 +3290,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata pousando na frente do Naruto (ep. 166 / cap. 437)",
-   "prompt": "Hinata pousando na frente do Naruto (ep. 166 / cap. 437). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata pousando na frente do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Alguém pula na frente dele. A Hinata.\""
   },
   {
    "n": 167,
@@ -3289,7 +3318,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto gritando pra ela fugir (ep. 166)",
-   "prompt": "Naruto gritando pra ela fugir (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto gritando pra ela fugir. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto grita pra ela fugir.\""
   },
   {
    "n": 169,
@@ -3302,7 +3331,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata falando com lágrimas (ep. 166)",
-   "prompt": "Hinata falando com lágrimas (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata falando com lágrimas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ela não foge. Fala o que guardou a vida inteira.\""
   },
   {
    "n": 170,
@@ -3315,7 +3344,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: Naruto sorrindo visto pela Hinata (ep. 166)",
-   "prompt": "Flashback: Naruto sorrindo visto pela Hinata (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Naruto sorrindo visto pela Hinata. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Que o sorriso dele salvou ela.\""
   },
   {
    "n": 171,
@@ -3328,7 +3357,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close da Hinata se declarando; texto grande",
-   "prompt": "Close da Hinata se declarando; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close da Hinata se declarando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E que ela ama ele. Eu te amo, Naruto.\""
   },
   {
    "n": 172,
@@ -3341,7 +3370,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata arremessada pelo Shinra Tensei (ep. 166)",
-   "prompt": "Hinata arremessada pelo Shinra Tensei (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata arremessada pelo Shinra Tensei. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Deva joga ela longe. Ela levanta.\""
   },
   {
    "n": 173,
@@ -3354,7 +3383,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata se levantando ferida (ep. 166)",
-   "prompt": "Hinata se levantando ferida (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata se levantando ferida. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele joga de novo. Ela levanta de novo,\""
   },
   {
    "n": 174,
@@ -3367,7 +3396,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata dizendo que não desiste (ep. 166)",
-   "prompt": "Hinata dizendo que não desiste (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata dizendo que não desiste. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dizendo que não vai desistir, que esse é o jeito ninja\""
   },
   {
    "n": 175,
@@ -3380,7 +3409,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Deva cravando a haste na Hinata (ep. 166 / cap. 437)",
-   "prompt": "Deva cravando a haste na Hinata (ep. 166 / cap. 437). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva cravando a haste na Hinata. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dela. Até que ele crava uma haste nela.\""
   },
   {
    "n": 176,
@@ -3393,7 +3422,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Hinata caída; olhos do Naruto mudando (ep. 166)",
-   "prompt": "Hinata caída; olhos do Naruto mudando (ep. 166). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata caída; olhos do Naruto mudando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E a Hinata para de se mexer.\""
   },
   {
    "n": 177,
@@ -3406,7 +3435,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Página do livro do Jiraiya",
-   "prompt": "Página do livro do Jiraiya. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Página do livro do Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora junta as peças. Nunca desistir era o lema do herói\""
   },
   {
    "n": 178,
@@ -3419,7 +3448,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya afundando, pensando no Naruto (ep. 133)",
-   "prompt": "Jiraiya afundando, pensando no Naruto (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya afundando, pensando no Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"do livro do Jiraiya. Foi o último pensamento do Jiraiya no\""
   },
   {
    "n": 179,
@@ -3432,7 +3461,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico)",
-   "prompt": "Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"fundo do lago. Virou o jeito ninja do Naruto.\""
   },
   {
    "n": 180,
@@ -3456,14 +3485,12 @@
    "midia": "Montagem Jiraiya → Naruto → Hinata; texto grande",
    "busca": "jiraiya naruto hinata never give up",
    "cena": 11,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_181.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_181.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Montagem Jiraiya → Naruto → Hinata; texto grande",
-   "prompt": "Naruto anime style triptych, white-haired sage, blond boy in orange and a shy girl with lavender eyes, each with the same determined expression, warm light, cel-shaded",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Montagem Jiraiya → Naruto → Hinata. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A teimosia do Jiraiya chegou até a Hinata.\"",
+   "faltaOk": false
   },
   {
    "n": 182,
@@ -3476,7 +3503,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto em Modo Seis Caudas (ep. 167 / cap. 437-438)",
-   "prompt": "Naruto em Modo Seis Caudas (ep. 167 / cap. 437-438). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Seis Caudas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto perde o controle. Seis caudas.\""
   },
   {
    "n": 183,
@@ -3534,7 +3561,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Mão do Naruto puxando o selo (cap. 439)",
-   "prompt": "Mão do Naruto puxando o selo (cap. 439). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Naruto puxando o selo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A mão do Naruto vai até ele...\""
   },
   {
    "n": 187,
@@ -3547,7 +3574,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Mão do Minato segurando o braço (ep. 167-168)",
-   "prompt": "Mão do Minato segurando o braço (ep. 167-168). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Minato segurando o braço. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e outra mão segura o braço dele.\""
   },
   {
    "n": 188,
@@ -3560,7 +3587,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato aparecendo, close; texto grande (ep. 168 / cap. 440)",
-   "prompt": "Minato aparecendo, close; texto grande (ep. 168 / cap. 440). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato aparecendo, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É o Quarto Hokage. O pai dele.\""
   },
   {
    "n": 189,
@@ -3573,7 +3600,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato explicando o selo (ep. 168)",
-   "prompt": "Minato explicando o selo (ep. 168). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato explicando o selo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato tinha deixado um pedaço do próprio chakra dentro do\""
   },
   {
    "n": 190,
@@ -3601,7 +3628,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato e Naruto frente a frente (ep. 168)",
-   "prompt": "Minato e Naruto frente a frente (ep. 168). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato e Naruto frente a frente. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E ali, depois de dezesseis anos,\""
   },
   {
    "n": 192,
@@ -3614,7 +3641,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto entendendo que Minato é o pai",
-   "prompt": "Naruto entendendo que Minato é o pai. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto entendendo que Minato é o pai. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"os dois se encontram. O Naruto descobre quem é o pai.\""
   },
   {
    "n": 193,
@@ -3627,7 +3654,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Soco na barriga do Minato e abraço (ep. 168 / cap. 440)",
-   "prompt": "Soco na barriga do Minato e abraço (ep. 168 / cap. 440). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Soco na barriga do Minato e abraço. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Dá um soco na barriga dele. E depois abraça.\""
   },
   {
    "n": 194,
@@ -3640,7 +3667,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto abraçando o Minato, close",
-   "prompt": "Naruto abraçando o Minato, close. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto abraçando o Minato, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Esse é o segundo perdão do arco.\""
   },
   {
    "n": 195,
@@ -3653,7 +3680,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto criança sozinho no balanço (Naruto clássico ep. 1)",
-   "prompt": "Naruto criança sozinho no balanço (Naruto clássico ep. 1). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto criança sozinho no balanço (Naruto clássico ep. 1). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto tinha todo motivo pra odiar o homem que colocou\""
   },
   {
    "n": 196,
@@ -3681,7 +3708,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Soco (raiva)",
-   "prompt": "Soco (raiva). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Soco (raiva). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Depois o abraço. Guarda essa ordem,\""
   },
   {
    "n": 198,
@@ -3694,7 +3721,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Abraço (perdão)",
-   "prompt": "Abraço (perdão). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Abraço (perdão). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"porque é exatamente o que ele vai fazer com o Nagato.\""
   },
   {
    "n": 199,
@@ -3707,7 +3734,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto e Nagato (prévia do encontro)",
-   "prompt": "Naruto e Nagato (prévia do encontro). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto e Nagato (prévia do encontro). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E tem outra escolha de roteiro aqui que diz muito.\""
   },
   {
    "n": 200,
@@ -3720,7 +3747,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Oito Caudas destruindo tudo",
-   "prompt": "Oito Caudas destruindo tudo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Oito Caudas destruindo tudo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto tinha o poder mais destrutivo da obra na mão.\""
   },
   {
    "n": 201,
@@ -3748,7 +3775,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Mão do Minato no ombro do Naruto",
-   "prompt": "Mão do Minato no ombro do Naruto. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Minato no ombro do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem segura é o pai. Faz sentido:\""
   },
   {
    "n": 203,
@@ -3761,7 +3788,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain Deva falando de dor",
-   "prompt": "Pain Deva falando de dor. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva falando de dor. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"se o Naruto ganhasse no ódio,\""
   },
   {
    "n": 204,
@@ -3774,7 +3801,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain vencendo? Naruto-raposa em ruínas",
-   "prompt": "Pain vencendo? Naruto-raposa em ruínas. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain vencendo? Naruto-raposa em ruínas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Pain estaria certo.\""
   },
   {
    "n": 205,
@@ -3787,7 +3814,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato com a mão na cabeça do Naruto (ep. 168)",
-   "prompt": "Minato com a mão na cabeça do Naruto (ep. 168). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato com a mão na cabeça do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato diz que acredita no filho,\""
   },
   {
    "n": 206,
@@ -3800,7 +3827,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato refazendo o selo e sumindo (ep. 168 / cap. 440)",
-   "prompt": "Minato refazendo o selo e sumindo (ep. 168 / cap. 440). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato refazendo o selo e sumindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"conserta o selo e desaparece. Deixando o Naruto com a mesma\""
   },
   {
    "n": 207,
@@ -3813,7 +3840,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sozinho, pensativo",
-   "prompt": "Naruto sozinho, pensativo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sozinho, pensativo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pergunta do Pain: o que é a paz?\""
   },
   {
    "n": 208,
@@ -3841,7 +3868,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Clones protegendo o original (ep. 169 / cap. 442)",
-   "prompt": "Clones protegendo o original (ep. 169 / cap. 442). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Clones protegendo o original. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sobreviveu. Com clones e um Rasengan,\""
   },
   {
    "n": 210,
@@ -3854,7 +3881,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Rasengan no Deva; corpos no chão (ep. 169 / cap. 442)",
-   "prompt": "Rasengan no Deva; corpos no chão (ep. 169 / cap. 442). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Rasengan no Deva; corpos no chão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"derruba o Deva. Os seis corpos estão no chão.\""
   },
   {
    "n": 211,
@@ -3867,7 +3894,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close do Naruto: não acabou",
-   "prompt": "Close do Naruto: não acabou. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Naruto: não acabou. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Pain continua vivo.\""
   },
   {
    "n": 212,
@@ -3880,7 +3907,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Mensagem do código; texto grande",
-   "prompt": "Mensagem do código; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mensagem do código. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Lembra do código? O verdadeiro não estava entre eles.\""
   },
   {
    "n": 213,
@@ -3893,7 +3920,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto tirando uma haste do Deva (cap. 443)",
-   "prompt": "Naruto tirando uma haste do Deva (cap. 443). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto tirando uma haste do Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto arranca uma das hastes do Deva,\""
   },
   {
    "n": 214,
@@ -3906,7 +3933,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sentindo o sinal (ep. 169)",
-   "prompt": "Naruto sentindo o sinal (ep. 169). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sentindo o sinal. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sente de onde vem o chakra e segue o sinal.\""
   },
   {
    "n": 215,
@@ -3934,7 +3961,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto indo sozinho pela floresta",
-   "prompt": "Naruto indo sozinho pela floresta. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto indo sozinho pela floresta. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele diz não. Vai sozinho. Ele quer conversar.\""
   },
   {
    "n": 217,
@@ -3947,7 +3974,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto andando, rosto sério",
-   "prompt": "Naruto andando, rosto sério. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto andando, rosto sério. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E para pra pensar em quem já esteve nessa posição.\""
   },
   {
    "n": 218,
@@ -3960,7 +3987,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: pais do Nagato mortos (ep. 171 / cap. 445)",
-   "prompt": "Flashback: pais do Nagato mortos (ep. 171 / cap. 445). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: pais do Nagato mortos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato perdeu quem amava pra ninjas de Konoha e escolheu\""
   },
   {
    "n": 219,
@@ -3973,7 +4000,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: Jiraiya morrendo (ep. 133)",
-   "prompt": "Flashback: Jiraiya morrendo (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Jiraiya morrendo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"a vingança. Agora o Naruto perdeu o mestre pro Nagato.\""
   },
   {
    "n": 220,
@@ -3982,14 +4009,12 @@
    "midia": "Split: Nagato chorando | Naruto chorando",
    "busca": "nagato naruto same pain",
    "cena": 13,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_220.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_220.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Split: Nagato chorando | Naruto chorando",
-   "prompt": "Naruto anime style split screen, left: red-haired boy crying in the rain, right: blond teen ninja with tears in his eyes, mirrored composition, same blue tones, cel-shaded",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Nagato chorando | Naruto chorando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Mesma dor. Mesma encruzilhada. O Kishimoto colocou o Naruto exatamente no\"",
+   "faltaOk": false
   },
   {
    "n": 221,
@@ -4018,7 +4043,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Árvore gigante de papel da Konan (ep. 170 / cap. 443-444)",
-   "prompt": "Árvore gigante de papel da Konan (ep. 170 / cap. 443-444). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Árvore gigante de papel da Konan. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Dentro de uma árvore de papel,\""
   },
   {
    "n": 223,
@@ -4076,7 +4101,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato tentando puxar o Naruto (ep. 170 / cap. 444)",
-   "prompt": "Nagato tentando puxar o Naruto (ep. 170 / cap. 444). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato tentando puxar o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato tenta capturar o Naruto uma última vez.\""
   },
   {
    "n": 227,
@@ -4089,7 +4114,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato exausto",
-   "prompt": "Nagato exausto. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato exausto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Não consegue. Está fraco demais.\""
   },
   {
    "n": 228,
@@ -4102,7 +4127,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain discursando sobre Konoha (ep. 162)",
-   "prompt": "Pain discursando sobre Konoha (ep. 162). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain discursando sobre Konoha. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Pensa no contraste. Durante a invasão inteira,\""
   },
   {
    "n": 229,
@@ -4130,7 +4155,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close do Nagato magro",
-   "prompt": "Close do Nagato magro. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Nagato magro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E de perto, o deus era isso:\""
   },
   {
    "n": 231,
@@ -4143,7 +4168,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato mal se aguentando",
-   "prompt": "Nagato mal se aguentando. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato mal se aguentando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"um homem doente, que mal parava em pé,\""
   },
   {
    "n": 232,
@@ -4156,7 +4181,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Árvore por dentro, escura; máquina vazia",
-   "prompt": "Árvore por dentro, escura; máquina vazia. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Árvore por dentro, escura; máquina vazia. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"escondido dentro de uma árvore. Toda aquela força era só uma casca.\""
   },
   {
    "n": 233,
@@ -4169,7 +4194,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto encarando o Nagato (ep. 170)",
-   "prompt": "Naruto encarando o Nagato (ep. 170). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto encarando o Nagato. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto fala na lata: não consegue perdoar o que ele\""
   },
   {
    "n": 234,
@@ -4182,7 +4207,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto falando sério",
-   "prompt": "Naruto falando sério. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto falando sério. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"fez. Mas antes de decidir qualquer coisa,\""
   },
   {
    "n": 235,
@@ -4195,7 +4220,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato começa a contar (ep. 171)",
-   "prompt": "Nagato começa a contar (ep. 171). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato começa a contar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"quer entender. E o Nagato conta.\""
   },
   {
    "n": 236,
@@ -4208,7 +4233,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pais do Nagato mortos por ninjas de Konoha (ep. 171 / cap. 445)",
-   "prompt": "Pais do Nagato mortos por ninjas de Konoha (ep. 171 / cap. 445). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pais do Nagato mortos por ninjas de Konoha. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Que os pais dele foram mortos por ninjas de Konoha numa\""
   },
   {
    "n": 237,
@@ -4251,7 +4276,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato se tornando Pain",
-   "prompt": "Nagato se tornando Pain. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato se tornando Pain. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"se o mundo só aprende pela dor,\""
   },
   {
    "n": 240,
@@ -4279,7 +4304,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato olhando direto pro Naruto (ep. 173)",
-   "prompt": "Nagato olhando direto pro Naruto (ep. 173). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato olhando direto pro Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Aí ele devolve a pergunta. E você?\""
   },
   {
    "n": 242,
@@ -4292,7 +4317,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close nos olhos do Naruto, dilema",
-   "prompt": "Close nos olhos do Naruto, dilema. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nos olhos do Naruto, dilema. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Faria o quê no meu lugar?\""
   },
   {
    "n": 243,
@@ -4305,7 +4330,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto em silêncio, cabeça baixa (ep. 173 / cap. 447)",
-   "prompt": "Naruto em silêncio, cabeça baixa (ep. 173 / cap. 447). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em silêncio, cabeça baixa. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto fica em silêncio. Admite que entende. Mas não aceita.\""
   },
   {
    "n": 244,
@@ -4318,7 +4343,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto lembrando do livro (ep. 174)",
-   "prompt": "Naruto lembrando do livro (ep. 174). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto lembrando do livro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E aí ele lembra do livro.\""
   },
   {
    "n": 245,
@@ -4331,7 +4356,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto falando com firmeza (ep. 174 / cap. 448)",
-   "prompt": "Naruto falando com firmeza (ep. 174 / cap. 448). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto falando com firmeza. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E repete o que o herói diz:\""
   },
   {
    "n": 246,
@@ -4344,7 +4369,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto diante do Nagato",
-   "prompt": "Naruto diante do Nagato. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto diante do Nagato. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que vai quebrar essa maldição do ódio.\""
   },
   {
    "n": 247,
@@ -4357,7 +4382,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close do Naruto; texto grande",
-   "prompt": "Close do Naruto; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Se a paz existir, eu vou alcançar.\""
   },
   {
    "n": 248,
@@ -4370,7 +4395,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato congelado, olhos arregalados (ep. 174)",
-   "prompt": "Nagato congelado, olhos arregalados (ep. 174). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato congelado, olhos arregalados. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato congela. Porque conhece essa frase.\""
   },
   {
    "n": 249,
@@ -4383,7 +4408,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Flashback: Nagato menino com o Jiraiya (ep. 174 / cap. 448)",
-   "prompt": "Flashback: Nagato menino com o Jiraiya (ep. 174 / cap. 448). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Nagato menino com o Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ela era dele. Anos antes, ainda menino,\""
   },
   {
    "n": 250,
@@ -4396,7 +4421,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato menino falando com o Jiraiya (ep. 174)",
-   "prompt": "Nagato menino falando com o Jiraiya (ep. 174). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato menino falando com o Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"foi o Nagato quem disse isso pro Jiraiya,\""
   },
   {
    "n": 251,
@@ -4409,7 +4434,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya travado, amassando papel (ep. 174)",
-   "prompt": "Jiraiya travado, amassando papel (ep. 174). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya travado, amassando papel. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"numa época em que o mestre não sabia como terminar o\""
   },
   {
    "n": 252,
@@ -4422,7 +4447,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya escrevendo a fala do herói",
-   "prompt": "Jiraiya escrevendo a fala do herói. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya escrevendo a fala do herói. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"livro. O Jiraiya colocou essas palavras na boca do herói.\""
   },
   {
    "n": 253,
@@ -4435,7 +4460,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato emocionado",
-   "prompt": "Nagato emocionado. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato emocionado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um herói chamado Naruto.\""
   },
   {
    "n": 254,
@@ -4448,7 +4473,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato e Naruto frente a frente, plano aberto",
-   "prompt": "Nagato e Naruto frente a frente, plano aberto. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato e Naruto frente a frente, plano aberto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora para e pensa no tamanho disso.\""
   },
   {
    "n": 255,
@@ -4461,7 +4486,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Capa do livro",
-   "prompt": "Capa do livro. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Capa do livro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O nome do Naruto veio do livro.\""
   },
   {
    "n": 256,
@@ -4474,7 +4499,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato menino falando (flashback)",
-   "prompt": "Nagato menino falando (flashback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato menino falando (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o coração do livro veio do Nagato.\""
   },
   {
    "n": 257,
@@ -4483,14 +4508,12 @@
    "midia": "Linha ligando Nagato → livro → Naruto",
    "busca": "nagato book naruto connection",
    "cena": 15,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_257.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_257.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Linha ligando Nagato → livro → Naruto",
-   "prompt": "Naruto anime style infographic, a red-haired boy on the left, an old book in the middle, a blond boy on the right, connected by a glowing orange line, simple clean composition, cel-shaded",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Linha ligando Nagato → livro → Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ou seja, de um jeito torto,\"",
+   "faltaOk": false
   },
   {
    "n": 258,
@@ -4503,7 +4526,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato menino e Naruto lado a lado",
-   "prompt": "Nagato menino e Naruto lado a lado. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato menino e Naruto lado a lado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Nagato ajudou a criar o garoto que estava na frente\""
   },
   {
    "n": 259,
@@ -4516,7 +4539,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato percebendo; texto grande",
-   "prompt": "Nagato percebendo; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato percebendo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dele. O Pain lutou contra o herói que ele mesmo inspirou.\""
   },
   {
    "n": 260,
@@ -4529,7 +4552,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya sorrindo (flashback)",
-   "prompt": "Jiraiya sorrindo (flashback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya sorrindo (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Pra mim, esse é o detalhe mais genial do arco.\""
   },
   {
    "n": 261,
@@ -4542,7 +4565,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya entre os dois alunos",
-   "prompt": "Naruto anime style, tall white-haired sage smiling with a book in hand, a red-haired boy on one side and a blond boy on the other, warm sunset, cel-shaded, emotional"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya entre os dois alunos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya ligou os dois alunos com um livro,\""
   },
   {
    "n": 262,
@@ -4555,7 +4578,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Livro fechado na mesa",
-   "prompt": "Livro fechado na mesa. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Livro fechado na mesa. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sem nunca saber disso.\""
   },
   {
    "n": 263,
@@ -4568,7 +4591,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto dizendo que não vai matar (ep. 174)",
-   "prompt": "Naruto dizendo que não vai matar (ep. 174). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto dizendo que não vai matar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto diz que não vai matar ele.\""
   },
   {
    "n": 264,
@@ -4581,7 +4604,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto calmo",
-   "prompt": "Naruto calmo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto calmo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Que não matar vai ser o primeiro passo.\""
   },
   {
    "n": 265,
@@ -4594,7 +4617,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya escrevendo (flashback)",
-   "prompt": "Jiraiya escrevendo (flashback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya escrevendo (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E que, se o Jiraiya escreveu uma história,\""
   },
   {
    "n": 266,
@@ -4607,7 +4630,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sorrindo de leve, decidido",
-   "prompt": "Naruto sorrindo de leve, decidido. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sorrindo de leve, decidido. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele vai ser a continuação.\""
   },
   {
    "n": 267,
@@ -4620,7 +4643,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato olhando pro Naruto, decide (ep. 174 / cap. 448)",
-   "prompt": "Nagato olhando pro Naruto, decide (ep. 174 / cap. 448). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato olhando pro Naruto, decide. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato olha pro garoto por um bom tempo. E decide acreditar.\""
   },
   {
    "n": 268,
@@ -4633,7 +4656,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Konan protestando (ep. 174 / cap. 449)",
-   "prompt": "Konan protestando (ep. 174 / cap. 449). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konan protestando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Konan tenta impedir. Ele faz mesmo assim.\""
   },
   {
    "n": 269,
@@ -4646,7 +4669,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato usando o Rinne Tensei; texto grande (ep. 174-175)",
-   "prompt": "Nagato usando o Rinne Tensei; texto grande (ep. 174-175). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato usando o Rinne Tensei. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Usa o Gedō Rinne Tensei. Ele trouxe de volta cada pessoa\""
   },
   {
    "n": 270,
@@ -4659,7 +4682,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Luzes sobre Konoha; Nagato de cabelo branco (ep. 175 / cap. 449)",
-   "prompt": "Luzes sobre Konoha; Nagato de cabelo branco (ep. 175 / cap. 449). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Luzes sobre Konoha; Nagato de cabelo branco. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que matou em Konoha. O cabelo dele fica branco.\""
   },
   {
    "n": 271,
@@ -4672,7 +4695,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato enfraquecendo",
-   "prompt": "Nagato enfraquecendo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato enfraquecendo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O corpo não aguenta.\""
   },
   {
    "n": 272,
@@ -4685,7 +4708,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi e Sakumo na fogueira, final (ep. 175 / cap. 449)",
-   "prompt": "Kakashi e Sakumo na fogueira, final (ep. 175 / cap. 449). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo na fogueira, final. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E lá perto da fogueira, o Kakashi diz ao pai que\""
   },
   {
    "n": 273,
@@ -4698,7 +4721,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Sakumo sorrindo e indo embora (ep. 175)",
-   "prompt": "Sakumo sorrindo e indo embora (ep. 175). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Sakumo sorrindo e indo embora. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"agora entende a escolha dele. O Sakumo,\""
   },
   {
    "n": 274,
@@ -4711,7 +4734,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi abrindo os olhos em Konoha (ep. 175)",
-   "prompt": "Kakashi abrindo os olhos em Konoha (ep. 175). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi abrindo os olhos em Konoha. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"finalmente, segue em paz. O Kakashi abre os olhos em Konoha.\""
   },
   {
    "n": 275,
@@ -4724,7 +4747,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Shizune e Fukasaku acordando (ep. 175)",
-   "prompt": "Shizune e Fukasaku acordando (ep. 175). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shizune e Fukasaku acordando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Shizune volta. O Fukasaku volta.\""
   },
   {
    "n": 276,
@@ -4737,7 +4760,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato falando as últimas palavras (ep. 175)",
-   "prompt": "Nagato falando as últimas palavras (ep. 175). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato falando as últimas palavras. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Antes de partir, o Nagato avisa:\""
   },
   {
    "n": 277,
@@ -4750,7 +4773,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close do Naruto ouvindo",
-   "prompt": "Close do Naruto ouvindo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Naruto ouvindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o caminho não vai ser fácil,\""
   },
   {
    "n": 278,
@@ -4778,7 +4801,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close do rosto do Nagato em paz",
-   "prompt": "Close do rosto do Nagato em paz. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do rosto do Nagato em paz. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E pra mim, ele não morre como Pain.\""
   },
   {
    "n": 280,
@@ -4821,7 +4844,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Minato com a mão na cabeça do Naruto (ep. 168)",
-   "prompt": "Minato com a mão na cabeça do Naruto (ep. 168). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato com a mão na cabeça do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E olha a palavra que fecha esse arco.\""
   },
   {
    "n": 283,
@@ -4834,7 +4857,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato decidindo (ep. 174)",
-   "prompt": "Nagato decidindo (ep. 174). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato decidindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato diz que acredita no filho.\""
   },
   {
    "n": 284,
@@ -4847,7 +4870,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Título do capítulo \"Acreditar\" (cap. 447)",
-   "prompt": "Título do capítulo \"Acreditar\" (cap. 447). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Título do capítulo \"Acreditar\". Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato decide acreditar no Naruto.\""
   },
   {
    "n": 285,
@@ -4860,7 +4883,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain Deva",
-   "prompt": "Pain Deva. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o capítulo em que o Naruto dá a resposta dele\""
   },
   {
    "n": 286,
@@ -4873,7 +4896,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain falando de dor (ep. 162)",
-   "prompt": "Pain falando de dor (ep. 162). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain falando de dor. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"tem exatamente esse nome: Acreditar. O Pain queria que o mundo\""
   },
   {
    "n": 287,
@@ -4886,7 +4909,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sorrindo de leve; texto grande",
-   "prompt": "Naruto sorrindo de leve; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sorrindo de leve. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"aprendesse pela dor. Quem ganhou foi quem aprendeu a acreditar.\""
   },
   {
    "n": 288,
@@ -4899,7 +4922,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Konan envolvendo os corpos em papel (ep. 175 / cap. 449)",
-   "prompt": "Konan envolvendo os corpos em papel (ep. 175 / cap. 449). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konan envolvendo os corpos em papel. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Konan envolve os corpos do Nagato e do Yahiko em\""
   },
   {
    "n": 289,
@@ -4927,7 +4950,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Close da Konan falando (ep. 175)",
-   "prompt": "Close da Konan falando (ep. 175). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close da Konan falando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"de papel. Diz que o Nagato acreditou nele,\""
   },
   {
    "n": 291,
@@ -4940,7 +4963,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto recebendo o buquê",
-   "prompt": "Naruto recebendo o buquê. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto recebendo o buquê. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e por isso ela também acredita.\""
   },
   {
    "n": 292,
@@ -4968,7 +4991,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto voltando a Konoha, cansado (ep. 175 / cap. 450)",
-   "prompt": "Naruto voltando a Konoha, cansado (ep. 175 / cap. 450). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto voltando a Konoha, cansado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto volta pra Konoha. E a vila que passou a\""
   },
   {
    "n": 294,
@@ -4981,7 +5004,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto criança ignorado pelos moradores (Naruto clássico ep. 1)",
-   "prompt": "Naruto criança ignorado pelos moradores (Naruto clássico ep. 1). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto criança ignorado pelos moradores (Naruto clássico ep. 1). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"vida inteira virando a cara pra ele,\""
   },
   {
    "n": 295,
@@ -4994,7 +5017,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Moradores correndo e gritando o nome dele (ep. 175 / cap. 450)",
-   "prompt": "Moradores correndo e gritando o nome dele (ep. 175 / cap. 450). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Moradores correndo e gritando o nome dele. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"agora corre na direção dele, gritando o nome dele.\""
   },
   {
    "n": 296,
@@ -5022,7 +5045,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto sorrindo no meio da multidão",
-   "prompt": "Naruto sorrindo no meio da multidão. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sorrindo no meio da multidão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E tem uma ironia aqui que pouca gente comenta.\""
   },
   {
    "n": 298,
@@ -5035,7 +5058,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto criança pichando os rostos dos Hokages (Naruto clássico ep. 1)",
-   "prompt": "Naruto criança pichando os rostos dos Hokages (Naruto clássico ep. 1). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto criança pichando os rostos dos Hokages (Naruto clássico ep. 1). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto passou a infância inteira querendo ser reconhecido.\""
   },
   {
    "n": 299,
@@ -5048,7 +5071,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Shinra Tensei destruindo a vila (callback)",
-   "prompt": "Shinra Tensei destruindo a vila (callback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shinra Tensei destruindo a vila (callback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E quem entregou isso pra ele,\""
   },
   {
    "n": 300,
@@ -5061,7 +5084,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain Deva de costas para a vila destruída",
-   "prompt": "Pain Deva de costas para a vila destruída. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva de costas para a vila destruída. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sem querer, foi o homem que destruiu a vila.\""
   },
   {
    "n": 301,
@@ -5074,7 +5097,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Lago de Amegakure, chuva fina (callback do gancho)",
-   "prompt": "Lago de Amegakure, chuva fina (callback do gancho). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Lago de Amegakure, chuva fina (callback do gancho). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora volta comigo lá pro lago.\""
   },
   {
    "n": 302,
@@ -5087,7 +5110,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Pain sobre o Jiraiya (ep. 133)",
-   "prompt": "Pain sobre o Jiraiya (ep. 133). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain sobre o Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Pain venceu o Jiraiya. Disso ninguém discute.\""
   },
   {
    "n": 303,
@@ -5100,7 +5123,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya sorrindo",
-   "prompt": "Jiraiya sorrindo. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya sorrindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Mas olha o que saiu daquela luta.\""
   },
   {
    "n": 304,
@@ -5113,7 +5136,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Shima chegando com o corpo (ep. 152)",
-   "prompt": "Shima chegando com o corpo (ep. 152). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shima chegando com o corpo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O corpo que ele mandou deu as primeiras pistas.\""
   },
   {
    "n": 305,
@@ -5126,7 +5149,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Código nas costas do Fukasaku",
-   "prompt": "Código nas costas do Fukasaku. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O código mostrou que o verdadeiro estava escondido.\""
   },
   {
    "n": 306,
@@ -5139,7 +5162,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Fukasaku treinando o Naruto",
-   "prompt": "Fukasaku treinando o Naruto. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fukasaku treinando o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os sapos dele ensinaram o Modo Sábio.\""
   },
   {
    "n": 307,
@@ -5152,7 +5175,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya e Naruto com o Rasengan",
-   "prompt": "Jiraiya e Naruto com o Rasengan. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya e Naruto com o Rasengan. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Rasengan veio dele. E o livro deu ao Naruto as\""
   },
   {
    "n": 308,
@@ -5165,7 +5188,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Livro do Jiraiya / Nagato chorando",
-   "prompt": "Livro do Jiraiya / Nagato chorando. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Livro do Jiraiya / Nagato chorando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"palavras que derrubaram o Pain por dentro.\""
   },
   {
    "n": 309,
@@ -5178,7 +5201,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Kakashi e Sakumo na fogueira",
-   "prompt": "Kakashi e Sakumo na fogueira. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo na fogueira. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E repara em quantos perdões aconteceram nesse arco.\""
   },
   {
    "n": 310,
@@ -5191,7 +5214,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto abraçando o Minato",
-   "prompt": "Naruto abraçando o Minato. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto abraçando o Minato. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Kakashi perdoou o pai. O Naruto perdoou o pai.\""
   },
   {
    "n": 311,
@@ -5204,7 +5227,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto diante do Nagato",
-   "prompt": "Naruto diante do Nagato. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto diante do Nagato. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Naruto perdoou o homem que matou o mestre dele.\""
   },
   {
    "n": 312,
@@ -5217,7 +5240,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Montagem dos três perdões",
-   "prompt": "Montagem dos três perdões. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Montagem dos três perdões. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Três vezes a mesma lição. Pra mim,\""
   },
   {
    "n": 313,
@@ -5230,7 +5253,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya escrevendo à luz de vela",
-   "prompt": "Jiraiya escrevendo à luz de vela. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya escrevendo à luz de vela. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"foi isso que o Jiraiya passou a vida tentando escrever,\""
   },
   {
    "n": 314,
@@ -5259,7 +5282,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya e Naruto juntos; texto grande",
-   "prompt": "Jiraiya e Naruto juntos; texto grande. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya e Naruto juntos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya perdeu a luta. Mas venceu o Pain.\""
   },
   {
    "n": 316,
@@ -5272,7 +5295,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya afundando (callback)",
-   "prompt": "Jiraiya afundando (callback). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya afundando (callback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Lembra do título que ele escolheu no fundo do lago?\""
   },
   {
    "n": 317,
@@ -5301,7 +5324,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto adulto, Hokage, olhando a vila",
-   "prompt": "Naruto adulto, Hokage, olhando a vila. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto adulto, Hokage, olhando a vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem escreveu foi o próprio Naruto.\""
   },
   {
    "n": 319,
@@ -5310,14 +5333,12 @@
    "midia": "Jiraiya vivo ao lado do Naruto (cena imaginada)",
    "busca": "jiraiya alive naruto",
    "cena": 18,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_319.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_319.jpg"
-   ],
-   "status": "⚠️ imagem IA do Claude: confira",
+   "img": "",
+   "imgs": [],
+   "status": "falta imagem (cole a do GPT)",
    "falta": "Jiraiya vivo ao lado do Naruto (cena imaginada)",
-   "prompt": "Naruto anime style, white-haired sage and blond teen ninja side by side on a hill overlooking a village, sunset, cel-shaded, bittersweet",
-   "faltaOk": true
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya vivo ao lado do Naruto (cena imaginada). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E se o Jiraiya tivesse sobrevivido?\"",
+   "faltaOk": false
   },
   {
    "n": 320,
@@ -5330,7 +5351,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto lutando contra o Pain",
-   "prompt": "Naruto lutando contra o Pain. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto lutando contra o Pain. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Na minha opinião, o Naruto até podia ter vencido.\""
   },
   {
    "n": 321,
@@ -5343,7 +5364,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto chorando pela morte do Jiraiya",
-   "prompt": "Naruto chorando pela morte do Jiraiya. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto chorando pela morte do Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Mas não do mesmo jeito. Sem a dor de perder o\""
   },
   {
    "n": 322,
@@ -5356,7 +5377,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Nagato chorando pelo Yahiko",
-   "prompt": "Nagato chorando pelo Yahiko. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato chorando pelo Yahiko. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"mestre, ele não saberia o que o Nagato sentiu.\""
   },
   {
    "n": 323,
@@ -5369,7 +5390,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto e Nagato frente a frente",
-   "prompt": "Naruto e Nagato frente a frente. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto e Nagato frente a frente. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E sem saber o que o Nagato sentiu,\""
   },
   {
    "n": 324,
@@ -5382,7 +5403,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto estendendo a mão (perdão)",
-   "prompt": "Naruto estendendo a mão (perdão). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto estendendo a mão (perdão). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele nunca teria conseguido perdoar.\""
   },
   {
    "n": 325,
@@ -5395,7 +5416,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Naruto e Jiraiya (imagem afetiva)",
-   "prompt": "Naruto e Jiraiya (imagem afetiva). Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto e Jiraiya (imagem afetiva). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E você? Qual desses detalhes você já tinha percebido?\""
   },
   {
    "n": 326,
@@ -5408,7 +5429,7 @@
    "imgs": [],
    "status": "falta imagem",
    "falta": "Jiraiya acenando, despedida",
-   "prompt": "Jiraiya acenando, despedida. Naruto anime style, cel-shaded, vibrant colors, 16:9, no text, not realistic"
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya acenando, despedida. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E concorda comigo, ou acha que o Naruto venceria de qualquer\""
   },
   {
    "n": 327,
