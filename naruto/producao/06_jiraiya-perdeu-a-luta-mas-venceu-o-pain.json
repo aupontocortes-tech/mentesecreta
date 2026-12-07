@@ -242,6 +242,11 @@
    "txt": "Imagem da cena 67 recebida",
    "ok": true,
    "hora": "18:48"
+  },
+  {
+   "txt": "Imagem da cena 68 recebida",
+   "ok": true,
+   "hora": "18:49"
   }
  ],
  "storyboard": [
@@ -1308,11 +1313,15 @@
    "midia": "O Naruto olhando o código e percebendo que o '9' na verdade é a letra japonesa タ (ta). Pode ser o quadro do mangá (cap. 407) ou o Naruto com cara de surpresa apontando o papel.",
    "busca": "naruto realizes 9 is ta katakana jiraiya code",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena68_78271_1000625326.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena68_78271_1000625326.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "O Naruto olhando o código e percebendo que o '9' na verdade é a letra japonesa タ (ta). Pode ser o quadro do mangá (cap. 407) ou o Naruto com cara de surpresa apontando o papel.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto olhando o código e percebendo que o '9' na verdade é a letra japonesa タ (ta)."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. O Naruto olhando o código e percebendo que o '9' na verdade é a letra japonesa タ (ta).",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 69,
