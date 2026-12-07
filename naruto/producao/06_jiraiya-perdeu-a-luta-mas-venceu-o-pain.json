@@ -247,6 +247,11 @@
    "txt": "Imagem da cena 68 recebida",
    "ok": true,
    "hora": "18:49"
+  },
+  {
+   "txt": "Imagem da cena 71 recebida",
+   "ok": true,
+   "hora": "18:50"
   }
  ],
  "storyboard": [
@@ -1361,11 +1366,15 @@
    "midia": "Texto (feito na edição): 'O VERDADEIRO NÃO ESTÁ ENTRE ELES'. Se quiser imagem de fundo: o Naruto, o Shikamaru e o Kakashi olhando o papel com a mensagem decifrada.",
    "busca": "the real one is not among them naruto shippuden 154",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena71_26020_1000625327.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena71_26020_1000625327.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Texto (feito na edição): 'O VERDADEIRO NÃO ESTÁ ENTRE ELES'. Se quiser imagem de fundo: o Naruto, o Shikamaru e o Kakashi olhando o papel com a mensagem decifrada.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. 'O VERDADEIRO NÃO ESTÁ ENTRE ELES'. Se quiser imagem de fundo: o Naruto, o Shikamaru e o Kakashi olhando o papel com a mensagem decifrada."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. 'O VERDADEIRO NÃO ESTÁ ENTRE ELES'. Se quiser imagem de fundo: o Naruto, o Shikamaru e o Kakashi olhando o papel com a mensagem decifrada.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 72,
