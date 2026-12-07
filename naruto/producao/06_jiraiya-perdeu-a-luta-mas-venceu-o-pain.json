@@ -317,6 +317,11 @@
    "txt": "Imagem da cena 246 recebida",
    "ok": true,
    "hora": "19:13"
+  },
+  {
+   "txt": "Imagem da cena 257 recebida",
+   "ok": true,
+   "hora": "19:15"
   }
  ],
  "storyboard": [
@@ -4366,12 +4371,15 @@
    "midia": "Montagem (feita na edição): o Nagato criança (cabelo vermelho tampando um olho), o livro do Jiraiya no meio e o Naruto criança. Basta achar as duas crianças separadas.",
    "busca": "young nagato child / young naruto child",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem (cole a do GPT)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena257_18240_1000625351.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena257_18240_1000625351.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Montagem (feita na edição): o Nagato criança (cabelo vermelho tampando um olho), o livro do Jiraiya no meio e o Naruto criança. Basta achar as duas crianças separadas.",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Montagem (feita na edição): o Nagato criança (cabelo vermelho tampando um olho), o livro do Jiraiya no meio e o Naruto criança.",
-   "faltaOk": false
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 258,
