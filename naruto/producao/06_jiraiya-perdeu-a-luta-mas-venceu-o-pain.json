@@ -237,6 +237,11 @@
    "txt": "Imagem da cena 64 recebida",
    "ok": true,
    "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 67 recebida",
+   "ok": true,
+   "hora": "18:48"
   }
  ],
  "storyboard": [
@@ -1286,11 +1291,15 @@
    "midia": "Close bem fechado no primeiro símbolo do código, que parece o número 9, escrito à mão nas costas verdes do sapo Fukasaku.",
    "busca": "jiraiya code 9 fukasaku back close up",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena67_26929_1000625325.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena67_26929_1000625325.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "Close bem fechado no primeiro símbolo do código, que parece o número 9, escrito à mão nas costas verdes do sapo Fukasaku.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Close bem fechado no primeiro símbolo do código, que parece o número 9, escrito à mão nas costas verdes do sapo Fukasaku."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. Close bem fechado no primeiro símbolo do código, que parece o número 9, escrito à mão nas costas verdes do sapo Fukasaku.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 68,
