@@ -10,43 +10,7 @@
  "etapa": "imagens",
  "pendencias": [
   {
-   "texto": "Imagem 2 (0:04) – Pain (Caminho Deva) olhando de cima, chuva caindo (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 6 (0:15) – Jiraiya diante do Pain Deva no alto da torre (ep. 130 / cap. 373)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 10 (0:28) – Caminho Animal preso no sapo e atingido por Rasengan (ep. 132 / cap. 381)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 11 (0:32) – Shima partindo com o cadáver; outros Caminhos chegando (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 13 (0:37) – Close do Jiraiya reconhecendo os rostos (ep. 133 / cap. 382)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 15 (0:43) – Flashback: Jiraiya com Nagato, Yahiko e Konan crianças (ep. 128 / cap. 372)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 16 (0:48) – Hastes pretas cravadas num corpo, close (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 17 (0:51) – Nagato criança com o Rinnegan (flashback ep. 128)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 18 (0:53) – Jiraiya jovem observando o Nagato treinar (flashback ep. 128)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 19 (0:57) – Close no Rinnegan do Nagato criança",
    "ok": false
   },
   {
@@ -58,27 +22,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 26 (1:21) – Caminho Preta agarrando a garganta do Jiraiya (cap. 382)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 27 (1:23) – Jiraiya atravessado pelas hastes, caindo (ep. 133)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 29 (1:31) – Jiraiya gravando o código nas costas do Fukasaku (cap. 383)",
    "ok": false
   },
   {
    "texto": "Imagem 30 (1:35) – Fukasaku fugindo pela água (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 31 (1:37) – Jiraiya começando a afundar (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 34 (1:45) – Naruto com o polegar pra cima (memória do Jiraiya, ep. 133)",
    "ok": false
   },
   {
@@ -90,15 +38,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 39 (1:59) – Jiraiya largado, sem tentar fugir",
-   "ok": false
-  },
-  {
    "texto": "Imagem 40 (2:02) – Jiraiya escrevendo um livro na mesa (flashback qualquer)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 41 (2:06) – Close nos números do código nas costas do Fukasaku (ep. 152)",
    "ok": false
   },
   {
@@ -110,23 +50,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 44 (2:16) – Jiraiya afundando, quadro final (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 46 (2:21) – Pain indo embora na chuva (ep. 133)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 47 (2:24) – Fukasaku no escritório da Tsunade (ep. 152 / cap. 404)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 48 (2:28) – Close no Naruto em choque (ep. 152)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 50 (2:33) – Naruto gritando com a Tsunade (ep. 152 / cap. 405)",
    "ok": false
   },
   {
@@ -146,27 +70,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 56 (2:50) – Shikamaru chegando para falar com o Naruto (ep. 153 / cap. 406)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 60 (3:04) – Split: Asuma | Jiraiya",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 62 (3:11) – Naruto sozinho, punho fechado",
-   "ok": false
-  },
-  {
    "texto": "Imagem 64 (3:18) – Foto do código na mesa de decifração (ep. 154 / cap. 406)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 65 (3:21) – Equipe de decifração (Shiho) travada (ep. 154)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 66 (3:23) – Naruto arregalando os olhos ao ver o código (ep. 154 / cap. 407)",
    "ok": false
   },
   {
@@ -178,27 +82,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 70 (3:36) – Kakashi lendo o Icha Icha pra equipe (ep. 154)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 71 (3:39) – Mensagem decifrada; texto grande (ep. 154 / cap. 407)",
    "ok": false
   },
   {
-   "texto": "Imagem 72 (3:42) – Os seis Caminhos de novo",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 73 (3:44) – Close no Naruto pensativo",
-   "ok": false
-  },
-  {
    "texto": "Imagem 74 (3:47) – Nagato criança sorrindo com o Jiraiya (flashback ep. 128)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 75 (3:51) – Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129)",
    "ok": false
   },
   {
@@ -214,19 +102,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 82 (4:18) – Estátuas de sapo de pedra no Monte Myoboku (ep. 155)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 83 (4:22) – Fukasaku batendo no Naruto com o bastão (ep. 155)",
    "ok": false
   },
   {
    "texto": "Imagem 84 (4:25) – Close de olhos em Modo Sábio",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 85 (4:29) – Jiraiya com os sapos fundidos nos ombros (ep. 131)",
    "ok": false
   },
   {
@@ -242,10 +122,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 92 (4:53) – Naruto em Modo Sábio completo; texto grande",
-   "ok": false
-  },
-  {
    "texto": "Imagem 93 (4:55) – Naruto segurando um livro no Monte Myoboku (ep. 156 / cap. 416)",
    "ok": false
   },
@@ -258,31 +134,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 98 (5:10) – Minato e Kushina com o Jiraiya escolhendo o nome (cap. 382 / ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 99 (5:13) – Bebê Naruto",
-   "ok": false
-  },
-  {
    "texto": "Imagem 100 (5:17) – Naruto chorando com o livro (cap. 416)",
    "ok": false
   },
   {
-   "texto": "Imagem 103 (5:28) – Seis Caminhos nos portões de Konoha (ep. 157 / cap. 418)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 107 (5:39) – Shizune caída diante do Caminho Humano (ep. 160 / cap. 428)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 109 (5:46) – Kakashi com o Sharingan analisando o Shinra Tensei (ep. 159)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 110 (5:49) – Deva no intervalo de recarga (ep. 159 / cap. 423)",
    "ok": false
   },
   {
@@ -294,27 +150,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 115 (6:05) – Kakashi morto, sentado nos escombros (ep. 159 / cap. 424)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 117 (6:11) – Split: Jiraiya afundando | Kakashi nos escombros",
    "ok": false
   },
   {
-   "texto": "Imagem 118 (6:15) – Código nas costas do Fukasaku",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 119 (6:18) – Chouji entregando o relatório à Tsunade (ep. 160 / cap. 427)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 121 (6:24) – Kakashi acordando diante de uma fogueira (ep. 160 / cap. 425)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 124 (6:34) – Sakumo em ação com a espada (flashback)",
    "ok": false
   },
   {
@@ -326,19 +166,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 129 (6:50) – Kakashi e Sakumo sentados na fogueira (ep. 160)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 130 (6:52) – Konoha sendo atacada, plano aberto",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 131 (6:55) – Destruição no meio da vila",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 132 (6:58) – Kakashi e Sakumo, plano fechado",
    "ok": false
   },
   {
@@ -350,19 +178,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 135 (7:09) – Kakashi sorrindo debaixo da máscara",
-   "ok": false
-  },
-  {
    "texto": "Imagem 136 (7:13) – Deva parado no meio da vila (ep. 162 / cap. 429)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 139 (7:22) – Fumaça na cratera, sapo gigante surgindo (ep. 162 / cap. 430)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 140 (7:26) – Naruto em cima dos sapos gigantes (ep. 162-163 / cap. 430)",
    "ok": false
   },
   {
@@ -370,35 +186,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 142 (7:32) – Close triste do Naruto (ep. 163)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 143 (7:34) – Naruto dizendo \"entendi\" (ep. 163)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 144 (7:36) – Naruto partindo pra luta",
    "ok": false
   },
   {
-   "texto": "Imagem 148 (7:48) – Naruto acertando o Naraka; corpos no chão; texto grande (cap. 433)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 149 (7:51) – Naruto em Modo Sábio de pé entre os escombros",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 150 (7:54) – Jiraiya em Modo Sábio (comparação)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 153 (8:06) – Close nas hastes pretas",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 154 (8:09) – Lugar vazio no campo de batalha, vento",
    "ok": false
   },
   {
@@ -414,19 +206,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 160 (8:28) – Close no rosto do Deva",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 163 (8:37) – Split: Yahiko sorrindo | Deva frio",
-   "ok": false
-  },
-  {
    "texto": "Imagem 164 (8:41) – Deva de pé sobre o Naruto preso",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 165 (8:44) – Hinata observando de longe, preocupada (ep. 165-166)",
    "ok": false
   },
   {
@@ -442,10 +222,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 170 (8:58) – Flashback: Naruto sorrindo visto pela Hinata (ep. 166)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 171 (9:00) – Close da Hinata se declarando; texto grande",
    "ok": false
   },
@@ -458,15 +234,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 174 (9:09) – Hinata dizendo que não desiste (ep. 166)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 175 (9:13) – Deva cravando a haste na Hinata (ep. 166 / cap. 437)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 176 (9:16) – Hinata caída; olhos do Naruto mudando (ep. 166)",
    "ok": false
   },
   {
@@ -478,31 +246,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 179 (9:27) – Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 182 (9:37) – Naruto em Modo Seis Caudas (ep. 167 / cap. 437-438)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 186 (9:48) – Mão do Naruto puxando o selo (cap. 439)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 187 (9:51) – Mão do Minato segurando o braço (ep. 167-168)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 188 (9:53) – Minato aparecendo, close; texto grande (ep. 168 / cap. 440)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 189 (9:56) – Minato explicando o selo (ep. 168)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 191 (10:04) – Minato e Naruto frente a frente (ep. 168)",
    "ok": false
   },
   {
@@ -514,10 +258,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 194 (10:14) – Naruto abraçando o Minato, close",
-   "ok": false
-  },
-  {
    "texto": "Imagem 195 (10:16) – Naruto criança sozinho no balanço (Naruto clássico ep. 1)",
    "ok": false
   },
@@ -526,15 +266,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 198 (10:26) – Abraço (perdão)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 199 (10:30) – Naruto e Nagato (prévia do encontro)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 200 (10:34) – Oito Caudas destruindo tudo",
    "ok": false
   },
   {
@@ -542,35 +274,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 203 (10:44) – Pain Deva falando de dor",
-   "ok": false
-  },
-  {
    "texto": "Imagem 204 (10:46) – Pain vencendo? Naruto-raposa em ruínas",
    "ok": false
   },
   {
-   "texto": "Imagem 205 (10:48) – Minato com a mão na cabeça do Naruto (ep. 168)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 206 (10:51) – Minato refazendo o selo e sumindo (ep. 168 / cap. 440)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 207 (10:55) – Naruto sozinho, pensativo",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 209 (11:02) – Clones protegendo o original (ep. 169 / cap. 442)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 210 (11:04) – Rasengan no Deva; corpos no chão (ep. 169 / cap. 442)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 211 (11:07) – Close do Naruto: não acabou",
    "ok": false
   },
   {
@@ -583,10 +291,6 @@
   },
   {
    "texto": "Imagem 214 (11:16) – Naruto sentindo o sinal (ep. 169)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 216 (11:23) – Naruto indo sozinho pela floresta",
    "ok": false
   },
   {
@@ -606,10 +310,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 226 (11:56) – Nagato tentando puxar o Naruto (ep. 170 / cap. 444)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 227 (11:59) – Nagato exausto",
    "ok": false
   },
@@ -618,15 +318,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 230 (12:07) – Close do Nagato magro",
-   "ok": false
-  },
-  {
    "texto": "Imagem 231 (12:09) – Nagato mal se aguentando",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 232 (12:12) – Árvore por dentro, escura; máquina vazia",
    "ok": false
   },
   {
@@ -638,15 +330,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 235 (12:24) – Nagato começa a contar (ep. 171)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 236 (12:26) – Pais do Nagato mortos por ninjas de Konoha (ep. 171 / cap. 445)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 239 (12:36) – Nagato se tornando Pain",
    "ok": false
   },
   {
@@ -666,23 +350,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 245 (12:53) – Naruto falando com firmeza (ep. 174 / cap. 448)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 246 (12:55) – Naruto diante do Nagato",
    "ok": false
   },
   {
    "texto": "Imagem 247 (12:58) – Close do Naruto; texto grande",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 248 (13:01) – Nagato congelado, olhos arregalados (ep. 174)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 249 (13:03) – Flashback: Nagato menino com o Jiraiya (ep. 174 / cap. 448)",
    "ok": false
   },
   {
@@ -695,14 +367,6 @@
   },
   {
    "texto": "Imagem 252 (13:13) – Jiraiya escrevendo a fala do herói",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 253 (13:17) – Nagato emocionado",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 254 (13:18) – Nagato e Naruto frente a frente, plano aberto",
    "ok": false
   },
   {
@@ -722,15 +386,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 260 (13:37) – Jiraiya sorrindo (flashback)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 261 (13:41) – Jiraiya entre os dois alunos",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 262 (13:44) – Livro fechado na mesa",
    "ok": false
   },
   {
@@ -746,27 +402,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 266 (13:55) – Naruto sorrindo de leve, decidido",
-   "ok": false
-  },
-  {
    "texto": "Imagem 267 (13:57) – Nagato olhando pro Naruto, decide (ep. 174 / cap. 448)",
    "ok": false
   },
   {
-   "texto": "Imagem 268 (14:01) – Konan protestando (ep. 174 / cap. 449)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 269 (14:04) – Nagato usando o Rinne Tensei; texto grande (ep. 174-175)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 270 (14:08) – Luzes sobre Konoha; Nagato de cabelo branco (ep. 175 / cap. 449)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 271 (14:12) – Nagato enfraquecendo",
    "ok": false
   },
   {
@@ -779,10 +419,6 @@
   },
   {
    "texto": "Imagem 274 (14:20) – Kakashi abrindo os olhos em Konoha (ep. 175)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 275 (14:24) – Shizune e Fukasaku acordando (ep. 175)",
    "ok": false
   },
   {
@@ -810,23 +446,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 285 (14:54) – Pain Deva",
-   "ok": false
-  },
-  {
    "texto": "Imagem 286 (14:58) – Pain falando de dor (ep. 162)",
    "ok": false
   },
   {
    "texto": "Imagem 287 (15:02) – Naruto sorrindo de leve; texto grande",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 288 (15:06) – Konan envolvendo os corpos em papel (ep. 175 / cap. 449)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 290 (15:14) – Close da Konan falando (ep. 175)",
    "ok": false
   },
   {
@@ -842,10 +466,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 295 (15:30) – Moradores correndo e gritando o nome dele (ep. 175 / cap. 450)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 297 (15:34) – Naruto sorrindo no meio da multidão",
    "ok": false
   },
@@ -854,23 +474,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 299 (15:41) – Shinra Tensei destruindo a vila (callback)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 300 (15:43) – Pain Deva de costas para a vila destruída",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 301 (15:47) – Lago de Amegakure, chuva fina (callback do gancho)",
-   "ok": false
-  },
-  {
    "texto": "Imagem 302 (15:49) – Pain sobre o Jiraiya (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 303 (15:52) – Jiraiya sorrindo",
    "ok": false
   },
   {
@@ -914,27 +518,11 @@
    "ok": false
   },
   {
-   "texto": "Imagem 315 (16:29) – Jiraiya e Naruto juntos; texto grande",
-   "ok": false
-  },
-  {
    "texto": "Imagem 316 (16:33) – Jiraiya afundando (callback)",
    "ok": false
   },
   {
-   "texto": "Imagem 318 (16:40) – Naruto adulto, Hokage, olhando a vila",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 320 (16:45) – Naruto lutando contra o Pain",
-   "ok": false
-  },
-  {
    "texto": "Imagem 321 (16:48) – Naruto chorando pela morte do Jiraiya",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 322 (16:52) – Nagato chorando pelo Yahiko",
    "ok": false
   },
   {
@@ -943,10 +531,6 @@
   },
   {
    "texto": "Imagem 324 (16:58) – Naruto estendendo a mão (perdão)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 325 (17:00) – Naruto e Jiraiya (imagem afetiva)",
    "ok": false
   },
   {
@@ -959,10 +543,6 @@
   },
   {
    "texto": "Imagem 24 (1:15) – Split: Nagato criança | Pain adulto; texto grande",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 63 (3:15) – Split: Shikamaru vingança | Naruto diante do Nagato",
    "ok": false
   },
   {
@@ -1010,6 +590,11 @@
    "txt": "Prompts das imagens que faltam reescritos para colar no GPT (com nome dos personagens). IA do Claude não desenha mais personagem.",
    "ok": true,
    "hora": "16:10"
+  },
+  {
+   "txt": "+105 imagens do anime (Narutopedia em português e espanhol), escolhidas olhando uma por uma. Confira as marcadas com ⚠️.",
+   "ok": true,
+   "hora": "16:40"
   }
  ],
  "storyboard": [
@@ -1035,11 +620,14 @@
    "midia": "Pain (Caminho Deva) olhando de cima, chuva caindo (ep. 133)",
    "busca": "pain deva path rain amegakure jiraiya",
    "cena": 1,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_002.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_002.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Pain (Caminho Deva) olhando de cima, chuva caindo (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain (Caminho Deva) olhando de cima, chuva caindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"num lago. Só que foi ali,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain (Caminho Deva) olhando de cima, chuva caindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"num lago. Só que foi ali,\"",
+   "faltaOk": true
   },
   {
    "n": 3,
@@ -1094,11 +682,14 @@
    "midia": "Jiraiya diante do Pain Deva no alto da torre (ep. 130 / cap. 373)",
    "busca": "jiraiya meets pain first time",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_006.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_006.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya diante do Pain Deva no alto da torre (ep. 130 / cap. 373)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya diante do Pain Deva no alto da torre. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E achou. Só que não era um homem só.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya diante do Pain Deva no alto da torre. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E achou. Só que não era um homem só.\"",
+   "faltaOk": true
   },
   {
    "n": 7,
@@ -1165,11 +756,14 @@
    "midia": "Shima partindo com o cadáver; outros Caminhos chegando (ep. 133)",
    "busca": "shima takes animal path body konoha",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_011.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_011.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Shima partindo com o cadáver; outros Caminhos chegando (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shima partindo com o cadáver; outros Caminhos chegando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"a Shima. Mas os outros continuam vindo.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shima partindo com o cadáver; outros Caminhos chegando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"a Shima. Mas os outros continuam vindo.\"",
+   "faltaOk": true
   },
   {
    "n": 12,
@@ -1193,11 +787,14 @@
    "midia": "Close do Jiraiya reconhecendo os rostos (ep. 133 / cap. 382)",
    "busca": "jiraiya realizes pain identity",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_013.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_013.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close do Jiraiya reconhecendo os rostos (ep. 133 / cap. 382)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Jiraiya reconhecendo os rostos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele percebe. Ele conhecia aqueles rostos.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Jiraiya reconhecendo os rostos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele percebe. Ele conhecia aqueles rostos.\"",
+   "faltaOk": true
   },
   {
    "n": 14,
@@ -1221,11 +818,14 @@
    "midia": "Flashback: Jiraiya com Nagato, Yahiko e Konan crianças (ep. 128 / cap. 372)",
    "busca": "jiraiya teaching nagato yahiko konan flashback",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_015.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_015.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Flashback: Jiraiya com Nagato, Yahiko e Konan crianças (ep. 128 / cap. 372)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Jiraiya com Nagato, Yahiko e Konan crianças. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"treinou ali mesmo, anos antes. O Pain não era nenhum daqueles\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Jiraiya com Nagato, Yahiko e Konan crianças. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"treinou ali mesmo, anos antes. O Pain não era nenhum daqueles\"",
+   "faltaOk": true
   },
   {
    "n": 16,
@@ -1234,11 +834,14 @@
    "midia": "Hastes pretas cravadas num corpo, close (ep. 133)",
    "busca": "pain chakra receivers piercings",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_016.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_016.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Hastes pretas cravadas num corpo, close (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hastes pretas cravadas num corpo, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"corpos. O Pain era quem controlava todos eles.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hastes pretas cravadas num corpo, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"corpos. O Pain era quem controlava todos eles.\"",
+   "faltaOk": true
   },
   {
    "n": 17,
@@ -1247,11 +850,14 @@
    "midia": "Nagato criança com o Rinnegan (flashback ep. 128)",
    "busca": "young nagato rinnegan flashback",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_017.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_017.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato criança com o Rinnegan (flashback ep. 128)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança com o Rinnegan (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Era o Nagato. Outro aluno dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança com o Rinnegan (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Era o Nagato. Outro aluno dele.\"",
+   "faltaOk": true
   },
   {
    "n": 18,
@@ -1260,11 +866,14 @@
    "midia": "Jiraiya jovem observando o Nagato treinar (flashback ep. 128)",
    "busca": "jiraiya watches young nagato training",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_018.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_018.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya jovem observando o Nagato treinar (flashback ep. 128)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya jovem observando o Nagato treinar (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E aqui já tem uma coisa que pouca gente para pra\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya jovem observando o Nagato treinar (flashback ep. 128). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E aqui já tem uma coisa que pouca gente para pra\"",
+   "faltaOk": true
   },
   {
    "n": 19,
@@ -1273,11 +882,14 @@
    "midia": "Close no Rinnegan do Nagato criança",
    "busca": "young nagato rinnegan eye close",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_019.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_019.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close no Rinnegan do Nagato criança",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Rinnegan do Nagato criança. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pensar. Quando o Jiraiya cuidou daquelas crianças,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Rinnegan do Nagato criança. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pensar. Quando o Jiraiya cuidou daquelas crianças,\"",
+   "faltaOk": true
   },
   {
    "n": 20,
@@ -1371,11 +983,14 @@
    "midia": "Caminho Preta agarrando a garganta do Jiraiya (cap. 382)",
    "busca": "jiraiya throat crushed pain",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_026.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_026.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Caminho Preta agarrando a garganta do Jiraiya (cap. 382)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Caminho Preta agarrando a garganta do Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um dos corpos esmaga a garganta dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Caminho Preta agarrando a garganta do Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um dos corpos esmaga a garganta dele.\"",
+   "faltaOk": true
   },
   {
    "n": 27,
@@ -1384,11 +999,14 @@
    "midia": "Jiraiya atravessado pelas hastes, caindo (ep. 133)",
    "busca": "jiraiya impaled black rods pain",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_027.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_027.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya atravessado pelas hastes, caindo (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya atravessado pelas hastes, caindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Logo depois, várias hastes atravessam as costas. O Jiraiya cai.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya atravessado pelas hastes, caindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Logo depois, várias hastes atravessam as costas. O Jiraiya cai.\"",
+   "faltaOk": true
   },
   {
    "n": 28,
@@ -1438,11 +1056,14 @@
    "midia": "Jiraiya começando a afundar (ep. 133)",
    "busca": "jiraiya sinking",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_031.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_031.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya começando a afundar (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya começando a afundar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Então ele afunda. Nos últimos segundos,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya começando a afundar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Então ele afunda. Nos últimos segundos,\"",
+   "faltaOk": true
   },
   {
    "n": 32,
@@ -1481,11 +1102,14 @@
    "midia": "Naruto com o polegar pra cima (memória do Jiraiya, ep. 133)",
    "busca": "naruto thumbs up never give up",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_034.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_034.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto com o polegar pra cima (memória do Jiraiya, ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto com o polegar pra cima (memória do Jiraiya, ep. 133). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E pensa: se aquele moleque nunca desiste,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto com o polegar pra cima (memória do Jiraiya, ep. 133). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E pensa: se aquele moleque nunca desiste,\"",
+   "faltaOk": true
   },
   {
    "n": 35,
@@ -1550,11 +1174,14 @@
    "midia": "Jiraiya largado, sem tentar fugir",
    "busca": "jiraiya accepts death",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_039.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_039.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya largado, sem tentar fugir",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya largado, sem tentar fugir. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"vida. Não tenta se salvar. Não tenta fugir.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya largado, sem tentar fugir. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"vida. Não tenta se salvar. Não tenta fugir.\"",
+   "faltaOk": true
   },
   {
    "n": 40,
@@ -1576,11 +1203,14 @@
    "midia": "Close nos números do código nas costas do Fukasaku (ep. 152)",
    "busca": "jiraiya code fukasaku back numbers",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_041.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_041.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close nos números do código nas costas do Fukasaku (ep. 152)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nos números do código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"deixando um texto pra alguém ler.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nos números do código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"deixando um texto pra alguém ler.\"",
+   "faltaOk": true
   },
   {
    "n": 42,
@@ -1615,11 +1245,14 @@
    "midia": "Jiraiya afundando, quadro final (ep. 133)",
    "busca": "jiraiya death sinking final",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_044.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_044.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya afundando, quadro final (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya afundando, quadro final. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É assim que o Jiraiya morre.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya afundando, quadro final. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É assim que o Jiraiya morre.\"",
+   "faltaOk": true
   },
   {
    "n": 45,
@@ -1644,11 +1277,14 @@
    "midia": "Pain indo embora na chuva (ep. 133)",
    "busca": "pain leaves jiraiya death rain",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_046.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_046.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Pain indo embora na chuva (ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain indo embora na chuva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ou pelo menos, é isso que parece.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain indo embora na chuva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ou pelo menos, é isso que parece.\"",
+   "faltaOk": true
   },
   {
    "n": 47,
@@ -1670,11 +1306,14 @@
    "midia": "Close no Naruto em choque (ep. 152)",
    "busca": "naruto shocked jiraiya death news",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_048.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_048.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close no Naruto em choque (ep. 152)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Naruto em choque. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Jiraiya morreu lutando contra o Pain.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Naruto em choque. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Jiraiya morreu lutando contra o Pain.\"",
+   "faltaOk": true
   },
   {
    "n": 49,
@@ -1698,11 +1337,14 @@
    "midia": "Naruto gritando com a Tsunade (ep. 152 / cap. 405)",
    "busca": "naruto blames tsunade jiraiya",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_050.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_050.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto gritando com a Tsunade (ep. 152 / cap. 405)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto gritando com a Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele explode. Culpa a Tsunade por ter deixado o mestre ir\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto gritando com a Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele explode. Culpa a Tsunade por ter deixado o mestre ir\"",
+   "faltaOk": true
   },
   {
    "n": 51,
@@ -1779,11 +1421,14 @@
    "midia": "Shikamaru chegando para falar com o Naruto (ep. 153 / cap. 406)",
    "busca": "shikamaru talks naruto jiraiya death",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_056.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_056.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Shikamaru chegando para falar com o Naruto (ep. 153 / cap. 406)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shikamaru chegando para falar com o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem tira o Naruto do buraco é o Shikamaru,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shikamaru chegando para falar com o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem tira o Naruto do buraco é o Shikamaru,\"",
+   "faltaOk": true
   },
   {
    "n": 57,
@@ -1837,11 +1482,14 @@
    "midia": "Split: Asuma | Jiraiya",
    "busca": "asuma jiraiya death akatsuki",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_060.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_060.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Split: Asuma | Jiraiya",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Asuma | Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os dois perderam o mestre pra Akatsuki.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Asuma | Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os dois perderam o mestre pra Akatsuki.\"",
+   "faltaOk": true
   },
   {
    "n": 61,
@@ -1865,11 +1513,14 @@
    "midia": "Naruto sozinho, punho fechado",
    "busca": "naruto clenched fist grief",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_062.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_062.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto sozinho, punho fechado",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sozinho, punho fechado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto, lá na frente, vai fazer a escolha oposta.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sozinho, punho fechado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto, lá na frente, vai fazer a escolha oposta.\"",
+   "faltaOk": true
   },
   {
    "n": 63,
@@ -1878,12 +1529,14 @@
    "midia": "Split: Shikamaru vingança | Naruto diante do Nagato",
    "busca": "shikamaru revenge naruto forgiveness",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem (cole a do GPT)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_063.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_063.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Split: Shikamaru vingança | Naruto diante do Nagato",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Shikamaru vingança | Naruto diante do Nagato. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Kishimoto colocou os dois caminhos lado a lado.\"",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 64,
@@ -1905,11 +1558,14 @@
    "midia": "Equipe de decifração (Shiho) travada (ep. 154)",
    "busca": "shiho cryptanalysis team konoha",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_065.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_065.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Equipe de decifração (Shiho) travada (ep. 154)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Equipe de decifração (Shiho) travada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e a equipe de decifração trava.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Equipe de decifração (Shiho) travada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e a equipe de decifração trava.\"",
+   "faltaOk": true
   },
   {
    "n": 66,
@@ -1918,11 +1574,14 @@
    "midia": "Naruto arregalando os olhos ao ver o código (ep. 154 / cap. 407)",
    "busca": "naruto deciphers jiraiya code",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_066.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_066.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto arregalando os olhos ao ver o código (ep. 154 / cap. 407)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto arregalando os olhos ao ver o código. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Até que o Naruto vê o que ninguém viu.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto arregalando os olhos ao ver o código. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Até que o Naruto vê o que ninguém viu.\"",
+   "faltaOk": true
   },
   {
    "n": 67,
@@ -1972,11 +1631,14 @@
    "midia": "Kakashi lendo o Icha Icha pra equipe (ep. 154)",
    "busca": "kakashi reads icha icha aloud decryption",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_070.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_070.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Kakashi lendo o Icha Icha pra equipe (ep. 154)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi lendo o Icha Icha pra equipe. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os números eram páginas. E a mensagem dizia:\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi lendo o Icha Icha pra equipe. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Os números eram páginas. E a mensagem dizia:\"",
+   "faltaOk": true
   },
   {
    "n": 71,
@@ -1998,11 +1660,14 @@
    "midia": "Os seis Caminhos de novo",
    "busca": "six paths of pain",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_072.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_072.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Os seis Caminhos de novo",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Os seis Caminhos de novo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Essa frase fala dos seis corpos,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Os seis Caminhos de novo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Essa frase fala dos seis corpos,\"",
+   "faltaOk": true
   },
   {
    "n": 73,
@@ -2011,11 +1676,14 @@
    "midia": "Close no Naruto pensativo",
    "busca": "naruto thinking real one not among them",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_073.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_073.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close no Naruto pensativo",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Naruto pensativo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"claro. Mas pra mim ela tem um segundo sentido.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no Naruto pensativo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"claro. Mas pra mim ela tem um segundo sentido.\"",
+   "faltaOk": true
   },
   {
    "n": 74,
@@ -2037,11 +1705,14 @@
    "midia": "Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129)",
    "busca": "young nagato protects yahiko konan",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_075.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_075.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que queria proteger os amigos. Esse Nagato também não estava entre\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que queria proteger os amigos. Esse Nagato também não estava entre\"",
+   "faltaOk": true
   },
   {
    "n": 76,
@@ -2135,11 +1806,14 @@
    "midia": "Estátuas de sapo de pedra no Monte Myoboku (ep. 155)",
    "busca": "mount myoboku toad statues",
    "cena": 6,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_082.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_082.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Estátuas de sapo de pedra no Monte Myoboku (ep. 155)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Estátuas de sapo de pedra no Monte Myoboku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pra sempre. Por isso o velho fica do lado com um\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Estátuas de sapo de pedra no Monte Myoboku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"pra sempre. Por isso o velho fica do lado com um\"",
+   "faltaOk": true
   },
   {
    "n": 83,
@@ -2174,11 +1848,14 @@
    "midia": "Jiraiya com os sapos fundidos nos ombros (ep. 131)",
    "busca": "jiraiya sage mode toads on shoulders",
    "cena": 6,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_085.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_085.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya com os sapos fundidos nos ombros (ep. 131)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya com os sapos fundidos nos ombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya nunca dominou o Modo Sábio sozinho.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya com os sapos fundidos nos ombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya nunca dominou o Modo Sábio sozinho.\"",
+   "faltaOk": true
   },
   {
    "n": 86,
@@ -2271,11 +1948,14 @@
    "midia": "Naruto em Modo Sábio completo; texto grande",
    "busca": "naruto sage mode perfect",
    "cena": 6,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_092.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_092.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto em Modo Sábio completo; texto grande",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Sábio completo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"terminou. O aluno completou o mestre.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Sábio completo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"terminou. O aluno completou o mestre.\"",
+   "faltaOk": true
   },
   {
    "n": 93,
@@ -2353,11 +2033,14 @@
    "midia": "Minato e Kushina com o Jiraiya escolhendo o nome (cap. 382 / ep. 133)",
    "busca": "minato kushina name naruto jiraiya book",
    "cena": 7,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_098.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_098.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Minato e Kushina com o Jiraiya escolhendo o nome (cap. 382 / ep. 133)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato e Kushina com o Jiraiya escolhendo o nome. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Foi daí que veio o nome dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato e Kushina com o Jiraiya escolhendo o nome. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Foi daí que veio o nome dele.\"",
+   "faltaOk": true
   },
   {
    "n": 99,
@@ -2366,11 +2049,14 @@
    "midia": "Bebê Naruto",
    "busca": "baby naruto minato kushina",
    "cena": 7,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_099.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_099.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Bebê Naruto",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Bebê Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato e a Kushina deram o nome do herói pro\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Bebê Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato e a Kushina deram o nome do herói pro\"",
+   "faltaOk": true
   },
   {
    "n": 100,
@@ -2423,11 +2109,14 @@
    "midia": "Seis Caminhos nos portões de Konoha (ep. 157 / cap. 418)",
    "busca": "pain arrives konoha gate",
    "cena": 7,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_103.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_103.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Seis Caminhos nos portões de Konoha (ep. 157 / cap. 418)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Seis Caminhos nos portões de Konoha. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Pain já estava entrando em Konoha.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Seis Caminhos nos portões de Konoha. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Pain já estava entrando em Konoha.\"",
+   "faltaOk": true
   },
   {
    "n": 104,
@@ -2509,11 +2198,14 @@
    "midia": "Kakashi com o Sharingan analisando o Shinra Tensei (ep. 159)",
    "busca": "kakashi sharingan analyzes pain",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_109.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_109.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Kakashi com o Sharingan analisando o Shinra Tensei (ep. 159)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi com o Sharingan analisando o Shinra Tensei. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e descobre o ponto fraco: depois de usar o poder,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi com o Sharingan analisando o Shinra Tensei. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e descobre o ponto fraco: depois de usar o poder,\"",
+   "faltaOk": true
   },
   {
    "n": 110,
@@ -2522,11 +2214,14 @@
    "midia": "Deva no intervalo de recarga (ep. 159 / cap. 423)",
    "busca": "deva path shinra tensei interval",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_110.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_110.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Deva no intervalo de recarga (ep. 159 / cap. 423)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva no intervalo de recarga. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele precisa de uns segundos pra recarregar.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Deva no intervalo de recarga. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele precisa de uns segundos pra recarregar.\"",
+   "faltaOk": true
   },
   {
    "n": 111,
@@ -2591,11 +2286,14 @@
    "midia": "Kakashi morto, sentado nos escombros (ep. 159 / cap. 424)",
    "busca": "kakashi death sitting debris",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_115.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_115.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Kakashi morto, sentado nos escombros (ep. 159 / cap. 424)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi morto, sentado nos escombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi morre ali, sentado nos escombros.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi morto, sentado nos escombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi morre ali, sentado nos escombros.\"",
+   "faltaOk": true
   },
   {
    "n": 116,
@@ -2632,11 +2330,14 @@
    "midia": "Código nas costas do Fukasaku",
    "busca": "jiraiya code fukasaku",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_118.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_118.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Código nas costas do Fukasaku",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"novo vai usar. O Jiraiya deixou o código.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Código nas costas do Fukasaku. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"novo vai usar. O Jiraiya deixou o código.\"",
+   "faltaOk": true
   },
   {
    "n": 119,
@@ -2645,11 +2346,14 @@
    "midia": "Chouji entregando o relatório à Tsunade (ep. 160 / cap. 427)",
    "busca": "choji tells tsunade deva path ability",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_119.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_119.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Chouji entregando o relatório à Tsunade (ep. 160 / cap. 427)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Chouji entregando o relatório à Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Kakashi deixou o ponto fraco do Deva.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Chouji entregando o relatório à Tsunade. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Kakashi deixou o ponto fraco do Deva.\"",
+   "faltaOk": true
   },
   {
    "n": 120,
@@ -2715,11 +2419,14 @@
    "midia": "Sakumo em ação com a espada (flashback)",
    "busca": "sakumo hatake white fang sword",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_124.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_124.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Sakumo em ação com a espada (flashback)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Sakumo em ação com a espada (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Canino Branco da Folha.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Sakumo em ação com a espada (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"o Canino Branco da Folha.\"",
+   "faltaOk": true
   },
   {
    "n": 125,
@@ -2784,11 +2491,14 @@
    "midia": "Kakashi e Sakumo sentados na fogueira (ep. 160)",
    "busca": "kakashi sakumo campfire talk",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_129.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_129.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Kakashi e Sakumo sentados na fogueira (ep. 160)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo sentados na fogueira. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que o filho conte a história dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo sentados na fogueira. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que o filho conte a história dele.\"",
+   "faltaOk": true
   },
   {
    "n": 130,
@@ -2810,11 +2520,14 @@
    "midia": "Destruição no meio da vila",
    "busca": "konoha destroyed pain invasion",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_131.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_131.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Destruição no meio da vila",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Destruição no meio da vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"No meio de uma invasão, com a vila caindo,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Destruição no meio da vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"No meio de uma invasão, com a vila caindo,\"",
+   "faltaOk": true
   },
   {
    "n": 132,
@@ -2823,11 +2536,14 @@
    "midia": "Kakashi e Sakumo, plano fechado",
    "busca": "kakashi sakumo conversation",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_132.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_132.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Kakashi e Sakumo, plano fechado",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo, plano fechado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele para tudo pra mostrar um filho conversando com o pai\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi e Sakumo, plano fechado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele para tudo pra mostrar um filho conversando com o pai\"",
+   "faltaOk": true
   },
   {
    "n": 133,
@@ -2862,11 +2578,14 @@
    "midia": "Kakashi sorrindo debaixo da máscara",
    "busca": "kakashi smile mask",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_135.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_135.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Kakashi sorrindo debaixo da máscara",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi sorrindo debaixo da máscara. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi é o primeiro a mostrar o caminho.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi sorrindo debaixo da máscara. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi é o primeiro a mostrar o caminho.\"",
+   "faltaOk": true
   },
   {
    "n": 136,
@@ -2918,11 +2637,14 @@
    "midia": "Fumaça na cratera, sapo gigante surgindo (ep. 162 / cap. 430)",
    "busca": "naruto arrives konoha toads",
    "cena": 9,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_139.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_139.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Fumaça na cratera, sapo gigante surgindo (ep. 162 / cap. 430)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fumaça na cratera, sapo gigante surgindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E foi exatamente nessa hora que o Naruto chegou.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Fumaça na cratera, sapo gigante surgindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E foi exatamente nessa hora que o Naruto chegou.\"",
+   "faltaOk": true
   },
   {
    "n": 140,
@@ -2931,11 +2653,14 @@
    "midia": "Naruto em cima dos sapos gigantes (ep. 162-163 / cap. 430)",
    "busca": "naruto sage mode arrives toads konoha",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_140.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_140.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto em cima dos sapos gigantes (ep. 162-163 / cap. 430)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em cima dos sapos gigantes. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele aparece em cima dos sapos gigantes,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em cima dos sapos gigantes. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele aparece em cima dos sapos gigantes,\"",
+   "faltaOk": true
   },
   {
    "n": 141,
@@ -2957,11 +2682,14 @@
    "midia": "Close triste do Naruto (ep. 163)",
    "busca": "naruto senses kakashi death",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_142.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_142.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close triste do Naruto (ep. 163)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close triste do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Procura o do Kakashi. Não acha.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close triste do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Procura o do Kakashi. Não acha.\"",
+   "faltaOk": true
   },
   {
    "n": 143,
@@ -2970,11 +2698,14 @@
    "midia": "Naruto dizendo \"entendi\" (ep. 163)",
    "busca": "naruto i see kakashi",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_143.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_143.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto dizendo \"entendi\" (ep. 163)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto dizendo \"entendi\". Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"\"Entendi\", é tudo que ele fala.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto dizendo \"entendi\". Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"\"Entendi\", é tudo que ele fala.\"",
+   "faltaOk": true
   },
   {
    "n": 144,
@@ -3041,11 +2772,14 @@
    "midia": "Naruto acertando o Naraka; corpos no chão; texto grande (cap. 433)",
    "busca": "naruto defeats naraka path",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_148.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_148.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto acertando o Naraka; corpos no chão; texto grande (cap. 433)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto acertando o Naraka; corpos no chão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que consertava os outros. Cinco corpos. Cinco quedas.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto acertando o Naraka; corpos no chão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que consertava os outros. Cinco corpos. Cinco quedas.\"",
+   "faltaOk": true
   },
   {
    "n": 149,
@@ -3067,11 +2801,14 @@
    "midia": "Jiraiya em Modo Sábio (comparação)",
    "busca": "jiraiya sage mode",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_150.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_150.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya em Modo Sábio (comparação)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya em Modo Sábio (comparação). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Modo Sábio veio dos sapos do Jiraiya.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya em Modo Sábio (comparação). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Modo Sábio veio dos sapos do Jiraiya.\"",
+   "faltaOk": true
   },
   {
    "n": 151,
@@ -3110,11 +2847,14 @@
    "midia": "Close nas hastes pretas",
    "busca": "pain black receivers chakra rods",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_153.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_153.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close nas hastes pretas",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nas hastes pretas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"eram controlados de longe por aquelas hastes pretas.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close nas hastes pretas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"eram controlados de longe por aquelas hastes pretas.\"",
+   "faltaOk": true
   },
   {
    "n": 154,
@@ -3123,11 +2863,14 @@
    "midia": "Lugar vazio no campo de batalha, vento",
    "busca": "empty battlefield konoha",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_154.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_154.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Lugar vazio no campo de batalha, vento",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Lugar vazio no campo de batalha, vento. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya não estava no campo de batalha.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Lugar vazio no campo de batalha, vento. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya não estava no campo de batalha.\"",
+   "faltaOk": true
   },
   {
    "n": 155,
@@ -3204,11 +2947,14 @@
    "midia": "Close no rosto do Deva",
    "busca": "deva path face close",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_160.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_160.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close no rosto do Deva",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no rosto do Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E tem um detalhe cruel aqui.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close no rosto do Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E tem um detalhe cruel aqui.\"",
+   "faltaOk": true
   },
   {
    "n": 161,
@@ -3247,11 +2993,14 @@
    "midia": "Split: Yahiko sorrindo | Deva frio",
    "busca": "yahiko deva path comparison",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_163.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_163.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Split: Yahiko sorrindo | Deva frio",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Yahiko sorrindo | Deva frio. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato usa o rosto de quem ele mais amou pra\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Split: Yahiko sorrindo | Deva frio. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato usa o rosto de quem ele mais amou pra\"",
+   "faltaOk": true
   },
   {
    "n": 164,
@@ -3273,11 +3022,14 @@
    "midia": "Hinata observando de longe, preocupada (ep. 165-166)",
    "busca": "hinata watches naruto pinned",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_165.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_165.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Hinata observando de longe, preocupada (ep. 165-166)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata observando de longe, preocupada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o pior ainda estava por vir.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata observando de longe, preocupada. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o pior ainda estava por vir.\"",
+   "faltaOk": true
   },
   {
    "n": 166,
@@ -3340,11 +3092,14 @@
    "midia": "Flashback: Naruto sorrindo visto pela Hinata (ep. 166)",
    "busca": "naruto smile hinata flashback",
    "cena": 11,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_170.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_170.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Flashback: Naruto sorrindo visto pela Hinata (ep. 166)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Naruto sorrindo visto pela Hinata. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Que o sorriso dele salvou ela.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Naruto sorrindo visto pela Hinata. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Que o sorriso dele salvou ela.\"",
+   "faltaOk": true
   },
   {
    "n": 171,
@@ -3392,11 +3147,14 @@
    "midia": "Hinata dizendo que não desiste (ep. 166)",
    "busca": "hinata never give up nindo",
    "cena": 11,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_174.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_174.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Hinata dizendo que não desiste (ep. 166)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata dizendo que não desiste. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dizendo que não vai desistir, que esse é o jeito ninja\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata dizendo que não desiste. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"dizendo que não vai desistir, que esse é o jeito ninja\"",
+   "faltaOk": true
   },
   {
    "n": 175,
@@ -3418,11 +3176,14 @@
    "midia": "Hinata caída; olhos do Naruto mudando (ep. 166)",
    "busca": "hinata falls naruto rage",
    "cena": 11,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_176.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_176.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Hinata caída; olhos do Naruto mudando (ep. 166)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata caída; olhos do Naruto mudando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E a Hinata para de se mexer.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Hinata caída; olhos do Naruto mudando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E a Hinata para de se mexer.\"",
+   "faltaOk": true
   },
   {
    "n": 177,
@@ -3457,11 +3218,14 @@
    "midia": "Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico)",
    "busca": "naruto nindo never go back on my word",
    "cena": 11,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_179.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_179.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"fundo do lago. Virou o jeito ninja do Naruto.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"fundo do lago. Virou o jeito ninja do Naruto.\"",
+   "faltaOk": true
   },
   {
    "n": 180,
@@ -3499,11 +3263,14 @@
    "midia": "Naruto em Modo Seis Caudas (ep. 167 / cap. 437-438)",
    "busca": "naruto six tails pain",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_182.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_182.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto em Modo Seis Caudas (ep. 167 / cap. 437-438)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Seis Caudas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto perde o controle. Seis caudas.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto em Modo Seis Caudas. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto perde o controle. Seis caudas.\"",
+   "faltaOk": true
   },
   {
    "n": 183,
@@ -3557,11 +3324,14 @@
    "midia": "Mão do Naruto puxando o selo (cap. 439)",
    "busca": "naruto tears seal kyuubi",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_186.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_186.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Mão do Naruto puxando o selo (cap. 439)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Naruto puxando o selo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A mão do Naruto vai até ele...\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Naruto puxando o selo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A mão do Naruto vai até ele...\"",
+   "faltaOk": true
   },
   {
    "n": 187,
@@ -3570,11 +3340,14 @@
    "midia": "Mão do Minato segurando o braço (ep. 167-168)",
    "busca": "minato stops naruto seal hand",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_187.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_187.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Mão do Minato segurando o braço (ep. 167-168)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Minato segurando o braço. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e outra mão segura o braço dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Mão do Minato segurando o braço. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"e outra mão segura o braço dele.\"",
+   "faltaOk": true
   },
   {
    "n": 188,
@@ -3583,11 +3356,14 @@
    "midia": "Minato aparecendo, close; texto grande (ep. 168 / cap. 440)",
    "busca": "minato appears naruto seal",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_188.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_188.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Minato aparecendo, close; texto grande (ep. 168 / cap. 440)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato aparecendo, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É o Quarto Hokage. O pai dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato aparecendo, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"É o Quarto Hokage. O pai dele.\"",
+   "faltaOk": true
   },
   {
    "n": 189,
@@ -3624,11 +3400,14 @@
    "midia": "Minato e Naruto frente a frente (ep. 168)",
    "busca": "minato naruto first meeting",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_191.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_191.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Minato e Naruto frente a frente (ep. 168)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato e Naruto frente a frente. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E ali, depois de dezesseis anos,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato e Naruto frente a frente. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E ali, depois de dezesseis anos,\"",
+   "faltaOk": true
   },
   {
    "n": 192,
@@ -3663,11 +3442,14 @@
    "midia": "Naruto abraçando o Minato, close",
    "busca": "naruto hugs minato",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_194.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_194.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto abraçando o Minato, close",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto abraçando o Minato, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Esse é o segundo perdão do arco.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto abraçando o Minato, close. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Esse é o segundo perdão do arco.\"",
+   "faltaOk": true
   },
   {
    "n": 195,
@@ -3717,11 +3499,14 @@
    "midia": "Abraço (perdão)",
    "busca": "naruto hug minato",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_198.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_198.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Abraço (perdão)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Abraço (perdão). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"porque é exatamente o que ele vai fazer com o Nagato.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Abraço (perdão). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"porque é exatamente o que ele vai fazer com o Nagato.\"",
+   "faltaOk": true
   },
   {
    "n": 199,
@@ -3743,11 +3528,14 @@
    "midia": "Oito Caudas destruindo tudo",
    "busca": "naruto eight tails rampage",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_200.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_200.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Oito Caudas destruindo tudo",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Oito Caudas destruindo tudo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto tinha o poder mais destrutivo da obra na mão.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Oito Caudas destruindo tudo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Naruto tinha o poder mais destrutivo da obra na mão.\"",
+   "faltaOk": true
   },
   {
    "n": 201,
@@ -3784,11 +3572,14 @@
    "midia": "Pain Deva falando de dor",
    "busca": "pain know pain",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_203.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_203.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Pain Deva falando de dor",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva falando de dor. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"se o Naruto ganhasse no ódio,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva falando de dor. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"se o Naruto ganhasse no ódio,\"",
+   "faltaOk": true
   },
   {
    "n": 204,
@@ -3810,11 +3601,14 @@
    "midia": "Minato com a mão na cabeça do Naruto (ep. 168)",
    "busca": "minato believes in naruto",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_205.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_205.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Minato com a mão na cabeça do Naruto (ep. 168)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato com a mão na cabeça do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato diz que acredita no filho,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato com a mão na cabeça do Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Minato diz que acredita no filho,\"",
+   "faltaOk": true
   },
   {
    "n": 206,
@@ -3823,11 +3617,14 @@
    "midia": "Minato refazendo o selo e sumindo (ep. 168 / cap. 440)",
    "busca": "minato restores seal disappears",
    "cena": 12,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_206.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_206.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Minato refazendo o selo e sumindo (ep. 168 / cap. 440)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato refazendo o selo e sumindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"conserta o selo e desaparece. Deixando o Naruto com a mesma\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Minato refazendo o selo e sumindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"conserta o selo e desaparece. Deixando o Naruto com a mesma\"",
+   "faltaOk": true
   },
   {
    "n": 207,
@@ -3864,11 +3661,14 @@
    "midia": "Clones protegendo o original (ep. 169 / cap. 442)",
    "busca": "naruto shadow clones vs shinra tensei",
    "cena": 13,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_209.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_209.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Clones protegendo o original (ep. 169 / cap. 442)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Clones protegendo o original. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sobreviveu. Com clones e um Rasengan,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Clones protegendo o original. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sobreviveu. Com clones e um Rasengan,\"",
+   "faltaOk": true
   },
   {
    "n": 210,
@@ -3877,11 +3677,14 @@
    "midia": "Rasengan no Deva; corpos no chão (ep. 169 / cap. 442)",
    "busca": "naruto rasengan deva path final",
    "cena": 13,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_210.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_210.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Rasengan no Deva; corpos no chão (ep. 169 / cap. 442)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Rasengan no Deva; corpos no chão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"derruba o Deva. Os seis corpos estão no chão.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Rasengan no Deva; corpos no chão. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"derruba o Deva. Os seis corpos estão no chão.\"",
+   "faltaOk": true
   },
   {
    "n": 211,
@@ -3890,11 +3693,14 @@
    "midia": "Close do Naruto: não acabou",
    "busca": "naruto pain still alive",
    "cena": 13,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_211.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_211.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close do Naruto: não acabou",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Naruto: não acabou. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Pain continua vivo.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Naruto: não acabou. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Pain continua vivo.\"",
+   "faltaOk": true
   },
   {
    "n": 212,
@@ -3957,11 +3763,14 @@
    "midia": "Naruto indo sozinho pela floresta",
    "busca": "naruto walks alone to nagato",
    "cena": 13,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_216.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_216.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto indo sozinho pela floresta",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto indo sozinho pela floresta. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele diz não. Vai sozinho. Ele quer conversar.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto indo sozinho pela floresta. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ele diz não. Vai sozinho. Ele quer conversar.\"",
+   "faltaOk": true
   },
   {
    "n": 217,
@@ -4097,11 +3906,14 @@
    "midia": "Nagato tentando puxar o Naruto (ep. 170 / cap. 444)",
    "busca": "nagato tries capture naruto",
    "cena": 14,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_226.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_226.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato tentando puxar o Naruto (ep. 170 / cap. 444)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato tentando puxar o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato tenta capturar o Naruto uma última vez.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato tentando puxar o Naruto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato tenta capturar o Naruto uma última vez.\"",
+   "faltaOk": true
   },
   {
    "n": 227,
@@ -4151,11 +3963,14 @@
    "midia": "Close do Nagato magro",
    "busca": "nagato thin body",
    "cena": 14,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_230.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_230.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close do Nagato magro",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Nagato magro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E de perto, o deus era isso:\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close do Nagato magro. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E de perto, o deus era isso:\"",
+   "faltaOk": true
   },
   {
    "n": 231,
@@ -4177,11 +3992,14 @@
    "midia": "Árvore por dentro, escura; máquina vazia",
    "busca": "nagato machine inside paper tree",
    "cena": 14,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_232.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_232.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Árvore por dentro, escura; máquina vazia",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Árvore por dentro, escura; máquina vazia. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"escondido dentro de uma árvore. Toda aquela força era só uma casca.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Árvore por dentro, escura; máquina vazia. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"escondido dentro de uma árvore. Toda aquela força era só uma casca.\"",
+   "faltaOk": true
   },
   {
    "n": 233,
@@ -4216,11 +4034,14 @@
    "midia": "Nagato começa a contar (ep. 171)",
    "busca": "nagato tells his past",
    "cena": 14,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_235.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_235.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato começa a contar (ep. 171)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato começa a contar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"quer entender. E o Nagato conta.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato começa a contar. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"quer entender. E o Nagato conta.\"",
+   "faltaOk": true
   },
   {
    "n": 236,
@@ -4272,11 +4093,14 @@
    "midia": "Nagato se tornando Pain",
    "busca": "nagato becomes pain",
    "cena": 14,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_239.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_239.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato se tornando Pain",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato se tornando Pain. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"se o mundo só aprende pela dor,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato se tornando Pain. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"se o mundo só aprende pela dor,\"",
+   "faltaOk": true
   },
   {
    "n": 240,
@@ -4352,11 +4176,14 @@
    "midia": "Naruto falando com firmeza (ep. 174 / cap. 448)",
    "busca": "naruto speech nagato",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_245.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_245.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto falando com firmeza (ep. 174 / cap. 448)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto falando com firmeza. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E repete o que o herói diz:\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto falando com firmeza. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E repete o que o herói diz:\"",
+   "faltaOk": true
   },
   {
    "n": 246,
@@ -4391,11 +4218,14 @@
    "midia": "Nagato congelado, olhos arregalados (ep. 174)",
    "busca": "nagato shocked naruto words",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_248.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_248.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato congelado, olhos arregalados (ep. 174)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato congelado, olhos arregalados. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato congela. Porque conhece essa frase.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato congelado, olhos arregalados. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Nagato congela. Porque conhece essa frase.\"",
+   "faltaOk": true
   },
   {
    "n": 249,
@@ -4404,11 +4234,14 @@
    "midia": "Flashback: Nagato menino com o Jiraiya (ep. 174 / cap. 448)",
    "busca": "young nagato jiraiya flashback book",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_249.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_249.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Flashback: Nagato menino com o Jiraiya (ep. 174 / cap. 448)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Nagato menino com o Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ela era dele. Anos antes, ainda menino,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Flashback: Nagato menino com o Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Ela era dele. Anos antes, ainda menino,\"",
+   "faltaOk": true
   },
   {
    "n": 250,
@@ -4456,11 +4289,14 @@
    "midia": "Nagato emocionado",
    "busca": "nagato tears naruto",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_253.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_253.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato emocionado",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato emocionado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um herói chamado Naruto.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato emocionado. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Um herói chamado Naruto.\"",
+   "faltaOk": true
   },
   {
    "n": 254,
@@ -4469,11 +4305,14 @@
    "midia": "Nagato e Naruto frente a frente, plano aberto",
    "busca": "nagato naruto face to face",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_254.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_254.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato e Naruto frente a frente, plano aberto",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato e Naruto frente a frente, plano aberto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora para e pensa no tamanho disso.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato e Naruto frente a frente, plano aberto. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora para e pensa no tamanho disso.\"",
+   "faltaOk": true
   },
   {
    "n": 255,
@@ -4548,11 +4387,14 @@
    "midia": "Jiraiya sorrindo (flashback)",
    "busca": "jiraiya smile flashback",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_260.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_260.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya sorrindo (flashback)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya sorrindo (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Pra mim, esse é o detalhe mais genial do arco.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya sorrindo (flashback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Pra mim, esse é o detalhe mais genial do arco.\"",
+   "faltaOk": true
   },
   {
    "n": 261,
@@ -4574,11 +4416,14 @@
    "midia": "Livro fechado na mesa",
    "busca": "jiraiya book closed",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_262.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_262.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Livro fechado na mesa",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Livro fechado na mesa. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sem nunca saber disso.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Livro fechado na mesa. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sem nunca saber disso.\"",
+   "faltaOk": true
   },
   {
    "n": 263,
@@ -4626,11 +4471,14 @@
    "midia": "Naruto sorrindo de leve, decidido",
    "busca": "naruto sequel jiraiya book",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_266.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_266.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto sorrindo de leve, decidido",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sorrindo de leve, decidido. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele vai ser a continuação.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto sorrindo de leve, decidido. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"ele vai ser a continuação.\"",
+   "faltaOk": true
   },
   {
    "n": 267,
@@ -4652,11 +4500,14 @@
    "midia": "Konan protestando (ep. 174 / cap. 449)",
    "busca": "konan stop nagato",
    "cena": 16,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_268.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_268.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Konan protestando (ep. 174 / cap. 449)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konan protestando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Konan tenta impedir. Ele faz mesmo assim.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konan protestando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Konan tenta impedir. Ele faz mesmo assim.\"",
+   "faltaOk": true
   },
   {
    "n": 269,
@@ -4678,11 +4529,14 @@
    "midia": "Luzes sobre Konoha; Nagato de cabelo branco (ep. 175 / cap. 449)",
    "busca": "rinne tensei konoha nagato white hair",
    "cena": 16,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_270.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_270.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Luzes sobre Konoha; Nagato de cabelo branco (ep. 175 / cap. 449)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Luzes sobre Konoha; Nagato de cabelo branco. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que matou em Konoha. O cabelo dele fica branco.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Luzes sobre Konoha; Nagato de cabelo branco. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"que matou em Konoha. O cabelo dele fica branco.\"",
+   "faltaOk": true
   },
   {
    "n": 271,
@@ -4691,11 +4545,14 @@
    "midia": "Nagato enfraquecendo",
    "busca": "nagato dying",
    "cena": 16,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_271.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_271.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato enfraquecendo",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato enfraquecendo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O corpo não aguenta.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato enfraquecendo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O corpo não aguenta.\"",
+   "faltaOk": true
   },
   {
    "n": 272,
@@ -4743,11 +4600,14 @@
    "midia": "Shizune e Fukasaku acordando (ep. 175)",
    "busca": "shizune fukasaku revived",
    "cena": 16,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_275.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_275.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Shizune e Fukasaku acordando (ep. 175)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shizune e Fukasaku acordando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Shizune volta. O Fukasaku volta.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shizune e Fukasaku acordando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Shizune volta. O Fukasaku volta.\"",
+   "faltaOk": true
   },
   {
    "n": 276,
@@ -4879,11 +4739,14 @@
    "midia": "Pain Deva",
    "busca": "pain deva path",
    "cena": 16,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_285.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_285.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Pain Deva",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o capítulo em que o Naruto dá a resposta dele\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o capítulo em que o Naruto dá a resposta dele\"",
+   "faltaOk": true
   },
   {
    "n": 286,
@@ -4918,11 +4781,14 @@
    "midia": "Konan envolvendo os corpos em papel (ep. 175 / cap. 449)",
    "busca": "konan wraps nagato yahiko paper",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_288.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_288.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Konan envolvendo os corpos em papel (ep. 175 / cap. 449)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konan envolvendo os corpos em papel. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Konan envolve os corpos do Nagato e do Yahiko em\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Konan envolvendo os corpos em papel. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"A Konan envolve os corpos do Nagato e do Yahiko em\"",
+   "faltaOk": true
   },
   {
    "n": 289,
@@ -4946,11 +4812,14 @@
    "midia": "Close da Konan falando (ep. 175)",
    "busca": "konan believes in naruto",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_290.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_290.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Close da Konan falando (ep. 175)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close da Konan falando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"de papel. Diz que o Nagato acreditou nele,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Close da Konan falando. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"de papel. Diz que o Nagato acreditou nele,\"",
+   "faltaOk": true
   },
   {
    "n": 291,
@@ -5013,11 +4882,14 @@
    "midia": "Moradores correndo e gritando o nome dele (ep. 175 / cap. 450)",
    "busca": "konoha villagers cheer naruto",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_295.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_295.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Moradores correndo e gritando o nome dele (ep. 175 / cap. 450)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Moradores correndo e gritando o nome dele. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"agora corre na direção dele, gritando o nome dele.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Moradores correndo e gritando o nome dele. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"agora corre na direção dele, gritando o nome dele.\"",
+   "faltaOk": true
   },
   {
    "n": 296,
@@ -5067,11 +4939,14 @@
    "midia": "Shinra Tensei destruindo a vila (callback)",
    "busca": "shinra tensei konoha",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_299.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_299.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Shinra Tensei destruindo a vila (callback)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shinra Tensei destruindo a vila (callback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E quem entregou isso pra ele,\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Shinra Tensei destruindo a vila (callback). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E quem entregou isso pra ele,\"",
+   "faltaOk": true
   },
   {
    "n": 300,
@@ -5080,11 +4955,14 @@
    "midia": "Pain Deva de costas para a vila destruída",
    "busca": "pain deva konoha ruins",
    "cena": 17,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_300.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_300.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Pain Deva de costas para a vila destruída",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva de costas para a vila destruída. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sem querer, foi o homem que destruiu a vila.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Pain Deva de costas para a vila destruída. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"sem querer, foi o homem que destruiu a vila.\"",
+   "faltaOk": true
   },
   {
    "n": 301,
@@ -5093,11 +4971,14 @@
    "midia": "Lago de Amegakure, chuva fina (callback do gancho)",
    "busca": "amegakure lake rain",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_301.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_301.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Lago de Amegakure, chuva fina (callback do gancho)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Lago de Amegakure, chuva fina (callback do gancho). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora volta comigo lá pro lago.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Lago de Amegakure, chuva fina (callback do gancho). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora volta comigo lá pro lago.\"",
+   "faltaOk": true
   },
   {
    "n": 302,
@@ -5119,11 +5000,14 @@
    "midia": "Jiraiya sorrindo",
    "busca": "jiraiya smile",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_303.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_303.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya sorrindo",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya sorrindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Mas olha o que saiu daquela luta.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya sorrindo. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Mas olha o que saiu daquela luta.\"",
+   "faltaOk": true
   },
   {
    "n": 304,
@@ -5278,11 +5162,14 @@
    "midia": "Jiraiya e Naruto juntos; texto grande",
    "busca": "jiraiya naruto together",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_315.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_315.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Jiraiya e Naruto juntos; texto grande",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya e Naruto juntos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya perdeu a luta. Mas venceu o Pain.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Jiraiya e Naruto juntos. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"O Jiraiya perdeu a luta. Mas venceu o Pain.\"",
+   "faltaOk": true
   },
   {
    "n": 316,
@@ -5320,11 +5207,14 @@
    "midia": "Naruto adulto, Hokage, olhando a vila",
    "busca": "naruto hokage village",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_318.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_318.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto adulto, Hokage, olhando a vila",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto adulto, Hokage, olhando a vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem escreveu foi o próprio Naruto.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto adulto, Hokage, olhando a vila. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Quem escreveu foi o próprio Naruto.\"",
+   "faltaOk": true
   },
   {
    "n": 319,
@@ -5347,11 +5237,14 @@
    "midia": "Naruto lutando contra o Pain",
    "busca": "naruto vs pain",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_320.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_320.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto lutando contra o Pain",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto lutando contra o Pain. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Na minha opinião, o Naruto até podia ter vencido.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto lutando contra o Pain. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Na minha opinião, o Naruto até podia ter vencido.\"",
+   "faltaOk": true
   },
   {
    "n": 321,
@@ -5373,11 +5266,14 @@
    "midia": "Nagato chorando pelo Yahiko",
    "busca": "nagato crying yahiko",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_322.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_322.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Nagato chorando pelo Yahiko",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato chorando pelo Yahiko. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"mestre, ele não saberia o que o Nagato sentiu.\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Nagato chorando pelo Yahiko. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"mestre, ele não saberia o que o Nagato sentiu.\"",
+   "faltaOk": true
   },
   {
    "n": 323,
@@ -5412,11 +5308,14 @@
    "midia": "Naruto e Jiraiya (imagem afetiva)",
    "busca": "naruto jiraiya emotional",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_325.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_325.jpg"
+   ],
+   "status": "⚠️ imagem nova do Claude: confira",
    "falta": "Naruto e Jiraiya (imagem afetiva)",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto e Jiraiya (imagem afetiva). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E você? Qual desses detalhes você já tinha percebido?\""
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Naruto e Jiraiya (imagem afetiva). Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E você? Qual desses detalhes você já tinha percebido?\"",
+   "faltaOk": true
   },
   {
    "n": 326,
