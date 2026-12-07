@@ -232,6 +232,11 @@
    "txt": "Imagem da cena 53 recebida",
    "ok": true,
    "hora": "18:44"
+  },
+  {
+   "txt": "Imagem da cena 64 recebida",
+   "ok": true,
+   "hora": "18:47"
   }
  ],
  "storyboard": [
@@ -1232,11 +1237,15 @@
    "midia": "A foto/papel com o código do Jiraiya: números escritos à mão (9 31 8 / 106 7 / 207 15) em cima de uma mesa da sala de decifração de Konoha, com papéis e livros em volta.",
    "busca": "jiraiya code decryption konoha naruto shippuden 154",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena64_62695_1000625324.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena64_62695_1000625324.png"
+   ],
+   "status": "imagem sua recebida",
    "falta": "A foto/papel com o código do Jiraiya: números escritos à mão (9 31 8 / 106 7 / 207 15) em cima de uma mesa da sala de decifração de Konoha, com papéis e livros em volta.",
-   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. A foto/papel com o código do Jiraiya: números escritos à mão (9 31 8 / 106 7 / 207 15) em cima de uma mesa da sala de decifração de Konoha, com papéis e livros em volta."
+   "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime), formato horizontal 16:9, sem texto. A foto/papel com o código do Jiraiya: números escritos à mão (9 31 8 / 106 7 / 207 15) em cima de uma mesa da sala de decifração de Konoha, com papéis e livros em volta.",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 65,
