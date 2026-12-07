@@ -14,10 +14,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 3 (0:06) – Superfície do lago fechando sobre o corpo, só bolhas; texto grande",
-   "ok": false
-  },
-  {
    "texto": "Imagem 6 (0:15) – Jiraiya diante do Pain Deva no alto da torre (ep. 130 / cap. 373)",
    "ok": false
   },
@@ -55,10 +51,6 @@
   },
   {
    "texto": "Imagem 22 (1:07) – Pain Deva de pé sobre o Jiraiya ferido (ep. 133)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 24 (1:15) – Split: Nagato criança | Pain adulto; texto grande",
    "ok": false
   },
   {
@@ -122,10 +114,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 45 (2:18) – Lago vazio na chuva",
-   "ok": false
-  },
-  {
    "texto": "Imagem 46 (2:21) – Pain indo embora na chuva (ep. 133)",
    "ok": false
   },
@@ -158,10 +146,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 55 (2:48) – Metade do picolé derretendo; texto grande",
-   "ok": false
-  },
-  {
    "texto": "Imagem 56 (2:50) – Shikamaru chegando para falar com o Naruto (ep. 153 / cap. 406)",
    "ok": false
   },
@@ -171,10 +155,6 @@
   },
   {
    "texto": "Imagem 62 (3:11) – Naruto sozinho, punho fechado",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 63 (3:15) – Split: Shikamaru vingança | Naruto diante do Nagato",
    "ok": false
   },
   {
@@ -219,10 +199,6 @@
   },
   {
    "texto": "Imagem 75 (3:51) – Nagato criança protegendo Yahiko e Konan (flashback ep. 128-129)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 77 (3:58) – Silhueta da árvore de papel ao longe",
    "ok": false
   },
   {
@@ -294,10 +270,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 101 (5:20) – Livro brilhando, símbolo de arma",
-   "ok": false
-  },
-  {
    "texto": "Imagem 103 (5:28) – Seis Caminhos nos portões de Konoha (ep. 157 / cap. 418)",
    "ok": false
   },
@@ -335,10 +307,6 @@
   },
   {
    "texto": "Imagem 119 (6:18) – Chouji entregando o relatório à Tsunade (ep. 160 / cap. 427)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 120 (6:21) – Jiraiya e Kakashi de costas, lado a lado; texto grande",
    "ok": false
   },
   {
@@ -434,10 +402,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 155 (8:12) – Silhueta do Jiraiya atrás do Naruto",
-   "ok": false
-  },
-  {
    "texto": "Imagem 157 (8:17) – Deva puxando o Naruto; Fukasaku morto (ep. 165 / cap. 435)",
    "ok": false
   },
@@ -515,10 +479,6 @@
   },
   {
    "texto": "Imagem 179 (9:27) – Naruto genin: \"não volto atrás na minha palavra\" (Naruto clássico)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 181 (9:34) – Montagem Jiraiya → Naruto → Hinata; texto grande",
    "ok": false
   },
   {
@@ -642,14 +602,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 220 (11:38) – Split: Nagato chorando | Naruto chorando",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 221 (11:42) – Encruzilhada na floresta",
-   "ok": false
-  },
-  {
    "texto": "Imagem 222 (11:44) – Árvore gigante de papel da Konan (ep. 170 / cap. 443-444)",
    "ok": false
   },
@@ -759,10 +711,6 @@
   },
   {
    "texto": "Imagem 256 (13:24) – Nagato menino falando (flashback)",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 257 (13:27) – Linha ligando Nagato → livro → Naruto",
    "ok": false
   },
   {
@@ -966,10 +914,6 @@
    "ok": false
   },
   {
-   "texto": "Imagem 314 (16:28) – Livro inacabado, páginas em branco",
-   "ok": false
-  },
-  {
    "texto": "Imagem 315 (16:29) – Jiraiya e Naruto juntos; texto grande",
    "ok": false
   },
@@ -978,15 +922,7 @@
    "ok": false
   },
   {
-   "texto": "Imagem 317 (16:36) – Capa \"A História de Naruto Uzumaki\"",
-   "ok": false
-  },
-  {
    "texto": "Imagem 318 (16:40) – Naruto adulto, Hokage, olhando a vila",
-   "ok": false
-  },
-  {
-   "texto": "Imagem 319 (16:42) – Jiraiya vivo ao lado do Naruto (cena imaginada)",
    "ok": false
   },
   {
@@ -1027,6 +963,11 @@
    "txt": "Roteiro v2 recebido: 18 cenas, 327 imagens. 74 imagens do anime colocadas (confira), 17 de IA sendo geradas, 253 faltando.",
    "ok": true,
    "hora": "16:20"
+  },
+  {
+   "txt": "16 imagens de IA (estilo anime) colocadas. Confira as marcadas com ⚠️.",
+   "ok": true,
+   "hora": "16:45"
   }
  ],
  "storyboard": [
@@ -1065,11 +1006,14 @@
    "midia": "Superfície do lago fechando sobre o corpo, só bolhas; texto grande",
    "busca": "amegakure lake bubbles",
    "cena": 1,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_003.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_003.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Superfície do lago fechando sobre o corpo, só bolhas; texto grande",
-   "prompt": "Naruto anime style, dark rainy lake in a hidden rain village, bubbles rising where a body sank, gloomy blue tones, cel-shaded, no characters visible"
+   "prompt": "Naruto anime style, dark rainy lake in a hidden rain village, bubbles rising where a body sank, gloomy blue tones, cel-shaded, no characters visible",
+   "faltaOk": true
   },
   {
    "n": 4,
@@ -1358,11 +1302,14 @@
    "midia": "Split: Nagato criança | Pain adulto; texto grande",
    "busca": "nagato child vs pain comparison",
    "cena": 2,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_024.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_024.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Split: Nagato criança | Pain adulto; texto grande",
-   "prompt": "Naruto anime style split screen, left: shy red-haired boy with ringed purple eyes in the rain, right: orange-haired man with piercings and the same ringed eyes, dramatic contrast, cel-shaded"
+   "prompt": "Naruto anime style split screen, left: shy red-haired boy with ringed purple eyes in the rain, right: orange-haired man with piercings and the same ringed eyes, dramatic contrast, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 25,
@@ -1641,11 +1588,14 @@
    "midia": "Lago vazio na chuva",
    "busca": "amegakure lake empty",
    "cena": 3,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_045.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_045.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Lago vazio na chuva",
-   "prompt": "Naruto anime style, wide shot of a dark lake in a rainy industrial ninja village, heavy rain, no people, melancholic, cel-shaded"
+   "prompt": "Naruto anime style, wide shot of a dark lake in a rainy industrial ninja village, heavy rain, no people, melancholic, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 46,
@@ -1773,11 +1723,14 @@
    "midia": "Metade do picolé derretendo; texto grande",
    "busca": "naruto half popsicle",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_055.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_055.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Metade do picolé derretendo; texto grande",
-   "prompt": "Naruto anime style, close-up of a half of a blue twin popsicle melting in a boy's hand, sunset light, sad mood, cel-shaded"
+   "prompt": "Naruto anime style, close-up of a half of a blue twin popsicle melting in a boy's hand, sunset light, sad mood, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 56,
@@ -1885,11 +1838,14 @@
    "midia": "Split: Shikamaru vingança | Naruto diante do Nagato",
    "busca": "shikamaru revenge naruto forgiveness",
    "cena": 4,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_063.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_063.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Split: Shikamaru vingança | Naruto diante do Nagato",
-   "prompt": "Naruto anime style split screen, left: young ninja with spiky ponytail standing over a pit in a dark forest, right: blond ninja in orange calmly facing a frail red-haired man, contrasting cold and warm tones, cel-shaded"
+   "prompt": "Naruto anime style split screen, left: young ninja with spiky ponytail standing over a pit in a dark forest, right: blond ninja in orange calmly facing a frail red-haired man, contrasting cold and warm tones, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 64,
@@ -2071,11 +2027,14 @@
    "midia": "Silhueta da árvore de papel ao longe",
    "busca": "konan paper tree hideout",
    "cena": 5,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_077.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_077.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Silhueta da árvore de papel ao longe",
-   "prompt": "Naruto anime style, silhouette of a giant tree made of folded paper hidden in a misty forest, mysterious, soft light, cel-shaded"
+   "prompt": "Naruto anime style, silhouette of a giant tree made of folded paper hidden in a misty forest, mysterious, soft light, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 78,
@@ -2395,11 +2354,14 @@
    "midia": "Livro brilhando, símbolo de arma",
    "busca": "jiraiya book glowing",
    "cena": 7,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_101.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_101.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Livro brilhando, símbolo de arma",
-   "prompt": "Naruto anime style, an old ninja novel glowing with orange chakra light on a wooden table, giant mushrooms in the background, cel-shaded, heroic mood"
+   "prompt": "Naruto anime style, an old ninja novel glowing with orange chakra light on a wooden table, giant mushrooms in the background, cel-shaded, heroic mood",
+   "faltaOk": true
   },
   {
    "n": 102,
@@ -2658,11 +2620,14 @@
    "midia": "Jiraiya e Kakashi de costas, lado a lado; texto grande",
    "busca": "jiraiya kakashi masters",
    "cena": 8,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_120.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_120.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Jiraiya e Kakashi de costas, lado a lado; texto grande",
-   "prompt": "Naruto anime style, two ninja mentors seen from behind, one with long spiky white hair and one with silver hair and a headband, walking into a sunset, cel-shaded, nostalgic"
+   "prompt": "Naruto anime style, two ninja mentors seen from behind, one with long spiky white hair and one with silver hair and a headband, walking into a sunset, cel-shaded, nostalgic",
+   "faltaOk": true
   },
   {
    "n": 121,
@@ -3135,11 +3100,14 @@
    "midia": "Silhueta do Jiraiya atrás do Naruto",
    "busca": "jiraiya spirit behind naruto",
    "cena": 10,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_155.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_155.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Silhueta do Jiraiya atrás do Naruto",
-   "prompt": "Naruto anime style, faint translucent silhouette of a tall white-haired sage standing behind a blond ninja in sage mode amid ruins, warm light, cel-shaded, emotional"
+   "prompt": "Naruto anime style, faint translucent silhouette of a tall white-haired sage standing behind a blond ninja in sage mode amid ruins, warm light, cel-shaded, emotional",
+   "faltaOk": true
   },
   {
    "n": 156,
@@ -3483,11 +3451,14 @@
    "midia": "Montagem Jiraiya → Naruto → Hinata; texto grande",
    "busca": "jiraiya naruto hinata never give up",
    "cena": 11,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_181.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_181.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Montagem Jiraiya → Naruto → Hinata; texto grande",
-   "prompt": "Naruto anime style triptych, white-haired sage, blond boy in orange and a shy girl with lavender eyes, each with the same determined expression, warm light, cel-shaded"
+   "prompt": "Naruto anime style triptych, white-haired sage, blond boy in orange and a shy girl with lavender eyes, each with the same determined expression, warm light, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 182,
@@ -4006,11 +3977,14 @@
    "midia": "Split: Nagato chorando | Naruto chorando",
    "busca": "nagato naruto same pain",
    "cena": 13,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_220.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_220.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Split: Nagato chorando | Naruto chorando",
-   "prompt": "Naruto anime style split screen, left: red-haired boy crying in the rain, right: blond teen ninja with tears in his eyes, mirrored composition, same blue tones, cel-shaded"
+   "prompt": "Naruto anime style split screen, left: red-haired boy crying in the rain, right: blond teen ninja with tears in his eyes, mirrored composition, same blue tones, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 221,
@@ -4019,11 +3993,14 @@
    "midia": "Encruzilhada na floresta",
    "busca": "crossroads forest",
    "cena": 13,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_221.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_221.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Encruzilhada na floresta",
-   "prompt": "Naruto anime style, a forest path splitting in two directions, one dark and stormy, one lit by warm sunlight, cel-shaded, symbolic"
+   "prompt": "Naruto anime style, a forest path splitting in two directions, one dark and stormy, one lit by warm sunlight, cel-shaded, symbolic",
+   "faltaOk": true
   },
   {
    "n": 222,
@@ -4501,11 +4478,14 @@
    "midia": "Linha ligando Nagato → livro → Naruto",
    "busca": "nagato book naruto connection",
    "cena": 15,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_257.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_257.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Linha ligando Nagato → livro → Naruto",
-   "prompt": "Naruto anime style infographic, a red-haired boy on the left, an old book in the middle, a blond boy on the right, connected by a glowing orange line, simple clean composition, cel-shaded"
+   "prompt": "Naruto anime style infographic, a red-haired boy on the left, an old book in the middle, a blond boy on the right, connected by a glowing orange line, simple clean composition, cel-shaded",
+   "faltaOk": true
   },
   {
    "n": 258,
@@ -4555,7 +4535,7 @@
    "cena": 15,
    "img": "",
    "imgs": [],
-   "status": "gerando imagem IA",
+   "status": "falta imagem",
    "falta": "Jiraiya entre os dois alunos",
    "prompt": "Naruto anime style, tall white-haired sage smiling with a book in hand, a red-haired boy on one side and a blond boy on the other, warm sunset, cel-shaded, emotional"
   },
@@ -5254,11 +5234,14 @@
    "midia": "Livro inacabado, páginas em branco",
    "busca": "unfinished book",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_314.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_314.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Livro inacabado, páginas em branco",
-   "prompt": "Naruto anime style, an unfinished handwritten ninja novel with blank last pages, a brush resting on it, soft candlelight, cel-shaded, melancholic"
+   "prompt": "Naruto anime style, an unfinished handwritten ninja novel with blank last pages, a brush resting on it, soft candlelight, cel-shaded, melancholic",
+   "faltaOk": true
   },
   {
    "n": 315,
@@ -5293,11 +5276,14 @@
    "midia": "Capa \"A História de Naruto Uzumaki\"",
    "busca": "tale of naruto uzumaki book",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_317.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_317.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Capa \"A História de Naruto Uzumaki\"",
-   "prompt": "Naruto anime style, an old handmade ninja novel cover with a spiral symbol and a toad drawing, on a wooden desk with a brush and ink, soft candle light, cel-shaded, no text"
+   "prompt": "Naruto anime style, an old handmade ninja novel cover with a spiral symbol and a toad drawing, on a wooden desk with a brush and ink, soft candle light, cel-shaded, no text",
+   "faltaOk": true
   },
   {
    "n": 318,
@@ -5319,11 +5305,14 @@
    "midia": "Jiraiya vivo ao lado do Naruto (cena imaginada)",
    "busca": "jiraiya alive naruto",
    "cena": 18,
-   "img": "",
-   "imgs": [],
-   "status": "gerando imagem IA",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_319.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/ia_319.jpg"
+   ],
+   "status": "⚠️ imagem IA do Claude: confira",
    "falta": "Jiraiya vivo ao lado do Naruto (cena imaginada)",
-   "prompt": "Naruto anime style, white-haired sage and blond teen ninja side by side on a hill overlooking a village, sunset, cel-shaded, bittersweet"
+   "prompt": "Naruto anime style, white-haired sage and blond teen ninja side by side on a hill overlooking a village, sunset, cel-shaded, bittersweet",
+   "faltaOk": true
   },
   {
    "n": 320,
