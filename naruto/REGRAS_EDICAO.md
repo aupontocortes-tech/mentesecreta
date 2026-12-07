@@ -39,6 +39,7 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Evitar imagens e clipes genéricos que todo mundo usa.
 - IA só para preencher lacunas, sempre editada e com a cor do canal.
 - IA NUNCA desenha personagem (o Thiago reprovou: os personagens saem ruins). IA só para cenário e objeto (lago, chuva, livro, floresta, vila). Personagem = imagem real do anime/mangá.
+- Imagem com personagem que não existe pronta: o Thiago gera no GPT. Por isso o `prompt` de cada caixa amarela é escrito para o GPT, em português, com o nome dos personagens, estilo do anime Naruto Shippuden, 16:9, sem texto.
 - Fonte boa de imagens reais: busca no Bing Imagens (filtro horizontal) + Narutopedia (en/pt-br/es); escolher olhando a imagem, nunca só pelo nome do arquivo.
 
 ## Shorts
