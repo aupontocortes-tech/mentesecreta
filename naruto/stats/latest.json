@@ -1,13 +1,123 @@
 {
- "quando": "2026-12-06T02:19:45.052743Z",
+ "quando": "2026-12-08T19:07:43.237246Z",
  "canal": "Análise Shinobi",
  "stats": {
-  "viewCount": "15085",
-  "subscriberCount": "51",
+  "viewCount": "24107",
+  "subscriberCount": "64",
   "hiddenSubscriberCount": false,
-  "videoCount": "20"
+  "videoCount": "30"
  },
  "videos": [
+  {
+   "id": "qIjXDKXrE5I",
+   "titulo": "Os últimos segundos do Jiraiya no fundo do lago",
+   "publicado": "2026-12-08T16:54:35Z",
+   "duracao": "PT41S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 100,
+   "likeCount": 11,
+   "commentCount": 0
+  },
+  {
+   "id": "iVnPKgm3hqI",
+   "titulo": "O que o Naruto fez quando soube que o Jiraiya MORREU",
+   "publicado": "2026-12-08T10:47:21Z",
+   "duracao": "PT38S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 231,
+   "likeCount": 21,
+   "commentCount": 0
+  },
+  {
+   "id": "P3YZnUu_mKg",
+   "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
+   "publicado": "2026-12-08T08:27:29Z",
+   "duracao": "PT14M6S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 17,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "id": "HyjelZive5M",
+   "titulo": "Quem é o GRANDE IDIOTA dessa história?",
+   "publicado": "2026-12-07T23:20:31Z",
+   "duracao": "PT58S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 157,
+   "likeCount": 3,
+   "commentCount": 0
+  },
+  {
+   "id": "zsjECiABIjM",
+   "titulo": "Por que o Momoshiki SALVOU o Kawaki? 🤔",
+   "publicado": "2026-12-07T16:08:20Z",
+   "duracao": "PT41S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 246,
+   "likeCount": 14,
+   "commentCount": 0
+  },
+  {
+   "id": "aWPB0SP2O1o",
+   "titulo": "O golpe que tirou o olho do Boruto 😳",
+   "publicado": "2026-12-07T08:52:29Z",
+   "duracao": "PT1M10S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1048,
+   "likeCount": 36,
+   "commentCount": 0
+  },
+  {
+   "id": "4qfkWZBOX-4",
+   "titulo": "O Kawaki prendeu o Naruto numa dimensão SEM TEMPO",
+   "publicado": "2026-12-06T22:58:34Z",
+   "duracao": "PT59S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 942,
+   "likeCount": 27,
+   "commentCount": 0
+  },
+  {
+   "id": "RyextE7KrPU",
+   "titulo": "Por que o Minato selou a Kyuubi no PRÓPRIO filho?",
+   "publicado": "2026-12-06T22:44:21Z",
+   "duracao": "PT6M27S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 49,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "id": "BKoB7csquzc",
+   "titulo": "A Sarada não sabia que o Kawaki já MATOU o Boruto",
+   "publicado": "2026-12-06T16:55:01Z",
+   "duracao": "PT47S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1244,
+   "likeCount": 5,
+   "commentCount": 0
+  },
+  {
+   "id": "Q7wZf5KNyY8",
+   "titulo": "O Naruto e a Hinata SUMIRAM do nada 😳",
+   "publicado": "2026-12-06T11:19:26Z",
+   "duracao": "PT1M7S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1260,
+   "likeCount": 40,
+   "commentCount": 0
+  },
   {
    "id": "YwkJ41hOE3w",
    "titulo": "Você daria pro Naruto o talento do Itachi? 🤔",
@@ -15,8 +125,8 @@
    "duracao": "PT50S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 208,
-   "likeCount": 2,
+   "viewCount": 1210,
+   "likeCount": 30,
    "commentCount": 0
   },
   {
@@ -26,9 +136,9 @@
    "duracao": "PT1M4S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1148,
-   "likeCount": 20,
-   "commentCount": 0
+   "viewCount": 1248,
+   "likeCount": 23,
+   "commentCount": 1
   },
   {
    "id": "rt6pjyS2q_4",
@@ -37,8 +147,8 @@
    "duracao": "PT46S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1333,
-   "likeCount": 51,
+   "viewCount": 1435,
+   "likeCount": 53,
    "commentCount": 0
   },
   {
@@ -48,8 +158,8 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1215,
-   "likeCount": 39,
+   "viewCount": 1288,
+   "likeCount": 43,
    "commentCount": 0
   },
   {
@@ -59,8 +169,8 @@
    "duracao": "PT50S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1186,
-   "likeCount": 42,
+   "viewCount": 1251,
+   "likeCount": 45,
    "commentCount": 0
   },
   {
@@ -70,8 +180,8 @@
    "duracao": "PT47S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1189,
-   "likeCount": 40,
+   "viewCount": 1246,
+   "likeCount": 43,
    "commentCount": 0
   },
   {
@@ -81,8 +191,8 @@
    "duracao": "PT1M2S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1345,
-   "likeCount": 54,
+   "viewCount": 1369,
+   "likeCount": 57,
    "commentCount": 2
   },
   {
@@ -92,8 +202,8 @@
    "duracao": "PT7M42S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 166,
-   "likeCount": 3,
+   "viewCount": 256,
+   "likeCount": 5,
    "commentCount": 0
   },
   {
@@ -103,8 +213,8 @@
    "duracao": "PT58S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1226,
-   "likeCount": 49,
+   "viewCount": 1290,
+   "likeCount": 50,
    "commentCount": 0
   },
   {
@@ -114,8 +224,8 @@
    "duracao": "PT50S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1425,
-   "likeCount": 43,
+   "viewCount": 1497,
+   "likeCount": 44,
    "commentCount": 1
   },
   {
@@ -125,7 +235,7 @@
    "duracao": "PT55S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1188,
+   "viewCount": 1206,
    "likeCount": 37,
    "commentCount": 0
   },
@@ -136,8 +246,8 @@
    "duracao": "PT55S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1151,
-   "likeCount": 47,
+   "viewCount": 1162,
+   "likeCount": 46,
    "commentCount": 0
   },
   {
@@ -147,7 +257,7 @@
    "duracao": "PT1M1S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 967,
+   "viewCount": 969,
    "likeCount": 30,
    "commentCount": 0
   },
@@ -158,7 +268,7 @@
    "duracao": "PT7M18S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 213,
+   "viewCount": 218,
    "likeCount": 5,
    "commentCount": 0
   },
@@ -169,8 +279,8 @@
    "duracao": "PT1M7S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1126,
-   "likeCount": 44,
+   "viewCount": 1138,
+   "likeCount": 46,
    "commentCount": 1
   },
   {
@@ -180,7 +290,7 @@
    "duracao": "PT48S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 126,
+   "viewCount": 130,
    "likeCount": 2,
    "commentCount": 0
   },
@@ -191,8 +301,8 @@
    "duracao": "PT55S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 330,
-   "likeCount": 7,
+   "viewCount": 336,
+   "likeCount": 8,
    "commentCount": 0
   },
   {
@@ -202,7 +312,7 @@
    "duracao": "PT58S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1221,
+   "viewCount": 1226,
    "likeCount": 36,
    "commentCount": 2
   },
@@ -213,7 +323,7 @@
    "duracao": "PT54S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1173,
+   "viewCount": 1177,
    "likeCount": 38,
    "commentCount": 0
   },
@@ -224,10 +334,10 @@
    "duracao": "PT6M36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 113,
+   "viewCount": 118,
    "likeCount": 0,
    "commentCount": 0
   }
  ],
- "analytics_erro": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-06&metrics=views%2CestimatedMinutesWatched%2CaverageViewDuration%2CaverageViewPercentage%2CsubscribersGained%2Clikes&dimensions=video&sort=-views&maxResults=50"
+ "analytics_erro": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-08&metrics=views%2CestimatedMinutesWatched%2CaverageViewDuration%2CaverageViewPercentage%2CsubscribersGained%2Clikes&dimensions=video&sort=-views&maxResults=50"
 }
