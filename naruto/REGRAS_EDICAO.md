@@ -76,3 +76,11 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Gerar por parágrafo com o contexto do anterior/próximo (previous_text/next_text) para a entonação continuar natural.
 
 - Nada de imagem preto e branco (página de mangá sem cor, página de texto). Só imagem colorida. Conferir saturação antes de montar.
+
+## ACERTO aprovado (vídeo 06, Jiraiya x Pain) — "ficou muito bom": repetir este padrão
+- Voz Lucas (ElevenLabs) por trecho com previous/next_text, pausas 0,5 s entre parágrafos e 0,9 s antes de impacto, loudnorm.
+- Estilo mangá: páginas de 2-4 quadros (padrão 3,2,4,3,2,3,4), quebra de página na troca de bloco; cada quadro entra quando a fala dele começa (tremida + whoosh).
+- Fundo da página = imagem atual desfocada e escurecida em movimento (nada de tela preta); zoom/deslize contínuo em todos os quadros.
+- Imagens só coloridas, nenhuma repetida (checagem por hash antes de montar).
+- 18 frases de impacto palavra por palavra, chuva em Amegakure, música quase some nas mortes, legenda branca com palavra falada amarela.
+- Script: /home/claude/full/build_jm.py (+ tts_j11.py para juntar a voz).
