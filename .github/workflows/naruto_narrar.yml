@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Gerar
         env: {K: "${{ secrets.ELEVENLABS_API_KEY }}"}
-        run: python3 naruto/eleven_tts.py "${{ github.event.inputs.pasta }}"
+        run: if [ -f "${{ github.event.inputs.pasta }}/frases.json" ]; then python3 naruto/eleven_frases.py "${{ github.event.inputs.pasta }}"; else python3 naruto/eleven_tts.py "${{ github.event.inputs.pasta }}"; fi
       - name: Salvar
         if: always()
         run: |
