@@ -29,6 +29,10 @@ for d, mf, m in pend:
                         'defaultLanguage': 'pt-BR', 'defaultAudioLanguage': 'pt-BR'},
             'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False}}
     v = yt.videos().insert(part='snippet,status', body=body, media_body=MediaFileUpload(os.path.join(d, 'short.mp4'), chunksize=-1, resumable=True)).execute()
+    capa = os.path.join(d, 'capa.jpg')
+    if os.path.exists(capa):
+        try: yt.thumbnails().set(videoId=v['id'], media_body=MediaFileUpload(capa, mimetype='image/jpeg')).execute(); print('capa ok')
+        except Exception as e: print('AVISO: capa não enviada:', str(e)[:200])
     m['estado'] = 'publicado'; m['video_id'] = v['id']; m['link'] = 'https://youtube.com/shorts/' + v['id']
     json.dump(m, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('PUBLICADO', d, v['id'])

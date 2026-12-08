@@ -2076,11 +2076,11 @@
    "midia": "Kakashi morto, sentado nos escombros (ep. 159 / cap. 424)",
    "busca": "kakashi death sitting debris",
    "cena": 8,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_115.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_115.jpg?v=1796714930",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_115.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_115.jpg?v=1796714930"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "⚠️ imagem nova do Claude: confira (troquei: era o Jiraiya, não o Kakashi)",
    "falta": "Kakashi morto, sentado nos escombros (ep. 159 / cap. 424)",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Kakashi morto, sentado nos escombros. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"E o Kakashi morre ali, sentado nos escombros.\"",
    "faltaOk": true
