@@ -84,3 +84,9 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Imagens só coloridas, nenhuma repetida (checagem por hash antes de montar).
 - 18 frases de impacto palavra por palavra, chuva em Amegakure, música quase some nas mortes, legenda branca com palavra falada amarela.
 - Script: /home/claude/full/build_jm.py (+ tts_j11.py para juntar a voz).
+
+## Capa dos Shorts (estilo do canal)
+- 1080x1920. Fonte Anton em itálico: linha 1 branca, linha 2 amarelo→laranja, contorno preto grosso e brilho laranja (igual às capas do canal).
+- Texto de 2 a 4 palavras no terço de cima, mas abaixo da borda (começa ~190 px): fora da faixa de baixo, onde o YouTube põe título e botões.
+- Personagem com rosto grande no meio/baixo; fundo desfocado da mesma imagem; faixas laranja em cima e embaixo.
+- Script: /home/claude/full/capa_style.py. A capa vai em naruto/shorts/NN/capa.jpg e o publicar_short.py envia sozinho.
