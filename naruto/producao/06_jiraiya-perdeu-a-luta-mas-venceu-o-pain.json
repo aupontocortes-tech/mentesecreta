@@ -3057,11 +3057,11 @@
    "midia": "Página do livro do Jiraiya",
    "busca": "tale of the utterly gutsy shinobi",
    "cena": 11,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_177.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_177.jpg?v=1796692050",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_177.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_177.jpg?v=1796692050"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "⚠️ imagem nova do Claude: confira (troquei: era preto e branco)",
    "falta": "Página do livro do Jiraiya",
    "prompt": "Crie uma imagem no estilo do anime Naruto Shippuden (mesmo traço e cores do anime, cel-shading), formato horizontal 16:9, sem texto e sem legendas. Cena: Página do livro do Jiraiya. Personagens fiéis ao anime original, rosto e roupas iguais aos do anime. Trecho narrado: \"Agora junta as peças. Nunca desistir era o lema do herói\"",
    "faltaOk": true

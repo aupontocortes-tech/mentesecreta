@@ -74,3 +74,5 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Respiro natural depois de frases longas; não emendar frases; não cortar respirações por completo (só encurtar as longas).
 - Voz escolhida: Lucas (ElevenLabs), via ELEVENLABS_API_KEY (chave restrita a Texto para fala + Vozes leitura, limite 30.000 créditos/mês).
 - Gerar por parágrafo com o contexto do anterior/próximo (previous_text/next_text) para a entonação continuar natural.
+
+- Nada de imagem preto e branco (página de mangá sem cor, página de texto). Só imagem colorida. Conferir saturação antes de montar.
