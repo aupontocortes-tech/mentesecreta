@@ -11,4 +11,4 @@ jobs:
           curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v1/voices" | python3 -c "
           import json,sys;d=json.load(sys.stdin)
           if 'voices' not in d: print('ERRO',str(d)[:300]);sys.exit(1)
-          for v in d['voices']: print(v['voice_id'],'|',v['name'],'|',v.get('category'))"
+          for v in d["voices"]: print(v['voice_id'],'|',v['name'],'|',v.get('category'))"

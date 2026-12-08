@@ -67,3 +67,10 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 ## Acertos (referência)
 - Vídeo do olho do Boruto: o padrão de qualidade (muitos quadros por cena, telas divididas, transição só nas trocas de parte, frases de impacto, efeitos sonoros, trilha baixa).
 - Pai ausente: abertura dinâmica, imagens inteiras sem cortar, sem repetir.
+
+## Narração (regra do Thiago)
+- Sempre atenção às PAUSAS e à RESPIRAÇÃO: a narração tem que soar humana, nunca robótica.
+- Pausa curta (~0,4 s) entre parágrafos; pausa dramática (~0,9 s) antes de frase de impacto/revelação ([PAUSA] do roteiro).
+- Respiro natural depois de frases longas; não emendar frases; não cortar respirações por completo (só encurtar as longas).
+- Voz escolhida: Lucas (ElevenLabs), via ELEVENLABS_API_KEY (chave restrita a Texto para fala + Vozes leitura, limite 30.000 créditos/mês).
+- Gerar por parágrafo com o contexto do anterior/próximo (previous_text/next_text) para a entonação continuar natural.
