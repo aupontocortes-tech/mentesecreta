@@ -1,0 +1,14 @@
+name: Naruto - testar ElevenLabs
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testar chave e listar vozes
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          if [ -z "$K" ]; then echo "SEM CHAVE"; exit 1; fi
+          curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v1/voices" | python3 -c "
+          import json,sys;d=json.load(sys.stdin)
+          if 'voices' not in d: print('ERRO',str(d)[:300]);sys.exit(1)
+          for v in d['voices']: print(v['voice_id'],'|',v['name'],'|',v.get('category'))"
