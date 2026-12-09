@@ -11,7 +11,7 @@ agora = datetime.datetime.now(datetime.timezone.utc)
 pend = []
 for mf in sorted(glob.glob('naruto/shorts/*/meta.json')):
     d = os.path.dirname(mf); m = json.load(open(mf, encoding='utf-8'))
-    if m.get('estado') != 'agendado': continue
+    if m.get('estado') not in (('agendado', 'manual') if alvo else ('agendado',)): continue   # 'manual' só sai pelo botão do app
     if alvo:
         if os.path.basename(d) != alvo: continue
     elif datetime.datetime.fromisoformat(m['publicarEm']) > agora: continue
