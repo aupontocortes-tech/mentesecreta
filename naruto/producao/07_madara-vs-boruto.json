@@ -123,6 +123,10 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "17:18"
+  },
+  {
+   "txt": "Grok: espaço 10 ok",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -343,10 +347,11 @@
    "falta": "Portal rasga o céu, Boruto sai andando",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_45095_1000627244.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_45095_1000627244.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_45095_1000627244.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n10_1797195478.mp4"
    ],
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "🤖 gerado pelo Grok: confira",
    "estado": "Boruto: intacto, capa ao vento, olho direito (Jougan) com brilho azul fraco sob a cicatriz",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 4 de 22 – O garoto do portal",
