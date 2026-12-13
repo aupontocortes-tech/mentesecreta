@@ -93,6 +93,11 @@
    "txt": "Imagem excluída da cena 11",
    "ok": true,
    "hora": "15:53"
+  },
+  {
+   "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "15:53"
   }
  ],
  "storyboard": [
@@ -334,16 +339,18 @@
    "prompt": "Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, normal blue left eye, right eye is the Jougan (pale blue-white pupil, NOT Sharingan, no red in the eyes), dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side, crouched with the katana drawn, cloak flowing, serious face. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Boruto: unharmed, cloak blowing, faint pale-blue glow in his scarred right eye. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg",
    "falta": "Boruto de capa com a espada (anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena11_1952_1000627246.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena11_1952_1000627246.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Boruto: intacto, capa ao vento, olho direito (Jougan) com brilho azul fraco sob a cicatriz",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 4 de 22 – O garoto do portal",
    "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "ok": null
+   "ok": true
   },
   {
    "n": 12,
