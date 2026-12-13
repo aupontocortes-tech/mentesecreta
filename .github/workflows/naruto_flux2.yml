@@ -1,0 +1,21 @@
+name: Naruto - gerar imagens com FLUX.2 (Cloudflare, com referências)
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      espacos: {required: false, default: '', description: 'vazio = todos os espaços de imagem que faltam'}
+concurrency: naruto-producao
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - env: {CF_API_TOKEN: '${{ secrets.CF_API_TOKEN }}', CF_ACCOUNT_ID: '${{ secrets.CF_ACCOUNT_ID }}', ID: '${{ inputs.id }}', NS: '${{ inputs.espacos }}'}
+        run: |
+          ID=$(echo "$ID" | tr -cd 'A-Za-z0-9_.-'); NS=$(echo "$NS" | tr -cd '0-9,')
+          python3 naruto/cf_flux2.py "$ID" "$NS" || true
+          git config user.name "producao-app"; git config user.email "actions@users.noreply.github.com"
+          git add -A naruto && git commit -qm "FLUX.2: imagens ($ID)" && git pull -q --rebase && git push -q || true
