@@ -1,0 +1,453 @@
+{
+ "id": "07_madara-vs-boruto",
+ "num": 7,
+ "titulo": "E se o Madara enfrentasse o Boruto atual?",
+ "descricao": "",
+ "capaTexto": "ELE SORRIU",
+ "roteiro": "",
+ "roteiroCompleto": "",
+ "aprovado": true,
+ "etapa": "midias",
+ "pendencias": [
+  {
+   "texto": "Texto da narração (madara-vs-boruto-v1-narracao.txt)",
+   "ok": false
+  },
+  {
+   "texto": "Vídeos IA das cenas marcadas 🎬",
+   "ok": false
+  }
+ ],
+ "log": [],
+ "storyboard": [
+  {
+   "n": 1,
+   "tempo": "0:00",
+   "trecho": "Hook: Madara levou um Rasengan no peito, cuspiu sangue e sorriu",
+   "midia": "Madara sangrando, close no rosto/sorriso (VÍDEO tela cheia)",
+   "busca": "madara bleeding smile",
+   "cena": 1,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara sangrando, close no rosto/sorriso (VÍDEO tela cheia)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A white-haired warrior with ringed purple eyes is hit in the chest by a blue spiral energy orb, a drop of blood on his lip, he slowly smiles. Slow camera, smooth motion."
+  },
+  {
+   "n": 2,
+   "tempo": "0:06",
+   "trecho": "Aviso: isto é um 'e se', não é cânone",
+   "midia": "Dois vultos frente a frente no campo de pedra",
+   "busca": "two silhouettes battlefield",
+   "cena": 2,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Dois vultos frente a frente no campo de pedra",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Two distant silhouettes facing each other across the cracked ground, cyan and purple rim light."
+  },
+  {
+   "n": 3,
+   "tempo": "0:15",
+   "trecho": "Madara flutua, entediado, 9 esferas atrás das costas",
+   "midia": "Madara Sábio dos Seis Caminhos flutuando, esferas negras",
+   "busca": "madara six paths truth seeking balls",
+   "cena": 3,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_896.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_896.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_897.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_1509.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara Sábio dos Seis Caminhos flutuando, esferas negras",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A white-haired warrior floating above the canyon, nine black orbs floating behind his back."
+  },
+  {
+   "n": 4,
+   "tempo": "0:30",
+   "trecho": "Um portal abre no céu e o Boruto sai",
+   "midia": "Boruto de capa e espada / portal do Karma (VÍDEO IA)",
+   "busca": "boruto cloak sword karma",
+   "cena": 4,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_95.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_95.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_151.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Boruto de capa e espada / portal do Karma (VÍDEO IA)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A dimensional portal tears open in the stormy sky and a young blond ninja in a dark cloak steps out, scar over his right eye. Slow camera, smooth motion."
+  },
+  {
+   "n": 5,
+   "tempo": "0:45",
+   "trecho": "Falas do encontro (Madara entediado x Boruto provocando)",
+   "midia": "Closes alternados: olhos do Madara / rosto do Boruto",
+   "busca": "madara rinnegan close boruto close",
+   "cena": 5,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_143.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_92.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Closes alternados: olhos do Madara / rosto do Boruto",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Extreme close-up of ringed purple eyes, bored expression / close-up of a confident blond young man smirking."
+  },
+  {
+   "n": 6,
+   "tempo": "1:00",
+   "trecho": "Madara dispara uma esfera, Boruto some e reaparece do lado",
+   "midia": "Esfera da busca da verdade disparada",
+   "busca": "truth seeking ball madara",
+   "cena": 6,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_391.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_391.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_866.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_1633.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_1634.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Esfera da busca da verdade disparada",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A black orb fired like a bullet across the canyon, a young ninja vanishes and reappears mid-air beside the enemy. Slow camera, smooth motion."
+  },
+  {
+   "n": 7,
+   "tempo": "1:05",
+   "trecho": "Rasengan no peito, Madara é arrastado no chão",
+   "midia": "Rasengan do Boruto acertando",
+   "busca": "boruto rasengan hit",
+   "cena": 7,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_99.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_99.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_133.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_148.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_165.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Rasengan do Boruto acertando",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A blue spiral orb slams into a warrior, the ground explodes, he skids and kneels in the dust. Slow camera, smooth motion."
+  },
+  {
+   "n": 8,
+   "tempo": "1:10",
+   "trecho": "SORRISO 1: 'Você me fez sangrar, garoto'",
+   "midia": "Madara limpando o sangue e sorrindo (VÍDEO tela cheia)",
+   "busca": "madara smile blood",
+   "cena": 8,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara limpando o sangue e sorrindo (VÍDEO tela cheia)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Extreme close-up: a thumb wipes blood from a lip, slow sinister smile. Slow camera, smooth motion."
+  },
+  {
+   "n": 9,
+   "tempo": "1:20",
+   "trecho": "Susanoo gigante ataca e o Karma engole a espada",
+   "midia": "Susanoo perfeito do Madara / Boruto absorvendo",
+   "busca": "madara perfect susanoo sword",
+   "cena": 9,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_325.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_325.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_340.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_379.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_392.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_395.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_105.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Susanoo perfeito do Madara / Boruto absorvendo",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A giant blue spectral armored samurai swings its sword, a young ninja raises a glowing palm and the blade dissolves into his hand. Slow camera, smooth motion."
+  },
+  {
+   "n": 10,
+   "tempo": "1:40",
+   "trecho": "'Essa marca na sua mão não é sua' – pacto com o Momoshiki, Byakugan",
+   "midia": "Momoshiki / olho do Boruto / marca do Karma",
+   "busca": "momoshiki boruto eye karma",
+   "cena": 10,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_61.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_61.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_113.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_92.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_136.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_143.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Momoshiki / olho do Boruto / marca do Karma",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A pale horned figure reflected behind a young ninja, veins around his glowing eye."
+  },
+  {
+   "n": 11,
+   "tempo": "2:00",
+   "trecho": "VIRADA: as esferas viram escudo e o Karma não absorve",
+   "midia": "Esferas negras formando escudo",
+   "busca": "truth seeking ball shield",
+   "cena": 11,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_399.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_399.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_866.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_391.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Esferas negras formando escudo",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Black orbs merge into a round shield, the glow on the young ninja's palm flickers out. Slow camera, smooth motion."
+  },
+  {
+   "n": 12,
+   "tempo": "2:10",
+   "trecho": "Portal se abre debaixo do Madara e puxa ele pro chão",
+   "midia": "Madara voando / portal no chão",
+   "busca": "madara flying portal",
+   "cena": 12,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_1509.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_1509.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_105.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara voando / portal no chão",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A portal opens under a flying warrior and pulls him down, his feet hit the cracked ground. Slow camera, smooth motion."
+  },
+  {
+   "n": 13,
+   "tempo": "2:20",
+   "trecho": "Rasengan Uzuhiko: usa o planeta, o mundo gira",
+   "midia": "Rasengan pequeno com anel / giro planetário (VÍDEO tela cheia)",
+   "busca": "boruto rasengan uzuhiko",
+   "cena": 13,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_101.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_101.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_127.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_56.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_28.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Rasengan pequeno com anel / giro planetário (VÍDEO tela cheia)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A tiny spiral orb expands with planet-like rotation, the world tilts, the camera spins. Slow camera, smooth motion."
+  },
+  {
+   "n": 14,
+   "tempo": "2:40",
+   "trecho": "GARGALHADA do Madara: 'Faz tanto tempo que ninguém me derruba!'",
+   "midia": "Madara cambaleando, rindo (VÍDEO tela cheia)",
+   "busca": "madara laughing",
+   "cena": 14,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_829.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_829.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_878.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara cambaleando, rindo (VÍDEO tela cheia)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A staggering warrior spits blood and throws his head back laughing. Slow camera, smooth motion."
+  },
+  {
+   "n": 15,
+   "tempo": "2:55",
+   "trecho": "Lembrança do Gai: 'Desde aquele Gai ninguém me fazia rir assim'",
+   "midia": "Gai com os 8 portões contra o Madara (dessaturado)",
+   "busca": "might guy eight gates madara",
+   "cena": 15,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_490.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_490.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_492.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_20.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_372.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_2.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Gai com os 8 portões contra o Madara (dessaturado)",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Flashback, desaturated sepia: silhouette of a green-clad fighter with a burning aura."
+  },
+  {
+   "n": 16,
+   "tempo": "3:10",
+   "trecho": "3 s de silêncio, o sorriso some: 'Chega de brincar'",
+   "midia": "Madara sério, vento, poeira",
+   "busca": "madara serious",
+   "cena": 16,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_829.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_829.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_878.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara sério, vento, poeira",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A warrior's face serious, no smile, wind and dust."
+  },
+  {
+   "n": 17,
+   "tempo": "3:25",
+   "trecho": "Sorriso volta, poder total: esferas viram lanças, chão racha",
+   "midia": "Madara com bastão/lanças, poder total",
+   "busca": "madara staff truth seeking",
+   "cena": 17,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_842.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_842.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_910.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_1509.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara com bastão/lanças, poder total",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Black orbs turn into spears, the ground splits, a dark aura explodes. Slow camera, smooth motion."
+  },
+  {
+   "n": 18,
+   "tempo": "3:40",
+   "trecho": "Limbo: golpes invisíveis jogam o Boruto contra as pedras",
+   "midia": "Limbo do Madara (sombras)",
+   "busca": "madara limbo",
+   "cena": 18,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_339.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_339.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_781.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Limbo do Madara (sombras)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A young ninja hit by an invisible force, thrown against a rock twice. Slow camera, smooth motion."
+  },
+  {
+   "n": 19,
+   "tempo": "4:00",
+   "trecho": "Boruto levanta sangrando e fecha os olhos: 'Achei você'",
+   "midia": "Boruto ferido, olhos fechados, mão no chão",
+   "busca": "boruto injured",
+   "cena": 19,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_136.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_136.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_143.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Boruto ferido, olhos fechados, mão no chão",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A bleeding young ninja standing, eyes closed, hand touching the ground."
+  },
+  {
+   "n": 20,
+   "tempo": "4:15",
+   "trecho": "Golpe final na sombra e no corpo",
+   "midia": "Boruto com a espada / golpe (VÍDEO tela cheia)",
+   "busca": "boruto sword attack",
+   "cena": 20,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_135.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_135.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_95.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Boruto com a espada / golpe (VÍDEO tela cheia)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A sword rises, black energy explodes, one slash through the shadow and the body. Slow camera, smooth motion."
+  },
+  {
+   "n": 21,
+   "tempo": "4:30",
+   "trecho": "Os dois sem conseguir dar mais um passo",
+   "midia": "Madara regenerando / Boruto de joelhos",
+   "busca": "madara regenerating",
+   "cena": 21,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_788.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_788.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Madara regenerando / Boruto de joelhos",
+   "faltaOk": true,
+   "prompt": "🖼 IMAGEM (quadro mangá): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. Dust settling, a young ninja kneeling, a warrior standing half regenerated."
+  },
+  {
+   "n": 22,
+   "tempo": "4:40",
+   "trecho": "'Hashirama... você ia gostar desse garoto' – último sorriso",
+   "midia": "Hashirama e Madara (lembrança) / sorriso final (VÍDEO)",
+   "busca": "hashirama madara",
+   "cena": 22,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_377.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_377.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_518.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_317.jpg"
+   ],
+   "status": "⚠️ imagens do Claude: confira",
+   "falta": "Hashirama e Madara (lembrança) / sorriso final (VÍDEO)",
+   "faltaOk": true,
+   "prompt": "🎬 VÍDEO (tela cheia, 5 s): Anime-style 2D cinematic, 16:9, same rocky canyon at dusk: black basalt spires and tall cliffs, scorched cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan glow at the horizon. Muted, desaturated, not neon. No red, no text, no logos. A weak warrior smiling, close-up, fade to black. Slow camera, smooth motion."
+  }
+ ],
+ "frames": [],
+ "previewVideo": "",
+ "aguardando": "",
+ "feedback": [],
+ "liberado": false,
+ "aprovadoFinal": false,
+ "pedirPublicar": false,
+ "publicar7h": false,
+ "link": "",
+ "criado": "2026-12-13",
+ "prontoParaVideo": false,
+ "capa": "",
+ "vozes": {
+  "narrador": "7lu3ze7orhWaNeSPowWx",
+  "MADARA": "Y4QhLDRhhKSRcLSi7gP0",
+  "BORUTO": "umHVrjRHAdbKZMBYaFG"
+ },
+ "estilo": "imagens em quadros estilo mangá; vídeos de impacto em tela cheia"
+}
