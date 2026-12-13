@@ -17,8 +17,9 @@ for it in json.load(open(f'{D}/frases.json')):
             j=json.load(urllib.request.urlopen(r,timeout=120));break
         except Exception as e:
             print('erro',e,(e.read()[:300] if hasattr(e,'read') else ''))
-            if getattr(e,'code',0) in (400,401,404): sys.exit('falhou')
+            if getattr(e,'code',0) in (400,401,404): j=None;break
             time.sleep(5)
-    else: sys.exit('falhou')
+    else: j=None
+    if j is None: print('PULADA',it['id']);continue
     open(f"{D}/{it['id']}.mp3",'wb').write(base64.b64decode(j['audio_base64']))
     json.dump({'t':it['t'],'al':j.get('alignment')},open(out,'w'),ensure_ascii=False);print(it['id'])
