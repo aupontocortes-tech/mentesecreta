@@ -1,0 +1,149 @@
+[
+ {
+  "id": "fala-01",
+  "t": "Mais um Uzumaki com pressa de morrer?",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-02",
+  "t": "Eu vim de muito longe só pra te conhecer, velho.",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-03",
+  "t": "Então a viagem foi em vão. Essas esferas apagam qualquer ninjutsu. Encostou, acabou.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-04",
+  "t": "[shouting] Rasengan!",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-05",
+  "t": "[whispers] Impossível... só senjutsu deveria me ferir.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-06",
+  "t": "[smiles] Você me fez sangrar, garoto. Interessante. Muito interessante.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-07",
+  "t": "Essa marca na sua mão... ela não é sua.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-08",
+  "t": "Era de outro. Agora quem manda nela sou eu.",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-09",
+  "t": "[chuckles] O que foi? Acabaram os truques emprestados?",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-10",
+  "t": "[out of breath] Tá bom. Se chakra não funciona com você... eu uso o planeta.",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-11",
+  "t": "[shouting] Rasengan... Uzuhiko!",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-12",
+  "t": "[laughs hard] Isso! É isso! Faz tanto tempo que ninguém me derruba!",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-13",
+  "t": "Você tá rindo? Eu quase te matei!",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-14",
+  "t": "Exatamente por isso, garoto. Desde aquele Gai ninguém me fazia rir assim.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-15",
+  "t": "[serious] Chega de brincar.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-16",
+  "t": "Você não vê minha sombra, né? Ninguém vê.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-17",
+  "t": "Levanta. Não me decepciona agora.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-18",
+  "t": "[weak] Eu não atravessei o tempo pra cair aqui...",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-19",
+  "t": "[whispers] Achei você.",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ },
+ {
+  "id": "fala-20",
+  "t": "[chuckles] Hashirama... você ia gostar desse garoto.",
+  "voz": "Y4QhLDRhhKSRcLSi7gP0",
+  "modelo": "eleven_v3",
+  "quem": "MADARA"
+ },
+ {
+  "id": "fala-21",
+  "t": "[chuckles] Velho... da próxima vez eu termino.",
+  "voz": "umHVrjRHAdbKZMBYaFG",
+  "modelo": "eleven_v3",
+  "quem": "BORUTO"
+ }
+]
