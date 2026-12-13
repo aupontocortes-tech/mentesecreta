@@ -58,6 +58,11 @@
   {
    "txt": "Vídeo da cena 3 recebido",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 4 recebida",
+   "ok": true,
+   "hora": "15:19"
   }
  ],
  "storyboard": [
@@ -140,15 +145,18 @@
    "prompt": "Close-up of Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar, blood running down his face, one Rinnegan eye open, calm and amused. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: a drop of blood on his lip, the chest of his white cloak torn by the Rasengan, smiling. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Madara sangrando, olhando de lado (imagem do anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena04_44862_1000627221.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena04_44862_1000627221.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: sangue no lábio, buraco do Rasengan no peito do manto, sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 1 de 22 – Abertura (gancho)",
    "contexto": "O vídeo abre pelo momento mais forte da luta: o Madara leva um Rasengan no peito, cospe sangue e sorri. É uma prévia do que vai acontecer.\n⏮ Antes: —  ·  ⏭ Depois: Aviso do 'e se'\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 5,
