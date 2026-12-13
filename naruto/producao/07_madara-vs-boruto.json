@@ -127,6 +127,10 @@
   {
    "txt": "Grok: espaço 10 ok",
    "ok": true
+  },
+  {
+   "txt": "Grok: 1 prontos",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -536,10 +540,12 @@
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): 16 years old, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, calm, teasing. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: unharmed, calm half-smile. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-02.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n18_1797196016.mp4",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n18_1797196016.mp4"
+   ],
+   "faltaOk": true,
+   "status": "🤖 gerado pelo Grok: confira",
    "n": 18,
    "estado": "Boruto: intacto, calmo, meio sorriso, olho direito fechado (cicatriz) · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
