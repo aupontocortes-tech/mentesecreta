@@ -153,6 +153,10 @@
   {
    "txt": "FLUX.2: 0 imagens geradas; falharam [24]",
    "ok": false
+  },
+  {
+   "txt": "FLUX.2: 0 imagens geradas; falharam [24, 52]",
+   "ok": false
   }
  ],
  "storyboard": [
