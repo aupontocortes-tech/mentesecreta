@@ -1,0 +1,42 @@
+name: Naruto - juntar vídeo enviado pelo app
+# O app manda vídeos grandes em pedaços (naruto/uploads/ID/_partes/). Aqui eles viram um .mp4 e entram na cena.
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      uid: {required: true}
+      nome: {required: true}
+      n: {required: true}
+      slot: {required: false, default: 'add'}
+      total: {required: true}
+concurrency: naruto-producao
+permissions:
+  contents: write
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {ID: '${{ inputs.id }}', UID_: '${{ inputs.uid }}', NOME: '${{ inputs.nome }}', N: '${{ inputs.n }}', SLOT: '${{ inputs.slot }}', TOTAL: '${{ inputs.total }}'}
+        run: |
+          set -e
+          ID=$(echo "$ID" | tr -cd 'A-Za-z0-9_.-'); UID_=$(echo "$UID_" | tr -cd '0-9'); NOME=$(echo "$NOME" | tr -cd 'A-Za-z0-9_.-'); N=$(echo "$N" | tr -cd '0-9'); TOTAL=$(echo "$TOTAL" | tr -cd '0-9')
+          P="naruto/uploads/$ID/_partes"; ls $P/${UID_}_${NOME}.part* | wc -l | grep -qx "$TOTAL" || { echo "faltam partes"; exit 1; }
+          OUT="naruto/uploads/$ID/cena$(printf %02d $N)_${UID_}_${NOME}"
+          cat $(ls $P/${UID_}_${NOME}.part* | sort) > "$OUT"; git rm -q $P/${UID_}_${NOME}.part*
+          python3 - "$ID" "$N" "$SLOT" "$OUT" <<'PY'
+          import json,sys
+          i,n,slot,out=sys.argv[1],int(sys.argv[2]),sys.argv[3],sys.argv[4]
+          p=f'naruto/producao/{i}.json';d=json.load(open(p,encoding='utf-8'))
+          url='https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/'+out
+          for c in d.get('storyboard',[]):
+              if c.get('n')==n:
+                  L=list(c.get('imgs') or ([c['img']] if c.get('img') else []))
+                  if slot.isdigit() and int(slot)<len(L): L[int(slot)]=url
+                  else: L.append(url)
+                  c['imgs']=L;c['img']=L[0];c['ok']=True;c['faltaOk']=True;c['status']='vídeo seu recebido'
+          d.setdefault('log',[]).append({'txt':f'Vídeo da cena {n} recebido','ok':True})
+          json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+          PY
+          git config user.name "producao-app"; git config user.email "actions@users.noreply.github.com"
+          git add -A naruto && git commit -qm "Vídeo da cena $N recebido ($ID)" && git pull -q --rebase && git push -q
