@@ -50,9 +50,16 @@ for n in pend: res[n]='demorou demais'
 for n in NS:
     c=cena(n)
     if c['tipo']=='video': continue
-    r=req('POST','https://api.x.ai/v1/images/generations',{'model':os.environ.get('MOD_I','grok-imagine-image'),'prompt':c['prompt'][:4000],'n':1})
+    # imagem: cenário (1ª, define o 16:9) + referências dos personagens, até 5
+    fontes=[{'url':c['cenario'],'type':'image_url'}]+[dict(r,type='image_url') for r in refs(c)][:4]
+    base={'model':os.environ.get('MOD_I','grok-imagine-image-2.0'),'prompt':c['prompt'][:4000],'aspect_ratio':'16:9'}
+    r={}
+    for campo in ('images','image'):
+        r=req('POST','https://api.x.ai/v1/images/edits',dict(base,**{campo:fontes}))
+        if (r.get('data') or [{}])[0].get('url'): break
+        print('tentativa',campo,'->',str(r)[:200],flush=True)
     u=((r.get('data') or [{}])[0]).get('url')
-    if not u: res[n]='erro '+str(r)[:150];print('FALHOU',n,r);continue
+    if not u: res[n]='erro '+str(r)[:150];print('FALHOU',n,r,flush=True);continue
     f=f'{D}/grok_n{n:02d}_{int(time.time())}.jpg';urllib.request.urlretrieve(u,f+'.t')
     subprocess.run(['convert',f+'.t','-quality','88',f]);os.remove(f+'.t');salvar(c,f);res[n]='ok';print('OK',n,flush=True)
 ok=[n for n,v in res.items() if v=='ok'];bad={n:v for n,v in res.items() if v!='ok'}
