@@ -1,0 +1,23 @@
+name: Naruto - gerar imagens (Pollinations, grátis, com referências)
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      espacos: {required: false, default: ''}
+      modelos: {required: false, default: 'nanobanana,seedream,kontext,gptimage'}
+concurrency: naruto-producao
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
+      - env: {ID: '${{ inputs.id }}', NS: '${{ inputs.espacos }}', MODS: '${{ inputs.modelos }}'}
+        run: |
+          ID=$(echo "$ID" | tr -cd 'A-Za-z0-9_.-'); NS=$(echo "$NS" | tr -cd '0-9,'); export MODS=$(echo "$MODS" | tr -cd 'a-z0-9,-')
+          python3 naruto/poll_gerar.py "$ID" "$NS" || true
+          git config user.name "producao-app"; git config user.email "actions@users.noreply.github.com"
+          git add -A naruto && git commit -qm "Pollinations: imagens ($ID)" && git pull -q --rebase && git push -q || true
