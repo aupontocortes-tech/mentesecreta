@@ -19,6 +19,11 @@
    "txt": "Prévia parada: falta o texto da narração (o roteiro está vazio)",
    "ok": false,
    "hora": "13:04"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "14:31"
   }
  ],
  "storyboard": [
@@ -346,15 +351,18 @@
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki / Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar, speaking the line of the attached audio with lips moving in perfect sync, bored and cold. STATE AT THIS MOMENT: Madara: unharmed, cold stare, Rinnegan visible. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-01.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena17_212_1000627213.mp4",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena17_212_1000627213.mp4"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 17,
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 5 de 22 – O encontro",
-   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "ok": true
   },
   {
    "cena": 5,
