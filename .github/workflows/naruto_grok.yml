@@ -17,6 +17,6 @@ jobs:
       - env: {XAI_KEY: '${{ secrets.GERADOR_IA_API_KEY }}', ID: '${{ inputs.id }}', NS: '${{ inputs.espacos }}', DUR: '${{ inputs.duracao }}'}
         run: |
           ID=$(echo "$ID" | tr -cd 'A-Za-z0-9_.-'); NS=$(echo "$NS" | tr -cd '0-9,'); DUR=$(echo "$DUR" | tr -cd '0-9')
-          python3 naruto/grok_gerar.py "$ID" "$NS"
+          python3 naruto/grok_gerar.py "$ID" "$NS" || true
           git config user.name "producao-app"; git config user.email "actions@users.noreply.github.com"
           git add -A naruto && git commit -qm "Grok: cenas $NS ($ID)" && git pull -q --rebase && git push -q || true

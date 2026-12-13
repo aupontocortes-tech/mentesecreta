@@ -1,5 +1,6 @@
 # Gera vídeos/imagens das cenas com a API do Grok (xAI) e coloca direto no app.
 # uso: python naruto/grok_gerar.py <id_producao> <n,n,...>   (n = número do espaço no app)
+# Vídeos: pede todos de uma vez (o Grok gera em paralelo) e salva cada um assim que fica pronto.
 import json,os,sys,time,urllib.request,subprocess
 K=os.environ['XAI_KEY'];ID=sys.argv[1];NS=[int(x) for x in sys.argv[2].split(',') if x.strip()]
 MOD_V=os.environ.get('MOD_V','grok-imagine-video-1.5-lite');RES=os.environ.get('RES','720p')
@@ -9,32 +10,46 @@ def req(m,url,body=None):
     r=urllib.request.Request(url,method=m,data=json.dumps(body).encode() if body else None,headers={'Authorization':'Bearer '+K,'Content-Type':'application/json','User-Agent':'mentesecreta'})
     try: return json.load(urllib.request.urlopen(r,timeout=120))
     except urllib.error.HTTPError as e: return {'erro':e.code,'msg':e.read().decode()[:400]}
-d=json.load(open(P,encoding='utf-8'));res=[]
-for n in NS:
-    c=next(x for x in d['storyboard'] if x['n']==n)
-    if c['tipo']=='video':
-        dur=int(os.environ.get('DUR','5'))
-        if c.get('audio'):   # vídeo de fala: dura o tamanho do áudio + 1 s
-            o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True).stdout.strip()
-            dur=min(15,max(2,int(float(o)+1.5))) if o else 4
-        body={'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False}
-        r=req('POST','https://api.x.ai/v1/videos/generations',body)
-        if 'request_id' not in r: print('FALHOU',n,r);res.append((n,'erro: '+str(r)[:200]));continue
-        rid=r['request_id'];t0=time.time()
-        while time.time()-t0<900:
-            time.sleep(8);s=req('GET',f'https://api.x.ai/v1/videos/{rid}')
-            if s.get('status')!='pending' and 'erro' not in s: break
-        if s.get('status')!='done': print('FALHOU',n,s);res.append((n,'erro: '+str(s)[:200]));continue
-        f=f'{D}/grok_n{n:02d}_{int(time.time())}.mp4'
-        urllib.request.urlretrieve(s['video']['url'],f)
-    else:
-        body={'model':os.environ.get('MOD_I','grok-imagine-image'),'prompt':c['prompt'][:4000],'n':1}
-        r=req('POST','https://api.x.ai/v1/images/generations',body)
-        u=((r.get('data') or [{}])[0]).get('url')
-        if not u: print('FALHOU',n,r);res.append((n,'erro: '+str(r)[:200]));continue
-        f=f'{D}/grok_n{n:02d}_{int(time.time())}.jpg';urllib.request.urlretrieve(u,f+'.t')
-        subprocess.run(['convert',f+'.t','-quality','88',f]);os.remove(f+'.t')
+    except Exception as e: return {'erro':0,'msg':str(e)[:200]}
+d=json.load(open(P,encoding='utf-8'));res={}
+def salvar(c,f):
     c.setdefault('imgs',[]);c['imgs'].append(RAW+os.path.basename(f));c['img']=c['imgs'][0];c['faltaOk']=True;c['status']='🤖 gerado pelo Grok: confira'
-    print('OK',n,f,os.path.getsize(f));res.append((n,'ok'))
-d.setdefault('log',[]).append({'txt':'Grok: '+', '.join(f'espaço {n} {s}' for n,s in res),'ok':all(s=='ok' for _,s in res)})
+    json.dump(d,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+cena=lambda n:next(x for x in d['storyboard'] if x['n']==n)
+pend={}
+for n in NS:
+    c=cena(n)
+    if c['tipo']!='video': continue
+    dur=int(os.environ.get('DUR','5'))
+    if c.get('audio'):   # vídeo de fala: dura o tamanho do áudio + 1 s
+        o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True).stdout.strip()
+        dur=min(15,max(2,int(float(o)+1.5))) if o else 4
+    r=req('POST','https://api.x.ai/v1/videos/generations',{'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False})
+    if 'request_id' in r: pend[n]=r['request_id'];print('pedido',n,dur,'s',flush=True)
+    else:
+        res[n]='erro '+str(r.get('erro'))+' '+r.get('msg','')[:150];print('FALHOU',n,r,flush=True)
+        if r.get('erro') in (401,402,403,429) and 'credit' in r.get('msg','').lower(): break
+t0=time.time()
+while pend and time.time()-t0<2400:
+    time.sleep(10)
+    for n,rid in list(pend.items()):
+        s=req('GET',f'https://api.x.ai/v1/videos/{rid}')
+        if s.get('status')=='done':
+            f=f'{D}/grok_n{n:02d}_{int(time.time())}.mp4'
+            try: urllib.request.urlretrieve(s['video']['url'],f);salvar(cena(n),f);res[n]='ok';print('OK',n,flush=True)
+            except Exception as e: res[n]='erro download';print('FALHOU',n,e)
+            del pend[n]
+        elif s.get('status')=='failed': res[n]='erro '+str(s.get('error'))[:150];print('FALHOU',n,s,flush=True);del pend[n]
+for n in pend: res[n]='demorou demais'
+for n in NS:
+    c=cena(n)
+    if c['tipo']=='video': continue
+    r=req('POST','https://api.x.ai/v1/images/generations',{'model':os.environ.get('MOD_I','grok-imagine-image'),'prompt':c['prompt'][:4000],'n':1})
+    u=((r.get('data') or [{}])[0]).get('url')
+    if not u: res[n]='erro '+str(r)[:150];print('FALHOU',n,r);continue
+    f=f'{D}/grok_n{n:02d}_{int(time.time())}.jpg';urllib.request.urlretrieve(u,f+'.t')
+    subprocess.run(['convert',f+'.t','-quality','88',f]);os.remove(f+'.t');salvar(c,f);res[n]='ok';print('OK',n,flush=True)
+ok=[n for n,v in res.items() if v=='ok'];bad={n:v for n,v in res.items() if v!='ok'}
+d.setdefault('log',[]).append({'txt':f'Grok: {len(ok)} prontos'+(f'; falharam {sorted(bad)}: '+'; '.join(f'{n} {v}' for n,v in list(bad.items())[:5]) if bad else ''),'ok':not bad})
 json.dump(d,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+print('RESUMO ok',len(ok),'falhas',bad)
