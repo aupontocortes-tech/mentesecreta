@@ -68,6 +68,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "15:21"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "15:29"
   }
  ],
  "storyboard": [
@@ -196,15 +201,18 @@
    "prompt": "From behind: Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar standing alone, white hair and cloak moving in the wind, looking at the empty canyon. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, camera behind the character, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: unharmed, clean white cloak, calm. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Vulto do Madara de costas, cabelo branco ao vento",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena06_66109_1000627240.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena06_66109_1000627240.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: intacto, manto limpo, calmo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 2 de 22 – Aviso do 'e se'",
    "contexto": "O narrador avisa que isso não é cânone: é uma luta imaginada entre o Madara com o Dez-Caudas e o Boruto atual. Os dois aparecem de longe, frente a frente.\n⏮ Antes: Abertura (gancho)  ·  ⏭ Depois: Madara entediado\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera atrás do personagem · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera atrás do personagem · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 7,
