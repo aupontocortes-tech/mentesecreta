@@ -135,6 +135,10 @@
   {
    "txt": "Grok: 2 prontos; falharam [23, 26, 27, 29, 30, 34, 38, 39, 40, 43, 44, 46, 49, 50, 51, 53, 54, 58, 61, 62, 64, 66, 69, 70, 71, 72, 78, 79, 80]: 23 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 26 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 27 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 29 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 30 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ",
    "ok": false
+  },
+  {
+   "txt": "Grok: 0 prontos; falharam [23, 26, 27, 29, 30, 34, 38, 39, 40, 43, 44, 46, 49, 50, 51, 53, 54, 58, 61, 62, 64, 66, 69, 70, 71, 72, 78, 79, 80]: 23 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 26 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 27 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 29 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 30 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u",
+   "ok": false
   }
  ],
  "storyboard": [
