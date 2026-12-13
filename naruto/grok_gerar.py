@@ -3,7 +3,7 @@
 # Vídeos: pede todos de uma vez (o Grok gera em paralelo) e salva cada um assim que fica pronto.
 import json,os,sys,time,urllib.request,subprocess
 K=os.environ['XAI_KEY'];ID=sys.argv[1];NS=[int(x) for x in sys.argv[2].split(',') if x.strip()]
-MOD_V=os.environ.get('MOD_V','grok-imagine-video-1.5-lite');RES=os.environ.get('RES','720p')
+MOD_V=os.environ.get('MOD_V','grok-imagine-video-1.5');RES=os.environ.get('RES','720p')
 P=f'naruto/producao/{ID}.json';D=f'naruto/uploads/{ID}'
 RAW=f'https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/{D}/'
 def req(m,url,body=None):
@@ -16,6 +16,11 @@ def salvar(c,f):
     c.setdefault('imgs',[]);c['imgs'].append(RAW+os.path.basename(f));c['img']=c['imgs'][0];c['faltaOk']=True;c['status']='🤖 gerado pelo Grok: confira'
     json.dump(d,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 cena=lambda n:next(x for x in d['storyboard'] if x['n']==n)
+REFM=[RAW+f for f in ('ref_madara_1.jpg','ref_madara_2.jpg','ref_madara_3.jpg')];REFB=[RAW+f for f in ('ref_boruto_oficial.jpg','ref_boruto_1.jpg','ref_boruto_2.jpg')]
+def refs(c):
+    a=c.get('aparece','');L=(REFM if 'Madara' in a else [])+(REFB if 'Boruto' in a else [])
+    return [{'url':u} for u in L[:6]]
+NS=[n for n in NS if not cena(n).get('imgs')]   # o que já tem imagem/vídeo no app não é gerado de novo
 pend={}
 for n in NS:
     c=cena(n)
@@ -24,7 +29,7 @@ for n in NS:
     if c.get('audio'):   # vídeo de fala: dura o tamanho do áudio + 1 s
         o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True).stdout.strip()
         dur=min(15,max(2,int(float(o)+1.5))) if o else 4
-    r=req('POST','https://api.x.ai/v1/videos/generations',{'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False})
+    r=req('POST','https://api.x.ai/v1/videos/generations',dict({'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False},**({'reference_images':refs(c)} if refs(c) else {})))
     if 'request_id' in r: pend[n]=r['request_id'];print('pedido',n,dur,'s',flush=True)
     else:
         res[n]='erro '+str(r.get('erro'))+' '+r.get('msg','')[:150];print('FALHOU',n,r,flush=True)
