@@ -13,7 +13,11 @@ d=json.load(open(P,encoding='utf-8'));res=[]
 for n in NS:
     c=next(x for x in d['storyboard'] if x['n']==n)
     if c['tipo']=='video':
-        body={'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':int(os.environ.get('DUR','5')),'resolution':RES,'generate_audio':False}
+        dur=int(os.environ.get('DUR','5'))
+        if c.get('audio'):   # vídeo de fala: dura o tamanho do áudio + 1 s
+            o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True).stdout.strip()
+            dur=min(15,max(2,int(float(o)+1.5))) if o else 4
+        body={'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False}
         r=req('POST','https://api.x.ai/v1/videos/generations',body)
         if 'request_id' not in r: print('FALHOU',n,r);res.append((n,'erro: '+str(r)[:200]));continue
         rid=r['request_id'];t0=time.time()
