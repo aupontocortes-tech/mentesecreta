@@ -21,22 +21,22 @@ def refs(c):
     a=c.get('aparece','');L=(REFM if 'Madara' in a else [])+(REFB if 'Boruto' in a else [])
     return [{'url':u} for u in L[:6]]
 NS=[n for n in NS if not cena(n).get('imgs')]   # o que já tem imagem/vídeo no app não é gerado de novo
-pend={}
-for n in NS:
-    c=cena(n)
-    if c['tipo']!='video': continue
-    dur=int(os.environ.get('DUR','5'))
+def pedir(n):
+    c=cena(n);dur=int(os.environ.get('DUR','5'))
     if c.get('audio'):   # vídeo de fala: dura o tamanho do áudio + 1 s
         try: o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True,timeout=60).stdout.strip()
         except Exception: o=''
         dur=min(15,max(2,int(float(o)+1.5))) if re.match(r'^[0-9.]+$',o or '') else 4
-    r=req('POST','https://api.x.ai/v1/videos/generations',dict({'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False},**({'reference_images':refs(c)} if refs(c) else {})))
-    if 'request_id' in r: pend[n]=r['request_id'];print('pedido',n,dur,'s',flush=True)
-    else:
-        res[n]='erro '+str(r.get('erro'))+' '+r.get('msg','')[:150];print('FALHOU',n,r,flush=True)
-        if r.get('erro') in (401,402,403,429) and 'credit' in r.get('msg','').lower(): break
-t0=time.time()
-while pend and time.time()-t0<2400:
+    return req('POST','https://api.x.ai/v1/videos/generations',dict({'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False},**({'reference_images':refs(c)} if refs(c) else {})))
+fila=[n for n in NS if cena(n)['tipo']=='video'];pend={};t0=time.time();sem_saldo=False
+while (fila or pend) and time.time()-t0<3000:
+    while fila and not sem_saldo:   # pede enquanto o saldo deixar (o Grok limita quantos rodam juntos pelo saldo)
+        r=pedir(fila[0])
+        if 'request_id' in r: pend[fila.pop(0)]=r['request_id'];print('pedido',list(pend)[-1],flush=True);continue
+        if r.get('erro')==429 and pend: break          # espera um terminar
+        if r.get('erro')==429: sem_saldo=True;print('SEM SALDO',r.get('msg','')[:200],flush=True);break
+        n=fila.pop(0);res[n]='erro '+str(r.get('erro'))+' '+r.get('msg','')[:150];print('FALHOU',n,r,flush=True)
+    if not pend: break
     time.sleep(10)
     for n,rid in list(pend.items()):
         s=req('GET',f'https://api.x.ai/v1/videos/{rid}')
@@ -46,10 +46,11 @@ while pend and time.time()-t0<2400:
             except Exception as e: res[n]='erro download';print('FALHOU',n,e)
             del pend[n]
         elif s.get('status')=='failed': res[n]='erro '+str(s.get('error'))[:150];print('FALHOU',n,s,flush=True);del pend[n]
+for n in fila: res[n]='sem saldo no Grok' if sem_saldo else 'não deu tempo'
 for n in pend: res[n]='demorou demais'
 for n in NS:
     c=cena(n)
-    if c['tipo']=='video': continue
+    if c['tipo']=='video' or n in res: continue
     # imagem: cenário (1ª, define o 16:9) + referências dos personagens, até 5
     fontes=[{'url':c['cenario'],'type':'image_url'}]+[dict(r,type='image_url') for r in refs(c)][:4]
     base={'model':os.environ.get('MOD_I','grok-imagine-image-2.0'),'prompt':c['prompt'][:4000],'aspect_ratio':'16:9'}
