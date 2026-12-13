@@ -139,6 +139,11 @@
   {
    "txt": "Grok: 0 prontos; falharam [23, 26, 27, 29, 30, 34, 38, 39, 40, 43, 44, 46, 49, 50, 51, 53, 54, 58, 61, 62, 64, 66, 69, 70, 71, 72, 78, 79, 80]: 23 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 26 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 27 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 29 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u; 30 erro 402 {\"code\":\"personal-team-blocked:spending-limit\",\"error\":\"You have run out of credits or need a Grok subscription. Add credits at https://grok.com/?_s=u",
    "ok": false
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "18:19"
   }
  ],
  "storyboard": [
@@ -481,16 +486,19 @@
    "prompt": "Extreme close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): 16 years old, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm's right eye with the scar, glowing pale blue pupil. COMPOSITION: extreme close-up, the face/detail fills about 90% of the frame, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Boruto: unharmed, calm half-smile, faint glow in the scarred right eye. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Olho do Boruto (Jougan) bem de perto (anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena15_90010_1000627251.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena15_90010_1000627251.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Boruto: intacto, calmo, meio sorriso, olho direito brilhando fraco · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 5 de 22 – O encontro",
    "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Close extremo (só rosto/olho/mão), ocupa a tela toda · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)"
+   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)",
+   "ok": true
   },
   {
    "n": 16,
