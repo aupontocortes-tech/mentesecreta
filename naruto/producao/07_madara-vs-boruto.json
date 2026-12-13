@@ -18,7 +18,13 @@
    "ok": false
   }
  ],
- "log": [],
+ "log": [
+  {
+   "txt": "Prévia parada: falta o texto da narração (o roteiro está vazio)",
+   "ok": false,
+   "hora": "13:04"
+  }
+ ],
  "storyboard": [
   {
    "n": 1,
@@ -434,7 +440,7 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "",
+ "aguardando": "Envie o texto da narração (madara-vs-boruto-v1-narracao.txt) e confira as imagens das 22 cenas",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
