@@ -90,3 +90,7 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Texto de 2 a 4 palavras no terço de cima, mas abaixo da borda (começa ~190 px): fora da faixa de baixo, onde o YouTube põe título e botões.
 - Personagem com rosto grande no meio/baixo; fundo desfocado da mesma imagem; faixas laranja em cima e embaixo.
 - Script: /home/claude/full/capa_style.py. A capa vai em naruto/shorts/NN/capa.jpg e o publicar_short.py envia sozinho.
+
+## Personagem na forma certa do roteiro (13/12/2026, pedido do Thiago)
+- Toda imagem tem que mostrar o personagem na FORMA/ÉPOCA que o roteiro fala. Ex.: "Madara com o Dez-Caudas" = só Madara Jinchuuriki (cabelo branco, manto branco, Rinnegan, terceiro olho); "Boruto atual" = só Boruto do Two Blue Vortex (cicatriz no olho direito, capa escura, espada). Boruto criança ou Madara Edo Tensei/cabelo preto NÃO entram.
+- Se não existir imagem do anime naquela forma, o espaço fica amarelo com prompt específico (personagem + cenário) para o Thiago gerar. Toda cena tem prompt e cenário, mesmo as que já têm imagem.
