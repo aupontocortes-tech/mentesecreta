@@ -48,12 +48,10 @@
    "prompt": "Close-up of Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar, blood running down his face, one Rinnegan eye open, calm and amused. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Madara sangrando, olhando de lado (imagem do anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_899.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 3,
@@ -129,10 +127,12 @@
    "prompt": "Low angle: Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar floating high above the canyon, nine black orbs in a ring behind his back, defeated ninjas lying on the ground below. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg",
    "falta": "Madara flutuando sobre ninjas caídos, 9 esferas negras",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem do anime: confira"
   },
   {
    "n": 8,
@@ -176,10 +176,12 @@
    "prompt": "Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar looking up at a glowing portal in the clouds, one eyebrow raised. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg",
    "falta": "Madara olhando pra cima, curioso, pro portal",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M67.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M67.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem do anime: confira"
   },
   {
    "n": 11,
@@ -191,9 +193,9 @@
    "prompt": "Extreme close-up of Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar's face, bored, cold stare. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Close no rosto do Madara (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M106.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_797.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M106.jpg"
    ],
    "faltaOk": true,
    "status": "imagem do anime: confira"
@@ -208,12 +210,10 @@
    "prompt": "Close-up of Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side, calm half-smile, scarred eye glowing faintly blue. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Close no Boruto confiante (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_143.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_143.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 13,
@@ -225,12 +225,10 @@
    "prompt": "Extreme close-up of Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side's right eye with the scar, glowing pale blue pupil. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Olho do Boruto (Jougan) bem de perto (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_92.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_92.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 14,
@@ -321,12 +319,10 @@
    "prompt": "Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side holding a spinning blue Rasengan, determined face. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Boruto com o Rasengan na mão (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_56.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_56.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 20,
@@ -338,12 +334,10 @@
    "prompt": "Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side, Karma marks spreading on his face, Rasengan in hand, purple-red aura. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Boruto com o Karma brilhando e o Rasengan (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_99.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_99.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 21,
@@ -370,10 +364,12 @@
    "prompt": "Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar kneeling on the cracked ground, blood on his chest, looking up with interest. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Madara de joelhos no chão rachado, olhando pra cima",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M5.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M5.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem do anime: confira"
   },
   {
    "n": 23,
@@ -451,12 +447,10 @@
    "prompt": "Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side with black Karma marks across his face, eye glowing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
    "falta": "Boruto com o Karma no rosto (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_136.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_136.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 28,
@@ -483,12 +477,10 @@
    "prompt": "Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side powering up, blue chakra flames around his body. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
    "falta": "Boruto com o Karma ativado, chakra azul (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_105.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_105.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 30,
@@ -658,7 +650,8 @@
    "falta": "Gai atacando o Madara (anime)",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_490.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_490.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_490.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M3.jpg"
    ],
    "faltaOk": true,
    "status": "imagem do anime: confira"
@@ -844,9 +837,9 @@
    "prompt": "Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side lunging forward to strike. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
    "falta": "Boruto atacando (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_135.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_B68.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_135.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_B68.jpg"
    ],
    "faltaOk": true,
    "status": "imagem do anime: confira"
@@ -861,12 +854,10 @@
    "prompt": "Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar standing, body half regenerated, breathing heavily. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_2.jpg",
    "falta": "Madara com o corpo se regenerando (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_788.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_788.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira"
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (imagem)"
   },
   {
    "n": 54,
@@ -950,5 +941,6 @@
   "MADARA": "Y4QhLDRhhKSRcLSi7gP0",
   "BORUTO": "umHVrjRHAdbKZMBYaFG"
  },
- "estilo": "imagens em quadros estilo mangá; vídeos de impacto em tela cheia"
+ "estilo": "imagens em quadros estilo mangá; vídeos de impacto em tela cheia",
+ "observacao": "Madara SEMPRE no modo Jinchuuriki do Dez-Caudas (cabelo branco, manto branco, Rinnegan, terceiro olho). Boruto SEMPRE do Two Blue Vortex (cicatriz no olho direito, capa escura, espada)."
 }
