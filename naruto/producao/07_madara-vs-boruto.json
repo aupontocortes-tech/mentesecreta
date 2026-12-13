@@ -118,6 +118,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "16:04"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:18"
   }
  ],
  "storyboard": [
@@ -428,15 +433,18 @@
    "prompt": "Close-up of Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, normal blue left eye, right eye is the Jougan (pale blue-white pupil, NOT Sharingan, no red in the eyes), dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side, calm half-smile, scarred eye glowing faintly blue. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Boruto: unharmed, calm half-smile, faint glow in the scarred right eye. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Close no Boruto confiante (anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena14_32916_1000627252.mp4",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena14_32916_1000627252.mp4"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Boruto: intacto, calmo, meio sorriso, olho direito brilhando fraco",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 5 de 22 – O encontro",
    "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 15,
