@@ -63,6 +63,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "15:19"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "15:21"
   }
  ],
  "storyboard": [
@@ -168,15 +173,18 @@
    "prompt": "Wide shot: Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar on the left and Boruto Uzumaki (Two Blue Vortex, 16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side on the right, small figures facing each other across the cracked canyon floor, wind and dust between them. COMPOSITION: wide shot, characters small (about 30% of the frame height), the canyon clearly visible, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: unharmed, clean white cloak, calm; Boruto: unharmed, clean dark cloak. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Os dois de longe, frente a frente no canyon",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena05_92838_1000627232.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena05_92838_1000627232.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: intacto, manto limpo, calmo · Boruto: intacto, capa limpa",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 2 de 22 – Aviso do 'e se'",
    "contexto": "O narrador avisa que isso não é cânone: é uma luta imaginada entre o Madara com o Dez-Caudas e o Boruto atual. Os dois aparecem de longe, frente a frente.\n⏮ Antes: Abertura (gancho)  ·  ⏭ Depois: Madara entediado\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano aberto, personagens pequenos (~30% da altura), cenário bem visível · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano aberto, personagens pequenos (~30% da altura), cenário bem visível · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 6,
