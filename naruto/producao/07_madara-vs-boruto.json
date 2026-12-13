@@ -131,6 +131,10 @@
   {
    "txt": "Grok: 1 prontos",
    "ok": true
+  },
+  {
+   "txt": "Grok: 2 prontos; falharam [23, 26, 27, 29, 30, 34, 38, 39, 40, 43, 44, 46, 49, 50, 51, 53, 54, 58, 61, 62, 64, 66, 69, 70, 71, 72, 78, 79, 80]: 23 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 26 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 27 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 29 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ; 30 erro 429 {\"code\":\"resource-exhausted\",\"error\":\"Too many video generations in progress for this team's remaining balance. Wait for one to finish, or add funds, ",
+   "ok": false
   }
  ],
  "storyboard": [
@@ -565,10 +569,12 @@
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, contemptuous. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: unharmed, cold stare, Rinnegan visible. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-03.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n19_1797196195.mp4",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n19_1797196195.mp4"
+   ],
+   "faltaOk": true,
+   "status": "🤖 gerado pelo Grok: confira",
    "n": 19,
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
    "aparece": "só o Madara",
@@ -586,10 +592,12 @@
    "prompt": "Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants fires a black orb like a bullet, Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): 16 years old, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm vanishes in a flicker and reappears in mid-air right beside him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: unharmed, firing a black orb; Boruto: unharmed, teleporting in a flicker. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Esfera disparada, Boruto teleporta",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n20_1797196195.mp4",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n20_1797196195.mp4"
+   ],
+   "faltaOk": true,
+   "status": "🤖 gerado pelo Grok: confira",
    "estado": "Madara: intacto, atacando com esfera negra · Boruto: intacto, teleportando (some e aparece) · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
