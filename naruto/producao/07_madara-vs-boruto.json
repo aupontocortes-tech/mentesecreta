@@ -39,6 +39,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "14:35"
+  },
+  {
+   "txt": "Imagem excluída da cena 1",
+   "ok": true,
+   "hora": "14:38"
   }
  ],
  "storyboard": [
@@ -54,8 +59,7 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_41078_1000627211.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_41078_1000627211.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_99695_1000627214.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_32157_1000627214.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_99695_1000627214.jpg"
    ],
    "faltaOk": true,
    "status": "trocar imagem",
