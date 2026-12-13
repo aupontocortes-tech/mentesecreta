@@ -24,6 +24,11 @@
    "txt": "Imagem da cena 17 recebida",
    "ok": true,
    "hora": "14:31"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "14:34"
   }
  ],
  "storyboard": [
@@ -36,14 +41,17 @@
    "falta": "Referência: Madara Jinchuuriki do Dez-Caudas",
    "prompt": "Character reference sheet: Madara Uchiha in Ten-Tails jinchuriki / Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar. Full body, front view and 3/4 view side by side, neutral standing pose, sharp clean lineart, consistent colors. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 gere primeiro (referência)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_41078_1000627211.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_41078_1000627211.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 1,
    "estado": "Personagem intacto, pose neutra (só referência)",
    "aparece": "Madara sozinho",
-   "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa)."
+   "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa).",
+   "ok": true
   },
   {
    "cena": 0,
