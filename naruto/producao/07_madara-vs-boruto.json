@@ -113,6 +113,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "16:04"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "16:04"
   }
  ],
  "storyboard": [
@@ -401,7 +406,8 @@
    "falta": "Close no rosto do Madara (anime)",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena13_69044_1000627249.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena13_69044_1000627249.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena13_69044_1000627249.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena13_97721_1000627250.png"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
