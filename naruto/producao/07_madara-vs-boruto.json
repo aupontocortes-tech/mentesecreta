@@ -78,6 +78,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "15:38"
+  },
+  {
+   "txt": "Imagem excluída da cena 9",
+   "ok": true,
+   "hora": "15:38"
   }
  ],
  "storyboard": [
@@ -273,9 +278,8 @@
    "prompt": "Low angle: Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar floating high above the canyon, nine black orbs in a ring behind his back, broken kunai, torn ninja headbands and cracked shields scattered on the ground far below (no people). COMPOSITION: wide shot, characters small (about 30% of the frame height), the canyon clearly visible, low camera angle looking up, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: unharmed, bored, floating, nine black orbs behind his back. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg",
    "falta": "Madara flutuando sobre ninjas caídos, 9 esferas negras",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_86147_1000627241.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_86147_1000627241.png"
    ],
    "faltaOk": true,
