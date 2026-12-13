@@ -73,6 +73,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "15:29"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "15:38"
   }
  ],
  "storyboard": [
@@ -270,15 +275,17 @@
    "falta": "Madara flutuando sobre ninjas caídos, 9 esferas negras",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M98.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_86147_1000627241.png"
    ],
    "faltaOk": true,
-   "status": "imagem do anime: confira",
+   "status": "imagem sua recebida",
    "estado": "Madara: intacto, entediado, flutuando, 9 esferas negras atrás",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 3 de 22 – Madara entediado",
    "contexto": "Quarta Guerra: o Madara flutua sobre o campo de batalha, entediado, com as 9 esferas negras atrás. Ninguém consegue ferir ele.\n⏮ Antes: Aviso do 'e se'  ·  ⏭ Depois: O garoto do portal\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano aberto, personagens pequenos (~30% da altura), cenário bem visível · câmera de baixo pra cima · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano aberto, personagens pequenos (~30% da altura), cenário bem visível · câmera de baixo pra cima · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 10,
