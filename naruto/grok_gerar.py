@@ -1,7 +1,7 @@
 # Gera vídeos/imagens das cenas com a API do Grok (xAI) e coloca direto no app.
 # uso: python naruto/grok_gerar.py <id_producao> <n,n,...>   (n = número do espaço no app)
 # Vídeos: pede todos de uma vez (o Grok gera em paralelo) e salva cada um assim que fica pronto.
-import json,os,sys,time,urllib.request,subprocess
+import json,os,sys,time,urllib.request,subprocess,re
 K=os.environ['XAI_KEY'];ID=sys.argv[1];NS=[int(x) for x in sys.argv[2].split(',') if x.strip()]
 MOD_V=os.environ.get('MOD_V','grok-imagine-video-1.5');RES=os.environ.get('RES','720p')
 P=f'naruto/producao/{ID}.json';D=f'naruto/uploads/{ID}'
@@ -27,8 +27,9 @@ for n in NS:
     if c['tipo']!='video': continue
     dur=int(os.environ.get('DUR','5'))
     if c.get('audio'):   # vídeo de fala: dura o tamanho do áudio + 1 s
-        o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True).stdout.strip()
-        dur=min(15,max(2,int(float(o)+1.5))) if o else 4
+        try: o=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',c['audio']],capture_output=True,text=True,timeout=60).stdout.strip()
+        except Exception: o=''
+        dur=min(15,max(2,int(float(o)+1.5))) if re.match(r'^[0-9.]+$',o or '') else 4
     r=req('POST','https://api.x.ai/v1/videos/generations',dict({'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False},**({'reference_images':refs(c)} if refs(c) else {})))
     if 'request_id' in r: pend[n]=r['request_id'];print('pedido',n,dur,'s',flush=True)
     else:
