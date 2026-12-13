@@ -34,7 +34,7 @@ while (fila or pend) and time.time()-t0<3000:
         r=pedir(fila[0])
         if 'request_id' in r: pend[fila.pop(0)]=r['request_id'];print('pedido',list(pend)[-1],flush=True);continue
         if r.get('erro')==429 and pend: break          # espera um terminar
-        if r.get('erro')==429: sem_saldo=True;print('SEM SALDO',r.get('msg','')[:200],flush=True);break
+        if r.get('erro') in (402,429): sem_saldo=True;print('SEM SALDO',r.get('msg','')[:200],flush=True);break
         n=fila.pop(0);res[n]='erro '+str(r.get('erro'))+' '+r.get('msg','')[:150];print('FALHOU',n,r,flush=True)
     if not pend: break
     time.sleep(10)
