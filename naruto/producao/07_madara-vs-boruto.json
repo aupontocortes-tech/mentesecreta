@@ -58,12 +58,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_32157_1000627214.jpg"
    ],
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "trocar imagem",
    "n": 1,
    "estado": "Personagem intacto, pose neutra (só referência)",
    "aparece": "Madara sozinho",
    "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa).",
-   "ok": true
+   "ok": false
   },
   {
    "cena": 0,
