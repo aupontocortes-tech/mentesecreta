@@ -37,7 +37,8 @@
    "status": "🟨 gere primeiro (referência)",
    "n": 1,
    "estado": "Personagem intacto, pose neutra (só referência)",
-   "aparece": "Madara sozinho"
+   "aparece": "Madara sozinho",
+   "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa)."
   },
   {
    "cena": 0,
@@ -54,7 +55,8 @@
    "status": "🟨 gere primeiro (referência)",
    "n": 2,
    "estado": "Personagem intacto, pose neutra (só referência)",
-   "aparece": "Boruto sozinho"
+   "aparece": "Boruto sozinho",
+   "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa)."
   },
   {
    "n": 3,
@@ -72,7 +74,9 @@
    "status": "🟨 você gera (vídeo)",
    "ok": null,
    "estado": "Madara: sangue no lábio, buraco do Rasengan no peito do manto, sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 1 de 22 – Abertura (gancho)",
+   "contexto": "O vídeo abre pelo momento mais forte da luta: o Madara leva um Rasengan no peito, cospe sangue e sorri. É uma prévia do que vai acontecer.\n⏮ Antes: —  ·  ⏭ Depois: Aviso do 'e se'\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 4,
@@ -89,7 +93,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: sangue no lábio, buraco do Rasengan no peito do manto, sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 1 de 22 – Abertura (gancho)",
+   "contexto": "O vídeo abre pelo momento mais forte da luta: o Madara leva um Rasengan no peito, cospe sangue e sorri. É uma prévia do que vai acontecer.\n⏮ Antes: —  ·  ⏭ Depois: Aviso do 'e se'\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 5,
@@ -106,7 +112,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: intacto, manto limpo, calmo · Boruto: intacto, capa limpa",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 2 de 22 – Aviso do 'e se'",
+   "contexto": "O narrador avisa que isso não é cânone: é uma luta imaginada entre o Madara com o Dez-Caudas e o Boruto atual. Os dois aparecem de longe, frente a frente.\n⏮ Antes: Abertura (gancho)  ·  ⏭ Depois: Madara entediado\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 6,
@@ -123,7 +131,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: intacto, manto limpo, calmo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 2 de 22 – Aviso do 'e se'",
+   "contexto": "O narrador avisa que isso não é cânone: é uma luta imaginada entre o Madara com o Dez-Caudas e o Boruto atual. Os dois aparecem de longe, frente a frente.\n⏮ Antes: Abertura (gancho)  ·  ⏭ Depois: Madara entediado\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 7,
@@ -142,7 +152,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: intacto, entediado, flutuando, 9 esferas negras atrás",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 3 de 22 – Madara entediado",
+   "contexto": "Quarta Guerra: o Madara flutua sobre o campo de batalha, entediado, com as 9 esferas negras atrás. Ninguém consegue ferir ele.\n⏮ Antes: Aviso do 'e se'  ·  ⏭ Depois: O garoto do portal\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 8,
@@ -161,7 +173,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: intacto, entediado, flutuando, 9 esferas negras atrás",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 3 de 22 – Madara entediado",
+   "contexto": "Quarta Guerra: o Madara flutua sobre o campo de batalha, entediado, com as 9 esferas negras atrás. Ninguém consegue ferir ele.\n⏮ Antes: Aviso do 'e se'  ·  ⏭ Depois: O garoto do portal\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 9,
@@ -180,7 +194,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: intacto, entediado, flutuando, 9 esferas negras atrás",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 3 de 22 – Madara entediado",
+   "contexto": "Quarta Guerra: o Madara flutua sobre o campo de batalha, entediado, com as 9 esferas negras atrás. Ninguém consegue ferir ele.\n⏮ Antes: Aviso do 'e se'  ·  ⏭ Depois: O garoto do portal\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 10,
@@ -197,7 +213,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Boruto: intacto, capa ao vento, olho direito (Jougan) com brilho azul fraco sob a cicatriz",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 4 de 22 – O garoto do portal",
+   "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 11,
@@ -216,7 +234,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Boruto: intacto, capa ao vento, olho direito (Jougan) com brilho azul fraco sob a cicatriz",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 4 de 22 – O garoto do portal",
+   "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 12,
@@ -235,7 +255,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: intacto, flutuando, curioso",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 4 de 22 – O garoto do portal",
+   "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 13,
@@ -252,7 +274,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 14,
@@ -269,7 +293,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: intacto, calmo, meio sorriso, olho direito brilhando fraco",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 15,
@@ -286,7 +312,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: intacto, calmo, meio sorriso, olho direito brilhando fraco",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 16,
@@ -303,7 +331,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 5,
@@ -322,7 +352,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 17,
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 5,
@@ -341,7 +373,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 18,
    "estado": "Boruto: intacto, calmo, meio sorriso, olho direito brilhando fraco",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 5,
@@ -360,7 +394,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 19,
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 5 de 22 – O encontro",
+   "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 20,
@@ -377,7 +413,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: intacto, atacando com esfera negra · Boruto: intacto, teleportando (some e aparece)",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
+   "contexto": "O Madara dispara uma esfera negra. O Boruto some e reaparece do lado dele (teleporte).\n⏮ Antes: O encontro  ·  ⏭ Depois: O Rasengan\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 21,
@@ -396,7 +434,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "nenhum personagem (só o efeito/poder)"
+   "aparece": "nenhum personagem (só o efeito/poder)",
+   "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
+   "contexto": "O Madara dispara uma esfera negra. O Boruto some e reaparece do lado dele (teleporte).\n⏮ Antes: O encontro  ·  ⏭ Depois: O Rasengan\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 22,
@@ -415,7 +455,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: intacto, atacando com esfera negra",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
+   "contexto": "O Madara dispara uma esfera negra. O Boruto some e reaparece do lado dele (teleporte).\n⏮ Antes: O encontro  ·  ⏭ Depois: O Rasengan\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 23,
@@ -432,7 +474,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: recebe o Rasengan no peito, é arrastado e cai de joelhos · Boruto: intacto, Rasengan na mão, decidido",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 7 de 22 – O Rasengan",
+   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 24,
@@ -449,7 +493,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: intacto, Rasengan na mão, decidido",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 7 de 22 – O Rasengan",
+   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 25,
@@ -466,7 +512,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: intacto, Rasengan na mão, decidido",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 7 de 22 – O Rasengan",
+   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 7,
@@ -485,7 +533,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 26,
    "estado": "Boruto: intacto, Rasengan na mão, decidido",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 7 de 22 – O Rasengan",
+   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 27,
@@ -502,7 +552,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 8 de 22 – Sorriso 1",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 28,
@@ -519,7 +571,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 8 de 22 – Sorriso 1",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 8,
@@ -538,7 +592,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 29,
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 8 de 22 – Sorriso 1",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 8,
@@ -557,7 +613,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 30,
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 8 de 22 – Sorriso 1",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 31,
@@ -576,7 +634,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "só o Susanoo (Madara dentro, quase não aparece)"
+   "aparece": "só o Susanoo (Madara dentro, quase não aparece)",
+   "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
+   "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 32,
@@ -595,7 +655,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "nenhum personagem (só o efeito/poder)"
+   "aparece": "nenhum personagem (só o efeito/poder)",
+   "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
+   "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 33,
@@ -614,7 +676,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "só o Susanoo (Madara dentro, quase não aparece)"
+   "aparece": "só o Susanoo (Madara dentro, quase não aparece)",
+   "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
+   "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 34,
@@ -631,7 +695,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Boruto: marca do Karma brilhando na palma direita, absorvendo",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
+   "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 35,
@@ -648,7 +714,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: marcas negras do Karma espalhadas pelo rosto, veias do Byakugan em volta dos olhos (pacto com o Momoshiki)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 10 de 22 – A marca não é sua",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 36,
@@ -665,7 +733,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: marcas negras do Karma espalhadas pelo rosto, veias do Byakugan em volta dos olhos (pacto com o Momoshiki)",
-   "aparece": "só o Boruto + Momoshiki"
+   "aparece": "só o Boruto + Momoshiki",
+   "titulo_cena": "Cena 10 de 22 – A marca não é sua",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 37,
@@ -682,7 +752,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: marcas negras do Karma espalhadas pelo rosto, veias do Byakugan em volta dos olhos (pacto com o Momoshiki)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 10 de 22 – A marca não é sua",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 10,
@@ -701,7 +773,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 38,
    "estado": "Madara: sangue no lábio, desconfiado",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 10 de 22 – A marca não é sua",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 10,
@@ -720,7 +794,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 39,
    "estado": "Boruto: marcas negras do Karma espalhadas pelo rosto, veias do Byakugan em volta dos olhos (pacto com o Momoshiki)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 10 de 22 – A marca não é sua",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 40,
@@ -737,7 +813,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo · Boruto: luz da palma apagando, surpreso, primeiros cortes",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 11 de 22 – A virada",
+   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 41,
@@ -754,7 +832,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 11 de 22 – A virada",
+   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 42,
@@ -773,7 +853,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "nenhum personagem (só o efeito/poder)"
+   "aparece": "nenhum personagem (só o efeito/poder)",
+   "titulo_cena": "Cena 11 de 22 – A virada",
+   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 11,
@@ -792,7 +874,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 43,
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 11 de 22 – A virada",
+   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 44,
@@ -809,7 +893,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: puxado pro chão pelo portal, desequilibrado",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 12 de 22 – O portal no chão",
+   "contexto": "O Boruto abre um portal debaixo do Madara, que estava voando, e puxa ele pro chão.\n⏮ Antes: A virada  ·  ⏭ Depois: Rasengan Uzuhiko\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 45,
@@ -826,7 +912,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: ofegante, suor, mão no chão abrindo o portal",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 12 de 22 – O portal no chão",
+   "contexto": "O Boruto abre um portal debaixo do Madara, que estava voando, e puxa ele pro chão.\n⏮ Antes: A virada  ·  ⏭ Depois: Rasengan Uzuhiko\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 46,
@@ -843,7 +931,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: desequilibrado, o mundo gira em volta dele · Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 47,
@@ -862,7 +952,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "nenhum personagem (só o efeito/poder)"
+   "aparece": "nenhum personagem (só o efeito/poder)",
+   "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 48,
@@ -881,7 +973,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "nenhum personagem (só o efeito/poder)"
+   "aparece": "nenhum personagem (só o efeito/poder)",
+   "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 13,
@@ -900,7 +994,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 49,
    "estado": "Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 13,
@@ -919,7 +1015,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 50,
    "estado": "Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 51,
@@ -936,7 +1034,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: cambaleando, cuspindo sangue, manto rasgado, gargalhando",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 14 de 22 – A gargalhada",
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 52,
@@ -953,7 +1053,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: ofegante, poeira e cortes, irritado",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 14 de 22 – A gargalhada",
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 14,
@@ -972,7 +1074,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 53,
    "estado": "Madara: cambaleando, cuspindo sangue, manto rasgado, gargalhando",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 14 de 22 – A gargalhada",
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 14,
@@ -991,7 +1095,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 54,
    "estado": "Boruto: ofegante, poeira e cortes, irritado",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 14 de 22 – A gargalhada",
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 55,
@@ -1011,7 +1117,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: lembrança da luta com o Gai (imagem dessaturada)",
-   "aparece": "só o Madara + Might Guy (lembrança)"
+   "aparece": "só o Madara + Might Guy (lembrança)",
+   "titulo_cena": "Cena 15 de 22 – Lembrança do Gai",
+   "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 56,
@@ -1030,7 +1138,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: lembrança da luta com o Gai (imagem dessaturada)",
-   "aparece": "só o Madara + Might Guy (lembrança)"
+   "aparece": "só o Madara + Might Guy (lembrança)",
+   "titulo_cena": "Cena 15 de 22 – Lembrança do Gai",
+   "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 57,
@@ -1049,7 +1159,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "",
-   "aparece": "só o Might Guy (lembrança)"
+   "aparece": "só o Might Guy (lembrança)",
+   "titulo_cena": "Cena 15 de 22 – Lembrança do Gai",
+   "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 15,
@@ -1068,7 +1180,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 58,
    "estado": "Madara: lembrança da luta com o Gai (imagem dessaturada)",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 15 de 22 – Lembrança do Gai",
+   "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 59,
@@ -1087,7 +1201,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: feridas no peito, sério, sem sorriso, vento e poeira",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 16 de 22 – O silêncio",
+   "contexto": "3 segundos de silêncio total. O sorriso some. O Madara fica sério: 'Chega de brincar.'\n⏮ Antes: Lembrança do Gai  ·  ⏭ Depois: Poder total\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 60,
@@ -1104,7 +1220,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: feridas no peito, sério, sem sorriso, vento e poeira",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 16 de 22 – O silêncio",
+   "contexto": "3 segundos de silêncio total. O sorriso some. O Madara fica sério: 'Chega de brincar.'\n⏮ Antes: Lembrança do Gai  ·  ⏭ Depois: Poder total\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 16,
@@ -1123,7 +1241,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 61,
    "estado": "Madara: feridas no peito, sério, sem sorriso, vento e poeira",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 16 de 22 – O silêncio",
+   "contexto": "3 segundos de silêncio total. O sorriso some. O Madara fica sério: 'Chega de brincar.'\n⏮ Antes: Lembrança do Gai  ·  ⏭ Depois: Poder total\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 62,
@@ -1140,7 +1260,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: feridas fechando (regeneração), aura escura, esferas viram lanças, sorriso voltando",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 17 de 22 – Poder total",
+   "contexto": "O sorriso volta, maior. O Madara usa tudo: as esferas viram lanças, o chão racha, a aura escura explode.\n⏮ Antes: O silêncio  ·  ⏭ Depois: O Limbo\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 63,
@@ -1157,7 +1279,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: feridas fechando (regeneração), aura escura, esferas viram lanças, sorriso voltando",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 17 de 22 – Poder total",
+   "contexto": "O sorriso volta, maior. O Madara usa tudo: as esferas viram lanças, o chão racha, a aura escura explode.\n⏮ Antes: O silêncio  ·  ⏭ Depois: O Limbo\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 64,
@@ -1174,7 +1298,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo) · Boruto: apanhando de força invisível, capa rasgada, sangue na testa e na boca",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 18 de 22 – O Limbo",
+   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 65,
@@ -1191,7 +1317,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo) · Boruto: apanhando de força invisível, capa rasgada, sangue na testa e na boca",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 18 de 22 – O Limbo",
+   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 18,
@@ -1210,7 +1338,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 66,
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo)",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 18 de 22 – O Limbo",
+   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 67,
@@ -1227,7 +1357,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 19 de 22 – Achei você",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 68,
@@ -1244,7 +1376,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 19 de 22 – Achei você",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "cena": 19,
@@ -1263,7 +1397,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 69,
    "estado": "Madara: de pé, esperando, quase carinhoso",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 19 de 22 – Achei você",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 19,
@@ -1282,7 +1418,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 70,
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 19 de 22 – Achei você",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 19,
@@ -1301,7 +1439,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 71,
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra)",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 19 de 22 – Achei você",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "n": 72,
@@ -1318,7 +1458,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: cortado na sombra e no corpo · Boruto: Karma brilhando, katana, energia negra, ferido",
-   "aparece": "Madara e Boruto juntos"
+   "aparece": "Madara e Boruto juntos",
+   "titulo_cena": "Cena 20 de 22 – Golpe final",
+   "contexto": "O Boruto sobe com a espada e o Karma e corta a sombra e o corpo do Madara ao mesmo tempo.\n⏮ Antes: Achei você  ·  ⏭ Depois: Os dois no limite\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "n": 73,
@@ -1337,7 +1479,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Boruto: Karma brilhando, katana, energia negra, ferido",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 20 de 22 – Golpe final",
+   "contexto": "O Boruto sobe com a espada e o Karma e corta a sombra e o corpo do Madara ao mesmo tempo.\n⏮ Antes: Achei você  ·  ⏭ Depois: Os dois no limite\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 74,
@@ -1354,7 +1498,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Madara: corte grande no corpo, metade regenerada, exausto",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 21 de 22 – Os dois no limite",
+   "contexto": "A poeira baixa. Nenhum dos dois consegue dar mais um passo: o Madara meio regenerado, o Boruto de joelhos.\n⏮ Antes: Golpe final  ·  ⏭ Depois: Último sorriso\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 75,
@@ -1371,7 +1517,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (imagem)",
    "estado": "Boruto: de joelhos, exausto, katana fincada no chão, capa rasgada",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 21 de 22 – Os dois no limite",
+   "contexto": "A poeira baixa. Nenhum dos dois consegue dar mais um passo: o Madara meio regenerado, o Boruto de joelhos.\n⏮ Antes: Golpe final  ·  ⏭ Depois: Último sorriso\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 76,
@@ -1390,7 +1538,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
-   "aparece": "só o Madara + Hashirama (lembrança)"
+   "aparece": "só o Madara + Hashirama (lembrança)",
+   "titulo_cena": "Cena 22 de 22 – Último sorriso",
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 77,
@@ -1409,7 +1559,9 @@
    "faltaOk": true,
    "status": "imagem do anime: confira",
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
-   "aparece": "só o Madara + Hashirama (lembrança)"
+   "aparece": "só o Madara + Hashirama (lembrança)",
+   "titulo_cena": "Cena 22 de 22 – Último sorriso",
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)"
   },
   {
    "n": 78,
@@ -1426,7 +1578,9 @@
    "faltaOk": false,
    "status": "🟨 você gera (vídeo)",
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 22 de 22 – Último sorriso",
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)"
   },
   {
    "cena": 22,
@@ -1445,7 +1599,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 79,
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
-   "aparece": "só o Madara"
+   "aparece": "só o Madara",
+   "titulo_cena": "Cena 22 de 22 – Último sorriso",
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   },
   {
    "cena": 22,
@@ -1464,7 +1620,9 @@
    "status": "🟨 você gera (vídeo da fala)",
    "n": 80,
    "estado": "Boruto: de joelhos, ferido, rindo fraco",
-   "aparece": "só o Boruto"
+   "aparece": "só o Boruto",
+   "titulo_cena": "Cena 22 de 22 – Último sorriso",
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)"
   }
  ],
  "frames": [],
