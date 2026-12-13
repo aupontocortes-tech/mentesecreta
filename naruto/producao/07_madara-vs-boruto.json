@@ -98,6 +98,11 @@
    "txt": "Imagem da cena 11 recebida",
    "ok": true,
    "hora": "15:53"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "15:56"
   }
  ],
  "storyboard": [
@@ -295,7 +300,8 @@
    "falta": "Madara flutuando sobre ninjas caídos, 9 esferas negras",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_86147_1000627241.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_86147_1000627241.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_86147_1000627241.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena09_91186_1000627247.mp4"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
