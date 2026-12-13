@@ -13,7 +13,7 @@ for n in NS:
     refs=[c['cenario']]+(REFM if 'Madara' in a else [])+(REFB if 'Boruto' in a else [])
     pr='Image 1 is the background location. The other images show exactly how the characters look. '+c['prompt'][:1500]
     feito=False
-    for m in MODS:
+    for m in MODS*4:   # o grátis aceita 1 imagem a cada 45 s por IP: tenta de novo esperando
         q={'model':m,'width':1280,'height':720,'nologo':'true','seed':n,'image':','.join(refs[:4])}
         url='https://image.pollinations.ai/prompt/'+urllib.parse.quote(pr)+'?'+urllib.parse.urlencode(q)
         try:
@@ -22,13 +22,13 @@ for n in NS:
             f=f'{D}/poll_n{n:02d}_{m}_{int(time.time())}.jpg';open('/tmp/p.bin','wb').write(dados)
             subprocess.run(['convert','/tmp/p.bin[0]','-quality','90',f],check=True)
             c.setdefault('imgs',[]).append(RAW+os.path.basename(f));c['img']=c['imgs'][0];c['faltaOk']=True;c['status']=f'🤖 gerada ({m}): confira'
-            json.dump(d,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1);ok.append(n);print('OK',n,m,flush=True);feito=True;break
+            json.dump(d,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1);ok.append(n);print('OK',n,m,flush=True);feito=True;time.sleep(46);break
         except Exception as e:
             msg=str(e);
             if hasattr(e,'read'):
                 try: msg+=' '+e.read()[:200].decode('utf8','ignore')
                 except Exception: pass
-            print('tentativa',n,m,'->',msg[:250],flush=True);time.sleep(5)
+            print('tentativa',n,m,'->',msg[:250],flush=True);time.sleep(50 if ('402' in msg or '503' in msg) else 5)
     if not feito: bad[n]='falhou em todos'
 d.setdefault('log',[]).append({'txt':f'Pollinations: {len(ok)} imagens'+(f'; falharam {sorted(bad)}' if bad else ''),'ok':not bad})
 json.dump(d,open(P,'w',encoding='utf-8'),ensure_ascii=False,indent=1);print('RESUMO',len(ok),'falhas',list(bad))
