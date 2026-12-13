@@ -44,6 +44,11 @@
    "txt": "Imagem excluída da cena 1",
    "ok": true,
    "hora": "14:38"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "14:39"
   }
  ],
  "storyboard": [
@@ -78,14 +83,17 @@
    "falta": "Referência: Boruto Two Blue Vortex",
    "prompt": "Character reference sheet: Boruto Uzumaki from Two Blue Vortex (16 years old): spiky blond hair, vertical scar over his right eye, dark hooded cloak, black diamond-shaped Karma mark on his right palm, katana at his side. Full body, front view and 3/4 view side by side, neutral standing pose, sharp clean lineart, consistent colors. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 gere primeiro (referência)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena02_82658_1000627196.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena02_82658_1000627196.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 2,
    "estado": "Personagem intacto, pose neutra (só referência)",
    "aparece": "Boruto sozinho",
-   "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa)."
+   "contexto": "📌 Antes de tudo: gere esta referência. Ela é usada em todas as cenas pra o personagem sair sempre igual (rosto, cabelo, roupa).",
+   "ok": true
   },
   {
    "n": 3,
