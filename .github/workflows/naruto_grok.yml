@@ -1,0 +1,22 @@
+name: Naruto - gerar cenas com o Grok
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      espacos: {required: true, description: 'números dos espaços do app, ex: 10,12'}
+      duracao: {required: false, default: '5'}
+concurrency: naruto-producao
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - env: {XAI_KEY: '${{ secrets.GERADOR_IA_API_KEY }}', ID: '${{ inputs.id }}', NS: '${{ inputs.espacos }}', DUR: '${{ inputs.duracao }}'}
+        run: |
+          ID=$(echo "$ID" | tr -cd 'A-Za-z0-9_.-'); NS=$(echo "$NS" | tr -cd '0-9,'); DUR=$(echo "$DUR" | tr -cd '0-9')
+          python3 naruto/grok_gerar.py "$ID" "$NS"
+          git config user.name "producao-app"; git config user.email "actions@users.noreply.github.com"
+          git add -A naruto && git commit -qm "Grok: cenas $NS ($ID)" && git pull -q --rebase && git push -q || true
