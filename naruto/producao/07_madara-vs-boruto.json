@@ -157,6 +157,10 @@
   {
    "txt": "FLUX.2: 0 imagens geradas; falharam [24, 52]",
    "ok": false
+  },
+  {
+   "txt": "Pollinations: 0 imagens; falharam [24, 52]",
+   "ok": false
   }
  ],
  "storyboard": [
