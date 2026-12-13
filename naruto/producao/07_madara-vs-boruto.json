@@ -19,10 +19,6 @@
    "txt": "Prévia parada: falta o texto da narração (o roteiro está vazio)",
    "ok": false,
    "hora": "13:04"
-  },
-  {
-   "txt": "Vídeo da cena 1 recebido",
-   "ok": true
   }
  ],
  "storyboard": [
@@ -36,13 +32,11 @@
    "prompt": "Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes, red third eye on the forehead, white high-collar cloak with six black magatama on the collar, hit in the chest by a swirling blue Rasengan orb held by a blond young ninja's hand, he spits a drop of blood and slowly smiles. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Rasengan acerta o peito do Madara, gota de sangue, ele sorri",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_999_teste.mp4",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena01_999_teste.mp4"
-   ],
-   "faltaOk": true,
-   "status": "vídeo seu recebido",
-   "ok": true
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 você gera (vídeo)",
+   "ok": null
   },
   {
    "n": 2,
