@@ -108,6 +108,11 @@
    "txt": "Imagem excluída da cena 9",
    "ok": true,
    "hora": "15:56"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "16:04"
   }
  ],
  "storyboard": [
@@ -394,15 +399,18 @@
    "prompt": "Extreme close-up of Madara Uchiha in Sage of Six Paths form: long spiky white hair, pale skin, ringed purple Rinnegan eyes (no third eye on the forehead), white high-collar cloak with six black magatama on the collar's face, bored, cold stare. COMPOSITION: extreme close-up, the face/detail fills about 90% of the frame, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: unharmed, cold stare, Rinnegan visible. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Close no rosto do Madara (anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena13_69044_1000627249.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena13_69044_1000627249.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: intacto, frio, Rinnegan nos dois olhos",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 5 de 22 – O encontro",
    "contexto": "Os dois se encaram e conversam. O Madara despreza o Boruto ('mais um Uzumaki'); o Boruto provoca ('velho'). O Madara explica que as esferas apagam qualquer ninjutsu.\n⏮ Antes: O garoto do portal  ·  ⏭ Depois: Primeiro ataque\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Close extremo (só rosto/olho/mão), ocupa a tela toda · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Close extremo (só rosto/olho/mão), ocupa a tela toda · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 14,
