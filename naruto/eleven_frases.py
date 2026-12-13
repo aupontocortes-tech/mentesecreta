@@ -15,7 +15,10 @@ for it in json.load(open(f'{D}/frases.json')):
         try:
             r=urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{VZ}/with-timestamps?output_format=mp3_44100_128',data=json.dumps(body).encode(),headers={'xi-api-key':K,'Content-Type':'application/json'})
             j=json.load(urllib.request.urlopen(r,timeout=120));break
-        except Exception as e: print('erro',e);time.sleep(5)
+        except Exception as e:
+            print('erro',e,(e.read()[:300] if hasattr(e,'read') else ''))
+            if getattr(e,'code',0) in (400,401,404): sys.exit('falhou')
+            time.sleep(5)
     else: sys.exit('falhou')
     open(f"{D}/{it['id']}.mp3",'wb').write(base64.b64decode(j['audio_base64']))
     json.dump({'t':it['t'],'al':j.get('alignment')},open(out,'w'),ensure_ascii=False);print(it['id'])
