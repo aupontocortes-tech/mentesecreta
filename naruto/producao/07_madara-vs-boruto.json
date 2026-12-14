@@ -360,6 +360,11 @@
    "txt": "Imagem da cena 43 recebida",
    "ok": true,
    "hora": "17:15"
+  },
+  {
+   "txt": "Imagem excluída da cena 10",
+   "ok": true,
+   "hora": "17:47"
   }
  ],
  "storyboard": [
@@ -583,18 +588,16 @@
    "prompt": "an Otsutsuki space-time portal (always the same look: a round black hole-like rift with a pure black center, swirling dark purple and deep blue edges, small white star-like sparkles, the air rippling and distorted around it, small rocks being pulled in) tears open in the stormy sky, Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm steps out and lands on a rock, cloak blowing. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: unharmed, cloak blowing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg",
    "falta": "Portal rasga o céu, Boruto sai andando",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_45095_1000627244.png",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_45095_1000627244.png"
-   ],
+   "img": "",
+   "imgs": [],
    "faltaOk": false,
-   "status": "🤖 gerado pelo Grok: confira",
+   "status": "🟨 falta vídeo",
    "estado": "Boruto: intacto, capa ao vento, olho direito fechado (cicatriz) · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 4 de 22 – O garoto do portal",
    "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "ok": true,
+   "ok": null,
    "olho_boruto": "👁 olho da cicatriz FECHADO",
    "sequencia": [
     {
