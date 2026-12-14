@@ -438,6 +438,11 @@
    "txt": "Imagem da cena 25 recebida",
    "ok": true,
    "hora": "18:42"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "18:43"
   }
  ],
  "storyboard": [
@@ -1041,9 +1046,10 @@
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_73991_1000627792.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_73991_1000627792.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_73991_1000627792.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_12821_1000627793.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "n": 25,
    "estado": "Boruto: intacto, Rasengan na mão, decidido · 👁 olho da cicatriz FECHADO",
