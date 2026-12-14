@@ -369,6 +369,10 @@
   {
    "txt": "Vídeo da cena 10 recebido",
    "ok": true
+  },
+  {
+   "txt": "Vídeo da cena 10 recebido",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -594,7 +598,8 @@
    "falta": "Portal rasga o céu, Boruto sai andando",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81451892_1000627760.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81451892_1000627760.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81451892_1000627760.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81617614_1000627759.png"
    ],
    "faltaOk": true,
    "status": "vídeo seu recebido",
