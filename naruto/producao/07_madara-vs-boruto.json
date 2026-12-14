@@ -388,6 +388,11 @@
    "txt": "Imagem excluída da cena 18",
    "ok": true,
    "hora": "18:23"
+  },
+  {
+   "txt": "Imagem excluída da cena 18",
+   "ok": true,
+   "hora": "18:24"
   }
  ],
  "storyboard": [
@@ -821,8 +826,7 @@
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena18_voz_fala02_v2.mp4",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena18_voz_fala02_v2.mp4",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/grok_n18_1797196016.mp4"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena18_voz_fala02_v2.mp4"
    ],
    "faltaOk": true,
    "status": "vídeo seu com a voz",
