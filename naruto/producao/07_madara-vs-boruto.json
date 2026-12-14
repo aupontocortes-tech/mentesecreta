@@ -773,6 +773,11 @@
    "txt": "Imagem da cena 68 recebida",
    "ok": true,
    "hora": "20:51"
+  },
+  {
+   "txt": "Imagem da cena 70 recebida",
+   "ok": true,
+   "hora": "20:55"
   }
  ],
  "storyboard": [
@@ -2705,10 +2710,12 @@
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, weak, spitting blood. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-18.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena70_32583_1000627877.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena70_32583_1000627877.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 70,
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra) · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
@@ -2722,7 +2729,8 @@
      "prompt": "Close-up of Boruto on the RIGHT, weak, blood at the corner of his mouth, cloak torn, getting up. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "cena": 19,
