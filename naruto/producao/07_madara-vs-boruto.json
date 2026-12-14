@@ -718,6 +718,11 @@
    "txt": "Imagem da cena 62 recebida",
    "ok": true,
    "hora": "20:33"
+  },
+  {
+   "txt": "Imagem da cena 62 recebida",
+   "ok": true,
+   "hora": "20:34"
   }
  ],
  "storyboard": [
@@ -2415,9 +2420,10 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_25452_1000627866.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_25452_1000627866.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_52118_1000627867.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: feridas fechando (regeneração), aura escura, esferas viram lanças, sorriso voltando",
    "aparece": "só o Madara",
