@@ -498,6 +498,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "19:10"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "19:13"
   }
  ],
  "storyboard": [
@@ -1273,9 +1278,10 @@
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena30_50021_1000627313.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena30_50021_1000627313.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena30_50021_1000627313.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena30_1335_1000627251.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "n": 30,
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
