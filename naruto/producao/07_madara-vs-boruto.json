@@ -235,6 +235,11 @@
    "txt": "Imagem da cena 32 recebida",
    "ok": true,
    "hora": "08:42"
+  },
+  {
+   "txt": "Imagem excluída da cena 32",
+   "ok": true,
+   "hora": "08:44"
   }
  ],
  "storyboard": [
@@ -984,8 +989,7 @@
    "falta": "Susanoo perfeito de frente (anime)",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_340.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_340.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena32_69664_1000627322.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_340.jpg"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
