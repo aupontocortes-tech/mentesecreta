@@ -22,10 +22,11 @@
  },
  {
   "id": "fala-04",
-  "t": "[shouting] Rasengan!",
+  "t": "[shouting] [furious battle cry] RASENGAAAN!!!",
   "voz": "2umHVrjRHAdbKZMBYaFG",
   "modelo": "eleven_v3",
-  "quem": "BORUTO"
+  "quem": "BORUTO",
+  "estabilidade": 0.0
  },
  {
   "id": "fala-05",
@@ -71,10 +72,11 @@
  },
  {
   "id": "fala-11",
-  "t": "[shouting] Rasengan... Uzuhiko!",
+  "t": "[out of breath] Rasengan... [shouting] [furious battle cry] UZUHIKOOO!!!",
   "voz": "2umHVrjRHAdbKZMBYaFG",
   "modelo": "eleven_v3",
-  "quem": "BORUTO"
+  "quem": "BORUTO",
+  "estabilidade": 0.0
  },
  {
   "id": "fala-12",

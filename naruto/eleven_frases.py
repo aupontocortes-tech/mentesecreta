@@ -9,7 +9,7 @@ for it in json.load(open(f'{D}/frases.json')):
     out=f"{D}/{it['id']}.json"
     if os.path.exists(out): continue
     mod=it.get('modelo','eleven_multilingual_v2');VZ=it.get('voz',VOZ)
-    vs={'stability':0.5,'similarity_boost':0.8} if mod=='eleven_v3' else {'stability':0.4,'similarity_boost':0.8,'style':0.35,'use_speaker_boost':True}
+    vs={'stability':it.get('estabilidade',0.5),'similarity_boost':0.8} if mod=='eleven_v3' else {'stability':0.4,'similarity_boost':0.8,'style':0.35,'use_speaker_boost':True}
     body={'text':pron(it['t']),'model_id':mod,'language_code':'pt','voice_settings':vs}
     for k in range(5):
         try:
