@@ -508,6 +508,11 @@
    "txt": "Imagem excluída da cena 31",
    "ok": true,
    "hora": "19:13"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "19:14"
   }
  ],
  "storyboard": [
@@ -1317,16 +1322,18 @@
    "prompt": "A giant blue spectral armored samurai (Perfect Susanoo) swinging its sword over the canyon. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
    "falta": "Susanoo perfeito com a espada (anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena31_52478_1000627321.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena31_52478_1000627321.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "",
    "aparece": "só o Susanoo (Madara dentro, quase não aparece)",
    "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
    "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "ok": null
+   "ok": true
   },
   {
    "n": 32,
