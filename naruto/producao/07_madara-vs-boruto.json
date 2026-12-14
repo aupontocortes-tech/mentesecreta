@@ -408,6 +408,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "18:28"
+  },
+  {
+   "txt": "Imagem da cena 22 recebida",
+   "ok": true,
+   "hora": "18:36"
   }
  ],
  "storyboard": [
@@ -937,15 +942,17 @@
    "falta": "Madara disparando uma esfera negra com o braço esticado, as outras esferas flutuando atrás dele",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_866.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_866.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_866.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena22_13238_1000627786.jpg"
    ],
    "faltaOk": true,
-   "status": "imagem do anime: confira",
+   "status": "imagem sua recebida",
    "estado": "Madara: intacto, atacando com esfera negra",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
    "contexto": "O Madara dispara uma esfera negra. O Boruto some e reaparece do lado dele (teleporte).\n⏮ Antes: O encontro  ·  ⏭ Depois: O Rasengan\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 23,
