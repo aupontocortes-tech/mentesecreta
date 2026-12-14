@@ -907,12 +907,13 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_391.jpg"
    ],
    "faltaOk": true,
-   "status": "imagem do anime: confira",
+   "status": "trocar imagem",
    "estado": "",
    "aparece": "nenhum personagem (só o efeito/poder)",
    "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
    "contexto": "O Madara dispara uma esfera negra. O Boruto some e reaparece do lado dele (teleporte).\n⏮ Antes: O encontro  ·  ⏭ Depois: O Rasengan\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · efeito/poder no centro · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · efeito/poder no centro · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": false
   },
   {
    "n": 22,
