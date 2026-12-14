@@ -483,6 +483,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "19:04"
+  },
+  {
+   "txt": "Imagem da cena 27 recebida",
+   "ok": true,
+   "hora": "19:08"
   }
  ],
  "storyboard": [
@@ -1166,9 +1171,10 @@
    "falta": "SORRISO 1: Madara limpa o sangue com o dedo e sorri",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_81517_1000627821.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
    "aparece": "só o Madara",
