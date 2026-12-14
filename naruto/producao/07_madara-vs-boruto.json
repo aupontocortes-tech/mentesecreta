@@ -748,6 +748,11 @@
    "txt": "Imagem da cena 65 recebida",
    "ok": true,
    "hora": "20:47"
+  },
+  {
+   "txt": "Imagem da cena 66 recebida",
+   "ok": true,
+   "hora": "20:48"
   }
  ],
  "storyboard": [
@@ -2571,10 +2576,12 @@
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, calm and cruel. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo). Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-16.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena66_84559_1000627868.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena66_84559_1000627868.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 66,
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo)",
    "aparece": "só o Madara",
@@ -2587,7 +2594,8 @@
      "prompt": "Close-up of Madara on the LEFT, calm and cruel half-smile. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo). Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "n": 67,
