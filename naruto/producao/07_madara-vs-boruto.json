@@ -658,6 +658,11 @@
    "txt": "Imagem da cena 53 recebida",
    "ok": true,
    "hora": "20:16"
+  },
+  {
+   "txt": "Imagem da cena 51 recebida",
+   "ok": true,
+   "hora": "20:19"
   }
  ],
  "storyboard": [
@@ -2052,10 +2057,12 @@
    "prompt": "Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants staggering, spitting blood, head thrown back laughing loudly, lightning behind him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
    "falta": "Madara cambaleando, cuspindo sangue, gargalhando",
-   "img": "",
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena51_53519_1000627847.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena51_53519_1000627847.jpg"
+   ],
    "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "status": "imagem sua recebida",
    "estado": "Madara: cambaleando, cuspindo sangue, manto rasgado, gargalhando",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 14 de 22 – A gargalhada",
@@ -2071,7 +2078,8 @@
      "prompt": "Madara throwing his head back laughing loudly, lightning behind him. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "cena": 14,
