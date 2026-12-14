@@ -728,6 +728,11 @@
    "txt": "Imagem da cena 63 recebida",
    "ok": true,
    "hora": "20:36"
+  },
+  {
+   "txt": "Imagem da cena 64 recebida",
+   "ok": true,
+   "hora": "20:39"
   }
  ],
  "storyboard": [
@@ -2485,10 +2490,12 @@
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm hit by an invisible force, thrown against a rock twice, a faint shadow silhouette of Madara beside him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
    "falta": "Boruto apanha de força invisível e bate nas pedras",
-   "img": "",
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg"
+   ],
    "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "status": "imagem sua recebida",
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo) · Boruto: apanhando de força invisível, capa rasgada, sangue na testa e na boca · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 18 de 22 – O Limbo",
@@ -2509,7 +2516,8 @@
      "prompt": "A faint translucent shadow silhouette of Madara standing behind Boruto. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "n": 65,
