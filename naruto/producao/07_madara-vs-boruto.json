@@ -275,6 +275,11 @@
    "txt": "Imagem da cena 39 recebida",
    "ok": true,
    "hora": "09:21"
+  },
+  {
+   "txt": "Imagem da cena 27 recebida",
+   "ok": true,
+   "hora": "09:38"
   }
  ],
  "storyboard": [
@@ -905,15 +910,18 @@
    "prompt": "Extreme close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants: his thumb wipes blood from his lip, then a slow, sinister smile. COMPOSITION: extreme close-up, the face/detail fills about 90% of the frame, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "SORRISO 1: Madara limpa o sangue com o dedo e sorri",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 8 de 22 – Sorriso 1",
    "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
-   "composicao": "Close extremo (só rosto/olho/mão), ocupa a tela toda · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "composicao": "Close extremo (só rosto/olho/mão), ocupa a tela toda · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "ok": true
   },
   {
    "n": 28,
