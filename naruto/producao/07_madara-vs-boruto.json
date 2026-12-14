@@ -568,6 +568,11 @@
    "txt": "Imagem da cena 46 recebida",
    "ok": true,
    "hora": "19:28"
+  },
+  {
+   "txt": "Imagem da cena 48 recebida",
+   "ok": true,
+   "hora": "19:32"
   }
  ],
  "storyboard": [
@@ -1854,10 +1859,12 @@
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, shouting with everything. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-11.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena48_40302_1000627827.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena48_40302_1000627827.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 48,
    "estado": "Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
@@ -1871,7 +1878,8 @@
      "prompt": "Close-up of Boruto on the RIGHT shouting with everything, the ringed Rasengan blazing in his hand. STATE AT THIS MOMENT: Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "n": 49,
