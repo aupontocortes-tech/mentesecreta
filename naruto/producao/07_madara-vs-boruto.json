@@ -418,6 +418,11 @@
    "txt": "Imagem excluída da cena 22",
    "ok": true,
    "hora": "18:37"
+  },
+  {
+   "txt": "Imagem da cena 23 recebida",
+   "ok": true,
+   "hora": "18:40"
   }
  ],
  "storyboard": [
@@ -970,7 +975,8 @@
    "falta": "Boruto com o Rasengan na mão (anime)",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena24_94220_1000627262.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena24_94220_1000627262.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena24_94220_1000627262.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena23_24161_1000627791.jpg"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
