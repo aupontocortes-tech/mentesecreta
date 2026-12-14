@@ -340,6 +340,11 @@
    "txt": "Imagem da cena 44 recebida",
    "ok": true,
    "hora": "16:06"
+  },
+  {
+   "txt": "Imagem da cena 44 recebida",
+   "ok": true,
+   "hora": "16:06"
   }
  ],
  "storyboard": [
@@ -1500,10 +1505,11 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_30037_1000627683.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_63188_1000627693.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_70078_1000627696.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_70078_1000627696.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_4000_1000627697.png"
    ],
    "faltaOk": true,
-   "status": "trocar imagem",
+   "status": "imagem sua recebida",
    "estado": "Madara: puxado pro chão pelo portal, desequilibrado",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 12 de 22 – O portal no chão",
@@ -1524,7 +1530,7 @@
     }
    ],
    "semVideo": true,
-   "ok": false
+   "ok": true
   },
   {
    "n": 45,
