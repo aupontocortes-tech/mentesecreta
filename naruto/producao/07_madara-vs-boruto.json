@@ -285,6 +285,11 @@
    "txt": "Imagem da cena 40 recebida",
    "ok": true,
    "hora": "09:39"
+  },
+  {
+   "txt": "Imagem excluída da cena 1",
+   "ok": true,
+   "hora": "09:54"
   }
  ],
  "storyboard": [
@@ -302,8 +307,7 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/ref_madara_1.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/ref_madara_2.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/ref_madara_3.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/ref_madara_4.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/ref_madara_fala.mp4"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/ref_madara_4.jpg"
    ],
    "faltaOk": true,
    "status": "✅ referência enviada por você",
