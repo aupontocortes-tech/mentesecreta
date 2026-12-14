@@ -453,6 +453,11 @@
    "txt": "Imagem excluída da cena 26",
    "ok": true,
    "hora": "18:45"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "18:45"
   }
  ],
  "storyboard": [
@@ -1092,17 +1097,19 @@
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm slams a Rasengan into Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants's chest, the ground explodes, Madara skids back and falls to one knee in the dust. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: hit by the Rasengan in the chest, skidding back, falling to one knee; Boruto: unharmed, Rasengan in hand, determined. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Rasengan acerta, chão explode, Madara cai de joelhos",
-   "img": "",
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg"
+   ],
    "faltaOk": false,
-   "status": "🟨 falta vídeo",
+   "status": "imagem sua recebida",
    "estado": "Madara: recebe o Rasengan no peito, é arrastado e cai de joelhos · Boruto: intacto, Rasengan na mão, decidido · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 7 de 22 – O Rasengan",
    "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
    "olho_boruto": "👁 olho da cicatriz FECHADO",
-   "ok": null,
+   "ok": true,
    "sequencia": [
     {
      "pt": "Rasengan acertando o peito do Madara, luz azul forte",
