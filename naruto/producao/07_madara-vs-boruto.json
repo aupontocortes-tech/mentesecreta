@@ -1355,13 +1355,13 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena32_48012_1000627323.png"
    ],
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "trocar imagem",
    "estado": "",
    "aparece": "nenhum personagem (só o efeito/poder)",
    "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
    "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · efeito/poder no centro · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "ok": true
+   "ok": false
   },
   {
    "n": 33,
