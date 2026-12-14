@@ -373,6 +373,11 @@
   {
    "txt": "Vídeo da cena 10 recebido",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "18:12"
   }
  ],
  "storyboard": [
@@ -599,10 +604,11 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81451892_1000627760.png",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81451892_1000627760.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81617614_1000627759.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81617614_1000627759.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_64876_1000627768.jpg"
    ],
    "faltaOk": true,
-   "status": "vídeo seu recebido",
+   "status": "imagem sua recebida",
    "estado": "Boruto: intacto, capa ao vento, olho direito fechado (cicatriz) · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 4 de 22 – O garoto do portal",
