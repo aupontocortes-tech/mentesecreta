@@ -633,6 +633,11 @@
    "txt": "Imagem da cena 49 recebida",
    "ok": true,
    "hora": "20:12"
+  },
+  {
+   "txt": "Imagem da cena 49 recebida",
+   "ok": true,
+   "hora": "20:12"
   }
  ],
  "storyboard": [
@@ -1954,9 +1959,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_36761_1000627837.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_60965_1000627839.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_44060_1000627267.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_28890_1000627842.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_28890_1000627842.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_74229_1000627843.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: desequilibrado, escudo de esferas na frente do peito · Boruto: ofegante, cortes no rosto, Uzuhiko pequeno com anel · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
