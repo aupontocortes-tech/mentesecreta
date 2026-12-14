@@ -513,6 +513,11 @@
    "txt": "Imagem da cena 31 recebida",
    "ok": true,
    "hora": "19:14"
+  },
+  {
+   "txt": "Imagem excluída da cena 32",
+   "ok": true,
+   "hora": "19:14"
   }
  ],
  "storyboard": [
@@ -1345,9 +1350,8 @@
    "prompt": "A giant blue spectral armored samurai with wings standing over the canyon. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, the effect centered in the frame, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
    "falta": "Susanoo perfeito de frente (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_340.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena32_48012_1000627323.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_340.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena32_48012_1000627323.png"
    ],
    "faltaOk": true,
