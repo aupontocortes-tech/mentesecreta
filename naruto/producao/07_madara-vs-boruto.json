@@ -468,6 +468,11 @@
    "txt": "Imagem da cena 25 recebida",
    "ok": true,
    "hora": "18:52"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "18:53"
   }
  ],
  "storyboard": [
@@ -1109,7 +1114,8 @@
    "falta": "Rasengan acerta, chão explode, Madara cai de joelhos",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_82273_1000627797.jpg"
    ],
    "faltaOk": false,
    "status": "imagem sua recebida",
