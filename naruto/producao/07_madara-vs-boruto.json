@@ -1503,7 +1503,7 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_70078_1000627696.png"
    ],
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "trocar imagem",
    "estado": "Madara: puxado pro chão pelo portal, desequilibrado",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 12 de 22 – O portal no chão",
@@ -1524,7 +1524,7 @@
     }
    ],
    "semVideo": true,
-   "ok": true
+   "ok": false
   },
   {
    "n": 45,
