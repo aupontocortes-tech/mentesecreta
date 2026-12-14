@@ -330,6 +330,11 @@
    "txt": "Imagem da cena 44 recebida",
    "ok": true,
    "hora": "15:38"
+  },
+  {
+   "txt": "Imagem da cena 44 recebida",
+   "ok": true,
+   "hora": "16:06"
   }
  ],
  "storyboard": [
@@ -1488,7 +1493,8 @@
    "falta": "Portal no chão puxa o Madara voando",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_30037_1000627683.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_30037_1000627683.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_30037_1000627683.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena44_63188_1000627693.png"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
