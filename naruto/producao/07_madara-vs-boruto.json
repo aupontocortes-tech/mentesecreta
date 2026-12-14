@@ -250,6 +250,11 @@
    "txt": "Imagem da cena 34 recebida",
    "ok": true,
    "hora": "08:56"
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "09:05"
   }
  ],
  "storyboard": [
@@ -1045,7 +1050,8 @@
    "falta": "Boruto levanta a mão e a espada do Susanoo some na marca",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena34_73227_1000627337.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena34_73227_1000627337.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena34_73227_1000627337.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena34_43719_1000627350.png"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
