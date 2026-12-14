@@ -280,6 +280,11 @@
    "txt": "Imagem da cena 27 recebida",
    "ok": true,
    "hora": "09:38"
+  },
+  {
+   "txt": "Imagem da cena 40 recebida",
+   "ok": true,
+   "hora": "09:39"
   }
  ],
  "storyboard": [
@@ -1221,16 +1226,19 @@
    "prompt": "Nine black orbs merge into a round shield in front of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants; Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm's glowing palm touches it and the light flickers out. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield; Boruto: the glow on his palm flickering out, surprised, first small cuts. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
    "falta": "Esferas viram escudo, luz da mão do Boruto apaga",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_60934_1000627372.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_60934_1000627372.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo · Boruto: luz da palma apagando, surpreso, primeiros cortes · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 11 de 22 – A virada",
    "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "ok": true
   },
   {
    "n": 41,
