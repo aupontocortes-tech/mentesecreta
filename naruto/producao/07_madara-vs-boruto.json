@@ -743,6 +743,11 @@
    "txt": "Imagem da cena 64 recebida",
    "ok": true,
    "hora": "20:44"
+  },
+  {
+   "txt": "Imagem da cena 65 recebida",
+   "ok": true,
+   "hora": "20:47"
   }
  ],
  "storyboard": [
@@ -2541,16 +2546,19 @@
    "prompt": "A translucent dark shadow clone of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants standing behind Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, invisible to him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
    "falta": "Sombra/clone fantasma do Madara",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena65_38834_1000627873.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena65_38834_1000627873.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo) · Boruto: apanhando de força invisível, capa rasgada, sangue na testa e na boca · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 18 de 22 – O Limbo",
    "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "ok": true
   },
   {
    "cena": 18,
