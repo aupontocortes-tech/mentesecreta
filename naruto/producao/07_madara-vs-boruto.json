@@ -603,6 +603,11 @@
    "txt": "Imagem excluída da cena 45",
    "ok": true,
    "hora": "19:52"
+  },
+  {
+   "txt": "Imagem da cena 49 recebida",
+   "ok": true,
+   "hora": "19:57"
   }
  ],
  "storyboard": [
@@ -1920,7 +1925,8 @@
    "falta": "Madara de pé com o escudo de esferas na FRENTE do peito, confiante, esperando o golpe de frente",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_5929_1000627828.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_5929_1000627828.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_5929_1000627828.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_36761_1000627837.jpg"
    ],
    "faltaOk": false,
    "status": "imagem sua recebida",
