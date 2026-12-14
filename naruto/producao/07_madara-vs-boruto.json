@@ -683,6 +683,11 @@
    "txt": "Imagem excluída da cena 55",
    "ok": true,
    "hora": "20:21"
+  },
+  {
+   "txt": "Imagem excluída da cena 55",
+   "ok": true,
+   "hora": "20:21"
   }
  ],
  "storyboard": [
@@ -2201,17 +2206,16 @@
    "prompt": "Flashback, desaturated: Might Guy in the Eighth Gate attacking Madara. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: flashback of the fight with Might Guy, desaturated. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_2.jpg",
    "falta": "Gai atacando o Madara (anime)",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M3.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_M3.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem do anime: confira",
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 falta imagem",
    "estado": "Madara: lembrança da luta com o Gai (imagem dessaturada)",
    "aparece": "só o Madara + Might Guy (lembrança)",
    "titulo_cena": "Cena 15 de 22 – Lembrança do Gai",
    "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": null
   },
   {
    "n": 56,
