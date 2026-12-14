@@ -473,6 +473,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "18:53"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "19:02"
   }
  ],
  "storyboard": [
@@ -1115,9 +1120,10 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_82273_1000627797.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_82273_1000627797.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_65535_1000627817.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: recebe o Rasengan no peito, é arrastado e cai de joelhos · Boruto: intacto, Rasengan na mão, decidido · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
