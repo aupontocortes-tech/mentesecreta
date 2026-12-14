@@ -270,6 +270,11 @@
    "txt": "Imagem da cena 37 recebida",
    "ok": true,
    "hora": "09:20"
+  },
+  {
+   "txt": "Imagem da cena 39 recebida",
+   "ok": true,
+   "hora": "09:21"
   }
  ],
  "storyboard": [
@@ -1183,17 +1188,20 @@
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, cold and serious. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: black Karma marks spreading across his face, Byakugan veins around his eyes. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-08.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena39_2323_1000627371.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena39_2323_1000627371.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 39,
    "estado": "Boruto: marcas negras do Karma espalhadas pelo rosto, veias do Byakugan em volta dos olhos (pacto com o Momoshiki) · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 10 de 22 – A marca não é sua",
    "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)"
+   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)",
+   "ok": true
   },
   {
    "n": 40,
