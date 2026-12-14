@@ -180,6 +180,11 @@
    "txt": "Imagem da cena 25 recebida",
    "ok": true,
    "hora": "08:08"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "08:08"
   }
  ],
  "storyboard": [
@@ -760,7 +765,8 @@
    "falta": "Boruto com o Karma brilhando e o Rasengan (anime)",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_13829_1000627268.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_13829_1000627268.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_13829_1000627268.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena25_23070_1000627267.png"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
