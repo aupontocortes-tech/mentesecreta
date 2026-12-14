@@ -733,6 +733,11 @@
    "txt": "Imagem da cena 64 recebida",
    "ok": true,
    "hora": "20:39"
+  },
+  {
+   "txt": "Imagem da cena 64 recebida",
+   "ok": true,
+   "hora": "20:43"
   }
  ],
  "storyboard": [
@@ -2492,7 +2497,8 @@
    "falta": "Boruto apanha de força invisível e bate nas pedras",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_4812_1000627871.jpg"
    ],
    "faltaOk": false,
    "status": "imagem sua recebida",
