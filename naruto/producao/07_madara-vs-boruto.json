@@ -713,6 +713,11 @@
    "txt": "Imagem da cena 62 recebida",
    "ok": true,
    "hora": "20:27"
+  },
+  {
+   "txt": "Imagem da cena 62 recebida",
+   "ok": true,
+   "hora": "20:33"
   }
  ],
  "storyboard": [
@@ -2409,7 +2414,8 @@
    "falta": "Esferas viram lanças, chão racha, aura escura explode",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_25452_1000627866.jpg"
    ],
    "faltaOk": false,
    "status": "imagem sua recebida",
