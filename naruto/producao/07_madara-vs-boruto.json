@@ -543,6 +543,11 @@
    "txt": "Imagem da cena 40 recebida",
    "ok": true,
    "hora": "19:19"
+  },
+  {
+   "txt": "Imagem excluída da cena 40",
+   "ok": true,
+   "hora": "19:20"
   }
  ],
  "storyboard": [
@@ -1596,10 +1601,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_60934_1000627372.png",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_60934_1000627372.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_45366_1000627584.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_86723_1000627371.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena40_45366_1000627584.png"
    ],
-   "faltaOk": true,
+   "faltaOk": false,
    "status": "imagem sua recebida",
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo · Boruto: luz da palma apagando, surpreso, primeiros cortes · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
