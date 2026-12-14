@@ -190,6 +190,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "08:08"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "08:10"
   }
  ],
  "storyboard": [
@@ -558,7 +563,8 @@
    "falta": "Mão do Madara com uma esfera negra",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena16_16955_1000627260.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena16_16955_1000627260.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena16_16955_1000627260.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena16_5408_1000627251.png"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
