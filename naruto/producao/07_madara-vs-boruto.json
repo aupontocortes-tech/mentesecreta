@@ -738,6 +738,11 @@
    "txt": "Imagem da cena 64 recebida",
    "ok": true,
    "hora": "20:43"
+  },
+  {
+   "txt": "Imagem da cena 64 recebida",
+   "ok": true,
+   "hora": "20:44"
   }
  ],
  "storyboard": [
@@ -2498,9 +2503,10 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_55521_1000627869.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_4812_1000627871.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_4812_1000627871.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena64_82585_1000627872.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo) · Boruto: apanhando de força invisível, capa rasgada, sangue na testa e na boca · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
