@@ -758,6 +758,11 @@
    "txt": "Imagem da cena 67 recebida",
    "ok": true,
    "hora": "20:48"
+  },
+  {
+   "txt": "Imagem excluída da cena 67",
+   "ok": true,
+   "hora": "20:50"
   }
  ],
  "storyboard": [
@@ -2612,19 +2617,17 @@
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm getting up from the ground, bleeding from the forehead, cloak torn. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "falta": "Boruto ferido se levantando",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena67_29529_1000627874.jpg",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena67_29529_1000627874.jpg"
-   ],
-   "faltaOk": true,
-   "status": "imagem sua recebida",
+   "img": "",
+   "imgs": [],
+   "faltaOk": false,
+   "status": "🟨 falta imagem",
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra) · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 19 de 22 – Achei você",
    "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
    "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)",
-   "ok": true
+   "ok": null
   },
   {
    "n": 68,
