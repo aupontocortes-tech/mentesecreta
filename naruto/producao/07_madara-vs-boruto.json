@@ -573,6 +573,11 @@
    "txt": "Imagem da cena 48 recebida",
    "ok": true,
    "hora": "19:32"
+  },
+  {
+   "txt": "Imagem da cena 49 recebida",
+   "ok": true,
+   "hora": "19:33"
   }
  ],
  "storyboard": [
@@ -1891,10 +1896,12 @@
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm pushes a tiny Rasengan with a ring like a planet, it touches Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants and the whole world tilts, the camera spins. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: off balance, the world spinning around him; Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Uzuhiko: Rasengan pequeno com anel, o mundo gira",
-   "img": "",
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_5929_1000627828.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena49_5929_1000627828.jpg"
+   ],
    "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "status": "imagem sua recebida",
    "estado": "Madara: desequilibrado, o mundo gira em volta dele · Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
@@ -1915,7 +1922,8 @@
      "prompt": "Dutch angle: the whole canyon tilted, Madara losing his balance, rocks lifting off the ground. STATE AT THIS MOMENT: Madara: off balance, the world spinning around him; Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "n": 50,
