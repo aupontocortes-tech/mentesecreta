@@ -543,7 +543,7 @@
    "cena": 4,
    "tipo": "video",
    "trecho": "Um portal abre no céu e o Boruto sai dele.",
-   "midia": "🎬 VÍDEO (tela cheia): Portal rasga o céu, Boruto sai andando · Cenário 5: tempestade olhando pra cima",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Portal rasga o céu, Boruto sai andando · Cenário 5: tempestade olhando pra cima",
    "busca": "Portal rasga o céu, Boruto sai andando",
    "prompt": "A dark dimensional portal tears open in the stormy sky, Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm steps out and lands on a rock, cloak blowing. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: unharmed, cloak blowing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_5.jpg",
@@ -557,10 +557,25 @@
    "estado": "Boruto: intacto, capa ao vento, olho direito fechado (cicatriz) · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 4 de 22 – O garoto do portal",
-   "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "Um portal abre no céu e o Boruto do Two Blue Vortex sai de dentro, vindo do futuro. O Madara olha curioso.\n⏮ Antes: Madara entediado  ·  ⏭ Depois: O encontro\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
    "ok": true,
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Céu de tempestade com um portal escuro se abrindo",
+     "prompt": "Wide shot: a dark swirling dimensional portal tearing open in the storm sky above the canyon, rocks floating around it. STATE AT THIS MOMENT: Boruto: unharmed, cloak blowing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Boruto saindo do portal, capa ao vento",
+     "prompt": "Medium shot: Boruto stepping out of the dark portal in mid-air, cloak blowing, on the RIGHT side. STATE AT THIS MOMENT: Boruto: unharmed, cloak blowing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Boruto pousando numa pedra, olhando pro Madara",
+     "prompt": "Boruto landing on a rock on the RIGHT, looking left toward the enemy, katana at his side. STATE AT THIS MOMENT: Boruto: unharmed, cloak blowing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 11,
@@ -849,7 +864,7 @@
    "cena": 7,
    "tipo": "video",
    "trecho": "(cena 7)",
-   "midia": "🎬 VÍDEO (tela cheia): Rasengan acerta, chão explode, Madara cai de joelhos · Cenário 6: planície aberta",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Rasengan acerta, chão explode, Madara cai de joelhos · Cenário 6: planície aberta",
    "busca": "Rasengan acerta, chão explode, Madara cai de joelhos",
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm slams a Rasengan into Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants's chest, the ground explodes, Madara skids back and falls to one knee in the dust. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: hit by the Rasengan in the chest, skidding back, falling to one knee; Boruto: unharmed, Rasengan in hand, determined. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
@@ -863,10 +878,25 @@
    "estado": "Madara: recebe o Rasengan no peito, é arrastado e cai de joelhos · Boruto: intacto, Rasengan na mão, decidido · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 7 de 22 – O Rasengan",
-   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
    "olho_boruto": "👁 olho da cicatriz FECHADO",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Rasengan acertando o peito do Madara, luz azul forte",
+     "prompt": "Close-up: a blue Rasengan slamming into the chest of Madara's white robe, bright blue light, robe tearing. STATE AT THIS MOMENT: Madara: hit by the Rasengan in the chest, skidding back, falling to one knee; Boruto: unharmed, Rasengan in hand, determined. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Madara sendo arrastado no chão, poeira e pedras voando",
+     "prompt": "Madara skidding backward across the cracked ground on the LEFT, dust and rock fragments flying. STATE AT THIS MOMENT: Madara: hit by the Rasengan in the chest, skidding back, falling to one knee; Boruto: unharmed, Rasengan in hand, determined. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Madara de joelhos na cratera",
+     "prompt": "Madara kneeling in a small crater on the LEFT, smoke rising, head down. STATE AT THIS MOMENT: Madara: hit by the Rasengan in the chest, skidding back, falling to one knee; Boruto: unharmed, Rasengan in hand, determined. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 24,
@@ -923,7 +953,7 @@
    "tipo": "video",
    "fala": 4,
    "trecho": "Boruto: \"Rasengan!\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 04 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 6: planície aberta",
+   "midia": "🖼🗣 IMAGENS DA FALA 04 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 6: planície aberta",
    "busca": "Rasengan!",
    "falta": "Vídeo da fala 04 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, shouting with all his strength. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: unharmed, Rasengan in hand, determined. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -939,17 +969,28 @@
    "estado": "Boruto: intacto, Rasengan na mão, decidido · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 7 de 22 – O Rasengan",
-   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Boruto grita 'Rasengan!' e acerta o peito do Madara. O chão explode e o Madara é arrastado e cai de joelhos.\n⏮ Antes: Primeiro ataque  ·  ⏭ Depois: Sorriso 1\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
    "olho_boruto": "👁 olho da cicatriz FECHADO",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Close do Boruto gritando 'Rasengan!'",
+     "prompt": "Close-up of Boruto on the RIGHT shouting with all his strength, mouth wide open, blue Rasengan glowing in his hand. STATE AT THIS MOMENT: Boruto: unharmed, Rasengan in hand, determined. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Mão do Boruto com o Rasengan girando",
+     "prompt": "Extreme close-up of Boruto's right hand with the Karma diamond holding a spinning blue Rasengan. STATE AT THIS MOMENT: Boruto: unharmed, Rasengan in hand, determined. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 27,
    "cena": 8,
    "tipo": "video",
    "trecho": "(cena 8)",
-   "midia": "🎬 VÍDEO (tela cheia): SORRISO 1: Madara limpa o sangue com o dedo e sorri · Cenário 4: canyon escuro (base)",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): SORRISO 1: Madara limpa o sangue com o dedo e sorri · Cenário 4: canyon escuro (base)",
    "busca": "SORRISO 1: Madara limpa o sangue com o dedo e sorri",
    "prompt": "Extreme close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants: his thumb wipes blood from his lip, then a slow, sinister smile. COMPOSITION: extreme close-up, the face/detail fills about 90% of the frame, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
@@ -963,9 +1004,20 @@
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 8 de 22 – Sorriso 1",
-   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close extremo (só rosto/olho/mão), ocupa a tela toda · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Polegar limpando o sangue do lábio do Madara",
+     "prompt": "Extreme close-up: Madara's black-gloved thumb wiping blood from his lip. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Sorriso lento e sinistro do Madara",
+     "prompt": "Extreme close-up of Madara's mouth curving into a slow, sinister smile, one Rinnegan eye visible. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 28,
@@ -997,7 +1049,7 @@
    "tipo": "video",
    "fala": 5,
    "trecho": "Madara: \"Impossível... só senjutsu deveria me ferir.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 05 (Madara): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
+   "midia": "🖼🗣 IMAGENS DA FALA 05 (Madara): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
    "busca": "Impossível... só senjutsu deveria me ferir.",
    "falta": "Vídeo da fala 05 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, surprised, whispering. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1013,16 +1065,23 @@
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 8 de 22 – Sorriso 1",
-   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Madara surpreso, sussurrando 'Impossível...'",
+     "prompt": "Close-up of Madara on the LEFT, eye wide with surprise, whispering, blood on his lip. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 8,
    "tipo": "video",
    "fala": 6,
    "trecho": "Madara: \"Você me fez sangrar, garoto. Interessante. Muito interessante.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 06 (Madara): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
+   "midia": "🖼🗣 IMAGENS DA FALA 06 (Madara): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
    "busca": "Você me fez sangrar, garoto. Interessante. Muito interessante.",
    "falta": "Vídeo da fala 06 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, low amused smile, interested. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1038,9 +1097,20 @@
    "estado": "Madara: sangue no lábio, manto rasgado no peito, surpreso e depois sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 8 de 22 – Sorriso 1",
-   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Madara não acredita: só senjutsu deveria ferir ele. Limpa o sangue do lábio e sorri: 'Você me fez sangrar, garoto.'\n⏮ Antes: O Rasengan  ·  ⏭ Depois: Susanoo x Karma\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Madara sorrindo, interessado: 'Você me fez sangrar, garoto'",
+     "prompt": "Close-up of Madara on the LEFT with a low amused smile, interested, blood on his lip. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Boruto em guarda, ouvindo",
+     "prompt": "Medium close-up of Boruto on the RIGHT on guard, serious, listening. STATE AT THIS MOMENT: Madara: blood on his lip, cloak torn at the chest, surprised then smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 31,
@@ -1115,7 +1185,7 @@
    "cena": 9,
    "tipo": "video",
    "trecho": "O Karma engole a espada.",
-   "midia": "🎬 VÍDEO (tela cheia): Boruto levanta a mão e a espada do Susanoo some na marca · Cenário 7: canyon escuro com névoa",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Boruto levanta a mão e a espada do Susanoo some na marca · Cenário 7: canyon escuro com névoa",
    "busca": "Boruto levanta a mão e a espada do Susanoo some na marca",
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm raises his right palm, the black Karma mark glows, the giant blue Susanoo sword dissolves into his hand. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: black Karma mark glowing on his right palm, absorbing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
@@ -1130,10 +1200,21 @@
    "estado": "Boruto: marca do Karma brilhando na palma direita, absorvendo · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 9 de 22 – Susanoo x Karma",
-   "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "O Madara chama o Susanoo gigante e ataca com a espada. O Boruto levanta a mão e a marca do Karma engole a espada.\n⏮ Antes: Sorriso 1  ·  ⏭ Depois: A marca não é sua\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
    "olho_boruto": "👁 olho da cicatriz FECHADO",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Boruto levanta a palma contra a espada do Susanoo",
+     "prompt": "Boruto on the RIGHT raising his right palm, the black Karma diamond glowing, a giant blue Susanoo sword coming down at him. STATE AT THIS MOMENT: Boruto: black Karma mark glowing on his right palm, absorbing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "A espada azul se desfazendo na mão do Boruto",
+     "prompt": "Close-up: the huge blue spectral sword dissolving into particles that flow into Boruto's glowing palm. STATE AT THIS MOMENT: Boruto: black Karma mark glowing on his right palm, absorbing. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 35,
@@ -1212,7 +1293,7 @@
    "tipo": "video",
    "fala": 7,
    "trecho": "Madara: \"Essa marca na sua mão... ela não é sua.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 07 (Madara): rosto falando, boca mexendo com o áudio · Cenário 7: canyon escuro com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 07 (Madara): rosto falando, boca mexendo com o áudio · Cenário 7: canyon escuro com névoa",
    "busca": "Essa marca na sua mão... ela não é sua.",
    "falta": "Vídeo da fala 07 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, curious and suspicious. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, suspicious. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1228,16 +1309,23 @@
    "estado": "Madara: sangue no lábio, desconfiado",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 10 de 22 – A marca não é sua",
-   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Madara desconfiado: 'Essa marca na sua mão... não é sua'",
+     "prompt": "Close-up of Madara on the LEFT, suspicious, looking down at the enemy's hand. STATE AT THIS MOMENT: Madara: blood on his lip, suspicious. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 10,
    "tipo": "video",
    "fala": 8,
    "trecho": "Boruto: \"Era de outro. Agora quem manda nela sou eu.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 08 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 7: canyon escuro com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 08 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 7: canyon escuro com névoa",
    "busca": "Era de outro. Agora quem manda nela sou eu.",
    "falta": "Vídeo da fala 08 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, cold and serious. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: black Karma marks spreading across his face, Byakugan veins around his eyes. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1253,17 +1341,24 @@
    "estado": "Boruto: marcas negras do Karma espalhadas pelo rosto, veias do Byakugan em volta dos olhos (pacto com o Momoshiki) · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 10 de 22 – A marca não é sua",
-   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
    "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Boruto frio: 'Agora quem manda nela sou eu'",
+     "prompt": "Close-up of Boruto on the RIGHT, cold expression, raising his palm with the Karma mark, black Karma marks on his face. STATE AT THIS MOMENT: Boruto: black Karma marks spreading across his face, Byakugan veins around his eyes. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 40,
    "cena": 11,
    "tipo": "video",
    "trecho": "VIRADA: as esferas viram escudo e o Karma não absorve.",
-   "midia": "🎬 VÍDEO (tela cheia): Esferas viram escudo, luz da mão do Boruto apaga · Cenário 1: canyon com raio",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Esferas viram escudo, luz da mão do Boruto apaga · Cenário 1: canyon com raio",
    "busca": "Esferas viram escudo, luz da mão do Boruto apaga",
    "prompt": "Nine black orbs merge into a round shield in front of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants; Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm's glowing palm touches it and the light flickers out. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield; Boruto: the glow on his palm flickering out, surprised, first small cuts. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
@@ -1278,10 +1373,25 @@
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo · Boruto: luz da palma apagando, surpreso, primeiros cortes · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 11 de 22 – A virada",
-   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
    "olho_boruto": "👁 olho da cicatriz FECHADO",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "As 9 esferas se juntando num escudo",
+     "prompt": "Nine black orbs merging into a round shield in front of Madara on the LEFT. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield; Boruto: the glow on his palm flickering out, surprised, first small cuts. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Mão do Boruto no escudo, a luz do Karma apagando",
+     "prompt": "Close-up: Boruto's glowing palm pressing the black shield, the Karma light flickering out. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield; Boruto: the glow on his palm flickering out, surprised, first small cuts. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Boruto surpreso",
+     "prompt": "Close-up of Boruto on the RIGHT, surprised, eyes wide. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield; Boruto: the glow on his palm flickering out, surprised, first small cuts. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 41,
@@ -1334,7 +1444,7 @@
    "tipo": "video",
    "fala": 9,
    "trecho": "Madara: \"O que foi? Acabaram os truques emprestados?\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 09 (Madara): rosto falando, boca mexendo com o áudio · Cenário 1: canyon com raio",
+   "midia": "🖼🗣 IMAGENS DA FALA 09 (Madara): rosto falando, boca mexendo com o áudio · Cenário 1: canyon com raio",
    "busca": "O que foi? Acabaram os truques emprestados?",
    "falta": "Vídeo da fala 09 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, mocking, opening his arms, small chuckle. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1350,16 +1460,23 @@
    "estado": "Madara: sangue no lábio, provocando, esferas viram escudo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 11 de 22 – A virada",
-   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "As esferas negras viram escudo e o Karma NÃO consegue absorver. A luz da mão do Boruto apaga. O Madara provoca: 'Acabaram os truques emprestados?'\n⏮ Antes: A marca não é sua  ·  ⏭ Depois: O portal no chão\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
-   "ok": true
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Madara de braços abertos provocando: 'Acabaram os truques emprestados?'",
+     "prompt": "Madara on the LEFT opening his arms, mocking smile, black orbs circling him, lightning in the sky. STATE AT THIS MOMENT: Madara: blood on his lip, mocking, orbs forming a shield. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 44,
    "cena": 12,
    "tipo": "video",
    "trecho": "Boruto abre um portal debaixo do Madara e puxa ele pro chão.",
-   "midia": "🎬 VÍDEO (tela cheia): Portal no chão puxa o Madara voando · Cenário 3: planície roxa",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Portal no chão puxa o Madara voando · Cenário 3: planície roxa",
    "busca": "Portal no chão puxa o Madara voando",
    "prompt": "A dark portal opens under the flying Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants and pulls him down hard, his feet slam into the ground. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: pulled down to the ground by a portal, off balance. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_3.jpg",
@@ -1371,8 +1488,23 @@
    "estado": "Madara: puxado pro chão pelo portal, desequilibrado",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 12 de 22 – O portal no chão",
-   "contexto": "O Boruto abre um portal debaixo do Madara, que estava voando, e puxa ele pro chão.\n⏮ Antes: A virada  ·  ⏭ Depois: Rasengan Uzuhiko\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Boruto abre um portal debaixo do Madara, que estava voando, e puxa ele pro chão.\n⏮ Antes: A virada  ·  ⏭ Depois: Rasengan Uzuhiko\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Boruto com a mão no chão, portal se abrindo",
+     "prompt": "Boruto on the RIGHT crouched with his palm on the ground, a dark portal opening beneath it. STATE AT THIS MOMENT: Madara: pulled down to the ground by a portal, off balance. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Portal escuro debaixo do Madara voando",
+     "prompt": "Low angle: a dark portal opening in the air below the flying Madara on the LEFT. STATE AT THIS MOMENT: Madara: pulled down to the ground by a portal, off balance. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Madara puxado pro chão, pés batendo nas pedras",
+     "prompt": "Madara pulled down hard, his feet slamming into the cracked ground, dust bursting. STATE AT THIS MOMENT: Madara: pulled down to the ground by a portal, off balance. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 45,
@@ -1400,7 +1532,7 @@
    "cena": 13,
    "tipo": "video",
    "trecho": "(cena 13)",
-   "midia": "🎬 VÍDEO (tela cheia): Uzuhiko: Rasengan pequeno com anel, o mundo gira · Cenário 6: planície aberta",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Uzuhiko: Rasengan pequeno com anel, o mundo gira · Cenário 6: planície aberta",
    "busca": "Uzuhiko: Rasengan pequeno com anel, o mundo gira",
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm pushes a tiny Rasengan with a ring like a planet, it touches Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants and the whole world tilts, the camera spins. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: off balance, the world spinning around him; Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
@@ -1412,9 +1544,24 @@
    "estado": "Madara: desequilibrado, o mundo gira em volta dele · Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
-   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Rasengan pequeno com anel de planeta",
+     "prompt": "Close-up: a tiny glowing Rasengan with a planetary ring spinning in Boruto's hand. STATE AT THIS MOMENT: Madara: off balance, the world spinning around him; Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "O Uzuhiko encosta no Madara",
+     "prompt": "The ringed Rasengan touching Madara's chest, a shockwave starting. STATE AT THIS MOMENT: Madara: off balance, the world spinning around him; Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "O mundo inclinado, Madara perde o equilíbrio",
+     "prompt": "Dutch angle: the whole canyon tilted, Madara losing his balance, rocks lifting off the ground. STATE AT THIS MOMENT: Madara: off balance, the world spinning around him; Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 47,
@@ -1465,7 +1612,7 @@
    "tipo": "video",
    "fala": 10,
    "trecho": "Boruto: \"Tá bom. Se chakra não funciona com você... eu uso o planeta.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 10 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 6: planície aberta",
+   "midia": "🖼🗣 IMAGENS DA FALA 10 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 6: planície aberta",
    "busca": "Tá bom. Se chakra não funciona com você... eu uso o planeta.",
    "falta": "Vídeo da fala 10 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, out of breath but determined. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1479,16 +1626,23 @@
    "estado": "Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
-   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Boruto ofegante: 'Se chakra não funciona... eu uso o planeta'",
+     "prompt": "Close-up of Boruto on the RIGHT out of breath, sweat and small cuts, determined eyes. STATE AT THIS MOMENT: Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 13,
    "tipo": "video",
    "fala": 11,
    "trecho": "Boruto: \"Rasengan... Uzuhiko!\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 11 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 6: planície aberta",
+   "midia": "🖼🗣 IMAGENS DA FALA 11 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 6: planície aberta",
    "busca": "Rasengan... Uzuhiko!",
    "falta": "Vídeo da fala 11 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, shouting with everything. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1502,16 +1656,23 @@
    "estado": "Boruto: ofegante, cortes no rosto, Rasengan Uzuhiko pequeno com anel · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
-   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Boruto gritando 'Uzuhiko!'",
+     "prompt": "Close-up of Boruto on the RIGHT shouting with everything, the ringed Rasengan blazing in his hand. STATE AT THIS MOMENT: Boruto: out of breath, cuts on his face, a tiny ringed Rasengan. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 51,
    "cena": 14,
    "tipo": "video",
    "trecho": "GARGALHADA: 'Isso! É isso! Faz tanto tempo que ninguém me derruba!'",
-   "midia": "🎬 VÍDEO (tela cheia): Madara cambaleando, cuspindo sangue, gargalhando · Cenário 1: canyon com raio",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Madara cambaleando, cuspindo sangue, gargalhando · Cenário 1: canyon com raio",
    "busca": "Madara cambaleando, cuspindo sangue, gargalhando",
    "prompt": "Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants staggering, spitting blood, head thrown back laughing loudly, lightning behind him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
@@ -1523,8 +1684,19 @@
    "estado": "Madara: cambaleando, cuspindo sangue, manto rasgado, gargalhando",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 14 de 22 – A gargalhada",
-   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara cambaleando, cuspindo sangue",
+     "prompt": "Madara on the LEFT staggering, spitting blood, robe torn. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Madara gargalhando de cabeça pra trás",
+     "prompt": "Madara throwing his head back laughing loudly, lightning behind him. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 52,
@@ -1552,7 +1724,7 @@
    "tipo": "video",
    "fala": 12,
    "trecho": "Madara: \"Isso! É isso! Faz tanto tempo que ninguém me derruba!\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 12 (Madara): rosto falando, boca mexendo com o áudio · Cenário 1: canyon com raio",
+   "midia": "🖼🗣 IMAGENS DA FALA 12 (Madara): rosto falando, boca mexendo com o áudio · Cenário 1: canyon com raio",
    "busca": "Isso! É isso! Faz tanto tempo que ninguém me derruba!",
    "falta": "Vídeo da fala 12 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, laughing hard, impressed, blood on his lip. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1566,15 +1738,22 @@
    "estado": "Madara: cambaleando, cuspindo sangue, manto rasgado, gargalhando",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 14 de 22 – A gargalhada",
-   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara gargalhando: 'Ninguém me derruba faz tempo!'",
+     "prompt": "Close-up of Madara on the LEFT laughing hard, impressed, blood on his lip. STATE AT THIS MOMENT: Madara: staggering, spitting blood, cloak torn, laughing hard. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 14,
    "tipo": "video",
    "fala": 13,
    "trecho": "Boruto: \"Você tá rindo? Eu quase te matei!\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 13 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 1: canyon com raio",
+   "midia": "🖼🗣 IMAGENS DA FALA 13 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 1: canyon com raio",
    "busca": "Você tá rindo? Eu quase te matei!",
    "falta": "Vídeo da fala 13 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, confused and irritated. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: breathing hard, dust and cuts, irritated. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1588,9 +1767,16 @@
    "estado": "Boruto: ofegante, poeira e cortes, irritado · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 14 de 22 – A gargalhada",
-   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Madara cambaleia, cospe sangue e GARGALHA: faz tempo que ninguém derrubava ele. O Boruto não entende por que ele está rindo.\n⏮ Antes: Rasengan Uzuhiko  ·  ⏭ Depois: Lembrança do Gai\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Boruto confuso e irritado: 'Você tá rindo?'",
+     "prompt": "Close-up of Boruto on the RIGHT confused and irritated, breathing hard, dust on his face. STATE AT THIS MOMENT: Boruto: breathing hard, dust and cuts, irritated. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 55,
@@ -1664,7 +1850,7 @@
    "tipo": "video",
    "fala": 14,
    "trecho": "Madara: \"Exatamente por isso, garoto. Desde aquele Gai ninguém me fazia rir assim.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 14 (Madara): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 14 (Madara): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
    "busca": "Exatamente por isso, garoto. Desde aquele Gai ninguém me fazia rir assim.",
    "falta": "Vídeo da fala 14 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, euphoric. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: flashback of the fight with Might Guy, desaturated. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1678,8 +1864,15 @@
    "estado": "Madara: lembrança da luta com o Gai (imagem dessaturada)",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 15 de 22 – Lembrança do Gai",
-   "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Madara lembra do Gai com os 8 portões, a última pessoa que quase matou ele e fez ele se divertir assim.\n⏮ Antes: A gargalhada  ·  ⏭ Depois: O silêncio\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara eufórico falando do Gai",
+     "prompt": "Close-up of Madara on the LEFT euphoric, wide grin, eye shining. STATE AT THIS MOMENT: Madara: flashback of the fight with Might Guy, desaturated. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 59,
@@ -1728,7 +1921,7 @@
    "tipo": "video",
    "fala": 15,
    "trecho": "Madara: \"Chega de brincar.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 15 (Madara): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 15 (Madara): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
    "busca": "Chega de brincar.",
    "falta": "Vídeo da fala 15 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, serious, low and threatening. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: wounds on his chest, serious, no smile, wind and dust. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1742,15 +1935,22 @@
    "estado": "Madara: feridas no peito, sério, sem sorriso, vento e poeira",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 16 de 22 – O silêncio",
-   "contexto": "3 segundos de silêncio total. O sorriso some. O Madara fica sério: 'Chega de brincar.'\n⏮ Antes: Lembrança do Gai  ·  ⏭ Depois: Poder total\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "3 segundos de silêncio total. O sorriso some. O Madara fica sério: 'Chega de brincar.'\n⏮ Antes: Lembrança do Gai  ·  ⏭ Depois: Poder total\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara sério: 'Chega de brincar'",
+     "prompt": "Extreme close-up of Madara, serious, no smile, cold Rinnegan eye, wind moving his hair. STATE AT THIS MOMENT: Madara: wounds on his chest, serious, no smile, wind and dust. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 62,
    "cena": 17,
    "tipo": "video",
    "trecho": "O sorriso volta maior. Poder total: as esferas viram lanças, o chão racha.",
-   "midia": "🎬 VÍDEO (tela cheia): Esferas viram lanças, chão racha, aura escura explode · Cenário 1: canyon com raio",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Esferas viram lanças, chão racha, aura escura explode · Cenário 1: canyon com raio",
    "busca": "Esferas viram lanças, chão racha, aura escura explode",
    "prompt": "Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants smiles again, the nine black orbs turn into long spears, the ground splits open, a dark aura explodes around him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
@@ -1762,8 +1962,23 @@
    "estado": "Madara: feridas fechando (regeneração), aura escura, esferas viram lanças, sorriso voltando",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 17 de 22 – Poder total",
-   "contexto": "O sorriso volta, maior. O Madara usa tudo: as esferas viram lanças, o chão racha, a aura escura explode.\n⏮ Antes: O silêncio  ·  ⏭ Depois: O Limbo\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O sorriso volta, maior. O Madara usa tudo: as esferas viram lanças, o chão racha, a aura escura explode.\n⏮ Antes: O silêncio  ·  ⏭ Depois: O Limbo\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Sorriso do Madara voltando",
+     "prompt": "Close-up of Madara on the LEFT, a big smile returning, dark aura rising. STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Esferas viram lanças",
+     "prompt": "The nine black orbs stretching into long black spears around Madara. STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Chão rachando, aura escura explodindo",
+     "prompt": "Wide shot: the canyon floor splitting open, a dark aura exploding around Madara. STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 63,
@@ -1790,7 +2005,7 @@
    "cena": 18,
    "tipo": "video",
    "trecho": "(cena 18)",
-   "midia": "🎬 VÍDEO (tela cheia): Boruto apanha de força invisível e bate nas pedras · Cenário 7: canyon escuro com névoa",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Boruto apanha de força invisível e bate nas pedras · Cenário 7: canyon escuro com névoa",
    "busca": "Boruto apanha de força invisível e bate nas pedras",
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm hit by an invisible force, thrown against a rock twice, a faint shadow silhouette of Madara beside him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
@@ -1802,9 +2017,24 @@
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo) · Boruto: apanhando de força invisível, capa rasgada, sangue na testa e na boca · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 18 de 22 – O Limbo",
-   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Boruto atingido por força invisível",
+     "prompt": "Boruto on the RIGHT hit by an invisible force, body bending, spit and dust flying. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Boruto batendo nas pedras",
+     "prompt": "Boruto slammed against a big rock, rock cracking behind him. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Sombra do Madara atrás dele",
+     "prompt": "A faint translucent shadow silhouette of Madara standing behind Boruto. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo); Boruto: hit by an invisible force, cloak torn, blood on his forehead and mouth. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 65,
@@ -1832,7 +2062,7 @@
    "tipo": "video",
    "fala": 16,
    "trecho": "Madara: \"Você não vê minha sombra, né? Ninguém vê.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 16 (Madara): rosto falando, boca mexendo com o áudio · Cenário 7: canyon escuro com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 16 (Madara): rosto falando, boca mexendo com o áudio · Cenário 7: canyon escuro com névoa",
    "busca": "Você não vê minha sombra, né? Ninguém vê.",
    "falta": "Vídeo da fala 16 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, calm and cruel. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo). Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1846,8 +2076,15 @@
    "estado": "Madara: quase regenerado, calmo e cruel, sombra invisível (Limbo)",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 18 de 22 – O Limbo",
-   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Madara usa o Limbo: uma sombra invisível bate no Boruto, que é jogado contra as pedras duas vezes.\n⏮ Antes: Poder total  ·  ⏭ Depois: Achei você\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara calmo e cruel: 'Você não vê minha sombra'",
+     "prompt": "Close-up of Madara on the LEFT, calm and cruel half-smile. STATE AT THIS MOMENT: Madara: almost regenerated, calm and cruel, an invisible shadow clone (Limbo). Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 67,
@@ -1896,7 +2133,7 @@
    "tipo": "video",
    "fala": 17,
    "trecho": "Madara: \"Levanta. Não me decepciona agora.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 17 (Madara): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
+   "midia": "🖼🗣 IMAGENS DA FALA 17 (Madara): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
    "busca": "Levanta. Não me decepciona agora.",
    "falta": "Vídeo da fala 17 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, almost gentle. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: standing, waiting, almost gentle. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1910,15 +2147,22 @@
    "estado": "Madara: de pé, esperando, quase carinhoso",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 19 de 22 – Achei você",
-   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara quase carinhoso: 'Levanta'",
+     "prompt": "Close-up of Madara on the LEFT, almost gentle expression, looking down. STATE AT THIS MOMENT: Madara: standing, waiting, almost gentle. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 19,
    "tipo": "video",
    "fala": 18,
    "trecho": "Boruto: \"Eu não atravessei o tempo pra cair aqui...\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 18 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
+   "midia": "🖼🗣 IMAGENS DA FALA 18 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
    "busca": "Eu não atravessei o tempo pra cair aqui...",
    "falta": "Vídeo da fala 18 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, weak, spitting blood. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1932,16 +2176,23 @@
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra) · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 19 de 22 – Achei você",
-   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)"
+   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)",
+   "sequencia": [
+    {
+     "pt": "Boruto fraco, cuspindo sangue",
+     "prompt": "Close-up of Boruto on the RIGHT, weak, blood at the corner of his mouth, cloak torn, getting up. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 19,
    "tipo": "video",
    "fala": 19,
    "trecho": "Boruto: \"Achei você.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 19 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
+   "midia": "🖼🗣 IMAGENS DA FALA 19 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 4: canyon escuro (base)",
    "busca": "Achei você.",
    "falta": "Vídeo da fala 19 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye OPEN showing the glowing pale-blue Jougan (NOT Sharingan, no red), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, whispering, eyes closed then opening. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -1955,16 +2206,27 @@
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra) · 👁 olho da cicatriz ABERTO (Jougan azul)",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 19 de 22 – Achei você",
-   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Boruto, muito machucado, levanta: não atravessou o tempo pra cair ali. Fecha os olhos, sente a sombra e sussurra: 'Achei você.'\n⏮ Antes: O Limbo  ·  ⏭ Depois: Golpe final\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)"
+   "olho_boruto": "👁 olho da cicatriz ABERTO (Jougan azul)",
+   "sequencia": [
+    {
+     "pt": "Boruto de olhos fechados",
+     "prompt": "Extreme close-up of Boruto, eyes closed, calm, blood on his forehead. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Olho da cicatriz abrindo, brilhando azul: 'Achei você'",
+     "prompt": "Extreme close-up: Boruto's scarred right eye opening, glowing pale blue Jougan. STATE AT THIS MOMENT: Boruto: badly hurt, bleeding, eyes closed then his scarred right eye glowing. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 72,
    "cena": 20,
    "tipo": "video",
    "trecho": "Golpe final: na sombra e no corpo.",
-   "midia": "🎬 VÍDEO (tela cheia): Espada sobe, energia negra explode, corte na sombra e no corpo · Cenário 1: canyon com raio",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): Espada sobe, energia negra explode, corte na sombra e no corpo · Cenário 1: canyon com raio",
    "busca": "Espada sobe, energia negra explode, corte na sombra e no corpo",
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm rises with his katana, black energy explodes, one slash cuts through Madara's shadow and his body at the same time. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: cut through his shadow and body; Boruto: Karma mark glowing, katana raised, black energy, wounded. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
@@ -1976,9 +2238,24 @@
    "estado": "Madara: cortado na sombra e no corpo · Boruto: Karma brilhando, katana, energia negra, ferido · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 20 de 22 – Golpe final",
-   "contexto": "O Boruto sobe com a espada e o Karma e corta a sombra e o corpo do Madara ao mesmo tempo.\n⏮ Antes: Achei você  ·  ⏭ Depois: Os dois no limite\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
+   "contexto": "O Boruto sobe com a espada e o Karma e corta a sombra e o corpo do Madara ao mesmo tempo.\n⏮ Antes: Achei você  ·  ⏭ Depois: Os dois no limite\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 3 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara à ESQUERDA olhando pra direita, Boruto à DIREITA olhando pra esquerda (um de frente pro outro) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Boruto sobe com a espada, energia negra",
+     "prompt": "Boruto on the RIGHT leaping up with his katana raised, black Karma energy around the blade. STATE AT THIS MOMENT: Madara: cut through his shadow and body; Boruto: Karma mark glowing, katana raised, black energy, wounded. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "O corte na sombra e no corpo",
+     "prompt": "One huge slash of black energy cutting through Madara's shadow and body at the same time. STATE AT THIS MOMENT: Madara: cut through his shadow and body; Boruto: Karma mark glowing, katana raised, black energy, wounded. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Explosão de energia negra",
+     "prompt": "Wide shot: black energy explosion in the canyon, dust everywhere. STATE AT THIS MOMENT: Madara: cut through his shadow and body; Boruto: Karma mark glowing, katana raised, black energy, wounded. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "n": 73,
@@ -2093,7 +2370,7 @@
    "cena": 22,
    "tipo": "video",
    "trecho": "(cena 22)",
-   "midia": "🎬 VÍDEO (tela cheia): ÚLTIMO SORRISO: Madara fraco sorrindo, fade pro preto · Cenário 2: canyon com névoa",
+   "midia": "🖼 IMAGENS em sequência (tela cheia): ÚLTIMO SORRISO: Madara fraco sorrindo, fade pro preto · Cenário 2: canyon com névoa",
    "busca": "ÚLTIMO SORRISO: Madara fraco sorrindo, fade pro preto",
    "prompt": "Close-up of a weak, exhausted Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants smiling, then fade to black. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: very weak, barely standing, smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_2.jpg",
@@ -2105,15 +2382,26 @@
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 22 de 22 – Último sorriso",
-   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬 vídeo em TELA CHEIA (~5 s)\n🖼 Sem crédito de vídeo: faça 2 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara fraco sorrindo",
+     "prompt": "Close-up of a weak, exhausted Madara smiling softly. STATE AT THIS MOMENT: Madara: very weak, barely standing, smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    },
+    {
+     "pt": "Tela escurecendo",
+     "prompt": "The same close-up fading into darkness, only the smile visible. STATE AT THIS MOMENT: Madara: very weak, barely standing, smiling. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 22,
    "tipo": "video",
    "fala": 20,
    "trecho": "Madara: \"Hashirama... você ia gostar desse garoto.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 20 (Madara): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 20 (Madara): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
    "busca": "Hashirama... você ia gostar desse garoto.",
    "falta": "Vídeo da fala 20 (Madara)",
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, weak, smiling. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: very weak, barely standing, smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -2127,15 +2415,22 @@
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 22 de 22 – Último sorriso",
-   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "sequencia": [
+    {
+     "pt": "Madara fraco: 'Hashirama... você ia gostar desse garoto'",
+     "prompt": "Close-up of Madara on the LEFT, very weak, nostalgic smile, looking up at the sky. STATE AT THIS MOMENT: Madara: very weak, barely standing, smiling. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   },
   {
    "cena": 22,
    "tipo": "video",
    "fala": 21,
    "trecho": "Boruto: \"Velho... da próxima vez eu termino.\"",
-   "midia": "🎬🗣 VÍDEO DA FALA 21 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
+   "midia": "🖼🗣 IMAGENS DA FALA 21 (Boruto): rosto falando, boca mexendo com o áudio · Cenário 2: canyon com névoa",
    "busca": "Velho... da próxima vez eu termino.",
    "falta": "Vídeo da fala 21 (Boruto)",
    "prompt": "Medium close-up of Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm, speaking the line of the attached audio with lips moving in perfect sync, weakly laughing. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Boruto in the RIGHT third of the frame, body and eyes turned to the left, full-screen 16:9. STATE AT THIS MOMENT: Boruto: kneeling, wounded, weak laugh. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
@@ -2149,9 +2444,16 @@
    "estado": "Boruto: de joelhos, ferido, rindo fraco · 👁 olho da cicatriz FECHADO",
    "aparece": "só o Boruto",
    "titulo_cena": "Cena 22 de 22 – Último sorriso",
-   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
+   "contexto": "O Madara lembra do Hashirama: 'você ia gostar desse garoto'. O Boruto: 'da próxima vez eu termino'. O Madara sorri pela última vez e a tela escurece.\n⏮ Antes: Os dois no limite  ·  ⏭ Depois: fim do vídeo\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)\n🖼 Sem crédito de vídeo: faça 1 imagem(ns) na ordem abaixo. Eu monto com movimento (zoom, tremor, corte rápido) e o áudio por cima.",
    "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Boruto no terço DIREITO, virado pra esquerda (pra onde o Madara estaria) · Tela cheia 16:9",
-   "olho_boruto": "👁 olho da cicatriz FECHADO"
+   "olho_boruto": "👁 olho da cicatriz FECHADO",
+   "sequencia": [
+    {
+     "pt": "Boruto rindo fraco: 'Da próxima vez eu termino'",
+     "prompt": "Close-up of Boruto on the RIGHT kneeling, wounded, weak laugh. STATE AT THIS MOMENT: Boruto: kneeling, wounded, weak laugh. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. Single still frame, 16:9."
+    }
+   ],
+   "semVideo": true
   }
  ],
  "frames": [],
