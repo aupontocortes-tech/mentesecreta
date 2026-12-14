@@ -643,6 +643,11 @@
    "txt": "Imagem excluída da cena 50",
    "ok": true,
    "hora": "20:13"
+  },
+  {
+   "txt": "Imagem da cena 50 recebida",
+   "ok": true,
+   "hora": "20:14"
   }
  ],
  "storyboard": [
@@ -2014,16 +2019,18 @@
    "prompt": "Aftermath of the Rasengan Uzuhiko: the rocky ground tilted and cracked in a spiral pattern, pebbles and small rocks floating in the air, the 9 black truth-seeking orbs scattered on the ground, dust swirling in a spiral. No characters. COMPOSITION: wide shot, eye-level, 16:9 with safe empty margin on all sides (it will be cropped into a manga panel). Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: open plain at dusk, black basalt rocks, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Depois do Uzuhiko: chão inclinado, pedras flutuando, esferas negras espalhadas",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena50_94733_1000627844.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena50_94733_1000627844.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "",
    "aparece": "nenhum personagem (só o efeito/poder)",
    "titulo_cena": "Cena 13 de 22 – Rasengan Uzuhiko",
    "contexto": "Ofegante, o Boruto diz que se chakra não funciona ele usa o planeta. Solta o Rasengan Uzuhiko (pequeno, com anel, usa a rotação da Terra) e o Madara perde o equilíbrio.\n⏮ Antes: O portal no chão  ·  ⏭ Depois: A gargalhada\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · efeito/poder no centro · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "ok": null
+   "ok": true
   },
   {
    "n": 51,
