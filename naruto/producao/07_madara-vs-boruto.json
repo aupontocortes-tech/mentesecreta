@@ -378,6 +378,11 @@
    "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "18:12"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "18:13"
   }
  ],
  "storyboard": [
@@ -605,7 +610,7 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81451892_1000627760.png",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_81617614_1000627759.png",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_64876_1000627768.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena10_10724_1000627769.jpg"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
