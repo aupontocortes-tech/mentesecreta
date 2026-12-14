@@ -708,6 +708,11 @@
    "txt": "Imagem da cena 61 recebida",
    "ok": true,
    "hora": "20:26"
+  },
+  {
+   "txt": "Imagem da cena 62 recebida",
+   "ok": true,
+   "hora": "20:27"
   }
  ],
  "storyboard": [
@@ -2402,10 +2407,12 @@
    "prompt": "Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants smiles again, the nine black orbs turn into long spears, the ground splits open, a dark aura explodes around him. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
    "falta": "Esferas viram lanças, chão racha, aura escura explode",
-   "img": "",
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena62_43432_1000627852.jpg"
+   ],
    "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "status": "imagem sua recebida",
    "estado": "Madara: feridas fechando (regeneração), aura escura, esferas viram lanças, sorriso voltando",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 17 de 22 – Poder total",
@@ -2425,7 +2432,8 @@
      "prompt": "Wide shot: the canyon floor splitting open, a dark aura exploding around Madara. STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "n": 63,
