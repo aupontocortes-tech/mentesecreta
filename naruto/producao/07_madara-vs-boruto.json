@@ -403,6 +403,11 @@
    "txt": "Imagem excluída da cena 21",
    "ok": true,
    "hora": "18:27"
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "18:28"
   }
  ],
  "storyboard": [
@@ -907,16 +912,18 @@
    "prompt": "A black truth-seeking orb flying fast, leaving a dark trail over the canyon floor. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, the effect centered in the frame, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_6.jpg",
    "falta": "Esfera da busca da verdade (anime)",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 falta imagem",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena21_83004_1000627262.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena21_83004_1000627262.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "",
    "aparece": "nenhum personagem (só o efeito/poder)",
    "titulo_cena": "Cena 6 de 22 – Primeiro ataque",
    "contexto": "O Madara dispara uma esfera negra. O Boruto some e reaparece do lado dele (teleporte).\n⏮ Antes: O encontro  ·  ⏭ Depois: O Rasengan\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
    "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · efeito/poder no centro · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
-   "ok": null
+   "ok": true
   },
   {
    "n": 22,
