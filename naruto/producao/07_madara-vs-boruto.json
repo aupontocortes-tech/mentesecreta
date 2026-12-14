@@ -698,6 +698,11 @@
    "txt": "Imagem da cena 58 recebida",
    "ok": true,
    "hora": "20:25"
+  },
+  {
+   "txt": "Imagem da cena 60 recebida",
+   "ok": true,
+   "hora": "20:26"
   }
  ],
  "storyboard": [
@@ -2337,15 +2342,18 @@
    "prompt": "Close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, serious face, no smile, cold Rinnegan eyes, wind and dust. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: wounds on his chest, serious, no smile, wind and dust. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_2.jpg",
    "falta": "Madara sério, sem sorriso",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena60_73388_1000627853.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena60_73388_1000627853.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: feridas no peito, sério, sem sorriso, vento e poeira",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 16 de 22 – O silêncio",
    "contexto": "3 segundos de silêncio total. O sorriso some. O Madara fica sério: 'Chega de brincar.'\n⏮ Antes: Lembrança do Gai  ·  ⏭ Depois: Poder total\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "cena": 16,
