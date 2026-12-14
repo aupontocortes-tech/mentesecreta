@@ -723,6 +723,11 @@
    "txt": "Imagem da cena 62 recebida",
    "ok": true,
    "hora": "20:34"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "20:36"
   }
  ],
  "storyboard": [
@@ -2457,15 +2462,18 @@
    "prompt": "Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants holding a long black staff, nine black orbs turning into spears behind him, lightning sky. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, 16:9 with safe empty margin on all sides, nothing important touching the edges (it will be cropped into a manga panel). STATE AT THIS MOMENT: Madara: wounds closing as he regenerates, dark aura, orbs turning into spears, smile returning. Use the reference images of the characters. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
    "falta": "Madara com o bastão, poder total",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (imagem)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena63_65443_1000627868.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena63_65443_1000627868.jpg"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "estado": "Madara: feridas fechando (regeneração), aura escura, esferas viram lanças, sorriso voltando",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 17 de 22 – Poder total",
    "contexto": "O sorriso volta, maior. O Madara usa tudo: as esferas viram lanças, o chão racha, a aura escura explode.\n⏮ Antes: O silêncio  ·  ⏭ Depois: O Limbo\n📐 Formato: 🖼 imagem em quadro estilo mangá (~2-3 s na tela)",
-   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)"
+   "composicao": "Plano médio (corpo da cintura/joelho pra cima), personagem ocupa ~60% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · 16:9 com sobra nas bordas (a imagem vai ser cortada no quadro do mangá; nada importante encostado na borda)",
+   "ok": true
   },
   {
    "n": 64,
