@@ -295,6 +295,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "09:56"
+  },
+  {
+   "txt": "Imagem da cena 38 recebida",
+   "ok": true,
+   "hora": "12:49"
   }
  ],
  "storyboard": [
@@ -1188,16 +1193,19 @@
    "prompt": "Medium close-up of Madara Uchiha in Ten-Tails jinchuriki form (exactly like the reference images): very long spiky white hair, pale grey-white skin, a white forehead protector with two small horns, only ONE eye open showing a purple ringed Rinnegan and the other eye closed, no third eye on the forehead, white robe with a black high collar and black magatama marks on the chest and sleeves, black arms/gloves, dark purple sash, black pants, speaking the line of the attached audio with lips moving in perfect sync, curious and suspicious. COMPOSITION: medium close-up, head and shoulders, the character occupies about 70% of the frame height, eye-level camera, Madara in the LEFT third of the frame, body and eyes turned to the right, full-screen 16:9. STATE AT THIS MOMENT: Madara: blood on his lip, suspicious. Use the reference image of the character. Naruto Shippuden anime style, cel-shaded 2D, background identical to the attached canyon image (rocky canyon at dusk, black basalt cliffs, cracked ground, storm clouds in muted navy and purple, faint cyan horizon). Muted, not neon, no text, no logos. 16:9, length of the audio, subtle camera push-in, keep the background identical to the reference image.",
    "audio": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/falas/fala-07.mp3",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_7.jpg",
-   "img": "",
-   "imgs": [],
-   "faltaOk": false,
-   "status": "🟨 você gera (vídeo da fala)",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena38_69013_1000627553.png",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena38_69013_1000627553.png"
+   ],
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "n": 38,
    "estado": "Madara: sangue no lábio, desconfiado",
    "aparece": "só o Madara",
    "titulo_cena": "Cena 10 de 22 – A marca não é sua",
    "contexto": "O Madara percebe que a marca na mão do Boruto é de outro (Momoshiki). O Boruto responde que agora quem manda nela é ele. O Byakugan aparece.\n⏮ Antes: Susanoo x Karma  ·  ⏭ Depois: A virada\n📐 Formato: 🎬🗣 vídeo do personagem FALANDO (dura o tamanho do áudio)",
-   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9"
+   "composicao": "Close (cabeça e ombros), personagem ocupa ~70% da altura · câmera na altura dos olhos · Madara no terço ESQUERDO, virado pra direita (pra onde o Boruto estaria) · Tela cheia 16:9",
+   "ok": true
   },
   {
    "cena": 10,
