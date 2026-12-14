@@ -663,6 +663,11 @@
    "txt": "Imagem da cena 51 recebida",
    "ok": true,
    "hora": "20:19"
+  },
+  {
+   "txt": "Imagem da cena 51 recebida",
+   "ok": true,
+   "hora": "20:20"
   }
  ],
  "storyboard": [
@@ -2059,9 +2064,10 @@
    "falta": "Madara cambaleando, cuspindo sangue, gargalhando",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena51_53519_1000627847.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena51_53519_1000627847.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena51_53519_1000627847.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena51_24659_1000627848.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: cambaleando, cuspindo sangue, manto rasgado, gargalhando",
    "aparece": "só o Madara",
