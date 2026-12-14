@@ -210,6 +210,11 @@
    "txt": "Imagem da cena 28 recebida",
    "ok": true,
    "hora": "08:24"
+  },
+  {
+   "txt": "Imagem da cena 28 recebida",
+   "ok": true,
+   "hora": "08:25"
   }
  ],
  "storyboard": [
@@ -862,7 +867,8 @@
    "falta": "Madara de joelhos no chão rachado, olhando pra cima",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena28_56993_1000627315.png",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena28_56993_1000627315.png"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena28_56993_1000627315.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena28_30670_1000627313.png"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
