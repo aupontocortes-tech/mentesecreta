@@ -478,6 +478,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "19:02"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "19:04"
   }
  ],
  "storyboard": [
@@ -1121,7 +1126,8 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_38676_1000627264.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_82273_1000627797.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_65535_1000627817.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_65535_1000627817.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena26_82193_1000627818.jpg"
    ],
    "faltaOk": true,
    "status": "imagem sua recebida",
