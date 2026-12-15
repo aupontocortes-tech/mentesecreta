@@ -29,6 +29,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "09:00"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "15:39"
   }
  ],
  "storyboard": [
@@ -114,7 +119,13 @@
    "falta": "Texto (feito na edição): [TEXTO: AMOR?] sobre Sakura criança olhando o Sasuke, zoom lento — fundo: imagem do vídeo",
    "textoEdicao": true,
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena05_71859_1000628289.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena05_71859_1000628289.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 6,
