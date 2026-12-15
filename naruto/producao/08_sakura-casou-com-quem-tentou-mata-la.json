@@ -9,7 +9,13 @@
  "aprovado": false,
  "etapa": "imagens",
  "pendencias": [],
- "log": [],
+ "log": [
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "08:53"
+  }
+ ],
  "storyboard": [
   {
    "n": 1,
@@ -38,7 +44,13 @@
    "busca": "sakura unconscious bench sasuke leaves",
    "falta": "Sakura desacordada no banco de pedra, noite (Naruto ep. 109 aprox.)",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena02_17814_1000628043.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena02_17814_1000628043.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 3,
