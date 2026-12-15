@@ -107,3 +107,10 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Pausa dramática: música corta, mas fica fundo de suspense (nunca silêncio total).
 - Marcar como conteúdo sintético. Título curto e chamativo + #Boruto #Madara #Naruto. Comentário fixado chamando pra luta completa no canal.
 - Capa 1080x1920 feita com imagens do próprio app (estilo do canal: Anton itálico branco + amarelo-laranja).
+
+## Checklist de publicação do vídeo longo (14/12/2026, pedido do Thiago) — já sai pronto do sistema
+- Descrição: resumo do "e se", parágrafo com os poderes de cada lado, pergunta pra comentar, CAPÍTULOS com os tempos REAIS do vídeo (começa em 0:00), créditos das músicas, aviso de IA, linha de direitos ("Naruto e Boruto pertencem a Masashi Kishimoto, Mikio Ikemoto, Shueisha e Studio Pierrot. Conteúdo de fã."), hashtags.
+- Nomes principais (ex.: Madara, Boruto, Dez-Caudas) falados nos primeiros 30 s.
+- Tags, conteúdo sintético = Sim, não é para crianças, capa clara e sem vermelho forte.
+- Horário: entre 15h e 17h (Brasília), salvo pedido do Thiago. Short em outro horário/dia, com link do longo.
+- Comentário fixado com pergunta (ex.: "Se a luta continuasse por mais 1 minuto, quem caía primeiro?"), tela final (inscrição + vídeo do canal que EXISTE) e playlist "E se... (lutas do mundo ninja)": a chave atual do YouTube só envia vídeo, então isso vai pronto num texto pro Thiago colar no Studio (ou renovar a chave com permissão de edição pra fazer sozinho).
