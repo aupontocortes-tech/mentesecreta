@@ -124,6 +124,11 @@
    "txt": "Imagem da cena 196 recebida",
    "ok": true,
    "hora": "18:53"
+  },
+  {
+   "txt": "Imagem da cena 191 recebida",
+   "ok": true,
+   "hora": "18:55"
   }
  ],
  "storyboard": [
@@ -3125,7 +3130,13 @@
    "falta": "Silhueta de menino sendo desenhada por traços rosa, fundo claro",
    "prompt": "Silhueta de menino sendo desenhada por traços rosa, fundo claro, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena191_23023_1000628473.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena191_23023_1000628473.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 192,
