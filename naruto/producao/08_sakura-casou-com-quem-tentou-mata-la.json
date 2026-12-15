@@ -139,6 +139,11 @@
    "txt": "Imagem da cena 185 recebida",
    "ok": true,
    "hora": "18:57"
+  },
+  {
+   "txt": "Imagem da cena 180 recebida",
+   "ok": true,
+   "hora": "19:08"
   }
  ],
  "storyboard": [
@@ -2971,7 +2976,13 @@
    "falta": "Clínica infantil acolhedora, desenhos nas paredes, luz suave, estilo anime",
    "prompt": "Clínica infantil acolhedora, desenhos nas paredes, luz suave, estilo anime, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 11 · SARADA E A CLÍNICA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena180_98241_1000628476.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena180_98241_1000628476.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 181,
