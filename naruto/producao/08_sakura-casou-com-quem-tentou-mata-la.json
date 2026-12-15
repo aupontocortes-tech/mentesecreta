@@ -69,6 +69,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "16:13"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "16:13"
   }
  ],
  "storyboard": [
@@ -370,7 +375,13 @@
    "falta": "Ponto de interrogação brilhando em ciano sobre fundo de Konoha à noite",
    "prompt": "Ponto de interrogação brilhando em ciano sobre fundo de Konoha à noite, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena17_19928_1000628325.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena17_19928_1000628325.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 18,
