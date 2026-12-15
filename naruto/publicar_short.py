@@ -27,7 +27,7 @@ if me['id'] != ESPERADO: sys.exit('ERRO: a chave não é do canal Análise Shino
 for d, mf, m in pend:
     body = {'snippet': {'title': m['titulo'][:100], 'description': m['descricao'][:4900], 'tags': m.get('tags', []), 'categoryId': '24',
                         'defaultLanguage': 'pt-BR', 'defaultAudioLanguage': 'pt-BR'},
-            'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False}}
+            'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': bool(m.get('sintetico'))}}
     v = yt.videos().insert(part='snippet,status', body=body, media_body=MediaFileUpload(os.path.join(d, 'short.mp4'), chunksize=-1, resumable=True)).execute()
     capa = os.path.join(d, 'capa.jpg')
     if os.path.exists(capa):
