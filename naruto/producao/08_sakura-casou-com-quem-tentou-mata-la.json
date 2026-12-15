@@ -189,6 +189,11 @@
    "txt": "Imagem da cena 82 recebida",
    "ok": true,
    "hora": "20:52"
+  },
+  {
+   "txt": "Imagem da cena 81 recebida",
+   "ok": true,
+   "hora": "20:53"
   }
  ],
  "storyboard": [
@@ -1482,7 +1487,13 @@
    "busca": "sakura asks tsunade to train her",
    "falta": "Sakura pedindo à Tsunade pra ser treinada",
    "titulo_cena": "CENA 6 · TSUNADE E A VIRADA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena81_10910_1000628520.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena81_10910_1000628520.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 82,
