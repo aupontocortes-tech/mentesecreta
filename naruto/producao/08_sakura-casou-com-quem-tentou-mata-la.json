@@ -64,6 +64,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "16:11"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "16:13"
   }
  ],
  "storyboard": [
@@ -346,7 +351,13 @@
    "busca": "sasuke hand close up",
    "falta": "Close da mão do Sasuke (sem revelar o gesto)",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena16_82366_1000628324.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena16_82366_1000628324.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 17,
