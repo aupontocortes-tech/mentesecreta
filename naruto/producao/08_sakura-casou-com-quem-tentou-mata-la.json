@@ -59,6 +59,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "16:10"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "16:11"
   }
  ],
  "storyboard": [
@@ -305,7 +310,13 @@
    "falta": "Texto (feito na edição): Tela com a frase \"UM PADRÃO\" sobre fundo do canal — fundo: imagem do vídeo",
    "textoEdicao": true,
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena14_92866_1000628323.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena14_92866_1000628323.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 15,
