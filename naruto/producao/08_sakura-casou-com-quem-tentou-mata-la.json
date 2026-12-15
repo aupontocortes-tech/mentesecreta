@@ -219,6 +219,11 @@
    "txt": "Imagem da cena 76 recebida",
    "ok": true,
    "hora": "20:57"
+  },
+  {
+   "txt": "Imagem da cena 75 recebida",
+   "ok": true,
+   "hora": "20:57"
   }
  ],
  "storyboard": [
@@ -1436,7 +1441,13 @@
    "falta": "Máquina caça-níquel girando, luzes laranja e ciano, estilo anime",
    "prompt": "Máquina caça-níquel girando, luzes laranja e ciano, estilo anime, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena75_67202_1000628526.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena75_67202_1000628526.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 76,
