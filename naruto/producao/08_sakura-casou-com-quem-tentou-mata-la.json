@@ -276,12 +276,12 @@
    "falta": "Adult Sakura Haruno sitting with friends Ino and Hinata at a Konoha cafe, the friends laughing while Sakura looks at her phone worried, waiting for a message",
    "prompt": "Adult Sakura Haruno sitting with friends Ino and Hinata at a Konoha cafe, the friends laughing while Sakura looks at her phone worried, waiting for a message, Naruto-inspired anime style, adult Sakura Haruno from the Boruto era (short pink hair, red qipao-style top, purple diamond mark on forehead), Sasuke absent, cel-shaded, soft cool light, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "⚠️ trocar: a imagem atual tem o Naruto, gere com a Sakura (prompt novo)",
+   "status": "trocar imagem",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena13_20452_1000628047.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena13_20452_1000628047.jpg",
-   "ok": true,
+   "ok": false,
    "faltaOk": true
   },
   {
