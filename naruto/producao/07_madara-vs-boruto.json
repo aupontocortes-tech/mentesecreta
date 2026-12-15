@@ -853,6 +853,11 @@
    "txt": "Imagem da cena 80 recebida",
    "ok": true,
    "hora": "21:13"
+  },
+  {
+   "txt": "Imagem da cena 80 recebida",
+   "ok": true,
+   "hora": "21:14"
   }
  ],
  "storyboard": [
@@ -3081,9 +3086,10 @@
    "falta": "ÚLTIMO SORRISO: Madara fraco sorrindo, fade pro preto",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena80_36832_1000627847.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena80_36832_1000627847.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena80_36832_1000627847.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena80_63030_1000627852.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: muito fraco, de pé com dificuldade, sorrindo",
    "aparece": "só o Madara",
