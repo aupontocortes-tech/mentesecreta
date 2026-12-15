@@ -120,3 +120,6 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Imagem larga cortada em vertical: foco sempre no personagem/ação, nunca em céu ou chão vazio.
 - Planos abertos: zoom forte no personagem (z≥2) ou pan (câmera anda de um ponto ao outro da imagem).
 - Antes de renderizar, conferir frames em contact sheet e corrigir planos vazios.
+- Câmera acompanha a ação: em cada plano, mover o corte pelo caminho do movimento (de quem ataca até quem leva o golpe), mostrando todas as partes da cena. Plano parado só quando o personagem já enche a tela.
+- Plano curto demais para acompanhar: trocar por imagem em que o personagem já esteja no enquadramento.
+- Código: auto-pan em `short.py` (v07) — todo plano de imagem anda pela largura; `f=((x0,y0),(x1,y1))` define o caminho manual.
