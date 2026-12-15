@@ -74,6 +74,11 @@
    "txt": "Imagem da cena 17 recebida",
    "ok": true,
    "hora": "16:13"
+  },
+  {
+   "txt": "Imagem da cena 24 recebida",
+   "ok": true,
+   "hora": "16:14"
   }
  ],
  "storyboard": [
@@ -496,7 +501,13 @@
    "falta": "Menina de cabelo rosa curto penteando o cabelo diante do espelho, cabelo crescendo",
    "prompt": "Menina de cabelo rosa curto penteando o cabelo diante do espelho, cabelo crescendo, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena24_80685_1000628326.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena24_80685_1000628326.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 25,
