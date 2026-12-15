@@ -214,6 +214,11 @@
    "txt": "Imagem da cena 77 recebida",
    "ok": true,
    "hora": "20:56"
+  },
+  {
+   "txt": "Imagem da cena 76 recebida",
+   "ok": true,
+   "hora": "20:57"
   }
  ],
  "storyboard": [
@@ -1444,7 +1449,13 @@
    "falta": "Mão puxando a alavanca de novo, close",
    "prompt": "Mão puxando a alavanca de novo, close, modern-day anime style, cel-shaded, ORIGINAL ordinary characters (NOT Naruto characters: no Naruto, Sasuke, Sakura, no ninja headbands, no Konoha symbols), modern city apartment setting, bright clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena76_33431_1000628525.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena76_33431_1000628525.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 77,
