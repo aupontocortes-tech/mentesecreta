@@ -813,6 +813,11 @@
    "txt": "Imagem da cena 72 recebida",
    "ok": true,
    "hora": "21:02"
+  },
+  {
+   "txt": "Imagem da cena 72 recebida",
+   "ok": true,
+   "hora": "21:02"
   }
  ],
  "storyboard": [
@@ -2821,9 +2826,10 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_25553_1000627882.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_25553_1000627882.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_67550_1000627883.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "estado": "Madara: cortado na sombra e no corpo · Boruto: Karma brilhando, katana, energia negra, ferido · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
