@@ -129,6 +129,11 @@
    "txt": "Imagem da cena 191 recebida",
    "ok": true,
    "hora": "18:55"
+  },
+  {
+   "txt": "Imagem da cena 188 recebida",
+   "ok": true,
+   "hora": "18:56"
   }
  ],
  "storyboard": [
@@ -3087,7 +3092,13 @@
    "busca": "sakura crying sasuke leaves",
    "falta": "Sakura chorando diante do Sasuke",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena188_1318_1000628474.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena188_1318_1000628474.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 189,
