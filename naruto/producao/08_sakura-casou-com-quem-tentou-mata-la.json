@@ -34,6 +34,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "15:39"
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "16:00"
   }
  ],
  "storyboard": [
@@ -154,8 +159,13 @@
    "busca": "sakura useless meme",
    "falta": "Montagem: memes/comentários genéricos \"Sakura inútil\" borrados (sem nomes de usuários)",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "aprovada por você",
-   "ok": true
+   "status": "imagem sua recebida",
+   "ok": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena07_99120_1000628311.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena07_99120_1000628311.jpg",
+   "faltaOk": true
   },
   {
    "n": 8,
