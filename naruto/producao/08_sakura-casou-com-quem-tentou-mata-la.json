@@ -19,6 +19,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "08:56"
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
+   "ok": true,
+   "hora": "08:59"
   }
  ],
  "storyboard": [
@@ -215,7 +220,13 @@
    "falta": "Celular na mão à noite, tela acesa com conversa sem resposta, quarto escuro com luz azul",
    "prompt": "Celular na mão à noite, tela acesa com conversa sem resposta, quarto escuro com luz azul, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena12_60506_1000628046.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena12_60506_1000628046.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 13,
