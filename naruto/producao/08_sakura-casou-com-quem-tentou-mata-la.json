@@ -114,6 +114,11 @@
    "txt": "Imagem da cena 200 recebida",
    "ok": true,
    "hora": "18:46"
+  },
+  {
+   "txt": "Imagem da cena 199 recebida",
+   "ok": true,
+   "hora": "18:49"
   }
  ],
  "storyboard": [
@@ -3230,7 +3235,13 @@
    "busca": "sakura sasuke wedding",
    "falta": "Sakura na saída da vila, Chidori, casamento (3 quadros)",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena199_73586_1000628469.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena199_73586_1000628469.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 200,
