@@ -159,6 +159,11 @@
    "txt": "Imagem da cena 111 recebida",
    "ok": true,
    "hora": "20:46"
+  },
+  {
+   "txt": "Imagem da cena 104 recebida",
+   "ok": true,
+   "hora": "20:47"
   }
  ],
  "storyboard": [
@@ -1799,7 +1804,13 @@
    "busca": "sakura meets sasuke bridge five kage",
    "falta": "Sakura encontra o Sasuke na ponte",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena104_28562_1000628514.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena104_28562_1000628514.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 105,
