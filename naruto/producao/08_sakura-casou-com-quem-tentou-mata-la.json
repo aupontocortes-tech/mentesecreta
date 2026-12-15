@@ -144,6 +144,11 @@
    "txt": "Imagem da cena 180 recebida",
    "ok": true,
    "hora": "19:08"
+  },
+  {
+   "txt": "Imagem da cena 172 recebida",
+   "ok": true,
+   "hora": "19:11"
   }
  ],
  "storyboard": [
@@ -2852,7 +2857,13 @@
    "busca": "sakura destroyed house sarada",
    "falta": "Casa destruída, Sarada espantada",
    "titulo_cena": "CENA 11 · SARADA E A CLÍNICA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena172_99799_1000628477.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena172_99799_1000628477.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 173,
