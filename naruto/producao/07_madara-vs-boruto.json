@@ -803,6 +803,11 @@
    "txt": "Imagem da cena 71 recebida",
    "ok": true,
    "hora": "21:00"
+  },
+  {
+   "txt": "Imagem da cena 72 recebida",
+   "ok": true,
+   "hora": "21:01"
   }
  ],
  "storyboard": [
@@ -2808,10 +2813,12 @@
    "prompt": "Boruto Uzumaki from Two Blue Vortex (exactly like the reference images): young shinobi, spiky blond hair, Konoha forehead protector with a scratch on the metal plate, vertical scar over his right eye and the right eye CLOSED (the scarred eye stays shut), left eye blue, whisker marks, white collared shirt open at the neck over a black undershirt with a necklace, long black cloak with magenta-pink inner lining and rolled-up sleeves, brown leather belts, black pants, katana with a white-wrapped handle, black diamond-shaped Karma mark on his right palm rises with his katana, black energy explodes, one slash cuts through Madara's shadow and his body at the same time. COMPOSITION: medium shot from the knees up, the character occupies about 60% of the frame height, eye-level camera, Madara on the LEFT side facing right, Boruto on the RIGHT side facing left, facing each other, full-screen 16:9. STATE AT THIS MOMENT: Madara: cut through his shadow and body; Boruto: Karma mark glowing, katana raised, black energy, wounded. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. 16:9, 5 seconds, smooth slow camera, keep the background identical to the reference image.",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_1.jpg",
    "falta": "Espada sobe, energia negra explode, corte na sombra e no corpo",
-   "img": "",
-   "imgs": [],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg"
+   ],
    "faltaOk": false,
-   "status": "🟨 você gera (vídeo)",
+   "status": "imagem sua recebida",
    "estado": "Madara: cortado na sombra e no corpo · Boruto: Karma brilhando, katana, energia negra, ferido · 👁 olho da cicatriz FECHADO",
    "aparece": "Madara e Boruto juntos",
    "titulo_cena": "Cena 20 de 22 – Golpe final",
@@ -2832,7 +2839,8 @@
      "prompt": "Wide shot: black energy explosion in the canyon, dust everywhere. STATE AT THIS MOMENT: Madara: cut through his shadow and body; Boruto: Karma mark glowing, katana raised, black energy, wounded. Naruto Shippuden anime style, cel-shaded 2D, same location as the attached background image: rocky canyon at dusk, black basalt cliffs, cracked ground with stone debris, storm clouds in muted dark navy and purple, faint cyan horizon glow. Muted, not neon, high contrast, no text, no logos. Single still frame, 16:9."
     }
    ],
-   "semVideo": true
+   "semVideo": true,
+   "ok": true
   },
   {
    "n": 73,
