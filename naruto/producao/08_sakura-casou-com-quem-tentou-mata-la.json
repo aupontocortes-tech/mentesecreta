@@ -149,6 +149,11 @@
    "txt": "Imagem da cena 172 recebida",
    "ok": true,
    "hora": "19:11"
+  },
+  {
+   "txt": "Imagem da cena 125 recebida",
+   "ok": true,
+   "hora": "20:44"
   }
  ],
  "storyboard": [
@@ -2130,7 +2135,13 @@
    "falta": "Bifurcação de caminhos, um iluminado e um escuro, garoto de capa escolhendo o escuro",
    "prompt": "Bifurcação de caminhos, um iluminado e um escuro, garoto de capa escolhendo o escuro, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 8 · TRAUMA EXPLICA, NÃO JUSTIFICA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena125_44097_1000628512.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena125_44097_1000628512.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 126,
