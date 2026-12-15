@@ -89,6 +89,11 @@
    "txt": "Imagem da cena 27 recebida",
    "ok": true,
    "hora": "16:16"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "16:17"
   }
  ],
  "storyboard": [
@@ -618,7 +623,13 @@
    "falta": "Silhueta de menino com contornos sendo \"desenhados\" por traços rosa de imaginação, fundo claro",
    "prompt": "Silhueta de menino com contornos sendo \"desenhados\" por traços rosa de imaginação, fundo claro, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena30_30841_1000628329.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena30_30841_1000628329.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 31,
