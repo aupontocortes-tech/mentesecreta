@@ -868,6 +868,11 @@
    "txt": "Vídeo montado (4:51): narração, 21 falas, trilha por cena e efeitos",
    "ok": true,
    "hora": "21:40"
+  },
+  {
+   "txt": "Vídeo v2: narração da abertura, golpe com zoom, fala sincronizada, sem silêncio total",
+   "ok": true,
+   "hora": "22:30"
   }
  ],
  "storyboard": [
