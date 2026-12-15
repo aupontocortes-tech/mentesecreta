@@ -808,6 +808,11 @@
    "txt": "Imagem da cena 72 recebida",
    "ok": true,
    "hora": "21:01"
+  },
+  {
+   "txt": "Imagem da cena 72 recebida",
+   "ok": true,
+   "hora": "21:02"
   }
  ],
  "storyboard": [
@@ -2815,7 +2820,8 @@
    "falta": "Espada sobe, energia negra explode, corte na sombra e no corpo",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_85901_1000627881.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena72_25553_1000627882.jpg"
    ],
    "faltaOk": false,
    "status": "imagem sua recebida",
