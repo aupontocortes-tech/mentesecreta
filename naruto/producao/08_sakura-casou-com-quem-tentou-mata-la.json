@@ -94,6 +94,11 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "16:17"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "16:35"
   }
  ],
  "storyboard": [
@@ -642,7 +647,13 @@
    "falta": "Texto (feito na edição): [TEXTO: IDEALIZAÇÃO] grande, fundo do canal — fundo: imagem do vídeo",
    "textoEdicao": true,
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena31_56218_1000628338.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena31_56218_1000628338.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 32,
