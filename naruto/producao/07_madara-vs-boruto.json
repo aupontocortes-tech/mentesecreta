@@ -4,14 +4,14 @@
  "titulo": "E se o Madara enfrentasse o Boruto atual?",
  "descricao": "",
  "capaTexto": "ELE SORRIU",
- "roteiro": "",
+ "roteiro": "Madara levou um Rasengan no peito. [PAUSA] Cuspiu sangue. [PAUSA] E sorriu.\n\nIsso nunca aconteceu no anime. É um \"e se\": o Madara da Quarta Guerra, com o poder do Dez-Caudas, contra o Boruto do Two Blue Vortex. Só com poderes que os dois mostram na obra.\n\nQuarta Guerra Ninja. O Madara flutua sobre um campo cheio de ninjas caídos, com nove esferas negras atrás das costas. Ninguém consegue nem arranhar ele. [PAUSA] E ele está entediado.\n\nAté que o céu rasga. Um portal se abre, e de dentro sai um garoto loiro, de capa preta, com uma cicatriz no olho direito. Ele não é dessa época.\n\nA primeira esfera sai como uma bala. O Boruto some, [PAUSA] e aparece do lado dele, no ar. Na mão, um Rasengan.\n\nO chão explode. O Madara é arrastado pelas pedras e cai de joelhos.\n\nEle passa o dedo no sangue da boca. E, pela primeira vez em muito tempo, [PAUSA] ele sorri.\n\nO Madara não perde tempo. O Susanoo perfeito aparece, gigante, e desce a espada. O Boruto só levanta a mão. A marca do Karma brilha, e a espada se desfaz dentro da palma dele.\n\nAtrás do Boruto aparece o reflexo do Momoshiki. É o pacto. As veias em volta do olho saltam: o Byakugan desperta.\n\nMas aí vem a virada. As esferas negras se juntam num escudo. O Boruto tenta absorver, [PAUSA] e a luz da mão dele apaga. O Karma engole ninjutsu. Só que essas esferas apagam tudo o que encostam. Até o Karma.\n\nO Boruto não responde. Ele põe a mão no chão. Um portal se abre bem debaixo do Madara e puxa ele do céu. Agora ele está pisando no chão. [PAUSA] E era só disso que o Boruto precisava.\n\nNa palma aparece um Rasengan do tamanho de uma bolinha de gude, com um anel girando em volta, como um planeta.\n\nEle some num portal, aparece pelo lado que o escudo não cobre, e só encosta. Não é chakra. É a rotação do planeta. O escudo não tem o que apagar. O mundo inclina, e o Madara é jogado longe. [PAUSA] E o desequilíbrio não passa. O efeito continua.\n\nO Madara se levanta cambaleando. Cospe sangue. [PAUSA] E começa a gargalhar.\n\nDa última vez que alguém chegou tão perto de matar o Madara, foi o Gai, com o oitavo portão. E o Madara saiu daquela luta empolgado. Porque ele não tem medo de perder. [PAUSA] Ele tem medo de não sobrar ninguém à altura.\n\nE aí, [PAUSA] o sorriso some.\n\nQuando o sorriso volta, ele volta maior. As esferas viram lanças. O chão racha de um lado ao outro. A aura escura explode em volta dele. É o Madara sem segurar mais nada.\n\nE vem o golpe que ninguém vê: o Limbo. Uma sombra invisível acerta o Boruto. Uma vez. [PAUSA] Duas. Ele é jogado contra as pedras.\n\nO Boruto levanta, sangrando, e fecha os olhos. Ele não vê a sombra. Mas o Uzuhiko ainda está girando o mundo do Madara, e a sombra também perde o equilíbrio. Uma poeira levanta onde não tem ninguém. [PAUSA] O olho da cicatriz se abre.\n\nA espada sobe. O Karma explode em energia negra. E o Boruto corta a sombra e o corpo do Madara no mesmo golpe.\n\nA poeira baixa. O Boruto está de joelhos. O Madara, de pé, com metade do corpo se regenerando. Nenhum dos dois consegue dar mais um passo.\n\nE o Madara sorri uma última vez.\n\nAgora me diz aí nos comentários: se essa luta continuasse, quem ficava de pé? E se você curte esses \"e se\", se inscreve, que vem mais por aí.\n",
  "roteiroCompleto": "",
  "aprovado": true,
- "etapa": "midias",
+ "etapa": "revisao",
  "pendencias": [
   {
    "texto": "Texto da narração (madara-vs-boruto-v1-narracao.txt)",
-   "ok": false
+   "ok": true
   }
  ],
  "log": [
@@ -863,6 +863,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "21:14"
+  },
+  {
+   "txt": "Vídeo montado (4:51): narração, 21 falas, trilha por cena e efeitos",
+   "ok": true,
+   "hora": "21:40"
   }
  ],
  "storyboard": [
@@ -3116,8 +3121,8 @@
   }
  ],
  "frames": [],
- "previewVideo": "",
- "aguardando": "Envie o texto da narração (madara-vs-boruto-v1-narracao.txt) e confira as imagens das 22 cenas",
+ "previewVideo": "/prev/longo07.mp4",
+ "aguardando": "Assistir a prévia e aprovar (ou pedir ajustes)",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
