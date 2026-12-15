@@ -14,6 +14,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "08:53"
+  },
+  {
+   "txt": "Imagem da cena 4 recebida",
+   "ok": true,
+   "hora": "08:56"
   }
  ],
  "storyboard": [
@@ -80,7 +85,13 @@
    "falta": "Duas mãos adultas com alianças simples, fundo de vila japonesa ao entardecer",
    "prompt": "Duas mãos adultas com alianças simples, fundo de vila japonesa ao entardecer, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena04_16936_1000628045.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena04_16936_1000628045.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 5,
