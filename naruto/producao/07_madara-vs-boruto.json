@@ -798,6 +798,11 @@
    "txt": "Imagem da cena 71 recebida",
    "ok": true,
    "hora": "20:59"
+  },
+  {
+   "txt": "Imagem da cena 71 recebida",
+   "ok": true,
+   "hora": "21:00"
   }
  ],
  "storyboard": [
@@ -2768,9 +2773,10 @@
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cenario_4.jpg",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena71_44599_1000627879.jpg",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena71_44599_1000627879.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena71_44599_1000627879.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena71_30721_1000627880.jpg"
    ],
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "n": 71,
    "estado": "Boruto: muito machucado, sangrando, olhos fechados e depois olho direito brilhando (acha a sombra) · 👁 olho da cicatriz ABERTO (Jougan azul)",
