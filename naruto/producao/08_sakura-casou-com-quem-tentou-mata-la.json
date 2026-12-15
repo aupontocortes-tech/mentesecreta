@@ -229,6 +229,11 @@
    "txt": "Imagem da cena 74 recebida",
    "ok": true,
    "hora": "20:58"
+  },
+  {
+   "txt": "Imagem da cena 71 recebida",
+   "ok": true,
+   "hora": "20:59"
   }
  ],
  "storyboard": [
@@ -1394,7 +1399,13 @@
    "busca": "sakura on bench sasuke leaves",
    "falta": "Sakura deitada no banco, Sasuke indo embora",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena71_55424_1000628528.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena71_55424_1000628528.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 72,
