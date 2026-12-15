@@ -184,6 +184,11 @@
    "txt": "Imagem da cena 89 recebida",
    "ok": true,
    "hora": "20:50"
+  },
+  {
+   "txt": "Imagem da cena 82 recebida",
+   "ok": true,
+   "hora": "20:52"
   }
  ],
  "storyboard": [
@@ -1489,7 +1494,13 @@
    "busca": "sakura training tsunade",
    "falta": "Sakura treinando com peixe/controle de chakra",
    "titulo_cena": "CENA 6 · TSUNADE E A VIRADA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena82_62418_1000628519.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena82_62418_1000628519.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 83,
