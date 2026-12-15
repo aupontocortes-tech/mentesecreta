@@ -164,6 +164,11 @@
    "txt": "Imagem da cena 104 recebida",
    "ok": true,
    "hora": "20:47"
+  },
+  {
+   "txt": "Imagem da cena 102 recebida",
+   "ok": true,
+   "hora": "20:47"
   }
  ],
  "storyboard": [
@@ -1779,7 +1784,13 @@
    "busca": "sakura asks naruto bring sasuke back",
    "falta": "Flashback: Sakura pedindo \"traga o Sasuke de volta\"",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena102_71259_1000628515.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena102_71259_1000628515.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 103,
