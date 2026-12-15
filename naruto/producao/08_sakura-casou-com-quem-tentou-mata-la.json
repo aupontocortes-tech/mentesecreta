@@ -79,6 +79,11 @@
    "txt": "Imagem da cena 24 recebida",
    "ok": true,
    "hora": "16:14"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "16:15"
   }
  ],
  "storyboard": [
@@ -537,7 +542,13 @@
    "falta": "Texto (feito na edição): [TEXTO: 12 ANOS] sobre close da Sakura criança, zoom rápido — fundo: imagem do vídeo",
    "textoEdicao": true,
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena26_32810_1000628327.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena26_32810_1000628327.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 27,
