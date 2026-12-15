@@ -169,6 +169,11 @@
    "txt": "Imagem da cena 102 recebida",
    "ok": true,
    "hora": "20:47"
+  },
+  {
+   "txt": "Imagem da cena 96 recebida",
+   "ok": true,
+   "hora": "20:48"
   }
  ],
  "storyboard": [
@@ -1687,7 +1692,13 @@
    "busca": "sasuke attacks sakura yamato",
    "falta": "Sasuke atacando",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena96_16255_1000628516.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena96_16255_1000628516.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 97,
