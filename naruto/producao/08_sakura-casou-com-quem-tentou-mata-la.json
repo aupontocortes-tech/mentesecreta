@@ -179,6 +179,11 @@
    "txt": "Imagem da cena 90 recebida",
    "ok": true,
    "hora": "20:49"
+  },
+  {
+   "txt": "Imagem da cena 89 recebida",
+   "ok": true,
+   "hora": "20:50"
   }
  ],
  "storyboard": [
@@ -1587,7 +1592,13 @@
    "falta": "Adult Sakura Haruno in a white medical coat leading a meeting of medical ninjas in a bright Konoha hospital room, confident and in control",
    "prompt": "Adult Sakura Haruno in a white medical coat leading a meeting of medical ninjas in a bright Konoha hospital room, confident and in control, Naruto-inspired anime style, adult Sakura Haruno from the Boruto era (short pink hair, red qipao-style top, purple diamond mark on forehead), alone, Sasuke absent, cel-shaded, soft cool light, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 6 · TSUNADE E A VIRADA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena89_9772_1000628518.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena89_9772_1000628518.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 90,
