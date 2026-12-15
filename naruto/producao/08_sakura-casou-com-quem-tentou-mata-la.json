@@ -224,6 +224,11 @@
    "txt": "Imagem da cena 75 recebida",
    "ok": true,
    "hora": "20:57"
+  },
+  {
+   "txt": "Imagem da cena 74 recebida",
+   "ok": true,
+   "hora": "20:58"
   }
  ],
  "storyboard": [
@@ -1428,7 +1433,13 @@
    "falta": "Gráfico simples: linha fria (azul) com um pico quente (laranja) raro, estilo flat",
    "prompt": "Gráfico simples: linha fria (azul) com um pico quente (laranja) raro, estilo flat, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena74_3534_1000628527.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena74_3534_1000628527.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 75,
