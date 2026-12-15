@@ -99,6 +99,11 @@
    "txt": "Imagem da cena 31 recebida",
    "ok": true,
    "hora": "16:35"
+  },
+  {
+   "txt": "Imagem da cena 166 recebida",
+   "ok": true,
+   "hora": "16:45"
   }
  ],
  "storyboard": [
@@ -2703,7 +2708,13 @@
    "busca": "sarada baby",
    "falta": "Sarada bebê",
    "titulo_cena": "CENA 11 · SARADA E A CLÍNICA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena166_58652_1000628354.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena166_58652_1000628354.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 167,
