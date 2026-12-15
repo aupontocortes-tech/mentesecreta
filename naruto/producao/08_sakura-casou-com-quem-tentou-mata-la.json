@@ -134,6 +134,11 @@
    "txt": "Imagem da cena 188 recebida",
    "ok": true,
    "hora": "18:56"
+  },
+  {
+   "txt": "Imagem da cena 185 recebida",
+   "ok": true,
+   "hora": "18:57"
   }
  ],
  "storyboard": [
@@ -3046,7 +3051,13 @@
    "busca": "sakura short hair determined",
    "falta": "Sakura de cabelo curto, firme",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena185_36501_1000628467.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena185_36501_1000628467.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 186,
