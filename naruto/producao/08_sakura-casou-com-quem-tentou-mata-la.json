@@ -104,6 +104,11 @@
    "txt": "Imagem da cena 166 recebida",
    "ok": true,
    "hora": "16:45"
+  },
+  {
+   "txt": "Imagem da cena 171 recebida",
+   "ok": true,
+   "hora": "16:47"
   }
  ],
  "storyboard": [
@@ -2794,7 +2799,13 @@
    "busca": "sakura punches house destroys boruto",
    "falta": "Sakura socando o chão e destruindo a casa",
    "titulo_cena": "CENA 11 · SARADA E A CLÍNICA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena171_29718_1000628355.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena171_29718_1000628355.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 172,
