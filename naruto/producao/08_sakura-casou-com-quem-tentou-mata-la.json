@@ -154,6 +154,11 @@
    "txt": "Imagem da cena 125 recebida",
    "ok": true,
    "hora": "20:44"
+  },
+  {
+   "txt": "Imagem da cena 111 recebida",
+   "ok": true,
+   "hora": "20:46"
   }
  ],
  "storyboard": [
@@ -1905,7 +1910,13 @@
    "falta": "Duas amigas num café, uma contando algo sério, a outra preocupada, estilo anime",
    "prompt": "Duas amigas num café, uma contando algo sério, a outra preocupada, estilo anime, modern-day anime style, cel-shaded, ORIGINAL ordinary characters (NOT Naruto characters: no Naruto, Sasuke, Sakura, no ninja headbands, no Konoha symbols), modern city apartment setting, bright clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena111_76673_1000628513.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena111_76673_1000628513.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 112,
