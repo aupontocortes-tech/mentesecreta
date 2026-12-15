@@ -114,3 +114,9 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Tags, conteúdo sintético = Sim, não é para crianças, capa clara e sem vermelho forte.
 - Horário: entre 15h e 17h (Brasília), salvo pedido do Thiago. Short em outro horário/dia, com link do longo.
 - Comentário fixado com pergunta (ex.: "Se a luta continuasse por mais 1 minuto, quem caía primeiro?"), tela final (inscrição + vídeo do canal que EXISTE) e playlist "E se... (lutas do mundo ninja)": a chave atual do YouTube só envia vídeo, então isso vai pronto num texto pro Thiago colar no Studio (ou renovar a chave com permissão de edição pra fazer sozinho).
+
+## Enquadramento (Shorts e vídeos longos)
+- Tela sempre cheia, sem faixa preta, borda ou fundo borrado.
+- Imagem larga cortada em vertical: foco sempre no personagem/ação, nunca em céu ou chão vazio.
+- Planos abertos: zoom forte no personagem (z≥2) ou pan (câmera anda de um ponto ao outro da imagem).
+- Antes de renderizar, conferir frames em contact sheet e corrigir planos vazios.
