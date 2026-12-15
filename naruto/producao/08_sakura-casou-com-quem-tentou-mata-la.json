@@ -39,6 +39,11 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "16:00"
+  },
+  {
+   "txt": "Imagem excluída da cena 12",
+   "ok": true,
+   "hora": "16:09"
   }
  ],
  "storyboard": [
@@ -247,13 +252,11 @@
    "falta": "Adult Sakura Haruno lying in bed at night in a dark room lit by blue moonlight, holding her phone, chat screen with her messages and no reply, worried face lit by the screen",
    "prompt": "Adult Sakura Haruno lying in bed at night in a dark room lit by blue moonlight, holding her phone, chat screen with her messages and no reply, worried face lit by the screen, Naruto-inspired anime style, adult Sakura Haruno from the Boruto era (short pink hair, red qipao-style top, purple diamond mark on forehead), Sasuke absent, cel-shaded, soft cool light, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "⚠️ trocar: a imagem atual tem o Naruto, gere com a Sakura (prompt novo)",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena12_60506_1000628046.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena12_60506_1000628046.jpg",
-   "ok": true,
-   "faltaOk": true
+   "status": "🟨 falta imagem",
+   "imgs": [],
+   "img": "",
+   "ok": null,
+   "faltaOk": false
   },
   {
    "n": 13,
