@@ -84,6 +84,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "16:15"
+  },
+  {
+   "txt": "Imagem da cena 27 recebida",
+   "ok": true,
+   "hora": "16:16"
   }
  ],
  "storyboard": [
@@ -560,7 +565,13 @@
    "busca": "young sakura alone",
    "falta": "Sakura criança sozinha",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena27_76095_1000628328.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena27_76095_1000628328.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 28,
