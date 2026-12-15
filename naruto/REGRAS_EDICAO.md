@@ -97,3 +97,13 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - (13/12/2026) Todo prompt diz a COMPOSIÇÃO: tamanho do plano (close/médio/aberto), ângulo da câmera, lado da tela e direção do olhar, e quanto o personagem ocupa. Regra dos 180°: numa luta, cada personagem fica sempre do mesmo lado (ex.: Madara à esquerda olhando pra direita, Boruto à direita olhando pra esquerda). Imagem que vai pro quadro do mangá tem sobra nas bordas.
 - (14/12/2026) Poder com visual fixo: quando um poder aparece em várias cenas (ex.: portal Ōtsutsuki do Boruto), o prompt descreve SEMPRE o mesmo visual, palavra por palavra, pra não mudar de uma imagem pra outra.
 - (14/12/2026) Vídeo 07: nunca deixar silêncio total (parece que travou). Pausa dramática = música bem baixa + fundo grave/coração/vento. Vídeo do personagem falando entra JUNTO com a voz. Gancho: narração desde o 1º segundo, golpe com zoom, flash e impacto grave sem chiado.
+
+## Shorts derivados do vídeo longo (regra do Thiago, 14/12/2026, modelo "O sorriso do Madara")
+- 9:16 tela cheia, 40 a 50 s, reaproveitando cenas e vozes do vídeo longo. Nunca faixa com fundo borrado: sempre zoom no personagem.
+- 1º frame já é a ação mais forte (sem vinheta). Gancho falado logo no começo.
+- Roteiro em blocos de tempo: cada bloco diz a cena do vídeo longo e uma PALAVRA-CHAVE grande na tela (ex.: E SORRIU / UZUHIKO / CHEGA DE BRINCAR).
+- Legenda no terço de baixo, Anton em caixa alta: narrador branco com palavra-chave amarela, Madara roxo, Boruto ciano.
+- Loop: a última frase emenda no primeiro frame. Sem tela final.
+- Pausa dramática: música corta, mas fica fundo de suspense (nunca silêncio total).
+- Marcar como conteúdo sintético. Título curto e chamativo + #Boruto #Madara #Naruto. Comentário fixado chamando pra luta completa no canal.
+- Capa 1080x1920 feita com imagens do próprio app (estilo do canal: Anton itálico branco + amarelo-laranja).
