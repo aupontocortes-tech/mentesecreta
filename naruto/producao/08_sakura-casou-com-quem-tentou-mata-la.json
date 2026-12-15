@@ -199,6 +199,11 @@
    "txt": "Imagem da cena 80 recebida",
    "ok": true,
    "hora": "20:54"
+  },
+  {
+   "txt": "Imagem da cena 79 recebida",
+   "ok": true,
+   "hora": "20:55"
   }
  ],
  "storyboard": [
@@ -1467,7 +1472,13 @@
    "falta": "Adult Sakura Haruno at her kitchen table crossing out seven days on a paper wall calendar, quiet tired expression, Konoha houses through the window",
    "prompt": "Adult Sakura Haruno at her kitchen table crossing out seven days on a paper wall calendar, quiet tired expression, Konoha houses through the window, Naruto-inspired anime style, adult Sakura Haruno from the Boruto era (short pink hair, red qipao-style top, purple diamond mark on forehead), alone, Sasuke absent, cel-shaded, soft cool light, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena79_215_1000628522.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena79_215_1000628522.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 80,
