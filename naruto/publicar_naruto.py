@@ -26,7 +26,7 @@ r = json.load(open(meta, encoding='utf-8'))
 if not r.get('titulo') or not r.get('descricao'): sys.exit('ERRO: meta.json sem titulo/descricao')
 body = {'snippet': {'title': r['titulo'][:100], 'description': r['descricao'][:4900], 'tags': r.get('tags', []),
                     'categoryId': '24', 'defaultLanguage': 'pt-BR', 'defaultAudioLanguage': 'pt-BR'},
-        'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': False}}
+        'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': bool(r.get('sintetico'))}}
 if r.get('publicarEm'): body['status'].update(privacyStatus='private', publishAt=r['publicarEm'])
 v = yt.videos().insert(part='snippet,status', body=body, media_body=MediaFileUpload(mp4, chunksize=-1, resumable=True)).execute()
 print('VIDEO_ID=' + v['id'])
