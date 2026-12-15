@@ -109,6 +109,11 @@
    "txt": "Imagem da cena 171 recebida",
    "ok": true,
    "hora": "16:47"
+  },
+  {
+   "txt": "Imagem da cena 200 recebida",
+   "ok": true,
+   "hora": "18:46"
   }
  ],
  "storyboard": [
@@ -3237,7 +3242,13 @@
    "busca": "naruto young alone minato",
    "falta": "Naruto criança sozinho olhando o pai Minato",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena200_95475_1000628468.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena200_95475_1000628468.jpg",
+   "ok": true,
+   "faltaOk": true
   }
  ],
  "frames": [],
