@@ -275,12 +275,13 @@
    "busca": "sasuke leaving konoha night",
    "falta": "Sasuke de perfil na noite, rosto sem expressão (ep. 109 aprox.)",
    "titulo_cena": "CENA 1 · GANCHO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_015.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_015.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 16,
