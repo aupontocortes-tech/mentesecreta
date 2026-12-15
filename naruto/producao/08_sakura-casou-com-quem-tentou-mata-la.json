@@ -209,6 +209,11 @@
    "txt": "Imagem da cena 78 recebida",
    "ok": true,
    "hora": "20:55"
+  },
+  {
+   "txt": "Imagem da cena 77 recebida",
+   "ok": true,
+   "hora": "20:56"
   }
  ],
  "storyboard": [
@@ -1451,7 +1456,13 @@
    "busca": "sakura looking at empty road",
    "falta": "Sakura olhando a estrada vazia",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena77_83450_1000628524.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena77_83450_1000628524.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 78,
