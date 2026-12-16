@@ -124,3 +124,4 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Plano curto demais para acompanhar: trocar por imagem em que o personagem já esteja no enquadramento.
 - Código: auto-pan em `short.py` (v07) — todo plano de imagem anda pela largura; `f=((x0,y0),(x1,y1))` define o caminho manual.
 - Shorts: imagem ocupa ~87% da altura da tela (1680 de 1920 px), centralizada; só as faixas finas de cima e baixo com fundo borrado escuro. Personagem sempre no enquadramento e câmera acompanhando o movimento. (`IMGH=1680` em short.py)
+- Pronúncia (voz): "Sakura" = SA-ku-ra (tônica na 1ª sílaba). Já está no mapa de pronúncia dos scripts de voz (`PRON`), vale para todo áudio novo.

@@ -2,7 +2,7 @@
 import os,sys,json,re,base64,time,urllib.request
 K=os.environ['K'];VOZ=sys.argv[2] if len(sys.argv)>2 else '7lu3ze7orhWaNeSPowWx'
 D=sys.argv[1];txt=open(f'{D}/narracao.txt').read()
-PRON=[('Pain','Pêin'),('Kyuubi','Kiúbi'),('Gedō','Guedô'),('Myoboku','Miôboku'),('Shinra Tensei','Xínra Tensêi'),('Rinne Tensei','Rínê Tensêi'),('Icha Icha','Ítcha Ítcha'),('Preta','Préta'),('Byakugan','Biacugan'),('Rinnegan','Rinegan'),('Uzuhiko','Uzurríco'),('Susanoo','Sussanôo'),('Momoshiki','Momochíqui'),('Hashirama','Rachirama'),('Two Blue Vortex','Tú Blú Vórtex'),('ninjutsu','ninjútsu')]
+PRON=[('Sakura','Sákura'),('Pain','Pêin'),('Kyuubi','Kiúbi'),('Gedō','Guedô'),('Myoboku','Miôboku'),('Shinra Tensei','Xínra Tensêi'),('Rinne Tensei','Rínê Tensêi'),('Icha Icha','Ítcha Ítcha'),('Preta','Préta'),('Byakugan','Biacugan'),('Rinnegan','Rinegan'),('Uzuhiko','Uzurríco'),('Susanoo','Sussanôo'),('Momoshiki','Momochíqui'),('Hashirama','Rachirama'),('Two Blue Vortex','Tú Blú Vórtex'),('ninjutsu','ninjútsu')]
 def pron(t):
     for a,b in PRON: t=re.sub(r'\b'+a+r'\b',b,t)
     return t

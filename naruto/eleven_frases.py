@@ -1,7 +1,7 @@
 # Frases avulsas com a voz oficial (Lucas). Cada item pode trazer 'voz' (outra voz) e 'modelo' (ex.: eleven_v3, que aceita tags como [whispers]).
 import os,sys,json,re,base64,time,urllib.request
 K=os.environ['K'];VOZ='7lu3ze7orhWaNeSPowWx';D=sys.argv[1]
-PRON=[('Pain','Pêin'),('Kyuubi','Kiúbi'),('Gedō','Guedô'),('Myoboku','Miôboku'),('Shinra Tensei','Xínra Tensêi'),('Rinne Tensei','Rínê Tensêi')]
+PRON=[('Sakura','Sákura'),('Pain','Pêin'),('Kyuubi','Kiúbi'),('Gedō','Guedô'),('Myoboku','Miôboku'),('Shinra Tensei','Xínra Tensêi'),('Rinne Tensei','Rínê Tensêi')]
 def pron(t):
     for a,b in PRON: t=re.sub(r'\b'+a+r'\b',b,t)
     return t
