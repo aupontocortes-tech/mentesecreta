@@ -269,6 +269,11 @@
    "txt": "Imagem da cena 50 recebida",
    "ok": true,
    "hora": "08:38"
+  },
+  {
+   "txt": "Imagem da cena 60 recebida",
+   "ok": true,
+   "hora": "08:39"
   }
  ],
  "storyboard": [
@@ -1312,7 +1317,13 @@
    "busca": "sakura hug sasuke close",
    "falta": "Close da Sakura com os olhos fechados no abraço",
    "titulo_cena": "CENA 4 · O CABELO NA FLORESTA DA MORTE",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena60_72917_1000628713.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena60_72917_1000628713.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 61,
