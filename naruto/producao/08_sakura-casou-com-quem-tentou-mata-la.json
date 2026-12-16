@@ -344,6 +344,11 @@
    "txt": "Imagem da cena 157 recebida",
    "ok": true,
    "hora": "13:50"
+  },
+  {
+   "txt": "Você aprovou 114 imagens · restam 25 cenas para enviar ou trocar",
+   "ok": true,
+   "hora": "13:54"
   }
  ],
  "storyboard": [
@@ -361,8 +366,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_001.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 2,
@@ -396,8 +402,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_003.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 4,
@@ -451,8 +458,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_006.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 7,
@@ -486,8 +494,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_008.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 9,
@@ -504,8 +513,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_009.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 10,
@@ -521,8 +531,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_010.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 11,
@@ -538,8 +549,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_011.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 12,
@@ -667,8 +679,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_018.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 19,
@@ -684,8 +697,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_019.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 20,
@@ -701,8 +715,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_020.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 21,
@@ -718,8 +733,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_021.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 22,
@@ -735,8 +751,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_022.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 23,
@@ -748,12 +765,13 @@
    "busca": "sakura ino young sasuke crush",
    "falta": "Sakura e Ino crianças olhando pro Sasuke",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_023.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_023.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 24,
@@ -788,8 +806,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_025.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 26,
@@ -838,12 +857,13 @@
    "busca": "sasuke arms crossed window",
    "falta": "Sasuke de braços cruzados olhando pela janela, sem falar",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_028.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_028.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 29,
@@ -859,8 +879,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_029.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 30,
@@ -933,8 +954,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_033.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 34,
@@ -987,8 +1009,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_036.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 37,
@@ -1004,8 +1027,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_037.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 38,
@@ -1039,8 +1063,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_039.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 40,
@@ -1052,12 +1077,13 @@
    "busca": "sakura shocked ep 3",
    "falta": "Sakura chocada",
    "titulo_cena": "CENA 3 · A PRIMEIRA REJEIÇÃO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_040.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_040.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 41,
@@ -1086,8 +1112,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_042.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 43,
@@ -1103,8 +1130,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_043.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 44,
@@ -1120,8 +1148,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_044.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 45,
@@ -1151,12 +1180,13 @@
    "busca": "sakura watching sasuke leave",
    "falta": "Sakura olhando o Sasuke ir embora (ep. 3)",
    "titulo_cena": "CENA 3 · A PRIMEIRA REJEIÇÃO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_046.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_046.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 47,
@@ -1185,8 +1215,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_048.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 49,
@@ -1238,8 +1269,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_051.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 52,
@@ -1255,8 +1287,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_052.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 53,
@@ -1268,12 +1301,13 @@
    "busca": "naruto sasuke unconscious forest of death",
    "falta": "Naruto e Sasuke desacordados atrás dela",
    "titulo_cena": "CENA 4 · O CABELO NA FLORESTA DA MORTE",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_053.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_053.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 54,
@@ -1285,12 +1319,13 @@
    "busca": "sakura short hair determined chunin exam",
    "falta": "Sakura de cabelo curto, olhar firme",
    "titulo_cena": "CENA 4 · O CABELO NA FLORESTA DA MORTE",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_054.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_054.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 55,
@@ -1306,8 +1341,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_055.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 56,
@@ -1323,8 +1359,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_056.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 57,
@@ -1336,12 +1373,13 @@
    "busca": "sasuke breaks zaku arms",
    "falta": "Sasuke torcendo os braços do Zaku",
    "titulo_cena": "CENA 4 · O CABELO NA FLORESTA DA MORTE",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_057.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_057.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 58,
@@ -1357,8 +1395,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_058.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 59,
@@ -1374,8 +1413,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_059.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 60,
@@ -1409,8 +1449,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_061.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 62,
@@ -1475,8 +1516,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_065.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 66,
@@ -1488,12 +1530,13 @@
    "busca": "sasuke back turned sakura confession",
    "falta": "Sasuke de costas, imóvel",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_066.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_066.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 67,
@@ -1522,8 +1565,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 69,
@@ -1539,8 +1583,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_069.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 70,
@@ -1552,12 +1597,13 @@
    "busca": "sasuke thank you sakura",
    "falta": "Close do rosto do Sasuke ao dizer \"obrigado\"",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_070.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_070.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 71,
@@ -1798,8 +1844,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_084.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 85,
@@ -1815,8 +1862,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_085.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 86,
@@ -1832,8 +1880,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_086.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 87,
@@ -1913,8 +1962,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_091.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 92,
@@ -1926,12 +1976,13 @@
    "busca": "sakura tired panting",
    "falta": "Sakura cansada, ofegante",
    "titulo_cena": "CENA 6 · TSUNADE E A VIRADA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_092.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_092.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 93,
@@ -1943,12 +1994,13 @@
    "busca": "sakura looking horizon",
    "falta": "Sakura séria olhando pro horizonte",
    "titulo_cena": "CENA 6 · TSUNADE E A VIRADA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_093.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_093.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 94,
@@ -1964,8 +2016,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_094.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 95,
@@ -1981,8 +2034,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_095.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 96,
@@ -2016,8 +2070,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_097.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 98,
@@ -2029,12 +2084,13 @@
    "busca": "konoha 11 decide kill sasuke",
    "falta": "Konoha 11 decidindo eliminar o Sasuke (Shippuden)",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_098.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_098.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 99,
@@ -2046,12 +2102,13 @@
    "busca": "sakura leaves alone to find sasuke",
    "falta": "Sakura saindo sozinha",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_099.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_099.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 100,
@@ -2067,8 +2124,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_100.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 101,
@@ -2080,12 +2138,13 @@
    "busca": "naruto serious land of iron",
    "falta": "Naruto sério",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_101.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_101.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 102,
@@ -2150,8 +2209,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 106,
@@ -2163,12 +2223,13 @@
    "busca": "sakura hesitates kill karin",
    "falta": "Sakura hesitando com a kunai",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_106.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_106.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 107,
@@ -2184,8 +2245,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_107.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 108,
@@ -2197,12 +2259,13 @@
    "busca": "sakura poison kunai sasuke",
    "falta": "Kunai envenenada, Sakura não consegue",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_108.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_108.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 109,
@@ -2214,12 +2277,13 @@
    "busca": "naruto saves sakura from sasuke",
    "falta": "Naruto salvando a Sakura",
    "titulo_cena": "CENA 7 · DUAS TENTATIVAS NO MESMO DIA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_109.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_109.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 110,
@@ -2267,8 +2331,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_112.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 113,
@@ -2280,12 +2345,13 @@
    "busca": "uchiha massacre",
    "falta": "Massacre Uchiha (filtro, sem sangue)",
    "titulo_cena": "CENA 8 · TRAUMA EXPLICA, NÃO JUSTIFICA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_113.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_113.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 114,
@@ -2301,8 +2367,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_114.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 115,
@@ -2314,12 +2381,13 @@
    "busca": "sasuke revenge training",
    "falta": "Sasuke treinando sozinho, vingança",
    "titulo_cena": "CENA 8 · TRAUMA EXPLICA, NÃO JUSTIFICA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_115.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_115.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 116,
@@ -2335,8 +2403,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_116.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 117,
@@ -2352,8 +2421,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_117.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 118,
@@ -2369,8 +2439,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_118.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 119,
@@ -2386,8 +2457,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_119.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 120,
@@ -2416,8 +2488,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_121.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 122,
@@ -2433,8 +2506,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_122.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 123,
@@ -2450,8 +2524,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_123.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 124,
@@ -2467,8 +2542,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_124.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 125,
@@ -2503,8 +2579,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_126.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 127,
@@ -2516,12 +2593,13 @@
    "busca": "sakura looking at sasuke",
    "falta": "Sakura olhando o Sasuke de longe",
    "titulo_cena": "CENA 8 · TRAUMA EXPLICA, NÃO JUSTIFICA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_127.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_127.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 128,
@@ -2537,8 +2615,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_128.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 129,
@@ -2568,12 +2647,13 @@
    "busca": "sakura heals naruto war",
    "falta": "Sakura curando o Naruto deitado",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_130.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_130.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 131,
@@ -2585,12 +2665,13 @@
    "busca": "sakura heart massage naruto",
    "falta": "Sakura com as mãos sobre o peito do Naruto",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_131.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_131.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 132,
@@ -2606,8 +2687,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_132.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 133,
@@ -2619,12 +2701,13 @@
    "busca": "sakura crying sasuke war",
    "falta": "Sakura chorando diante do Sasuke, com Naruto ao lado",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_133.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_133.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 134,
@@ -2689,8 +2772,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_137.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 138,
@@ -2706,8 +2790,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_138.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 139,
@@ -2745,12 +2830,13 @@
    "busca": "sakura runs after sasuke",
    "falta": "Sakura correndo atrás do Sasuke",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_141.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_141.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 142,
@@ -2780,12 +2866,13 @@
    "busca": "sasuke walking away",
    "falta": "Sasuke se afastando de costas",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_143.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_143.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 144,
@@ -2833,8 +2920,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_146.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 147,
@@ -2896,12 +2984,13 @@
    "busca": "sakura crying",
    "falta": "Sakura chorando",
    "titulo_cena": "CENA 10 · NÃO É DIAGNÓSTICO · O GESTO DO SASUKE",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_150.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_150.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 151,
@@ -2936,8 +3025,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_152.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 153,
@@ -2985,8 +3075,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_155.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 156,
@@ -3002,8 +3093,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_156.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 157,
@@ -3038,8 +3130,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_158.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 159,
@@ -3055,8 +3148,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_159.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 160,
@@ -3072,8 +3166,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_160.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 161,
@@ -3089,8 +3184,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_161.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 162,
@@ -3106,8 +3202,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_162.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 163,
@@ -3123,8 +3220,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_163.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 164,
@@ -3136,12 +3234,13 @@
    "busca": "sakura touched sasuke",
    "falta": "Sakura com os olhos arregalados, emocionada",
    "titulo_cena": "CENA 10 · NÃO É DIAGNÓSTICO · O GESTO DO SASUKE",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_164.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_164.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 165,
@@ -3153,12 +3252,13 @@
    "busca": "sakura sasuke the last naruto movie",
    "falta": "Sakura e Sasuke juntos, ela grávida",
    "titulo_cena": "CENA 11 · SARADA E A CLÍNICA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_165.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_165.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 166,
@@ -3192,8 +3292,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_167.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 168,
@@ -3209,8 +3310,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_168.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 169,
@@ -3226,8 +3328,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_169.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 170,
@@ -3243,8 +3346,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_170.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 171,
@@ -3309,8 +3413,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_174.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 175,
@@ -3326,8 +3431,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_175.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 176,
@@ -3356,8 +3462,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_177.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 178,
@@ -3373,8 +3480,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_178.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 179,
@@ -3390,8 +3498,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_179.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 180,
@@ -3426,8 +3535,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_181.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 182,
@@ -3439,12 +3549,13 @@
    "busca": "sakura adult smile",
    "falta": "Sakura adulta sorrindo suave",
    "titulo_cena": "CENA 11 · SARADA E A CLÍNICA",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_182.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_182.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 183,
@@ -3456,12 +3567,13 @@
    "busca": "sakura cut hair",
    "falta": "Sakura cortando o cabelo (callback da imagem 51)",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🔁 callback (mesma imagem da cena do cabelo)",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_183.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_183.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 184,
@@ -3473,12 +3585,13 @@
    "busca": "sakura hair falling",
    "falta": "Mechas rosa caindo",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "🔁 callback (mesma imagem da cena do cabelo)",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_184.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_184.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 185,
@@ -3508,12 +3621,13 @@
    "busca": "sakura tsunade training",
    "falta": "Sakura treinando com a Tsunade",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_186.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_186.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 187,
@@ -3525,12 +3639,13 @@
    "busca": "sakura tsunade ino",
    "falta": "Sakura com Tsunade e Ino",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_187.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_187.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 188,
@@ -3577,8 +3692,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_190.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 191,
@@ -3613,8 +3729,9 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_192.jpg"
    ],
-   "status": "⚠️ imagem nova do Claude: confira",
-   "faltaOk": true
+   "status": "aprovada por você",
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 193,
@@ -3626,12 +3743,13 @@
    "busca": "sakura sasuke adult",
    "falta": "Sakura e Sasuke adultos",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_193.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_193.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 194,
@@ -3688,12 +3806,13 @@
    "busca": "sakura young looks sasuke",
    "falta": "Sakura criança olhando o Sasuke",
    "titulo_cena": "CENA 12 · FECHAMENTO",
-   "status": "⚠️ imagem nova do Claude: confira",
+   "status": "aprovada por você",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_197.jpg",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_197.jpg"
    ],
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 198,
