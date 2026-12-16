@@ -299,6 +299,11 @@
    "txt": "Imagem da cena 136 recebida",
    "ok": true,
    "hora": "09:20"
+  },
+  {
+   "txt": "Imagem da cena 142 recebida",
+   "ok": true,
+   "hora": "13:42"
   }
  ],
  "storyboard": [
@@ -2717,7 +2722,13 @@
    "busca": "sakura reaches sasuke",
    "falta": "Sakura estendendo a mão para o Sasuke",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena142_23856_1000628913.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena142_23856_1000628913.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 143,
