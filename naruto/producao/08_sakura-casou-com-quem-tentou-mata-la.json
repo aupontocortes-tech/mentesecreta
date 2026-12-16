@@ -289,6 +289,11 @@
    "txt": "Imagem da cena 129 recebida",
    "ok": true,
    "hora": "08:42"
+  },
+  {
+   "txt": "Imagem da cena 134 recebida",
+   "ok": true,
+   "hora": "09:19"
   }
  ],
  "storyboard": [
@@ -2581,7 +2586,13 @@
    "busca": "sasuke genjutsu sakura",
    "falta": "Sasuke aplica genjutsu na Sakura, ela cai",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena134_82847_1000628756.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena134_82847_1000628756.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 135,
