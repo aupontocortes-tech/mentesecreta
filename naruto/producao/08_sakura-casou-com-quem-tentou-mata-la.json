@@ -274,6 +274,11 @@
    "txt": "Imagem da cena 60 recebida",
    "ok": true,
    "hora": "08:39"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "08:40"
   }
  ],
  "storyboard": [
@@ -1365,7 +1370,13 @@
    "busca": "sasuke leaves konoha backpack",
    "falta": "Sasuke com a mochila saindo de casa (ep. 109 aprox.)",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena63_10652_1000628714.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena63_10652_1000628714.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 64,
