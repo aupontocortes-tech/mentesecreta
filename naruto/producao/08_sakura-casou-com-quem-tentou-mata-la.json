@@ -334,6 +334,11 @@
    "txt": "Imagem da cena 151 recebida",
    "ok": true,
    "hora": "13:47"
+  },
+  {
+   "txt": "Imagem da cena 154 recebida",
+   "ok": true,
+   "hora": "13:48"
   }
  ],
  "storyboard": [
@@ -2953,7 +2958,13 @@
    "falta": "Adult Sakura Haruno sitting at one end of a long sofa at home, the other end empty with Sasuke's folded cloak on it, evening light",
    "prompt": "Adult Sakura Haruno sitting at one end of a long sofa at home, the other end empty with Sasuke's folded cloak on it, evening light, Naruto-inspired anime style, adult Sakura Haruno from the Boruto era (short pink hair, red qipao-style top, purple diamond mark on forehead), alone, Sasuke absent, cel-shaded, soft cool light, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 10 · NÃO É DIAGNÓSTICO · O GESTO DO SASUKE",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena154_33127_1000628919.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena154_33127_1000628919.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 155,
