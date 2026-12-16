@@ -284,6 +284,11 @@
    "txt": "Imagem da cena 64 recebida",
    "ok": true,
    "hora": "08:40"
+  },
+  {
+   "txt": "Imagem da cena 129 recebida",
+   "ok": true,
+   "hora": "08:42"
   }
  ],
  "storyboard": [
@@ -2490,7 +2495,13 @@
    "busca": "naruto kurama extracted madara",
    "falta": "Naruto sendo drenado, Kurama sendo extraído pelo Madara",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena129_20015_1000628716.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena129_20015_1000628716.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 130,
