@@ -239,6 +239,11 @@
    "txt": "Imagem da cena 32 recebida",
    "ok": true,
    "hora": "08:21"
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "08:23"
   }
  ],
  "storyboard": [
@@ -842,7 +847,13 @@
    "falta": "Corredor de escola japonesa, aluna olhando um garoto de longe",
    "prompt": "Corredor de escola japonesa, aluna olhando um garoto de longe, modern-day anime style, cel-shaded, ORIGINAL ordinary characters (NOT Naruto characters: no Naruto, Sasuke, Sakura, no ninja headbands, no Konoha symbols), modern city apartment setting, bright clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena34_10085_1000628704.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena34_10085_1000628704.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 35,
