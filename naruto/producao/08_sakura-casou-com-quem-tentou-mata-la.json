@@ -249,6 +249,11 @@
    "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "08:24"
+  },
+  {
+   "txt": "Imagem da cena 38 recebida",
+   "ok": true,
+   "hora": "08:25"
   }
  ],
  "storyboard": [
@@ -922,7 +927,13 @@
    "busca": "naruto alone swing",
    "falta": "Naruto sozinho no balanço",
    "titulo_cena": "CENA 3 · A PRIMEIRA REJEIÇÃO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena38_40599_1000628706.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena38_40599_1000628706.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 39,
