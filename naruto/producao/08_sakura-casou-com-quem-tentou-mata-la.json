@@ -264,6 +264,11 @@
    "txt": "Imagem da cena 49 recebida",
    "ok": true,
    "hora": "08:30"
+  },
+  {
+   "txt": "Imagem da cena 50 recebida",
+   "ok": true,
+   "hora": "08:38"
   }
  ],
  "storyboard": [
@@ -1136,7 +1141,13 @@
    "busca": "kin grabs sakura hair",
    "falta": "Kin agarrando o cabelo da Sakura (ep. 32 aprox.)",
    "titulo_cena": "CENA 4 · O CABELO NA FLORESTA DA MORTE",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena50_1278_1000628712.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena50_1278_1000628712.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 51,
