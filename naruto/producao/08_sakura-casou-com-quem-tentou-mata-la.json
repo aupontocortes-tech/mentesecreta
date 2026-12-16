@@ -254,6 +254,11 @@
    "txt": "Imagem da cena 38 recebida",
    "ok": true,
    "hora": "08:25"
+  },
+  {
+   "txt": "Imagem da cena 45 recebida",
+   "ok": true,
+   "hora": "08:30"
   }
  ],
  "storyboard": [
@@ -1043,7 +1048,13 @@
    "busca": "sasuke genin eyes closed",
    "falta": "Sasuke 12 anos de olhos fechados",
    "titulo_cena": "CENA 3 · A PRIMEIRA REJEIÇÃO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena45_14844_1000628707.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena45_14844_1000628707.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 46,
