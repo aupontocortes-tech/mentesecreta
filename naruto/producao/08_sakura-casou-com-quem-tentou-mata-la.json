@@ -324,6 +324,11 @@
    "txt": "Imagem excluída da cena 149",
    "ok": true,
    "hora": "13:46"
+  },
+  {
+   "txt": "Imagem da cena 149 recebida",
+   "ok": true,
+   "hora": "13:47"
   }
  ],
  "storyboard": [
@@ -2858,11 +2863,13 @@
    "falta": "Ampulheta com areia dourada e uma gota caindo, estilo anime",
    "prompt": "Ampulheta com areia dourada e uma gota caindo, estilo anime, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 10 · NÃO É DIAGNÓSTICO · O GESTO DO SASUKE",
-   "status": "🟨 falta imagem",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "faltaOk": false
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena149_34468_1000628917.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena149_34468_1000628917.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 150,
