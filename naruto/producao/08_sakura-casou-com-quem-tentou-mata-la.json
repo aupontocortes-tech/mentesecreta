@@ -304,6 +304,11 @@
    "txt": "Imagem da cena 142 recebida",
    "ok": true,
    "hora": "13:42"
+  },
+  {
+   "txt": "Imagem da cena 145 recebida",
+   "ok": true,
+   "hora": "13:43"
   }
  ],
  "storyboard": [
@@ -2771,7 +2776,13 @@
    "falta": "Balança com um coração de um lado e um pequeno objeto do outro, estilo anime",
    "prompt": "Balança com um coração de um lado e um pequeno objeto do outro, estilo anime, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena145_81951_1000628914.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena145_81951_1000628914.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 146,
