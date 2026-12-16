@@ -2821,12 +2821,12 @@
    "busca": "young sakura smile",
    "falta": "Sakura criança sorrindo tímida",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "imagem sua recebida",
+   "status": "trocar imagem",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena147_72124_1000628915.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena147_72124_1000628915.jpg",
-   "ok": true,
+   "ok": false,
    "faltaOk": true
   },
   {
