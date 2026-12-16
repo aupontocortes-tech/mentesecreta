@@ -259,6 +259,11 @@
    "txt": "Imagem da cena 45 recebida",
    "ok": true,
    "hora": "08:30"
+  },
+  {
+   "txt": "Imagem da cena 49 recebida",
+   "ok": true,
+   "hora": "08:30"
   }
  ],
  "storyboard": [
@@ -1113,7 +1118,13 @@
    "busca": "forest of death naruto",
    "falta": "Floresta da Morte, plano aberto",
    "titulo_cena": "CENA 4 · O CABELO NA FLORESTA DA MORTE",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena49_57857_1000628708.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena49_57857_1000628708.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 50,
