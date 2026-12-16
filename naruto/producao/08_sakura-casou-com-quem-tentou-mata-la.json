@@ -339,6 +339,11 @@
    "txt": "Imagem da cena 154 recebida",
    "ok": true,
    "hora": "13:48"
+  },
+  {
+   "txt": "Imagem da cena 157 recebida",
+   "ok": true,
+   "hora": "13:50"
   }
  ],
  "storyboard": [
@@ -3011,7 +3016,13 @@
    "falta": "Adult Sakura Haruno looking into a mirror, the reflection shows her 12-year-old self with long hair looking back hopeful",
    "prompt": "Adult Sakura Haruno looking into a mirror, the reflection shows her 12-year-old self with long hair looking back hopeful, Naruto-inspired anime style, adult Sakura Haruno from the Boruto era (short pink hair, red qipao-style top, purple diamond mark on forehead), alone, Sasuke absent, cel-shaded, soft cool light, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 10 · NÃO É DIAGNÓSTICO · O GESTO DO SASUKE",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena157_21916_1000628920.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena157_21916_1000628920.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 158,
