@@ -329,6 +329,11 @@
    "txt": "Imagem da cena 149 recebida",
    "ok": true,
    "hora": "13:47"
+  },
+  {
+   "txt": "Imagem da cena 151 recebida",
+   "ok": true,
+   "hora": "13:47"
   }
  ],
  "storyboard": [
@@ -2899,7 +2904,13 @@
    "falta": "Porta de madeira entreaberta com luz ciano atrás, quarto escuro",
    "prompt": "Porta de madeira entreaberta com luz ciano atrás, quarto escuro, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 10 · NÃO É DIAGNÓSTICO · O GESTO DO SASUKE",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena151_74667_1000628918.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena151_74667_1000628918.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 152,
