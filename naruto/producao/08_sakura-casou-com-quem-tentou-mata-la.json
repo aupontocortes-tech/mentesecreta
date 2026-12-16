@@ -314,6 +314,11 @@
    "txt": "Imagem da cena 149 recebida",
    "ok": true,
    "hora": "13:43"
+  },
+  {
+   "txt": "Imagem da cena 147 recebida",
+   "ok": true,
+   "hora": "13:46"
   }
  ],
  "storyboard": [
@@ -2816,7 +2821,13 @@
    "busca": "young sakura smile",
    "falta": "Sakura criança sorrindo tímida",
    "titulo_cena": "CENA 9 · APEGO, DEPENDÊNCIA E INVESTIMENTO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena147_72124_1000628915.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena147_72124_1000628915.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 148,
