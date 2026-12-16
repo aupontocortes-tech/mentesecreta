@@ -234,6 +234,11 @@
    "txt": "Imagem da cena 71 recebida",
    "ok": true,
    "hora": "20:59"
+  },
+  {
+   "txt": "Imagem da cena 32 recebida",
+   "ok": true,
+   "hora": "08:21"
   }
  ],
  "storyboard": [
@@ -801,7 +806,13 @@
    "falta": "Moldura de foto vazia sendo preenchida por desenho idealizado, cores pastel",
    "prompt": "Moldura de foto vazia sendo preenchida por desenho idealizado, cores pastel, Naruto-inspired anime style, cel-shaded, bright and clear lighting, orange and cyan accents, no red tones, no text, 16:9",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena32_79088_1000628703.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena32_79088_1000628703.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 33,
