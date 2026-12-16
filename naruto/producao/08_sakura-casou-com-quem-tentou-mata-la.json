@@ -244,6 +244,11 @@
    "txt": "Imagem da cena 34 recebida",
    "ok": true,
    "hora": "08:23"
+  },
+  {
+   "txt": "Imagem da cena 35 recebida",
+   "ok": true,
+   "hora": "08:24"
   }
  ],
  "storyboard": [
@@ -865,7 +870,13 @@
    "busca": "young sakura serious",
    "falta": "Sakura criança séria",
    "titulo_cena": "CENA 2 · A PAIXÃO DE ESCOLA",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena35_76517_1000628705.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena35_76517_1000628705.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 36,
