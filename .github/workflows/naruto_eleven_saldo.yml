@@ -1,0 +1,10 @@
+name: Naruto - saldo ElevenLabs
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Saldo
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          curl -s -H "xi-api-key: $K" https://api.elevenlabs.io/v1/user/subscription | python3 -c "import json,sys;d=json.load(sys.stdin);print('SALDO usados',d.get('character_count'),'limite',d.get('character_limit'),'plano',d.get('tier'),'renova',d.get('next_character_count_reset_unix'))"
