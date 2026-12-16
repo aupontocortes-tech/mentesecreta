@@ -279,6 +279,11 @@
    "txt": "Imagem da cena 63 recebida",
    "ok": true,
    "hora": "08:40"
+  },
+  {
+   "txt": "Imagem da cena 64 recebida",
+   "ok": true,
+   "hora": "08:40"
   }
  ],
  "storyboard": [
@@ -1388,7 +1393,13 @@
    "busca": "sakura waiting road night",
    "falta": "Sakura esperando na rua de pedra à noite",
    "titulo_cena": "CENA 5 · A NOITE DO BANCO",
-   "status": "🟨 faltando: procure ou gere"
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena64_46932_1000628715.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena64_46932_1000628715.jpg",
+   "ok": true,
+   "faltaOk": true
   },
   {
    "n": 65,
