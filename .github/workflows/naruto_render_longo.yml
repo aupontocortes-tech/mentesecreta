@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: python3 naruto/render_longo.py "${{ inputs.id }}" "${{ inputs.audio }}" "naruto/videos/${{ inputs.id }}/video.mp4"
       - run: |
           ls -la naruto/videos/${{ inputs.id }}/
