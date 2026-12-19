@@ -1,5 +1,5 @@
 {
-"total": 957,
+"total": 958,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -5288,6 +5288,23 @@
 "video": "01b_v2-e-se-o-naruto-aprendesse-como-um-uchiha",
 "titulo": "E se o Naruto aprendesse como um Uchiha?",
 "cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena48_83076_1000630900.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Itachi",
+"Madara",
+"mascarado"
+],
+"desc": "Itachi Madara",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 48
 }
 ]
 },
