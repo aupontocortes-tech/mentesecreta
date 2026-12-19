@@ -34,6 +34,11 @@
    "txt": "Imagem excluída da cena 48",
    "ok": true,
    "hora": "18:40"
+  },
+  {
+   "txt": "Imagem da cena 47 recebida",
+   "ok": true,
+   "hora": "18:40"
   }
  ],
  "storyboard": [
@@ -927,9 +932,10 @@
    "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg"
    ],
-   "status": "aprovada por você",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg",
    "faltaOk": true,
    "ok": true
