@@ -1,0 +1,19 @@
+name: Naruto - renderizar vídeo longo
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      audio: {required: true}
+permissions: {contents: write}
+concurrency: naruto-producao
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 naruto/render_longo.py "${{ inputs.id }}" "${{ inputs.audio }}" "naruto/videos/${{ inputs.id }}/video.mp4"
+      - run: |
+          ls -la naruto/videos/${{ inputs.id }}/
+          git config user.name bot; git config user.email bot@x
+          git add -A naruto/videos && git commit -qm "Vídeo renderizado ${{ inputs.id }}" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done
