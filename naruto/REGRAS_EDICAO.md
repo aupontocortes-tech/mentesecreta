@@ -127,3 +127,6 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 - Pronúncia (voz): "Sakura" = SA-ku-ra (tônica na 1ª sílaba). Já está no mapa de pronúncia dos scripts de voz (`PRON`), vale para todo áudio novo.
 - Todo Short cortado de vídeo longo termina com a chamada falada + texto na tela: "Veja o vídeo completo no canal." (voz em naruto/shorts/cta/voz, reaproveitar, não gerar de novo).
 - Cortes de longo: narração contínua, sem silêncio entre cenas, sem som de passagem de cena; trocar imagem seco.
+
+## CAPA DOS SHORTS (padrão aprovado em 19/12/2026)
+Vertical 1080x1920. Faixa laranja fina no topo e na base. Título grande no topo (fonte itálica pesada, 2 linhas, até ~3 palavras por linha): 1ª linha branca, 2ª linha em gradiente amarelo/laranja, contorno preto grosso e brilho laranja atrás. Fundo escuro desfocado no topo. Abaixo do título, imagem principal grande (personagem em close, emoção forte) ocupando a maior parte da tela. Na base, 2º quadro menor (outro personagem/ação) separado por uma linha diagonal ciano brilhante. Título é uma pergunta/curiosidade curta (ex.: "POR QUE ELE RIU?"). Nada de vermelho, não cobrir o rosto com o texto.
