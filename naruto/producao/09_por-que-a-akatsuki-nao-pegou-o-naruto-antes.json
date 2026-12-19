@@ -39,6 +39,11 @@
    "txt": "Imagem da cena 47 recebida",
    "ok": true,
    "hora": "18:40"
+  },
+  {
+   "txt": "Você liberou: pode seguir",
+   "ok": true,
+   "hora": "18:40"
   }
  ],
  "storyboard": [
@@ -2066,9 +2071,9 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": "Confirme o storyboard (106 cenas, imagens da Narutopedia marcadas \"conferir\") e ouça a amostra dos nomes em naruto/amostra_09 antes de eu gastar crédito do ElevenLabs",
+ "aguardando": "",
  "feedback": [],
- "liberado": false,
+ "liberado": true,
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": false,
