@@ -4167,6 +4167,33 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+"tipo": "outra",
+"tags": [
+"Gaara",
+"Hokage",
+"Naruto"
+],
+"desc": "Naruto 12 anos gritando o plano (Naruto clássico, roupa laranja, cena de luta)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 1
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 62
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 66
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mesa_2.jpg",
 "tipo": "outra",
 "tags": [
@@ -13527,31 +13554,6 @@
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 23
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-"tipo": "outra",
-"tags": [
-"Naruto"
-],
-"desc": "Naruto 12 anos gritando o plano (Naruto clássico, roupa laranja, cena de luta)",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 1
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 62
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 66
 }
 ]
 },
