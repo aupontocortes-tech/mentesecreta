@@ -164,6 +164,11 @@
    "txt": "Imagem da cena 71 recebida",
    "ok": true,
    "hora": "19:00"
+  },
+  {
+   "txt": "Imagem da cena 73 recebida",
+   "ok": true,
+   "hora": "19:01"
   }
  ],
  "storyboard": [
@@ -1253,12 +1258,15 @@
    "tempo": "6:31",
    "trecho": "E o Obito controlou essa mesma raposa na noite do nascimento, quando ela estava solta. Se dava pra segurar o menino quatro anos assim? Talvez. Mas imagina viver quatro anos à base de \"talvez\".",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena73_4949_1000631534.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Tobi controls Nine-Tails, Obito Nine-Tails attack",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena73_4949_1000631534.jpg"
   },
   {
    "n": 74,
