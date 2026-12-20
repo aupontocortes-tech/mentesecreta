@@ -1706,7 +1706,60 @@
  "aguardando": "",
  "criado": "2026-12-20",
  "estilo": "padrão v8 (mistura tela cheia + quadrinho 2 imagens)",
- "marcacoes": {},
+ "marcacoes": {
+  "quadro": [
+   6,
+   11,
+   22,
+   24,
+   35,
+   47,
+   54,
+   62,
+   67,
+   79,
+   86,
+   99
+  ],
+  "humor": [
+   7,
+   15,
+   16,
+   19,
+   21,
+   26,
+   31,
+   33,
+   36,
+   53,
+   56,
+   58,
+   66,
+   71,
+   80,
+   81,
+   84,
+   88
+  ],
+  "revelacao": {
+   "45": "O Obito",
+   "89": "As três coisas",
+   "95": "A agenda"
+  },
+  "atos": [
+   13,
+   29,
+   45,
+   60,
+   74,
+   89
+  ],
+  "texto": {
+   "5": "HIPÓTESE",
+   "57": "HIPÓTESE",
+   "77": "INTERPRETAÇÃO"
+  }
+ },
  "prontoParaVideo": true,
  "prontoEm": "2026-12-20T22:11:52.131Z",
  "liberado": true

@@ -3,6 +3,13 @@
 import json,sys,os,subprocess,glob,re
 ID,AUD,OUT=sys.argv[1:4]
 d=json.load(open(f'naruto/producao/{ID}.json'));sb=d['storyboard']
+_AT=d.get('marcacoes',{}).get('atos')
+if _AT:   # blocos (atos) definidos nas marcações: whoosh e cor só nas viradas
+    _b=0
+    for _s in sb:
+        if _s['n'] in _AT: _b+=1
+        _s['cena']=_b
+sys.path.insert(0,'naruto')
 W=json.load(open(f'{AUD}/words.json'));words=W['words'];total=W['total']
 # tempo inicial de cada cena pela contagem de palavras
 t=[];k=0
@@ -73,9 +80,24 @@ for n,s in enumerate(sb):
     imgs=[p for p in imgs if os.path.exists(p)]
     dur=t[n+1]-t[n]
     if n==0: dur+=t[0]
+    num=s['n'];CB=CORES[ci[n]%len(CORES)]
+    if not imgs and num==59:   # FIM falso: cena anterior quase toda, tela FIM só no final (0,6 s)
+        import grafico_v10 as G
+        G.fazer(59,'/tmp/r/g59.jpg');prev=[local(u) for u in (sb[n-1].get('imgs') or []) if os.path.exists(local(u))]
+        o1=f'/tmp/r/{i:04d}.mp4';clip(prev[-1],max(int(round((dur-0.6)*25)),8),(0.5,0.4),True,o1);clips.append(o1);i+=1
+        o2=f'/tmp/r/{i:04d}.mp4';clip('/tmp/r/g59.jpg',15,(0.5,0.5),True,o2,0.0,1.0);clips.append(o2);i+=1
+        continue
+    if not imgs:
+        import grafico_v10 as G
+        if num==12:   # relógio volta a andar: ponteiro dos segundos em 3 posições
+            imgs=[]
+            for q,sg in enumerate((12,27,42)): G.relogio(None,sg).save(f'/tmp/r/g12_{q}.jpg',quality=94);imgs.append(f'/tmp/r/g12_{q}.jpg')
+        elif G.fazer(num,f'/tmp/r/g{num}.jpg'): imgs=[f'/tmp/r/g{num}.jpg']
     if not imgs: Image.new('RGB',(1920,1080),(0,0,0)).save('/tmp/r/blk.jpg');imgs=['/tmp/r/blk.jpg']
-    CB=CORES[ci[n]%len(CORES)]
-    num=s['n']
+    if imgs[0].endswith('.mp4'):   # clipe de vídeo (Grok): tela cheia, segura o último quadro se a cena for mais longa
+        out=f'/tmp/r/{i:04d}.mp4'
+        subprocess.run(['ffmpeg','-loglevel','error','-y','-i',imgs[0],'-vf',f"scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=25,tpad=stop_mode=clone:stop_duration={dur:.2f},{CB},format=yuv420p",'-t',f'{dur:.3f}','-an','-c:v','libx264','-preset','veryfast','-crf','24',out],check=True)
+        clips.append(out);i+=1;continue
     if num in HUMOR:
         nseg=max(len(imgs),math.ceil(dur/3.0));per=dur/nseg
         for j in range(nseg):
@@ -157,10 +179,11 @@ fl.append(f"[{mi}:a]aformat=channel_layouts=mono,volume=0.10,volume=enable='{cor
 fc=';'.join(fl)+';[0:a]'+''.join(f'[e{k}]' for k in range(len(SFX)))+f'[m]amix=inputs={len(SFX)+2}:duration=first:normalize=0[o]'
 subprocess.run(['ffmpeg','-loglevel','error','-y']+ins+['-filter_complex',fc,'-map','[o]','-t',str(TOT),'/tmp/r/narr.wav'],check=True)
 # frases de impacto no centro
+TXT=[f"Dialogue: 2,{ts(t[n])},{ts(t[n]+2.8)},T,,0,0,0,,{{\\fad(300,500)}}{MARC['texto'][str(sb[n]['n'])]}" for n in range(len(sb)) if str(sb[n]['n']) in MARC.get('texto',{}) and t[n]<END]
 imp=[f"Dialogue: 1,{ts(T)},{ts(T+1.8)},I,,0,0,0,,{{\\fad(80,200)}}{REV[sb[n]['n']].upper()}" for n in range(len(sb)) if sb[n]['n'] in REV and t[n]<END for T in [t[n]]]
-ass=open('/tmp/r/c.ass').read().replace("[Events]","Style: I,Anton,150,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,5,80,80,80,1\n[Events]")
+ass=open('/tmp/r/c.ass').read().replace("[Events]","Style: T,Anton,58,&H00F0F0F0,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,5,2,7,60,60,50,1\nStyle: I,Anton,150,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,5,80,80,80,1\n[Events]")
 ass='\n'.join(l for l in ass.split('\n') if not l.startswith('Dialogue') or float(l.split(',')[1].split(':')[1])*60+float(l.split(',')[1].split(':')[2])+3600*int(l.split(',')[1].split(':')[0][-1])<END)
-ass+="\n"+"\n".join(imp)+"\n"
+ass+="\n"+"\n".join(imp+TXT)+"\n"
 # sem legenda durante a frase de impacto
 open('/tmp/r/c.ass','w').write(ass)
 fl_t=[0.0]+TR
