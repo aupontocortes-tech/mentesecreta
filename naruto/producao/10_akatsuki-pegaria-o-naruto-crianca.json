@@ -81,6 +81,11 @@
    "txt": "Imagem da cena 29 recebida",
    "ok": true,
    "hora": "18:01"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "18:02"
   }
  ],
  "storyboard": [
@@ -541,13 +546,16 @@
    "tempo": "2:35",
    "trecho": "Usar o Pain nessa missão é tipo abrir uma lata de sardinha com uma bazuca. Funciona... mas você não come a sardinha.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena31_22156_1000631499.jpg"
+   ],
+   "ok": true,
    "falta": "Lata de sardinha explodindo em câmera lenta",
    "prompt": "a small tin can of sardines exploding in slow motion on a wooden table, sardines flying, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena31_22156_1000631499.jpg"
   },
   {
    "n": 32,
