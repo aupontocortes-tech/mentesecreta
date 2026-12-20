@@ -12,6 +12,10 @@
   {
    "txt": "Cenas e imagens montadas por Claude",
    "ok": true
+  },
+  {
+   "txt": "Grok: 2 prontos",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -60,12 +64,17 @@
    "tempo": "0:16",
    "trecho": "E bem no meio do quarto, o espaço começa a se torcer. Como um redemoinho abrindo um buraco no ar.",
    "tipo": "video",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797797033.mp4"
+   ],
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "the air in the middle of this small messy bedroom at night twists into a slow blue and violet spiral vortex, a masked man in a plain black high-collar cloak and an orange spiral mask with one eye hole slowly emerges from the vortex, camera slowly pushes in, moonlight, anime style, no red, no blood",
-   "status": "🔵 Grok (Claude)",
-   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9"
+   "status": "🤖 gerado pelo Grok: confira",
+   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
+   "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797797033.mp4",
+   "faltaOk": true
   },
   {
    "n": 5,
@@ -685,12 +694,17 @@
    "tempo": "4:55",
    "trecho": "Agora volta pro quarto. Três da manhã. O redemoinho se abre. Um homem de máscara aparece, encosta no menino... e os dois somem.",
    "tipo": "video",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797797034.mp4"
+   ],
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "inside a small messy bedroom at night with blue moonlight, a blue and violet spiral vortex opens in the air, a masked man in a plain black cloak and orange spiral mask steps out, gently touches the sleeping blond boy in the bed, and both are sucked into the spiral and vanish, the room is left empty, anime style, no red, no blood",
-   "status": "🔵 Grok (Claude)",
-   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9"
+   "status": "🤖 gerado pelo Grok: confira",
+   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
+   "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797797034.mp4",
+   "faltaOk": true
   },
   {
    "n": 50,
