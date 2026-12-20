@@ -121,6 +121,11 @@
    "txt": "Imagem da cena 41 recebida",
    "ok": true,
    "hora": "21:23"
+  },
+  {
+   "txt": "Imagem da cena 52 recebida",
+   "ok": true,
+   "hora": "21:24"
   }
  ],
  "storyboard": [
@@ -1349,17 +1354,18 @@
    "falta": "Danzō (Raiz, de bandagens)",
    "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg"
    ],
-   "status": "falta imagem",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
-   "faltaOk": false,
+   "faltaOk": true,
    "pagina": 19,
    "quadro": 1,
    "legendas": [
     "Danzō e conselheiros à noite"
    ],
-   "ok": false
+   "ok": true
   },
   {
    "n": 53,
