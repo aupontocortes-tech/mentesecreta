@@ -1,5 +1,5 @@
 {
-"total": 1060,
+"total": 1066,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -2564,6 +2564,84 @@
 "video": "10_akatsuki-pegaria-o-naruto-crianca",
 "titulo": "Akatsuki pegaria o Naruto criança?",
 "cena": 19
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_abertura.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Cinco segundos.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_akatsuki.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_kamui.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_kurama1.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_kurama2.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_olho.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 12
 }
 ]
 },
