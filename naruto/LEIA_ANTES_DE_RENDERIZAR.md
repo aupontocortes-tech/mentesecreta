@@ -29,3 +29,7 @@ Feedback do roteirista aprovado. O Claude mesmo marca as cenas lendo o roteiro (
 21. Cor levemente diferente por bloco (frio na tensão, quente no humor). Legenda: nomes/números maiores; sem legenda nas pausas.
 22. Antes do vídeo inteiro: trecho de ~1 min pra ele aprovar.
 Tudo isso está implementado em naruto/render_longo.py. Ao mexer no montador, não remover nada disto.
+
+## PADRÃO OFICIAL (aprovado 20/12/2026, trecho v8 do vídeo 09) — "agora você acertou"
+Este é o padrão de edição de TODOS os vídeos longos daqui pra frente: regras 1–22 acima, como estão em naruto/render_longo.py (commit "render: marcações...").
+23. Quando a cena tiver VÍDEO (clipe) em vez de imagem: usar o clipe no mesmo padrão (tela cheia ou quadrinho entrando/encaixando), câmera acompanhando o movimento do personagem, mesma legenda, mesmos efeitos e trilha. Clipe com fala do personagem entra junto com a voz.
