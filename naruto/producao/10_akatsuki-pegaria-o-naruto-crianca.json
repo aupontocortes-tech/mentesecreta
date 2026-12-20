@@ -216,12 +216,16 @@
    "tempo": "1:06",
    "trecho": "E o Naruto? Mora sozinho. Não tem pai, não tem mãe, não tem nem vizinho que goste dele. Passa o dia pichando muro e fugindo de professor.",
    "tipo": "imagem",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg"
+   ],
    "ok": false,
-   "falta": "Não achei imagem certa. Buscar: Naruto alone swing, Naruto young alone",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagens do Thiago (Naruto criança): ok",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg"
   },
   {
    "n": 15,
@@ -232,7 +236,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Kakashi cheirando a caixa de leite vencido no apartamento do Naruto, cara de nojo",
-   "prompt": "a silver-haired masked ninja in a green flak vest holding an expired milk carton in a messy small apartment, sniffing it with a disgusted face, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a silver-haired masked ninja in a green flak vest holding an expired milk carton in a messy small apartment, sniffing it with a disgusted face, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -246,7 +250,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Naruto criança comendo lámen instantâneo feliz no apartamento bagunçado",
-   "prompt": "a small 8-year-old boy with spiky blond hair and three whisker marks on each cheek eating a cup of instant ramen happily in a messy apartment, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a small 8-year-old boy with spiky blond hair and three whisker marks on each cheek eating a cup of instant ramen happily in a messy apartment, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -284,13 +288,15 @@
    "tempo": "1:31",
    "trecho": "Basicamente, a câmera de segurança mais cara da vila, apontada pra um menino que picha muro.",
    "tipo": "imagem",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
+   ],
    "ok": false,
-   "falta": "Naruto criança pichando o Monumento dos Hokages, todo sujo de tinta",
    "prompt": "a small blond spiky-haired boy with whisker marks hanging from a rope painting graffiti on a giant mountain carved with stone faces, paint buckets, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagens do Thiago (Naruto criança): ok",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
   },
   {
    "n": 20,
@@ -317,7 +323,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Kakashi andando na rua lendo o livro laranja, zoom no livro",
-   "prompt": "a silver-haired masked ninja walking down a sunny village street reading a small orange book, totally relaxed, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a silver-haired masked ninja walking down a sunny village street reading a small orange book, totally relaxed, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -389,7 +395,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Guy fazendo joinha com o dente brilhando, placar 'GUY 1' ao lado",
-   "prompt": "a ninja with a shiny black bowl haircut, thick eyebrows and a green jumpsuit giving a thumbs up with a sparkling tooth smile next to a small scoreboard, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a ninja with a shiny black bowl haircut, thick eyebrows and a green jumpsuit giving a thumbs up with a sparkling tooth smile next to a small scoreboard, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -459,7 +465,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Lata de sardinha explodindo em câmera lenta",
-   "prompt": "a small tin can of sardines exploding in slow motion on a wooden table, sardines flying, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a small tin can of sardines exploding in slow motion on a wooden table, sardines flying, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -488,7 +494,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Close no sorriso de tubarão do Kisame (cara de 'babá dos sonhos')",
-   "prompt": "close-up of a tall blue-skinned shark-like ninja with gills and pointy teeth giving a creepy wide grin, wrapped bandaged greatsword on his shoulder, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "close-up of a tall blue-skinned shark-like ninja with gills and pointy teeth giving a creepy wide grin, wrapped bandaged greatsword on his shoulder, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -532,7 +538,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Estojo escolar aberto com papéis e tesoura (piada do 'material de papelaria')",
-   "prompt": "an open school pencil case on a desk with colorful paper sheets, scissors and pencils, dramatic lighting as if it were a weapon, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "an open school pencil case on a desk with colorful paper sheets, scissors and pencils, dramatic lighting as if it were a weapon, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -774,7 +780,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Pakkun (cão ninja) com cara confusa farejando o ar no meio do quarto",
-   "prompt": "a small pug ninja dog with a blue vest and leaf headband sniffing the air in the middle of a bedroom, looking very confused, question mark mood, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a small pug ninja dog with a blue vest and leaf headband sniffing the air in the middle of a bedroom, looking very confused, question mark mood, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -816,7 +822,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Bola de cristal sobre a mesa vazia do Hokage, cachimbo apagado, de noite (o velho dormindo)",
-   "prompt": "a crystal ball on an empty wooden desk in a dark office at night, an unlit smoking pipe beside it, moonlight from the window, comedic quiet mood, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a crystal ball on an empty wooden desk in a dark office at night, an unlit smoking pipe beside it, moonlight from the window, comedic quiet mood, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -844,7 +850,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Teuchi no Ichiraku olhando pro banco vazio, preocupado (relógio pula 03:00 → 12:00)",
-   "prompt": "a middle-aged ramen chef with a white headband behind a ramen stand counter looking worried at an empty stool, noon light, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a middle-aged ramen chef with a white headband behind a ramen stand counter looking worried at an empty stool, noon light, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -946,7 +952,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Naruto criança chorando de fome, com saudade de lámen",
-   "prompt": "a small blond spiky-haired boy with whisker marks crying dramatically with big tears, hugging an empty instant ramen cup, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a small blond spiky-haired boy with whisker marks crying dramatically with big tears, hugging an empty instant ramen cup, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -1017,7 +1023,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Samehada (a espada) feliz, tremendo e sorrindo",
-   "prompt": "a large living sword covered in blue scales with a toothy mouth, wiggling happily with a big smile, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a large living sword covered in blue scales with a toothy mouth, wiggling happily with a big smile, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -1143,7 +1149,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Itachi com um leve sorriso de canto",
-   "prompt": "close-up of a calm young ninja with long black hair tied back and lines under his eyes, black high-collar cloak with no pattern, a very slight knowing smile, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "close-up of a calm young ninja with long black hair tied back and lines under his eyes, black high-collar cloak with no pattern, a very slight knowing smile, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -1157,7 +1163,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Itachi de olhos fechados enquanto uma porta se fecha (piada: nem pra segurar a porta)",
-   "prompt": "a calm young ninja with long black hair, eyes closed, standing beside a wooden door that is swinging shut, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a calm young ninja with long black hair, eyes closed, standing beside a wooden door that is swinging shut, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -1200,7 +1206,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Danzō de cara fechada, zoom no rosto bravo",
-   "prompt": "close-up of an old stern ninja with bandages over one eye and a cross scar on his chin, angry frown, dark robes, comedic zoom, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "close-up of an old stern ninja with bandages over one eye and a cross scar on his chin, angry frown, dark robes, comedic zoom, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
@@ -1257,7 +1263,7 @@
    "imgs": [],
    "ok": false,
    "falta": "Tobi pulando animado atrás do Deidara",
-   "prompt": "a goofy ninja in an orange spiral mask and black cloak jumping around excitedly behind an annoyed blond ninja with a ponytail, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a goofy ninja in an orange spiral mask and black cloak jumping around excitedly behind an annoyed blond ninja with a ponytail, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
    "faltaOk": false,
    "status": "🟡 cena engraçada: gere com o prompt",
    "humor": true
