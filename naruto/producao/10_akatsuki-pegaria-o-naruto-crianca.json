@@ -214,6 +214,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "19:11"
+  },
+  {
+   "txt": "Você liberou: pode seguir",
+   "ok": true,
+   "hora": "19:12"
   }
  ],
  "storyboard": [
@@ -1698,10 +1703,11 @@
    "status": "imagens achadas por Claude: confira"
   }
  ],
- "aguardando": "Thiago conferir as imagens e gerar as cenas engraçadas (amarelas)",
+ "aguardando": "",
  "criado": "2026-12-20",
  "estilo": "padrão v8 (mistura tela cheia + quadrinho 2 imagens)",
  "marcacoes": {},
  "prontoParaVideo": true,
- "prontoEm": "2026-12-20T22:11:52.131Z"
+ "prontoEm": "2026-12-20T22:11:52.131Z",
+ "liberado": true
 }
