@@ -46,6 +46,11 @@
    "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "17:43"
+  },
+  {
+   "txt": "Imagem excluída da cena 15",
+   "ok": true,
+   "hora": "17:45"
   }
  ],
  "storyboard": [
@@ -257,7 +262,6 @@
    "trecho": "A dieta dele é lámen instantâneo e leite vencido.",
    "tipo": "imagem",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_25574_1000631486.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_34194_1000631485.jpg"
    ],
    "ok": true,
@@ -266,7 +270,7 @@
    "faltaOk": true,
    "status": "imagem sua recebida",
    "humor": true,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_25574_1000631486.jpg"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_34194_1000631485.jpg"
   },
   {
    "n": 16,
