@@ -204,6 +204,11 @@
    "txt": "Imagem da cena 92 recebida",
    "ok": true,
    "hora": "19:10"
+  },
+  {
+   "txt": "Imagem da cena 97 recebida",
+   "ok": true,
+   "hora": "19:10"
   }
  ],
  "storyboard": [
@@ -1648,12 +1653,15 @@
    "tempo": "8:49",
    "trecho": "E o mais irônico? O menino mais fácil de sequestrar do mundo ninja era também o pior de guardar.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena97_38798_1000631542.jpg"
+   ],
+   "ok": true,
    "falta": "Naruto criança (8 anos) sorrindo sozinho: manda uma imagem ou gere com o prompt",
    "prompt": "a small 8-year-old boy with loose spiky blond hair, round baby face, three thin whisker marks per cheek, NO forehead protector, oversized white t-shirt with a red-orange swirl, smiling alone, soft warm evening light, like the young Naruto from the beginning of the anime, NOT a teenager, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, no red tones, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 falta imagem do Naruto criança"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena97_38798_1000631542.jpg"
   },
   {
    "n": 98,
