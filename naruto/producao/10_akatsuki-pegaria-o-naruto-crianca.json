@@ -114,6 +114,11 @@
    "txt": "Imagem da cena 42 recebida",
    "ok": true,
    "hora": "18:30"
+  },
+  {
+   "txt": "Imagem da cena 53 recebida",
+   "ok": true,
+   "hora": "18:31"
   }
  ],
  "storyboard": [
@@ -904,13 +909,16 @@
    "tempo": "4:27",
    "trecho": "Mas o cheiro termina no meio do quarto. Literalmente no ar.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena53_71043_1000631514.jpg"
+   ],
+   "ok": true,
    "falta": "Pakkun (cão ninja) com cara confusa farejando o ar no meio do quarto",
    "prompt": "a small pug ninja dog with a blue vest and leaf headband sniffing the air in the middle of a bedroom, looking very confused, question mark mood, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena53_71043_1000631514.jpg"
   },
   {
    "n": 54,
