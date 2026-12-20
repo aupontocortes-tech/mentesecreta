@@ -16,6 +16,11 @@
   {
    "txt": "Grok: 2 prontos",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "17:23"
   }
  ],
  "storyboard": [
@@ -115,13 +120,16 @@
    "tempo": "0:36",
    "trecho": "E Konoha só ia perceber na hora do almoço.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena07_97424_1000631444.jpg"
+   ],
+   "ok": true,
    "falta": "Fachada do Ichiraku Ramen de dia, balcão vazio, ninguém sentado (piada: só iam perceber na hora do almoço)",
    "prompt": "Ichiraku ramen stand in a ninja village at noon, empty counter stools, steam from the pot, nobody sitting, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena07_97424_1000631444.jpg"
   },
   {
    "n": 8,
