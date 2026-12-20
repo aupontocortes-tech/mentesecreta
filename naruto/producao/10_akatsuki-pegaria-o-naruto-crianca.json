@@ -194,6 +194,11 @@
    "txt": "Imagem da cena 87 recebida",
    "ok": true,
    "hora": "19:08"
+  },
+  {
+   "txt": "Imagem da cena 88 recebida",
+   "ok": true,
+   "hora": "19:09"
   }
  ],
  "storyboard": [
@@ -1513,13 +1518,16 @@
    "tempo": "7:54",
    "trecho": "Ele levava o disfarce tão a sério que, anos depois, ia se fingir de bobo com o nome de Tobi e voz de menino animado. O cara mais perigoso da organização, se passando por estagiário.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena88_58308_1000631540.jpg"
+   ],
+   "ok": true,
    "falta": "Tobi pulando animado atrás do Deidara",
    "prompt": "a goofy ninja in an orange spiral mask and black cloak jumping around excitedly behind an annoyed blond ninja with a ponytail, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena88_58308_1000631540.jpg"
   },
   {
    "n": 89,
