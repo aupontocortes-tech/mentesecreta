@@ -101,6 +101,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "21:19"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "21:20"
   }
  ],
  "storyboard": [
@@ -143,11 +148,12 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_006.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_010.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_010.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena02_58439_1000631007.jpg"
    ],
-   "status": "falta imagem",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-   "faltaOk": false,
+   "faltaOk": true,
    "pagina": 1,
    "quadro": 2,
    "legendas": [
@@ -155,7 +161,7 @@
     "Deidara e Tobi",
     "Sasori e Deidara"
    ],
-   "ok": false
+   "ok": true
   },
   {
    "n": 3,
