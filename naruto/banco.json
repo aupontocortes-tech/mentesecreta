@@ -1,5 +1,5 @@
 {
-"total": 1054,
+"total": 1060,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -5751,7 +5751,7 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w012.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_danzo.jpg",
 "tipo": "outra",
 "tags": [
 "Hokage",
@@ -5769,7 +5769,7 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w013.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_guy.jpg",
 "tipo": "outra",
 "tags": [
 "Hokage",
@@ -5787,7 +5787,43 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w014.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage",
+"Jiraiya",
+"Kakashi",
+"Konoha"
+],
+"desc": "Do lado de Konoha, o Hokage, o Jiraiya, o Danzō, o Kakashi e o Guy. E nenhum deles está naquele quarto.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 6
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_jiraiya.jpg",
+"tipo": "outra",
+"tags": [
+"Hokage",
+"Jiraiya",
+"Kakashi",
+"Konoha"
+],
+"desc": "Do lado de Konoha, o Hokage, o Jiraiya, o Danzō, o Kakashi e o Guy. E nenhum deles está naquele quarto.",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 6
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
 "tipo": "outra",
 "tags": [
 "Hokage",
@@ -7101,6 +7137,70 @@
 "video": "10_akatsuki-pegaria-o-naruto-crianca",
 "titulo": "Akatsuki pegaria o Naruto criança?",
 "cena": 81
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_itachi.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Pain"
+],
+"desc": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou n",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kisame.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Pain"
+],
+"desc": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou n",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_konan.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Pain"
+],
+"desc": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou n",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Pain"
+],
+"desc": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou n",
+"usos": [
+{
+"video": "10_akatsuki-pegaria-o-naruto-crianca",
+"titulo": "Akatsuki pegaria o Naruto criança?",
+"cena": 5
 }
 ]
 },
