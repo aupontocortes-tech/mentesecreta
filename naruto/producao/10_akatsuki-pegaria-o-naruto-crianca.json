@@ -71,6 +71,11 @@
    "txt": "Imagem da cena 25 recebida",
    "ok": true,
    "hora": "17:53"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "17:54"
   }
  ],
  "storyboard": [
@@ -455,13 +460,16 @@
    "tempo": "2:04",
    "trecho": "E, conhecendo o Guy, ele ia transformar o resgate em mais uma competição com o Kakashi. Quem salvar o Naruto primeiro ganha um ponto. Com placar anotado, claro.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena26_53923_1000631495.jpg"
+   ],
+   "ok": true,
    "falta": "Guy fazendo joinha com o dente brilhando, placar 'GUY 1' ao lado",
    "prompt": "a ninja with a shiny black bowl haircut, thick eyebrows and a green jumpsuit giving a thumbs up with a sparkling tooth smile next to a small scoreboard, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena26_53923_1000631495.jpg"
   },
   {
    "n": 27,
