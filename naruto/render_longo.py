@@ -10,23 +10,46 @@ t.append(total)
 os.makedirs('/tmp/r',exist_ok=True)
 def local(u):
     m=re.search(r'/main/(naruto/.+)$',u);return m.group(1) if m else u
+from PIL import Image
+import math
+def cover(p,w,h):
+    im=Image.open(p).convert('RGB');r=max(w/im.width,h/im.height)
+    im=im.resize((int(im.width*r)+1,int(im.height*r)+1));x=(im.width-w)//2;y=(im.height-h)//2
+    return im.crop((x,y,x+w,y+h))
+def pagina(ps,out):
+    W,H,G=1920,1080,16;pg=Image.new('RGB',(W,H),(238,232,218))
+    n=len(ps)
+    if n==1: R=[(G,G,W-2*G,H-2*G)]
+    elif n==2: R=[(G,G,W//2-G-G//2,H-2*G),(W//2+G//2,G,W//2-G-G//2,H-2*G)]
+    elif n==3: R=[(G,G,W*6//10-G,H-2*G),(W*6//10+G//2,G,W*4//10-G-G//2,H//2-G-G//2),(W*6//10+G//2,H//2+G//2,W*4//10-G-G//2,H//2-G-G//2)]
+    else:
+        w2=W//2-G-G//2;h2=H//2-G-G//2
+        R=[(G,G,w2,h2),(W//2+G//2,G,w2,h2),(G,H//2+G//2,w2,h2),(W//2+G//2,H//2+G//2,w2,h2)]
+    for p,(x,y,w,h) in zip(ps,R):
+        pg.paste(Image.new('RGB',(w+12,h+12),(0,0,0)),(x-6,y-6));pg.paste(cover(p,w,h),(x,y))
+    pg.save(out,quality=92)
+FOC=[(0.5,0.5),(0.3,0.4),(0.7,0.5),(0.5,0.3),(0.4,0.65),(0.65,0.35)]
 clips=[];i=0
+def clip(src,fr,foco,zin,out):
+    fx,fy=foco
+    z="min(1.0+0.0008*on,1.22)" if zin else "max(1.22-0.0008*on,1.0)"
+    vf=f"scale=2400:1350:force_original_aspect_ratio=increase,crop=2400:1350,zoompan=z='{z}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d={fr}:s=1920x1080:fps=25,format=yuv420p"
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-framerate','25','-i',src,'-vf',vf,'-frames:v',str(fr),'-c:v','libx264','-preset','veryfast','-crf','27',out],check=True)
 for n,s in enumerate(sb):
     imgs=[local(u) for u in (s.get('imgs') or [])]
     imgs=[p for p in imgs if os.path.exists(p)]
     dur=t[n+1]-t[n]
     if n==0: dur+=t[0]
-    if not imgs: imgs=[None]
-    per=max(dur/len(imgs),0.4)
-    for j,p in enumerate(imgs):
-        out=f'/tmp/r/{i:04d}.mp4';fr=max(int(round(per*25)),10)
-        if p is None: src=['-f','lavfi','-i','color=c=black:s=1920x1080:r=25']
-        else: src=['-loop','1','-framerate','25','-i',p]
-        if (i%2)==0: z=f"min(1.0+0.0007*on,1.18)"
-        else: z=f"max(1.18-0.0007*on,1.0)"
-        vf=f"scale=2400:1350:force_original_aspect_ratio=increase,crop=2400:1350,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s=1920x1080:fps=25,format=yuv420p"
-        subprocess.run(['ffmpeg','-loglevel','error','-y']+src+['-vf',vf,'-frames:v',str(fr),'-c:v','libx264','-preset','veryfast','-crf','27',out],check=True)
-        clips.append(out);i+=1
+    if not imgs: Image.new('RGB',(1920,1080),(0,0,0)).save('/tmp/r/blk.jpg');imgs=['/tmp/r/blk.jpg']
+    srcs=[]
+    if s.get('tipo')=='manga' and len(imgs)>=2:
+        pgp=f'/tmp/r/pg{n}.jpg';pagina(imgs[:4],pgp);srcs=[pgp]
+    else: srcs=imgs
+    nseg=max(math.ceil(dur/3.0),len(srcs)) if srcs[0].startswith('/tmp/r/pg') is False else max(math.ceil(dur/3.2),2)
+    per=dur/nseg
+    for j in range(nseg):
+        out=f'/tmp/r/{i:04d}.mp4';fr=max(int(round(per*25)),8)
+        clip(srcs[j%len(srcs)],fr,FOC[(i+j)%len(FOC)],(i%2)==0,out);clips.append(out);i+=1
 open('/tmp/r/l.txt','w').write(''.join(f"file '{c}'\n" for c in clips))
 subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i','/tmp/r/l.txt','-c','copy','/tmp/r/mudo.mp4'],check=True)
 # áudio
