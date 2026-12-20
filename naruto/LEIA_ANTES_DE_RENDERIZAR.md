@@ -14,3 +14,4 @@ Vale para todo vídeo do Análise Shinobi. Antes de montar: reler este arquivo e
 10. Antes do vídeo inteiro: mostrar um TRECHO de teste de ~40 s. Antes de renderizar: imagens aprovadas por ele no app.
 11. Correção pedida = mudar só aquela parte.
 12. Créditos de música na descrição.
+13. Se ele pedir algo que foge destas regras, AVISAR ANTES de fazer o vídeo: dizer qual regra o pedido quebra e perguntar. Nunca seguir direto.
