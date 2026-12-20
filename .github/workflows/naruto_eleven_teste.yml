@@ -14,3 +14,7 @@ jobs:
           if 'voices' not in d: print('ERRO',str(d)[:300]);raise SystemExit(1)
           for v in d['voices']: print('VOZ', v['voice_id'],'|',v['name'],'|',v.get('category'))
           PY
+      - name: Creditos
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v1/user/subscription" | python3 -c "import json,sys;d=json.load(sys.stdin);print('CREDITOS usados',d.get('character_count'),'de',d.get('character_limit'),'renova',d.get('next_character_count_reset_unix'),'plano',d.get('tier'))"
