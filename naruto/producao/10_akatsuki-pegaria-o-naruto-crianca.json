@@ -109,6 +109,11 @@
    "txt": "Imagem da cena 41 recebida",
    "ok": true,
    "hora": "18:27"
+  },
+  {
+   "txt": "Imagem da cena 42 recebida",
+   "ok": true,
+   "hora": "18:30"
   }
  ],
  "storyboard": [
@@ -739,12 +744,15 @@
    "tempo": "3:19",
    "trecho": "E se o Pain resolver apertar o botão grande, ele arrisca matar o próprio alvo.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena42_184_1000631513.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Shinra Tensei",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena42_184_1000631513.jpg"
   },
   {
    "n": 43,
