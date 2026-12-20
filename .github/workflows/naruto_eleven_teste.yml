@@ -17,4 +17,4 @@ jobs:
       - name: Creditos
         env: {K: "${{ secrets.ELEVENLABS_API_KEY }}"}
         run: |
-          curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v1/user/subscription" | python3 -c "import json,sys;d=json.load(sys.stdin);print('CREDITOS usados',d.get('character_count'),'de',d.get('character_limit'),'renova',d.get('next_character_count_reset_unix'),'plano',d.get('tier'))"
+          curl -s -H "xi-api-key: $K" "https://api.elevenlabs.io/v1/user/subscription" | python3 -c "import json,sys;d=json.load(sys.stdin);print('CREDITOS',d.get('character_count'),d.get('character_limit'),d.get('next_character_count_reset_unix'),d.get('tier'),str(d.get('detail'))[:200])"
