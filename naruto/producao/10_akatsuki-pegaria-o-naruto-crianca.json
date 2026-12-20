@@ -199,6 +199,11 @@
    "txt": "Imagem da cena 88 recebida",
    "ok": true,
    "hora": "19:09"
+  },
+  {
+   "txt": "Imagem da cena 92 recebida",
+   "ok": true,
+   "hora": "19:10"
   }
  ],
  "storyboard": [
@@ -1574,12 +1579,15 @@
    "tempo": "8:16",
    "trecho": "E a Akatsuki inteira fazia barulho demais, enquanto um homem sozinho não fazia barulho nenhum.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena92_3956_1000631541.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Akatsuki, Tobi",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena92_3956_1000631541.jpg"
   },
   {
    "n": 93,
