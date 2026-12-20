@@ -169,6 +169,11 @@
    "txt": "Imagem da cena 73 recebida",
    "ok": true,
    "hora": "19:01"
+  },
+  {
+   "txt": "Imagem da cena 76 recebida",
+   "ok": true,
+   "hora": "19:02"
   }
  ],
  "storyboard": [
@@ -1302,12 +1307,15 @@
    "tempo": "6:54",
    "trecho": "Agora repara: tecnicamente, sequestrar o Naruto não é destruir a vila. Então o acordo não proíbe.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Itachi Uchiha Konoha",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
   },
   {
    "n": 77,
