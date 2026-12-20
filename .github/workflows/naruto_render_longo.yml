@@ -1,5 +1,7 @@
 name: Naruto - renderizar vídeo longo
 on:
+  push:
+    paths: ['naruto/render_pedido.txt']
   workflow_dispatch:
     inputs:
       id: {required: true}
@@ -12,9 +14,10 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - run: mkdir -p ~/.fonts && curl -sL https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf -o ~/.fonts/Anton.ttf && fc-cache -f
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil
-      - run: python3 naruto/render_longo.py "${{ inputs.id }}" "${{ inputs.audio }}" "naruto/videos/${{ inputs.id }}/video.mp4"
+      - run: python3 naruto/render_longo.py "${{ inputs.id || '09_por-que-a-akatsuki-nao-pegou-o-naruto-antes' }}" "${{ inputs.audio || 'naruto/audio_09' }}" "naruto/videos/${{ inputs.id || '09_por-que-a-akatsuki-nao-pegou-o-naruto-antes' }}/video.mp4"
       - run: |
-          ls -la naruto/videos/${{ inputs.id }}/
+          ls -la naruto/videos/${{ inputs.id || '09_por-que-a-akatsuki-nao-pegou-o-naruto-antes' }}/
           git config user.name bot; git config user.email bot@x
-          git add -A naruto/videos && git commit -qm "Vídeo renderizado ${{ inputs.id }}" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done
+          git add -A naruto/videos && git commit -qm "Vídeo renderizado ${{ inputs.id || '09_por-que-a-akatsuki-nao-pegou-o-naruto-antes' }}" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done
