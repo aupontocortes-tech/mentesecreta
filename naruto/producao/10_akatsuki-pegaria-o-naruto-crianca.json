@@ -134,6 +134,11 @@
    "txt": "Imagem da cena 58 recebida",
    "ok": true,
    "hora": "18:40"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "18:43"
   }
  ],
  "storyboard": [
@@ -1071,12 +1076,15 @@
    "tempo": "5:25",
    "trecho": "Só que tem um problema maior. Pela própria fala do Itachi numa reunião da Akatsuki, a Nove-Caudas tinha que ser a última. E nessa época, eles não tinham nenhuma besta. Zero de nove.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Itachi Uchiha Akatsuki meeting, Akatsuki meeting",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg"
   },
   {
    "n": 64,
