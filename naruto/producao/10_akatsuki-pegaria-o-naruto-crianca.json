@@ -104,6 +104,11 @@
    "txt": "Imagem da cena 36 recebida",
    "ok": true,
    "hora": "18:26"
+  },
+  {
+   "txt": "Imagem da cena 41 recebida",
+   "ok": true,
+   "hora": "18:27"
   }
  ],
  "storyboard": [
@@ -718,12 +723,15 @@
    "tempo": "3:17",
    "trecho": "O Hiruzen pega o Naruto e some com ele.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena41_46235_1000631512.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi fighting",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena41_46235_1000631512.jpg"
   },
   {
    "n": 42,
