@@ -149,6 +149,11 @@
    "txt": "Imagem da cena 65 recebida",
    "ok": true,
    "hora": "18:45"
+  },
+  {
+   "txt": "Imagem da cena 66 recebida",
+   "ok": true,
+   "hora": "18:45"
   }
  ],
  "storyboard": [
@@ -1130,13 +1135,16 @@
    "tempo": "5:52",
    "trecho": "Agora pensa num menino de oito, sequestrado, com saudade de lámen.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena66_56941_1000631524.jpg"
+   ],
+   "ok": true,
    "falta": "Naruto criança chorando de fome, com saudade de lámen",
    "prompt": "a small blond spiky-haired boy with whisker marks crying dramatically with big tears, hugging an empty instant ramen cup, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena66_56941_1000631524.jpg"
   },
   {
    "n": 67,
