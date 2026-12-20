@@ -179,6 +179,11 @@
    "txt": "Imagem da cena 80 recebida",
    "ok": true,
    "hora": "19:03"
+  },
+  {
+   "txt": "Imagem da cena 81 recebida",
+   "ok": true,
+   "hora": "19:06"
   }
  ],
  "storyboard": [
@@ -1389,13 +1394,16 @@
    "tempo": "7:22",
    "trecho": "Eu não posso provar. Mas se o Itachi estivesse nessa missão, eu não confiaria nele nem pra segurar a porta.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena81_67463_1000631537.jpg"
+   ],
+   "ok": true,
    "falta": "Itachi de olhos fechados enquanto uma porta se fecha (piada: nem pra segurar a porta)",
    "prompt": "a calm young ninja with long black hair, eyes closed, standing beside a wooden door that is swinging shut, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena81_67463_1000631537.jpg"
   },
   {
    "n": 82,
