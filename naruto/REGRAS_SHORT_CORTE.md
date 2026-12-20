@@ -11,3 +11,5 @@ Só fazer Short quando ele pedir.
 9. Publicação: ~5 hashtags, horário diferente do longo.
 10. Antes de entregar: assistir inteiro, nenhuma palavra cortada, legenda legível no celular.
 11. Cada Short com corte e estrutura diferente do anterior.
+12. VOZ (aprovado 20/12): o Short cortado do longo usa a PRÓPRIA narração do longo (pedaços em naruto/audio_NN/c, concatenados com as pausas), cortada no trecho. Mesma voz, pronúncia já aprovada, não gasta crédito. Nunca usar áudio de render de teste (o n0.wav antigo só tinha 80 s e o Short saiu mudo). Antes de entregar, medir o volume do áudio do Short e confirmar que NÃO está mudo.
+13. Quantidade: qualidade acima de quantidade; escolher só trechos fortes (uns 7–8 por vídeo longo). Cada Short começa/termina em fim de frase e entrega a resposta do gancho antes do fim.
