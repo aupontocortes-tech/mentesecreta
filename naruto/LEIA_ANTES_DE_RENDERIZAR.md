@@ -16,3 +16,16 @@ Vale para todo vídeo do Análise Shinobi. Antes de montar: reler este arquivo e
 11. Correção pedida = mudar só aquela parte.
 12. Créditos de música na descrição.
 13. Se ele pedir algo que foge destas regras, AVISAR ANTES de fazer o vídeo: dizer qual regra o pedido quebra e perguntar. Nunca seguir direto.
+
+## ATUALIZAÇÃO 20/12/2026 (aprovada por ele; vale para TODOS os vídeos longos; NUNCA perder)
+Feedback do roteirista aprovado. O Claude mesmo marca as cenas lendo o roteiro (não espera marcação):
+14. ~70% do vídeo em TELA CHEIA. Quadrinho (2 imagens entrando e encaixando) só com função: comparação, antes/depois, listas (ex.: as 3 coisas, as 3 cartas), revelação.
+15. Revelação: RISER subindo antes, meio segundo de silêncio da trilha, STINGER (batida) na revelação + frase de impacto grande no centro.
+16. WHOOSH + flash só na troca de assunto/bloco. No máximo 1 efeito por vez.
+17. Humor/palavrão leve: zoom rápido no rosto.
+18. Abertura fixa: 3 primeiros segundos com o mesmo som e o corte diagonal (assinatura).
+19. Tela final de 20 s: vídeo sugerido + inscreva-se, trilha continuando.
+20. Nada parado: cena com 1 imagem pega imagens da cena vizinha (troca a cada ~3 s).
+21. Cor levemente diferente por bloco (frio na tensão, quente no humor). Legenda: nomes/números maiores; sem legenda nas pausas.
+22. Antes do vídeo inteiro: trecho de ~1 min pra ele aprovar.
+Tudo isso está implementado em naruto/render_longo.py. Ao mexer no montador, não remover nada disto.
