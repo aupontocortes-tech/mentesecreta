@@ -35,7 +35,7 @@ def cenario_txt(n):   # vídeo sem imagem inicial: gera o cenário primeiro (tex
     r=req('POST','https://api.x.ai/v1/images/generations',{'model':os.environ.get('MOD_I','grok-imagine-image-2.0'),'prompt':c['prompt_cenario'][:4000],'aspect_ratio':'16:9','n':1})
     u=((r.get('data') or [{}])[0]).get('url')
     if not u: print('FALHOU cenario',n,str(r)[:300],flush=True);return
-    f=f'{D}/grok_cen{n:02d}_{int(time.time())}.jpg';urllib.request.urlretrieve(u,f+'.t');subprocess.run(['convert',f+'.t','-quality','90',f]);os.remove(f+'.t')
+    f=f'{D}/grok_cen{n:02d}_{int(time.time())}.jpg';subprocess.run(['curl','-sL','-A','Mozilla/5.0','-o',f+'.t',u]);subprocess.run(['convert',f+'.t','-quality','90',f]);os.remove(f+'.t')
     subprocess.run(['git','add',f]);subprocess.run(['git','-c','user.name=bot','-c','user.email=bot@x','commit','-qm','cenario grok']);subprocess.run(['git','pull','-q','--rebase']);subprocess.run(['git','push','-q'])
     time.sleep(8);c['cenario']=RAW+os.path.basename(f);print('cenario ok',n,flush=True)
 for n in NS:
