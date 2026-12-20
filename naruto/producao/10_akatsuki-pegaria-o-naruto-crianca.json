@@ -154,6 +154,11 @@
    "txt": "Imagem da cena 66 recebida",
    "ok": true,
    "hora": "18:45"
+  },
+  {
+   "txt": "Imagem da cena 69 recebida",
+   "ok": true,
+   "hora": "18:53"
   }
  ],
  "storyboard": [
@@ -1182,12 +1187,15 @@
    "tempo": "6:10",
    "trecho": "Mas sendo justo com a Akatsuki: eles tinham algumas ferramentas.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena69_90123_1000631530.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Akatsuki",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena69_90123_1000631530.jpg"
   },
   {
    "n": 70,
