@@ -61,6 +61,11 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "17:48"
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "17:51"
   }
  ],
  "storyboard": [
@@ -367,13 +372,16 @@
    "tempo": "1:44",
    "trecho": "Os mesmos livros que o Kakashi lê em público, sem vergonha nenhuma.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena21_72243_1000631493.jpg"
+   ],
+   "ok": true,
    "falta": "Kakashi andando na rua lendo o livro laranja, zoom no livro",
    "prompt": "a silver-haired masked ninja walking down a sunny village street reading a small orange book, totally relaxed, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena21_72243_1000631493.jpg"
   },
   {
    "n": 22,
