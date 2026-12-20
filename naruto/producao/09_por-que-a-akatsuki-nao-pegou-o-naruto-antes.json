@@ -116,6 +116,11 @@
    "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "21:22"
+  },
+  {
+   "txt": "Imagem da cena 41 recebida",
+   "ok": true,
+   "hora": "21:23"
   }
  ],
  "storyboard": [
@@ -1084,11 +1089,12 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_103.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_123.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_123.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena41_7196_1000631010.jpg"
    ],
-   "status": "falta imagem",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
-   "faltaOk": false,
+   "faltaOk": true,
    "pagina": 15,
    "quadro": 1,
    "legendas": [
@@ -1096,7 +1102,7 @@
     "Asuma contra o Hidan",
     "Pain"
    ],
-   "ok": false
+   "ok": true
   },
   {
    "n": 42,
