@@ -119,6 +119,11 @@
    "txt": "Imagem da cena 53 recebida",
    "ok": true,
    "hora": "18:31"
+  },
+  {
+   "txt": "Imagem da cena 55 recebida",
+   "ok": true,
+   "hora": "18:32"
   }
  ],
  "storyboard": [
@@ -941,12 +946,15 @@
    "tempo": "4:38",
    "trecho": "E a bola de cristal do Hiruzen? Ela mostra. Mas só se ele estiver olhando naquela hora.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena55_61623_1000631515.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi crystal ball",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena55_61623_1000631515.jpg"
   },
   {
    "n": 56,
