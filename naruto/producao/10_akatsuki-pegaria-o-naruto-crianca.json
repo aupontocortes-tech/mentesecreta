@@ -21,6 +21,11 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "17:23"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:36"
   }
  ],
  "storyboard": [
@@ -215,12 +220,13 @@
    "tipo": "imagem",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_8541_1000631450.jpg"
    ],
-   "ok": false,
+   "ok": true,
    "prompt": "",
    "faltaOk": true,
-   "status": "imagens do Thiago (Naruto criança): ok",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg"
   },
   {
