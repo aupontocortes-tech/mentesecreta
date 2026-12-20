@@ -209,6 +209,11 @@
    "txt": "Imagem da cena 97 recebida",
    "ok": true,
    "hora": "19:10"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "19:11"
   }
  ],
  "storyboard": [
@@ -1696,5 +1701,7 @@
  "aguardando": "Thiago conferir as imagens e gerar as cenas engraçadas (amarelas)",
  "criado": "2026-12-20",
  "estilo": "padrão v8 (mistura tela cheia + quadrinho 2 imagens)",
- "marcacoes": {}
+ "marcacoes": {},
+ "prontoParaVideo": true,
+ "prontoEm": "2026-12-20T22:11:52.131Z"
 }
