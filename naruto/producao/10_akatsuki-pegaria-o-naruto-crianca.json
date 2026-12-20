@@ -66,6 +66,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "17:51"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "17:53"
   }
  ],
  "storyboard": [
@@ -434,12 +439,15 @@
    "tempo": "2:03",
    "trecho": "O Guy, com os Portões.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Eight Gates, Might Guy",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg"
   },
   {
    "n": 26,
