@@ -130,3 +130,11 @@ Vale principalmente para os vídeos longos do Naruto. Em outros canais e nos Sho
 
 ## CAPA DOS SHORTS (padrão aprovado em 19/12/2026)
 Vertical 1080x1920. Faixa laranja fina no topo e na base. Título grande no topo (fonte itálica pesada, 2 linhas, até ~3 palavras por linha): 1ª linha branca, 2ª linha em gradiente amarelo/laranja, contorno preto grosso e brilho laranja atrás. Fundo escuro desfocado no topo. Abaixo do título, imagem principal grande (personagem em close, emoção forte) ocupando a maior parte da tela. Na base, 2º quadro menor (outro personagem/ação) separado por uma linha diagonal ciano brilhante. Título é uma pergunta/curiosidade curta (ex.: "POR QUE ELE RIU?"). Nada de vermelho, não cobrir o rosto com o texto.
+
+## Erros do vídeo 09 (19/12/2026) — não repetir
+- Nunca liberar prévia sem conferir cena por cena se a imagem bate com o que a voz diz (olhar o vídeo, não 3 frames).
+- Nunca escolher imagem por termo de busca genérico ("Naruto naruto", "Akatsuki naruto"): escolher olhando a folha de miniaturas, pelo personagem/lugar que o trecho cita.
+- "Menino de 12 anos" = Naruto clássico (roupa laranja, Parte 1). Fala de vila = imagem da vila. Fala de membro = aquele membro.
+- Akatsuki: só os membros principais (Pain, Konan, Itachi, Kisame, Deidara, Sasori, Kakuzu, Hidan, Zetsu, Tobi). Nada de grupo com gente desconhecida ou Akatsuki antiga.
+- Estilo mangá (padrão vídeo 06) em TODO vídeo longo, não tela cheia solta.
+- Storyboard no app SEMPRE com: trecho do texto, imagens da cena e o nome de quem aparece em cada imagem (campo `legendas` + `midia`), para o Thiago conferir antes de renderizar.

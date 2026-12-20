@@ -10,27 +10,39 @@
   "etapa": "storyboard",
   "pendencias": [
     {
-      "texto": "Falta: Naruto com 12 anos (cenas 1 e 3: \"um menino de doze anos\")",
+      "texto": "Falta: Naruto 12 anos gritando o plano (Naruto clássico, roupa laranja, cena de luta) (cena 1)",
       "ok": false
     },
     {
-      "texto": "Falta: Deidara fazendo bomba de argila / explosão (cenas 2 e 41)",
+      "texto": "Falta: Deidara fazendo bomba de argila / explosão; Hidan (não morre); Kakuzu (corações) (cena 2)",
       "ok": false
     },
     {
-      "texto": "Falta: Hidan (não morre) e Kakuzu (cinco corações) (cena 2)",
+      "texto": "Falta: Might Guy chegando voando contra Itachi e Kisame (cena 31)",
       "ok": false
     },
     {
-      "texto": "Falta: cúpula dos cinco Kages (cena 66)",
+      "texto": "Falta: Naruto 12 anos abrindo a porta do hotel (cena 35)",
       "ok": false
     },
     {
-      "texto": "Falta: Might Guy chegando (cena 31)",
+      "texto": "Falta: Kakuzu e Hidan (dupla zumbi) (cena 41)",
       "ok": false
     },
     {
-      "texto": "Falta: Danzō (cenas 52 e 92) em imagem própria",
+      "texto": "Falta: Danzō (Raiz, de bandagens) (cena 52)",
+      "ok": false
+    },
+    {
+      "texto": "Falta: Cúpula dos cinco Kages na mesma mesa (cena 66)",
+      "ok": false
+    },
+    {
+      "texto": "Falta: Danzō (cena 92)",
+      "ok": false
+    },
+    {
+      "texto": "Faltam imagens novas para não repetir: 41 imagens aparecem 2 vezes (marcadas \"repetida\" no storyboard)",
       "ok": false
     }
   ],
@@ -79,6 +91,11 @@
       "txt": "Reajustei as imagens de cada cena ao que a narração cita (personagem certo, trocas a cada ~3 s). Faltam imagens específicas: ver pendências.",
       "ok": true,
       "hora": "22:30"
+    },
+    {
+      "txt": "Storyboard refeito à mão: cada cena mostra o texto, as imagens e o nome de quem aparece em cada uma; layout em páginas de mangá (padrão do vídeo 06). Akatsuki só com os membros principais. Confira e libere.",
+      "ok": true,
+      "hora": "00:40"
     }
   ],
   "storyboard": [
@@ -87,817 +104,1043 @@
       "cena": 1,
       "tempo": "",
       "trecho": "Dez ninjas capazes de destruir exércitos. Do outro lado, um menino de doze anos que gritava o próprio plano antes de atacar.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki cloak",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 1, quadro 1: ① Akatsuki (membros principais) (repetida) · ② Naruto 12 anos enfrenta o Kisame (repetida)",
       "busca": "Akatsuki cloak naruto",
-      "falta": "Akatsuki cloak",
+      "falta": "Naruto 12 anos gritando o plano (Naruto clássico, roupa laranja, cena de luta)",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_096.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+      "faltaOk": false,
+      "pagina": 1,
+      "quadro": 1,
+      "legendas": [
+        "Akatsuki (membros principais)",
+        "Naruto 12 anos enfrenta o Kisame"
+      ],
+      "ok": false
     },
     {
       "n": 2,
       "cena": 1,
       "tempo": "",
       "trecho": "E a Akatsuki esperou anos. Por quê? Pensa no tamanho disso. A Akatsuki tinha gente que transformava argila em bomba, gente que não morria, gente que costurava cinco corações no próprio corpo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 1, quadro 2: ① Akatsuki (membros principais) (repetida) · ② Deidara e Tobi · ③ Sasori e Deidara",
       "busca": "Akatsuki naruto",
-      "falta": "Akatsuki",
+      "falta": "Deidara fazendo bomba de argila / explosão; Hidan (não morre); Kakuzu (corações)",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_006.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_010.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_010.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_006.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
+      "faltaOk": false,
+      "pagina": 1,
+      "quadro": 2,
+      "legendas": [
+        "Akatsuki (membros principais)",
+        "Deidara e Tobi",
+        "Sasori e Deidara"
+      ],
+      "ok": false
     },
     {
       "n": 3,
       "cena": 1,
       "tempo": "",
       "trecho": "E o Naruto passou a infância inteira dentro da Folha, comendo lámen, pichando o rosto dos Hokages e sendo o último da turma.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto Five Kage Summit Naruto ramen",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 1, quadro 3: ① Konoha com o rosto dos Hokages (repetida) · ② Naruto 12 anos com o Hiruzen (repetida)",
       "busca": "Naruto Five Kage Summit Naruto ramen naruto",
-      "falta": "Naruto Five Kage Summit Naruto ramen",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_076.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
+      "faltaOk": true,
+      "pagina": 1,
+      "quadro": 3,
+      "legendas": [
+        "Konoha com o rosto dos Hokages",
+        "Naruto 12 anos com o Hiruzen"
+      ],
+      "ok": false
     },
     {
       "n": 4,
       "cena": 1,
       "tempo": "",
       "trecho": "Então por que ninguém foi buscar ele? Por que o Itachi e o Kisame entraram em Konoha...",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kisame",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 2, quadro 1: ① Itachi e Kisame (repetida)",
       "busca": "Itachi Kisame naruto",
-      "falta": "Itachi Kisame",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_095.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_096.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_095.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg",
+      "faltaOk": true,
+      "pagina": 2,
+      "quadro": 1,
+      "legendas": [
+        "Itachi e Kisame"
+      ],
+      "ok": false
     },
     {
       "n": 5,
       "cena": 1,
       "tempo": "",
       "trecho": "e saíram de mãos vazias? Por que o Pain só destruiu a vila depois que o Itachi morreu?",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Pain",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 2, quadro 2: ① Pain · ② Itachi ferido",
       "busca": "Itachi Pain naruto",
-      "falta": "Itachi Pain",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_125.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_050.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_125.jpg",
+      "faltaOk": true,
+      "pagina": 2,
+      "quadro": 2,
+      "legendas": [
+        "Pain",
+        "Itachi ferido"
+      ],
+      "ok": false
     },
     {
       "n": 6,
       "cena": 1,
       "tempo": "",
       "trecho": "Existia um acordo secreto? O Jiraiya era o problema? Ou tudo isso fazia parte de um plano muito maior?",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya Itachi masked man Obito",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 3, quadro 1: ① Obito mascarado e Itachi · ② Jiraiya (close) (repetida)",
       "busca": "Jiraiya Itachi masked man Obito naruto",
-      "falta": "Jiraiya Itachi masked man Obito",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_082.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_082.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg",
+      "faltaOk": true,
+      "pagina": 3,
+      "quadro": 1,
+      "legendas": [
+        "Obito mascarado e Itachi",
+        "Jiraiya (close)"
+      ],
+      "ok": false
     },
     {
       "n": 7,
       "cena": 1,
       "tempo": "",
       "trecho": "E antes de começar, guarda três coisas estranhas. Elas parecem soltas. Não são.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 3, quadro 2: ① Tobi (máscara laranja) (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg",
+      "faltaOk": true,
+      "pagina": 3,
+      "quadro": 2,
+      "legendas": [
+        "Tobi (máscara laranja)"
+      ],
+      "ok": false
     },
     {
       "n": 8,
       "cena": 1,
       "tempo": "",
       "trecho": "Primeira: o Itachi teve o Kakashi caído na frente dele... e foi embora.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kakashi",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 3, quadro 3: ① Itachi e Kakashi (Sharingan) (repetida)",
       "busca": "Itachi Kakashi naruto",
-      "falta": "Itachi Kakashi",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_110.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 3,
+      "quadro": 3,
+      "legendas": [
+        "Itachi e Kakashi (Sharingan)"
+      ],
+      "ok": false
     },
     {
       "n": 9,
       "cena": 1,
       "tempo": "",
       "trecho": "Segunda: anos depois, o Itachi encontrou o Naruto sozinho... e em vez de levar o menino, deu um presente pra ele.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 3, quadro 4: ① Naruto encontra o Itachi (repetida) · ② Corvo com Sharingan (repetida)",
       "busca": "Itachi Naruto naruto",
-      "falta": "Itachi Naruto",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_048.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_065.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_065.jpg",
+      "faltaOk": true,
+      "pagina": 3,
+      "quadro": 4,
+      "legendas": [
+        "Naruto encontra o Itachi",
+        "Corvo com Sharingan"
+      ],
+      "ok": false
     },
     {
       "n": 10,
       "cena": 1,
       "tempo": "",
       "trecho": "Terceira: Konoha passou anos de pé. E bastou um homem morrer pra ela virar uma cratera em pouco tempo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha crater Pain",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 4, quadro 1: ① Konoha com Kakashi e time 7 (repetida) · ② Konoha virou cratera (repetida)",
       "busca": "Konoha crater Pain naruto",
-      "falta": "Konoha crater Pain",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_124.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
+      "faltaOk": true,
+      "pagina": 4,
+      "quadro": 1,
+      "legendas": [
+        "Konoha com Kakashi e time 7",
+        "Konoha virou cratera"
+      ],
+      "ok": false
     },
     {
       "n": 11,
       "cena": 1,
       "tempo": "",
       "trecho": "No final, essas três coisas vão se encaixar. E vai ficar bem claro quem segurou a Akatsuki esse tempo todo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 4, quadro 2: ① Itachi de capa (repetida) · ② Itachi (close) (repetida)",
       "busca": "Akatsuki naruto",
-      "falta": "Akatsuki",
       "titulo_cena": "CENA 1 · GANCHO E 3 COISAS ESTRANHAS",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+      "faltaOk": true,
+      "pagina": 4,
+      "quadro": 2,
+      "legendas": [
+        "Itachi de capa",
+        "Itachi (close)"
+      ],
+      "ok": false
     },
     {
       "n": 12,
       "cena": 2,
       "tempo": "",
       "trecho": "Então vamos lá. Primeiro suspeito. O mais óbvio. A estátua. A Akatsuki não queria o Naruto por esporte.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto Akatsuki Gedo Statue",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 5, quadro 1: ① Estátua Gedo Mazo (repetida)",
       "busca": "Naruto Akatsuki Gedo Statue naruto",
-      "falta": "Naruto Akatsuki Gedo Statue",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
+      "faltaOk": true,
+      "pagina": 5,
+      "quadro": 1,
+      "legendas": [
+        "Estátua Gedo Mazo"
+      ],
+      "ok": false
     },
     {
       "n": 13,
       "cena": 2,
       "tempo": "",
       "trecho": "Ela queria a raposa dentro dele. O plano era juntar as nove Bestas com Cauda dentro de uma estátua gigante.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Gedo Statue",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 5, quadro 2: ① Kurama e Naruto (repetida) · ② Estátua Gedo Mazo (repetida)",
       "busca": "Gedo Statue naruto",
-      "falta": "Gedo Statue",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_015.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_015.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
+      "faltaOk": true,
+      "pagina": 5,
+      "quadro": 2,
+      "legendas": [
+        "Kurama e Naruto",
+        "Estátua Gedo Mazo"
+      ],
+      "ok": false
     },
     {
       "n": 14,
       "cena": 2,
       "tempo": "",
       "trecho": "E essa estátua era mais exigente que cliente de restaurante caro: tinha ordem pra servir.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Gedo Statue",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 6, quadro 1: ① Kurama atacando",
       "busca": "Gedo Statue naruto",
-      "falta": "Gedo Statue",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg",
+      "faltaOk": true,
+      "pagina": 6,
+      "quadro": 1,
+      "legendas": [
+        "Kurama atacando"
+      ],
+      "ok": false
     },
     {
       "n": 15,
       "cena": 2,
       "tempo": "",
       "trecho": "A Nove-Caudas tinha que entrar por último. Se entrasse antes, a estátua quebrava.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Gedo Statue Nine-Tails Kurama",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 6, quadro 2: ① Kurama sorrindo",
       "busca": "Gedo Statue Nine-Tails Kurama naruto",
-      "falta": "Gedo Statue Nine-Tails Kurama",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_017.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_020.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_017.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
+      "faltaOk": true,
+      "pagina": 6,
+      "quadro": 2,
+      "legendas": [
+        "Kurama sorrindo"
+      ],
+      "ok": false
     },
     {
       "n": 16,
       "cena": 2,
       "tempo": "",
       "trecho": "E quem explica isso numa reunião da organização é o próprio Itachi. Com aquela calma de quem nunca correu atrás de ônibus na vida: não precisa ter pressa com a Nove-Caudas.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Itachi calm Nine-Tails Kurama",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 6, quadro 3: ① Itachi e Kisame na chuva · ② Itachi (repetida) · ③ Kurama na jaula",
       "busca": "Itachi Itachi calm Nine-Tails Kurama naruto",
-      "falta": "Itachi Itachi calm Nine-Tails Kurama",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_025.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_028.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_100.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_017.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_100.jpg",
+      "faltaOk": true,
+      "pagina": 6,
+      "quadro": 3,
+      "legendas": [
+        "Itachi e Kisame na chuva",
+        "Itachi",
+        "Kurama na jaula"
+      ],
+      "ok": false
     },
     {
       "n": 17,
       "cena": 2,
       "tempo": "",
       "trecho": "Caso encerrado, né? Não. Porque isso explica a falta de pressa. Não explica outra coisa: nada impedia a Akatsuki de pegar o Naruto cedo e deixar ele guardado até a hora certa.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 7, quadro 1: ① Os seis Pains (repetida) · ② Kurama na jaula com Naruto · ③ Naruto (clones)",
       "busca": "Naruto Akatsuki naruto",
-      "falta": "Naruto Akatsuki",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_086.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_089.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_111.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_025.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_008.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_086.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
+      "faltaOk": true,
+      "pagina": 7,
+      "quadro": 1,
+      "legendas": [
+        "Os seis Pains",
+        "Kurama na jaula com Naruto",
+        "Naruto (clones)"
+      ],
+      "ok": false
     },
     {
       "n": 18,
       "cena": 2,
       "tempo": "",
       "trecho": "E por que não fizeram isso? Porque extrair a besta mata o jinchūriki.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 7, quadro 2: ① Kurama preso com Naruto",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_019.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_027.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_027.jpg",
+      "faltaOk": true,
+      "pagina": 7,
+      "quadro": 2,
+      "legendas": [
+        "Kurama preso com Naruto"
+      ],
+      "ok": false
     },
     {
       "n": 19,
       "cena": 2,
       "tempo": "",
       "trecho": "Então o Naruto ia ter que ficar vivo, preso, durante anos. Com a vila mais forte do mundo procurando.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 7, quadro 3: ① Naruto 12 anos treinando com o Jiraiya (repetida)",
       "busca": "Naruto naruto",
-      "falta": "Naruto",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_008.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg",
+      "faltaOk": true,
+      "pagina": 7,
+      "quadro": 3,
+      "legendas": [
+        "Naruto 12 anos treinando com o Jiraiya"
+      ],
+      "ok": false
     },
     {
       "n": 20,
       "cena": 2,
       "tempo": "",
       "trecho": "E com uma raposa de nove caudas dentro dele, que adora sair quando o menino fica com raiva.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 7, quadro 4: ① Naruto no manto da Kurama · ② Kurama em luta",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_018.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_015.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_019.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_024.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_018.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_019.jpg",
+      "faltaOk": true,
+      "pagina": 7,
+      "quadro": 4,
+      "legendas": [
+        "Naruto no manto da Kurama",
+        "Kurama em luta"
+      ],
+      "ok": false
     },
     {
       "n": 21,
       "cena": 2,
       "tempo": "",
       "trecho": "Sabe aquele hóspede que quebra o quarto e ainda reclama do café da manhã?",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 8, quadro 1: ① Kurama",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
+      "faltaOk": true,
+      "pagina": 8,
+      "quadro": 1,
+      "legendas": [
+        "Kurama"
+      ],
+      "ok": false
     },
     {
       "n": 22,
       "cena": 2,
       "tempo": "",
       "trecho": "Multiplica por mil. Então a estátua é um motivo. Mas é um motivo preguiçoso.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Gedo Statue",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 8, quadro 2: ① Kurama solta",
       "busca": "Gedo Statue naruto",
-      "falta": "Gedo Statue",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_021.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_021.jpg",
+      "faltaOk": true,
+      "pagina": 8,
+      "quadro": 2,
+      "legendas": [
+        "Kurama solta"
+      ],
+      "ok": false
     },
     {
       "n": 23,
       "cena": 2,
       "tempo": "",
       "trecho": "Ela explica por que não tinha pressa. Não explica por que, no único dia em que eles foram atrás do Naruto... voltaram de mãos vazias.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 8, quadro 3: ① Kisame",
       "busca": "Naruto naruto",
-      "falta": "Naruto",
       "titulo_cena": "CENA 2 · SUSPEITO 1: A ESTÁTUA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_076.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_097.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_097.jpg",
+      "faltaOk": true,
+      "pagina": 8,
+      "quadro": 3,
+      "legendas": [
+        "Kisame"
+      ],
+      "ok": false
     },
     {
       "n": 24,
       "cena": 3,
       "tempo": "",
       "trecho": "E esse dia começa com um enterro. O Terceiro Hokage, o Hiruzen, tinha acabado de morrer.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Hiruzen Sarutobi Hiruzen funeral Konoha",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 9, quadro 1: ① Hiruzen (Terceiro Hokage) · ② Hiruzen morrendo (repetida)",
       "busca": "Hiruzen Sarutobi Hiruzen funeral Konoha naruto",
-      "falta": "Hiruzen Sarutobi Hiruzen funeral Konoha",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_034.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 9,
+      "quadro": 1,
+      "legendas": [
+        "Hiruzen (Terceiro Hokage)",
+        "Hiruzen morrendo"
+      ],
+      "ok": false
     },
     {
       "n": 25,
       "cena": 3,
       "tempo": "",
       "trecho": "Konoha estava de luto, sem líder, com metade dos telhados no chão. E justo nessa semana, entram pela porta da frente dois caras de capa preta.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki cloak",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 9, quadro 2: ① Funeral do Hiruzen · ② Kakashi no funeral (repetida)",
       "busca": "Akatsuki cloak naruto",
-      "falta": "Akatsuki cloak",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_037.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_104.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_105.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_110.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_105.jpg",
+      "faltaOk": true,
+      "pagina": 9,
+      "quadro": 2,
+      "legendas": [
+        "Funeral do Hiruzen",
+        "Kakashi no funeral"
+      ],
+      "ok": false
     },
     {
       "n": 26,
       "cena": 3,
       "tempo": "",
       "trecho": "O Itachi, o homem que matou o próprio clã. E o Kisame. Um tubarão de dois metros com uma espada que come chakra.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kisame",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 10, quadro 1: ① Itachi (repetida) · ② Noite do massacre (repetida) · ③ Kisame (close)",
       "busca": "Itachi Kisame naruto",
-      "falta": "Itachi Kisame",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_097.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_098.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_099.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_146.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_098.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_097.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
+      "faltaOk": true,
+      "pagina": 10,
+      "quadro": 1,
+      "legendas": [
+        "Itachi",
+        "Noite do massacre",
+        "Kisame (close)"
+      ],
+      "ok": false
     },
     {
       "n": 27,
       "cena": 3,
       "tempo": "",
       "trecho": "O tipo de pessoa que você não quer encontrar nem na fila do pão.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 10, quadro 2: ① Kisame de costas",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_101.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_101.jpg",
+      "faltaOk": true,
+      "pagina": 10,
+      "quadro": 2,
+      "legendas": [
+        "Kisame de costas"
+      ],
+      "ok": false
     },
     {
       "n": 28,
       "cena": 3,
       "tempo": "",
       "trecho": "Eles dão de cara com o Asuma e a Kurenai. Aí chega o Kakashi.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Kakashi Asuma",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 10, quadro 3: ① Asuma, Kurenai e Kakashi · ② Asuma",
       "busca": "Kakashi Asuma naruto",
-      "falta": "Kakashi Asuma",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_103.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_109.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_106.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_109.jpg",
+      "faltaOk": true,
+      "pagina": 10,
+      "quadro": 3,
+      "legendas": [
+        "Asuma, Kurenai e Kakashi",
+        "Asuma"
+      ],
+      "ok": false
     },
     {
       "n": 29,
       "cena": 3,
       "tempo": "",
       "trecho": "E o Itachi faz o Kakashi passar três dias de tortura no Tsukuyomi...",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kakashi Itachi Tsukuyomi Kakashi",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 10, quadro 4: ① Sharingan do Itachi (Tsukuyomi)",
       "busca": "Itachi Kakashi Itachi Tsukuyomi Kakashi naruto",
-      "falta": "Itachi Kakashi Itachi Tsukuyomi Kakashi",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_043.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_043.jpg",
+      "faltaOk": true,
+      "pagina": 10,
+      "quadro": 4,
+      "legendas": [
+        "Sharingan do Itachi (Tsukuyomi)"
+      ],
+      "ok": false
     },
     {
       "n": 30,
       "cena": 3,
       "tempo": "",
       "trecho": "em um segundo. O Kakashi desaba. E aqui está a primeira coisa estranha.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Kakashi",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 11, quadro 1: ① Itachi (Sharingan) · ② Mangekyō do Itachi",
       "busca": "Kakashi naruto",
-      "falta": "Kakashi",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_110.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_073.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_060.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_073.jpg",
+      "faltaOk": true,
+      "pagina": 11,
+      "quadro": 1,
+      "legendas": [
+        "Itachi (Sharingan)",
+        "Mangekyō do Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 31,
       "cena": 3,
       "tempo": "",
       "trecho": "O Itachi podia terminar o serviço. Ele não termina. O Guy chega voando, e os dois simplesmente vão embora. Guarda isso. A gente volta.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Might Guy",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 11, quadro 2: ① Itachi (close) (repetida) · ② Itachi e Kisame · ③ Kisame ferido (repetida)",
       "busca": "Itachi Might Guy naruto",
-      "falta": "Itachi Might Guy",
+      "falta": "Might Guy chegando voando contra Itachi e Kisame",
       "titulo_cena": "CENA 3 · O DIA DO ENTERRO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_041.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_071.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_099.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg",
+      "faltaOk": false,
+      "pagina": 11,
+      "quadro": 2,
+      "legendas": [
+        "Itachi (close)",
+        "Itachi e Kisame",
+        "Kisame ferido"
+      ],
+      "ok": false
     },
     {
       "n": 32,
       "cena": 4,
       "tempo": "",
       "trecho": "Porque agora entra o segundo suspeito. O Jiraiya. O Itachi e o Kisame encontram o Naruto numa cidade fora da vila.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kisame",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 12, quadro 1: ① Jiraiya (repetida) · ② Itachi e Kisame (repetida)",
       "busca": "Itachi Kisame naruto",
-      "falta": "Itachi Kisame",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_101.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_101.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
+      "faltaOk": true,
+      "pagina": 12,
+      "quadro": 1,
+      "legendas": [
+        "Jiraiya",
+        "Itachi e Kisame"
+      ],
+      "ok": false
     },
     {
       "n": 33,
       "cena": 4,
       "tempo": "",
       "trecho": "Ele estava viajando com o Jiraiya pra buscar a Tsunade. E o Jiraiya, o grande guardião, o lendário Sannin...",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya Tsunade",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 12, quadro 2: ① Jiraiya e Naruto 12 anos · ② Jiraiya, Tsunade e Naruto 12 anos",
       "busca": "Jiraiya Tsunade naruto",
-      "falta": "Jiraiya Tsunade",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_088.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_086.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_083.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_088.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_086.jpg",
+      "faltaOk": true,
+      "pagina": 12,
+      "quadro": 2,
+      "legendas": [
+        "Jiraiya e Naruto 12 anos",
+        "Jiraiya, Tsunade e Naruto 12 anos"
+      ],
+      "ok": false
     },
     {
       "n": 34,
       "cena": 4,
       "tempo": "",
       "trecho": "estava ocupado com uma mulher bonita. Claro que estava. O homem tinha uma missão de vida e uma fraqueza de vida, e as duas andavam de mãos dadas.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya peeping woman",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 13, quadro 1: ① Jiraiya bravo (repetida) · ② Jiraiya e Tsunade",
       "busca": "Jiraiya peeping woman naruto",
-      "falta": "Jiraiya peeping woman",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_083.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_088.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_088.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_083.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
+      "faltaOk": true,
+      "pagina": 13,
+      "quadro": 1,
+      "legendas": [
+        "Jiraiya bravo",
+        "Jiraiya e Tsunade"
+      ],
+      "ok": false
     },
     {
       "n": 35,
       "cena": 4,
       "tempo": "",
       "trecho": "Só que a mulher era uma isca. O Naruto fica sozinho. Batem na porta.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto Jiraiya peeping woman",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 13, quadro 2: ① Naruto 12 anos e Tsunade",
       "busca": "Naruto Jiraiya peeping woman naruto",
-      "falta": "Naruto Jiraiya peeping woman",
+      "falta": "Naruto 12 anos abrindo a porta do hotel",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_086.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg",
+      "faltaOk": false,
+      "pagina": 13,
+      "quadro": 2,
+      "legendas": [
+        "Naruto 12 anos e Tsunade"
+      ],
+      "ok": false
     },
     {
       "n": 36,
       "cena": 4,
       "tempo": "",
       "trecho": "E quando ele abre... é o Itachi e o Kisame. O Sasuke aparece, cheio de ódio, e leva uma surra tão grande do irmão que dá até vergonha de assistir.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kisame",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 13, quadro 3: ① Itachi e Sasuke · ② Itachi e Sasuke (repetida) · ③ Itachi e Sasuke",
       "busca": "Itachi Kisame naruto",
-      "falta": "Itachi Kisame",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_069.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_072.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_062.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_064.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_069.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_069.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_072.jpg",
+      "faltaOk": true,
+      "pagina": 13,
+      "quadro": 3,
+      "legendas": [
+        "Itachi e Sasuke",
+        "Itachi e Sasuke",
+        "Itachi e Sasuke"
+      ],
+      "ok": false
     },
     {
       "n": 37,
       "cena": 4,
       "tempo": "",
       "trecho": "Aí o Jiraiya finalmente chega. E puto. Prende os dois dentro do estômago de um sapo gigante.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya giant toad Jiraiya",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 14, quadro 1: ① Jiraiya em cima do sapo · ② Jiraiya (repetida)",
       "busca": "Jiraiya giant toad Jiraiya naruto",
-      "falta": "Jiraiya giant toad Jiraiya",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_078.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
+      "faltaOk": true,
+      "pagina": 14,
+      "quadro": 1,
+      "legendas": [
+        "Jiraiya em cima do sapo",
+        "Jiraiya"
+      ],
+      "ok": false
     },
     {
       "n": 38,
       "cena": 4,
       "tempo": "",
       "trecho": "O Itachi abre um buraco com as chamas negras do Amaterasu. E foge.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Amaterasu black flames",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 14, quadro 2: ① Chamas negras (Amaterasu) · ② Olho do Itachi sangrando (Amaterasu) (repetida)",
       "busca": "Itachi Amaterasu black flames naruto",
-      "falta": "Itachi Amaterasu black flames",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_046.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_051.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_149.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_046.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 14,
+      "quadro": 2,
+      "legendas": [
+        "Chamas negras (Amaterasu)",
+        "Olho do Itachi sangrando (Amaterasu)"
+      ],
+      "ok": false
     },
     {
       "n": 39,
       "cena": 4,
       "tempo": "",
       "trecho": "Até o Kisame, que adorava uma briga, admite: o Jiraiya estava em outro nível.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Kisame Jiraiya",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 14, quadro 3: ① Kisame ferido (repetida) · ② Jiraiya (close) (repetida)",
       "busca": "Kisame Jiraiya naruto",
-      "falta": "Kisame Jiraiya",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_095.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_096.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_099.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_082.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_095.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_099.jpg",
+      "faltaOk": true,
+      "pagina": 14,
+      "quadro": 3,
+      "legendas": [
+        "Kisame ferido",
+        "Jiraiya (close)"
+      ],
+      "ok": false
     },
     {
       "n": 40,
       "cena": 4,
       "tempo": "",
       "trecho": "Então o motivo era o Jiraiya? Faz sentido. Mestre do Quarto Hokage, padrinho do Naruto, dono de uma rede de espiões atrás da Akatsuki.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 14, quadro 4: ① Jiraiya (repetida) · ② Naruto 12 anos treinando com o Jiraiya (repetida)",
       "busca": "Jiraiya Naruto naruto",
-      "falta": "Jiraiya Naruto",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg"
       ],
-      "status": "aprovada por você",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
       "faltaOk": true,
-      "ok": true
+      "ok": false,
+      "pagina": 14,
+      "quadro": 4,
+      "legendas": [
+        "Jiraiya",
+        "Naruto 12 anos treinando com o Jiraiya"
+      ]
     },
     {
       "n": 41,
       "cena": 4,
       "tempo": "",
       "trecho": "Mas aí vem o problema. Nessa época, a Akatsuki tinha Deidara, Sasori, Kakuzu, Hidan, o próprio Pain.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Pain Deidara",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 15, quadro 1: ① Sasori (Hiruko) e Deidara (repetida) · ② Asuma contra o Hidan · ③ Pain",
       "busca": "Pain Deidara naruto",
-      "falta": "Pain Deidara",
+      "falta": "Kakuzu e Hidan (dupla zumbi)",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_122.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_123.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_125.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_103.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_123.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_122.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
+      "faltaOk": false,
+      "pagina": 15,
+      "quadro": 1,
+      "legendas": [
+        "Sasori (Hiruko) e Deidara",
+        "Asuma contra o Hidan",
+        "Pain"
+      ],
+      "ok": false
     },
     {
       "n": 42,
       "cena": 4,
       "tempo": "",
       "trecho": "Se o Jiraiya fosse o único obstáculo, era só mandar quatro em vez de dois.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 15, quadro 2: ① Jiraiya (repetida)",
       "busca": "Jiraiya naruto",
-      "falta": "Jiraiya",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_082.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 15,
+      "quadro": 2,
+      "legendas": [
+        "Jiraiya"
+      ],
+      "ok": false
     },
     {
       "n": 43,
       "cena": 4,
       "tempo": "",
       "trecho": "E ninguém mandou. Ou seja: a Akatsuki não estava nem tentando direito. E quando uma organização dessas não tenta direito...",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 15, quadro 3: ① Os seis Pains (repetida) · ② Os seis Pains (repetida)",
       "busca": "Akatsuki naruto",
-      "falta": "Akatsuki",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
+      "faltaOk": true,
+      "pagina": 15,
+      "quadro": 3,
+      "legendas": [
+        "Os seis Pains",
+        "Os seis Pains"
+      ],
+      "ok": false
     },
     {
       "n": 44,
       "cena": 4,
       "tempo": "",
       "trecho": "é porque alguém ali dentro não quer que dê certo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 16, quadro 1: ① Obito mascarado (Rinnegan) (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg",
+      "faltaOk": true,
+      "pagina": 16,
+      "quadro": 1,
+      "legendas": [
+        "Obito mascarado (Rinnegan)"
+      ],
+      "ok": false
     },
     {
       "n": 45,
@@ -905,17 +1148,23 @@
       "tempo": "",
       "trecho": "E pra entender quem, a gente precisa voltar uns anos. Pra noite mais escura da história de Konoha.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Konoha Naruto",
+      "midia": "📖 MANGÁ pág. 17, quadro 1: ① Clã Uchiha · ② Família Uchiha (Fugaku, Mikoto, Itachi, Sasuke)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_145.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_146.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_053.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_145.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 17,
+      "quadro": 1,
+      "legendas": [
+        "Clã Uchiha",
+        "Família Uchiha (Fugaku, Mikoto, Itachi, Sasuke)"
+      ],
+      "ok": false
     },
     {
       "n": 46,
@@ -923,18 +1172,23 @@
       "tempo": "",
       "trecho": "O clã Uchiha estava planejando um golpe contra a vila. E o Itachi era o espião de Konoha dentro da própria família.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Itachi",
+      "midia": "📖 MANGÁ pág. 17, quadro 2: ① Itachi e Fugaku · ② Uchiha",
       "busca": "Itachi naruto",
-      "falta": "Itachi",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_147.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_148.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_053.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_148.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_147.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 17,
+      "quadro": 2,
+      "legendas": [
+        "Itachi e Fugaku",
+        "Uchiha"
+      ],
+      "ok": false
     },
     {
       "n": 47,
@@ -942,18 +1196,23 @@
       "tempo": "",
       "trecho": "Quando a guerra civil ficou inevitável, a ordem veio de cima: acabar com o clã.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Konoha Naruto",
+      "midia": "📖 MANGÁ pág. 17, quadro 3: ① Danzō com os conselheiros (sua imagem) (repetida) · ② Hiruzen e Danzō",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_054.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg"
       ],
-      "status": "imagem sua recebida",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg",
       "faltaOk": true,
-      "ok": true
+      "ok": false,
+      "pagina": 17,
+      "quadro": 3,
+      "legendas": [
+        "Danzō com os conselheiros (sua imagem)",
+        "Hiruzen e Danzō"
+      ]
     },
     {
       "n": 48,
@@ -961,18 +1220,23 @@
       "tempo": "",
       "trecho": "O Itachi aceitou. Mas não fez sozinho. Ele procurou um mascarado que dizia ser Madara Uchiha.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Itachi Madara",
+      "midia": "📖 MANGÁ pág. 17, quadro 4: ① Danzō com os conselheiros (sua imagem) · ② Obito mascarado e Itachi (repetida)",
       "busca": "Itachi Madara naruto",
-      "falta": "Itachi Madara",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena48_83076_1000630900.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg"
       ],
-      "status": "imagem sua recebida",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena48_83076_1000630900.jpg",
       "faltaOk": true,
-      "ok": true
+      "ok": false,
+      "pagina": 17,
+      "quadro": 4,
+      "legendas": [
+        "Danzō com os conselheiros (sua imagem)",
+        "Obito mascarado e Itachi"
+      ]
     },
     {
       "n": 49,
@@ -980,17 +1244,21 @@
       "tempo": "",
       "trecho": "Hoje a gente sabe que era o Obito. E os dois fecharam um acordo.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Obito mask Itachi masked man Obito",
+      "midia": "📖 MANGÁ pág. 18, quadro 1: ① Obito (Sharingan)",
       "busca": "Obito mask Itachi masked man Obito naruto",
-      "falta": "Obito mask Itachi masked man Obito",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_117.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_117.jpg",
+      "faltaOk": true,
+      "pagina": 18,
+      "quadro": 1,
+      "legendas": [
+        "Obito (Sharingan)"
+      ],
+      "ok": false
     },
     {
       "n": 50,
@@ -998,17 +1266,23 @@
       "tempo": "",
       "trecho": "Eu te ajudo a se vingar dos Uchiha. Em troca, você deixa Konoha em paz.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Konoha Naruto",
+      "midia": "📖 MANGÁ pág. 18, quadro 2: ① Obito (repetida) · ② Massacre Uchiha",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_055.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_066.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_054.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_055.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg",
+      "faltaOk": true,
+      "pagina": 18,
+      "quadro": 2,
+      "legendas": [
+        "Obito",
+        "Massacre Uchiha"
+      ],
+      "ok": false
     },
     {
       "n": 51,
@@ -1016,18 +1290,23 @@
       "tempo": "",
       "trecho": "Depois do massacre, só sobrou um Uchiha na vila. O Sasuke. O Itachi pediu pro Hiruzen proteger o irmão.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Itachi Hiruzen Sarutobi Uchiha clan massacre Itachi",
+      "midia": "📖 MANGÁ pág. 18, quadro 3: ① Itachi carrega o Sasuke pequeno · ② Casa dos Uchiha",
       "busca": "Itachi Hiruzen Sarutobi Uchiha clan massacre Itachi naruto",
-      "falta": "Itachi Hiruzen Sarutobi Uchiha clan massacre Itachi",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_105.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_107.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_075.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_062.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_066.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_105.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_062.jpg",
+      "faltaOk": true,
+      "pagina": 18,
+      "quadro": 3,
+      "legendas": [
+        "Itachi carrega o Sasuke pequeno",
+        "Casa dos Uchiha"
+      ],
+      "ok": false
     },
     {
       "n": 52,
@@ -1035,18 +1314,22 @@
       "tempo": "",
       "trecho": "E deixou um recado pro Danzō, o velho mais desconfiado de Konoha: se alguém encostar no Sasuke, todos os segredos da vila vão parar nas mãos de outras nações.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Sasuke Danzo",
+      "midia": "📖 MANGÁ pág. 19, quadro 1: ① Danzō e conselheiros à noite",
       "busca": "Sasuke Danzo naruto",
-      "falta": "Sasuke Danzo",
+      "falta": "Danzō (Raiz, de bandagens)",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_041.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "falta imagem",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
-      "faltaOk": true
+      "faltaOk": false,
+      "pagina": 19,
+      "quadro": 1,
+      "legendas": [
+        "Danzō e conselheiros à noite"
+      ],
+      "ok": false
     },
     {
       "n": 53,
@@ -1054,17 +1337,21 @@
       "tempo": "",
       "trecho": "E aí ele vestiu a capa da Akatsuki. Criminoso por fora. Vigia por dentro.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Akatsuki Akatsuki cloak",
+      "midia": "📖 MANGÁ pág. 19, quadro 2: ① Itachi doente (repetida)",
       "busca": "Akatsuki Akatsuki cloak naruto",
-      "falta": "Akatsuki Akatsuki cloak",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg",
+      "faltaOk": true,
+      "pagina": 19,
+      "quadro": 2,
+      "legendas": [
+        "Itachi doente"
+      ],
+      "ok": false
     },
     {
       "n": 54,
@@ -1072,17 +1359,21 @@
       "tempo": "",
       "trecho": "Agora volta pra primeira coisa estranha. O Hiruzen, a única garantia do Sasuke lá dentro, morre.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Hiruzen Sarutobi Sasuke",
+      "midia": "📖 MANGÁ pág. 20, quadro 1: ① Hiruzen morrendo (repetida)",
       "busca": "Hiruzen Sarutobi Sasuke naruto",
-      "falta": "Hiruzen Sarutobi Sasuke",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_034.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_034.jpg",
+      "faltaOk": true,
+      "pagina": 20,
+      "quadro": 1,
+      "legendas": [
+        "Hiruzen morrendo"
+      ],
+      "ok": false
     },
     {
       "n": 55,
@@ -1090,17 +1381,21 @@
       "tempo": "",
       "trecho": "E poucos dias depois, o Itachi aparece em Konoha. Em plena luz do dia.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Itachi",
+      "midia": "📖 MANGÁ pág. 20, quadro 2: ① Itachi e Kisame chegando",
       "busca": "Itachi naruto",
-      "falta": "Itachi",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg",
+      "faltaOk": true,
+      "pagina": 20,
+      "quadro": 2,
+      "legendas": [
+        "Itachi e Kisame chegando"
+      ],
+      "ok": false
     },
     {
       "n": 56,
@@ -1108,18 +1403,23 @@
       "tempo": "",
       "trecho": "Deixando todo mundo ver. Ele não foi só caçar a Nove-Caudas. Foi mandar um recado pro Danzō: eu tô vivo, velho.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Danzo Nine-Tails Kurama",
+      "midia": "📖 MANGÁ pág. 20, quadro 3: ① Itachi cansado (repetida) · ② Olho do Itachi (repetida)",
       "busca": "Danzo Nine-Tails Kurama naruto",
-      "falta": "Danzo Nine-Tails Kurama",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_017.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_020.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_074.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
+      "faltaOk": true,
+      "pagina": 20,
+      "quadro": 3,
+      "legendas": [
+        "Itachi cansado",
+        "Olho do Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 57,
@@ -1127,17 +1427,21 @@
       "tempo": "",
       "trecho": "E o nosso acordo continua valendo. A missão de pegar o Naruto era a desculpa perfeita.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Naruto Itachi masked man Obito",
+      "midia": "📖 MANGÁ pág. 21, quadro 1: ① Itachi e Kisame (repetida)",
       "busca": "Naruto Itachi masked man Obito naruto",
-      "falta": "Naruto Itachi masked man Obito",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_089.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_111.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_089.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg",
+      "faltaOk": true,
+      "pagina": 21,
+      "quadro": 1,
+      "legendas": [
+        "Itachi e Kisame"
+      ],
+      "ok": false
     },
     {
       "n": 58,
@@ -1145,220 +1449,272 @@
       "tempo": "",
       "trecho": "A Akatsuki aceitava. E ninguém desconfiava.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Akatsuki",
+      "midia": "📖 MANGÁ pág. 21, quadro 2: ① Akatsuki (membros principais) (repetida)",
       "busca": "Akatsuki naruto",
-      "falta": "Akatsuki",
       "titulo_cena": "CENA 5 · A NOITE DO MASSACRE E O ACORDO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
+      "faltaOk": true,
+      "pagina": 21,
+      "quadro": 2,
+      "legendas": [
+        "Akatsuki (membros principais)"
+      ],
+      "ok": false
     },
     {
       "n": 59,
       "cena": 6,
       "tempo": "",
       "trecho": "Mas espera. Se o Itachi protegia Konoha... o Obito sabia disso? E se sabia, por que diabos deixava ele ali dentro?",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Obito mask",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 22, quadro 1: ① Obito · ② Itachi de capa (repetida)",
       "busca": "Itachi Obito mask naruto",
-      "falta": "Itachi Obito mask",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_113.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_113.jpg",
+      "faltaOk": true,
+      "pagina": 22,
+      "quadro": 1,
+      "legendas": [
+        "Obito",
+        "Itachi de capa"
+      ],
+      "ok": false
     },
     {
       "n": 60,
       "cena": 6,
       "tempo": "",
       "trecho": "Porque o Obito precisava de três coisas: tempo, gente forte e silêncio. O plano dele era gigante.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Obito mask",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 22, quadro 2: ① Tobi (máscara laranja) (repetida)",
       "busca": "Obito mask naruto",
-      "falta": "Obito mask",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_115.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_115.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg",
+      "faltaOk": true,
+      "pagina": 22,
+      "quadro": 2,
+      "legendas": [
+        "Tobi (máscara laranja)"
+      ],
+      "ok": false
     },
     {
       "n": 61,
       "cena": 6,
       "tempo": "",
       "trecho": "Juntar as nove bestas, reviver a Dez-Caudas e prender o mundo inteiro num sonho eterno.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 22, quadro 3: ① Estátua Gedo Mazo (repetida) · ② Kurama",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_025.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_028.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
+      "faltaOk": true,
+      "pagina": 22,
+      "quadro": 3,
+      "legendas": [
+        "Estátua Gedo Mazo",
+        "Kurama"
+      ],
+      "ok": false
     },
     {
       "n": 62,
       "cena": 6,
       "tempo": "",
       "trecho": "Pra isso, a Akatsuki tinha que parecer o que todo mundo achava: um grupo de mercenários caros, que até vila contratava pra fazer trabalho sujo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 23, quadro 1: ① Akatsuki (membros principais) (repetida) · ② Sasori (Hiruko) e Deidara (repetida)",
       "busca": "Akatsuki naruto",
-      "falta": "Akatsuki",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_124.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+      "faltaOk": true,
+      "pagina": 23,
+      "quadro": 1,
+      "legendas": [
+        "Akatsuki (membros principais)",
+        "Sasori (Hiruko) e Deidara"
+      ],
+      "ok": false
     },
     {
       "n": 63,
       "cena": 6,
       "tempo": "",
       "trecho": "Agora imagina esse grupo invadindo a vila mais forte do mundo logo no começo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 23, quadro 2: ① Konoha com o rosto dos Hokages (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 23,
+      "quadro": 2,
+      "legendas": [
+        "Konoha com o rosto dos Hokages"
+      ],
+      "ok": false
     },
     {
       "n": 64,
       "cena": 6,
       "tempo": "",
       "trecho": "Não ia parecer serviço de mercenário. Ia parecer declaração de guerra. E guerra une as nações.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 24, quadro 1: ① Konoha com Kakashi e time 7 (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 24,
+      "quadro": 1,
+      "legendas": [
+        "Konoha com Kakashi e time 7"
+      ],
+      "ok": false
     },
     {
       "n": 65,
       "cena": 6,
       "tempo": "",
       "trecho": "E nações unidas era a última coisa que o Obito queria. Ele nunca diz isso com todas as letras.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Obito mask",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 24, quadro 2: ① Obito mascarado (Rinnegan) (repetida)",
       "busca": "Obito mask naruto",
-      "falta": "Obito mask",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg",
+      "faltaOk": true,
+      "pagina": 24,
+      "quadro": 2,
+      "legendas": [
+        "Obito mascarado (Rinnegan)"
+      ],
+      "ok": false
     },
     {
       "n": 66,
       "cena": 6,
       "tempo": "",
       "trecho": "Mas olha o que aconteceu quando a Akatsuki finalmente mostrou a cara: os cinco Kages sentaram na mesma mesa e formaram a primeira aliança da história.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Five Kage Summit Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 24, quadro 3: ① Akatsuki (membros principais) (repetida)",
       "busca": "Five Kage Summit Akatsuki naruto",
-      "falta": "Five Kage Summit Akatsuki",
+      "falta": "Cúpula dos cinco Kages na mesma mesa",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+      "faltaOk": false,
+      "pagina": 24,
+      "quadro": 3,
+      "legendas": [
+        "Akatsuki (membros principais)"
+      ],
+      "ok": false
     },
     {
       "n": 67,
       "cena": 6,
       "tempo": "",
       "trecho": "Se eles tinham medo disso... tinham razão. E o Itachi, pro Obito, era aquele funcionário que você não pode demitir.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Obito mask",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 24, quadro 4: ① Obito mascarado e Itachi (repetida)",
       "busca": "Itachi Obito mask naruto",
-      "falta": "Itachi Obito mask",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_048.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_048.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
+      "faltaOk": true,
+      "pagina": 24,
+      "quadro": 4,
+      "legendas": [
+        "Obito mascarado e Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 68,
       "cena": 6,
       "tempo": "",
       "trecho": "Forte demais pra perder. Perigoso demais pra confiar. Ele sabia segredos, tinha um olho que bota qualquer um num pesadelo, e um acordo pra proteger Konoha.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Shisui eye Kotoamatsukami Itachi masked man Obito",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 25, quadro 1: ① Mangekyō do Itachi · ② Itachi (repetida)",
       "busca": "Shisui eye Kotoamatsukami Itachi masked man Obito naruto",
-      "falta": "Shisui eye Kotoamatsukami Itachi masked man Obito",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_043.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_060.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_061.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_061.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_043.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_061.jpg",
+      "faltaOk": true,
+      "pagina": 25,
+      "quadro": 1,
+      "legendas": [
+        "Mangekyō do Itachi",
+        "Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 69,
       "cena": 6,
       "tempo": "",
       "trecho": "Romper esse acordo era cutucar um Uchiha que não tinha mais nada a perder.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi masked man Obito",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 25, quadro 2: ① Itachi e Sasuke na última luta (repetida)",
       "busca": "Itachi masked man Obito naruto",
-      "falta": "Itachi masked man Obito",
       "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_067.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_068.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_064.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_067.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_064.jpg",
+      "faltaOk": true,
+      "pagina": 25,
+      "quadro": 2,
+      "legendas": [
+        "Itachi e Sasuke na última luta"
+      ],
+      "ok": false
     },
     {
       "n": 70,
@@ -1366,18 +1722,21 @@
       "tempo": "",
       "trecho": "E agora a segunda coisa estranha. O presente. Anos depois, o Itachi encontra o Naruto de novo.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Itachi Naruto",
+      "midia": "📖 MANGÁ pág. 26, quadro 1: ① Naruto encontra o Itachi (repetida)",
       "busca": "Itachi Naruto naruto",
-      "falta": "Itachi Naruto",
       "titulo_cena": "CENA 7 · O CORVO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_008.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_065.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_065.jpg",
+      "faltaOk": true,
+      "pagina": 26,
+      "quadro": 1,
+      "legendas": [
+        "Naruto encontra o Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 71,
@@ -1385,17 +1744,21 @@
       "tempo": "",
       "trecho": "Sozinho. De novo, a captura estava ali, de bandeja. E o que ele faz?",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Konoha Naruto",
+      "midia": "📖 MANGÁ pág. 26, quadro 2: ① Corvos do Itachi",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 7 · O CORVO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_150.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_150.jpg",
+      "faltaOk": true,
+      "pagina": 26,
+      "quadro": 2,
+      "legendas": [
+        "Corvos do Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 72,
@@ -1403,18 +1766,23 @@
       "tempo": "",
       "trecho": "Enfia um corvo na boca do Naruto. Sim. Um corvo. Na boca. O Naruto deve ter pensado que era o pior lanche da vida dele.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Naruto Itachi crow Naruto",
+      "midia": "📖 MANGÁ pág. 27, quadro 1: ① Corvo com Sharingan (repetida) · ② Corvos",
       "busca": "Naruto Itachi crow Naruto naruto",
-      "falta": "Naruto Itachi crow Naruto",
       "titulo_cena": "CENA 7 · O CORVO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_141.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_142.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_151.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg",
+      "faltaOk": true,
+      "pagina": 27,
+      "quadro": 1,
+      "legendas": [
+        "Corvo com Sharingan",
+        "Corvos"
+      ],
+      "ok": false
     },
     {
       "n": 73,
@@ -1422,17 +1790,23 @@
       "tempo": "",
       "trecho": "Só que dentro desse corvo estava o olho do Shisui, com o Kotoamatsukami.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Shisui Itachi crow Naruto Shisui eye Kotoamatsukami",
+      "midia": "📖 MANGÁ pág. 27, quadro 2: ① Shisui e o corvo · ② Olho do Shisui (Kotoamatsukami)",
       "busca": "Shisui Itachi crow Naruto Shisui eye Kotoamatsukami naruto",
-      "falta": "Shisui Itachi crow Naruto Shisui eye Kotoamatsukami",
       "titulo_cena": "CENA 7 · O CORVO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_143.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_144.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_143.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_143.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg",
+      "faltaOk": true,
+      "pagina": 27,
+      "quadro": 2,
+      "legendas": [
+        "Shisui e o corvo",
+        "Olho do Shisui (Kotoamatsukami)"
+      ],
+      "ok": false
     },
     {
       "n": 74,
@@ -1440,17 +1814,21 @@
       "tempo": "",
       "trecho": "Um genjutsu capaz de mudar a vontade de alguém sem a pessoa perceber.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Akatsuki cloak",
+      "midia": "📖 MANGÁ pág. 27, quadro 3: ① Shisui",
       "busca": "Akatsuki cloak naruto",
-      "falta": "Akatsuki cloak",
       "titulo_cena": "CENA 7 · O CORVO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_150.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_141.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_150.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_141.jpg",
+      "faltaOk": true,
+      "pagina": 27,
+      "quadro": 3,
+      "legendas": [
+        "Shisui"
+      ],
+      "ok": false
     },
     {
       "n": 75,
@@ -1458,92 +1836,115 @@
       "tempo": "",
       "trecho": "E a ordem guardada nele era uma só: proteger Konoha. O caçador entregou uma arma pra presa.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): Konoha Naruto",
+      "midia": "📖 MANGÁ pág. 28, quadro 1: ① Shisui · ② Itachi, Shisui e o corvo",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 7 · O CORVO",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_144.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_142.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_144.jpg",
+      "faltaOk": true,
+      "pagina": 28,
+      "quadro": 1,
+      "legendas": [
+        "Shisui",
+        "Itachi, Shisui e o corvo"
+      ],
+      "ok": false
     },
     {
       "n": 76,
       "cena": 8,
       "tempo": "",
       "trecho": "Então o Itachi era o herói secreto que segurou tudo sozinho? Calma. Ele não sabotou a organização.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 29, quadro 1: ① Itachi segura o Sasuke",
       "busca": "Itachi naruto",
-      "falta": "Itachi",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_044.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_041.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_041.jpg",
+      "faltaOk": true,
+      "pagina": 29,
+      "quadro": 1,
+      "legendas": [
+        "Itachi segura o Sasuke"
+      ],
+      "ok": false
     },
     {
       "n": 77,
       "cena": 8,
       "tempo": "",
       "trecho": "Não destruiu a Akatsuki. Estava doente, quase cego, e tinha uma prioridade acima de qualquer coisa: morrer pelas mãos do Sasuke.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Sasuke Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 29, quadro 2: ① Itachi cansado (repetida) · ② Itachi doente (repetida)",
       "busca": "Sasuke Akatsuki naruto",
-      "falta": "Sasuke Akatsuki",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_069.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_072.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_062.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_069.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
+      "faltaOk": true,
+      "pagina": 29,
+      "quadro": 2,
+      "legendas": [
+        "Itachi cansado",
+        "Itachi doente"
+      ],
+      "ok": false
     },
     {
       "n": 78,
       "cena": 8,
       "tempo": "",
       "trecho": "Ele não era um muro. Era um freio. E o que acontece com um carro quando o freio some?",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 29, quadro 3: ① Olho do Itachi (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_074.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_074.jpg",
+      "faltaOk": true,
+      "pagina": 29,
+      "quadro": 3,
+      "legendas": [
+        "Olho do Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 79,
       "cena": 8,
       "tempo": "",
       "trecho": "O Jiraiya vai sozinho investigar o Pain, na Vila da Chuva. E descobre o segredo dele.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya Pain",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 30, quadro 1: ① Vila da Chuva · ② Jiraiya contra o Pain",
       "busca": "Jiraiya Pain naruto",
-      "falta": "Jiraiya Pain",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_127.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_128.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_132.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_127.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg",
+      "faltaOk": true,
+      "pagina": 30,
+      "quadro": 1,
+      "legendas": [
+        "Vila da Chuva",
+        "Jiraiya contra o Pain"
+      ],
+      "ok": false
     },
     {
       "n": 80,
@@ -1551,502 +1952,637 @@
       "tempo": "",
       "trecho": "Mas não volta pra contar. Morre no fundo de um lago, escrevendo a última pista nas costas de um sapo.",
       "tipo": "manga",
-      "midia": "📖 PÁGINA DE MANGÁ (2-4 quadros): giant toad Jiraiya Jiraiya dying Pain",
+      "midia": "📖 MANGÁ pág. 30, quadro 2: ① Pain derrota o Jiraiya · ② Código do Jiraiya nas costas do sapo",
       "busca": "giant toad Jiraiya Jiraiya dying Pain naruto",
-      "falta": "giant toad Jiraiya Jiraiya dying Pain",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_079.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_092.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_091.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_126.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_077.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_079.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_126.jpg",
+      "faltaOk": true,
+      "pagina": 30,
+      "quadro": 2,
+      "legendas": [
+        "Pain derrota o Jiraiya",
+        "Código do Jiraiya nas costas do sapo"
+      ],
+      "ok": false
     },
     {
       "n": 81,
       "cena": 8,
       "tempo": "",
       "trecho": "Pouco tempo depois, o Sasuke e o Itachi lutam. E o Itachi morre.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Sasuke",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 31, quadro 1: ① Itachi e Sasuke (mangá colorido) · ② Itachi e Sasuke na última luta (repetida)",
       "busca": "Itachi Sasuke naruto",
-      "falta": "Itachi Sasuke",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_064.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_075.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_075.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_064.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_064.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_075.jpg",
+      "faltaOk": true,
+      "pagina": 31,
+      "quadro": 1,
+      "legendas": [
+        "Itachi e Sasuke (mangá colorido)",
+        "Itachi e Sasuke na última luta"
+      ],
+      "ok": false
     },
     {
       "n": 82,
       "cena": 8,
       "tempo": "",
       "trecho": "Mas antes, ele deixa uma última armadilha: o Amaterasu escondido no olho do Sasuke, pronto pra disparar se o Obito chegasse perto.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Sasuke Obito mask Amaterasu black flames Shisui eye Kotoamatsukami",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 31, quadro 2: ① Olho do Itachi sangrando (Amaterasu) (repetida) · ② Itachi e Sasuke (repetida)",
       "busca": "Sasuke Obito mask Amaterasu black flames Shisui eye Kotoamatsukami naruto",
-      "falta": "Sasuke Obito mask Amaterasu black flames Shisui eye Kotoamatsukami",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_149.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_119.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_120.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_149.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 31,
+      "quadro": 2,
+      "legendas": [
+        "Olho do Itachi sangrando (Amaterasu)",
+        "Itachi e Sasuke"
+      ],
+      "ok": false
     },
     {
       "n": 83,
       "cena": 8,
       "tempo": "",
       "trecho": "O Obito chega perto. Pega fogo. E sobrevive. Esse filho da mãe sobrevive a tudo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Obito mask",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 31, quadro 3: ① Obito (repetida)",
       "busca": "Obito mask naruto",
-      "falta": "Obito mask",
       "titulo_cena": "CENA 8 · O FREIO SOME",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_117.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_117.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg",
+      "faltaOk": true,
+      "pagina": 31,
+      "quadro": 3,
+      "legendas": [
+        "Obito"
+      ],
+      "ok": false
     },
     {
       "n": 84,
       "cena": 9,
       "tempo": "",
       "trecho": "E aí faz exatamente o que o Itachi passou a vida evitando. Conta a verdade pro Sasuke.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Sasuke",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 32, quadro 1: ① Itachi toca a testa do Sasuke",
       "busca": "Itachi Sasuke naruto",
-      "falta": "Itachi Sasuke",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_048.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_067.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_048.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_067.jpg",
+      "faltaOk": true,
+      "pagina": 32,
+      "quadro": 1,
+      "legendas": [
+        "Itachi toca a testa do Sasuke"
+      ],
+      "ok": false
     },
     {
       "n": 85,
       "cena": 9,
       "tempo": "",
       "trecho": "O massacre, a ordem da vila, o sacrifício. E o Sasuke, que já tinha perdido tudo, ganha um novo alvo: Konoha.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Sasuke Uchiha clan massacre Itachi",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 32, quadro 2: ① Noite do massacre (repetida)",
       "busca": "Sasuke Uchiha clan massacre Itachi naruto",
-      "falta": "Sasuke Uchiha clan massacre Itachi",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_145.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_146.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_147.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_146.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_145.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_146.jpg",
+      "faltaOk": true,
+      "pagina": 32,
+      "quadro": 2,
+      "legendas": [
+        "Noite do massacre"
+      ],
+      "ok": false
     },
     {
       "n": 86,
       "cena": 9,
       "tempo": "",
       "trecho": "E chega a terceira coisa estranha. O Pain entra em Konoha atrás do Naruto.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto Pain",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 32, quadro 3: ① Pain · ② Pain e Naruto",
       "busca": "Naruto Pain naruto",
-      "falta": "Naruto Pain",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_134.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_136.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_122.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_128.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_134.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_122.jpg",
+      "faltaOk": true,
+      "pagina": 32,
+      "quadro": 3,
+      "legendas": [
+        "Pain",
+        "Pain e Naruto"
+      ],
+      "ok": false
     },
     {
       "n": 87,
       "cena": 9,
       "tempo": "",
       "trecho": "Que nem estava lá. Tava treinando com uns sapos no meio do mato.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: giant toad Jiraiya",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 33, quadro 1: ① Naruto e Fukasaku (treino com os sapos) · ② Fukasaku",
       "busca": "giant toad Jiraiya naruto",
-      "falta": "giant toad Jiraiya",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_078.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_079.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_078.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 33,
+      "quadro": 1,
+      "legendas": [
+        "Naruto e Fukasaku (treino com os sapos)",
+        "Fukasaku"
+      ],
+      "ok": false
     },
     {
       "n": 88,
       "cena": 9,
       "tempo": "",
       "trecho": "O Pain pergunta, ameaça, ninguém entrega. E aí ele sobe ao céu e solta o Shinra Tensei.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Pain Pain Shinra Tensei Konoha crater",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 33, quadro 2: ① Pain · ② Shinra Tensei: impacto",
       "busca": "Pain Pain Shinra Tensei Konoha crater naruto",
-      "falta": "Pain Pain Shinra Tensei Konoha crater",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_139.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_138.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_127.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_124.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_139.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_127.jpg",
+      "faltaOk": true,
+      "pagina": 33,
+      "quadro": 2,
+      "legendas": [
+        "Pain",
+        "Shinra Tensei: impacto"
+      ],
+      "ok": false
     },
     {
       "n": 89,
       "cena": 9,
       "tempo": "",
       "trecho": "Konoha, que ficou de pé durante anos... vira uma cratera em segundos. Mas atenção, porque aqui todo mundo erra.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha crater Pain",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 34, quadro 1: ① Pain sobre Konoha destruída · ② Konoha virou cratera (repetida)",
       "busca": "Konoha crater Pain naruto",
-      "falta": "Konoha crater Pain",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_124.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 34,
+      "quadro": 1,
+      "legendas": [
+        "Pain sobre Konoha destruída",
+        "Konoha virou cratera"
+      ],
+      "ok": false
     },
     {
       "n": 90,
       "cena": 9,
       "tempo": "",
       "trecho": "O Pain não atacou porque o Itachi morreu. A missão de pegar a Nove-Caudas já estava com ele antes.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Pain Nine-Tails Kurama",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 34, quadro 2: ① Pain",
       "busca": "Itachi Pain Nine-Tails Kurama naruto",
-      "falta": "Itachi Pain Nine-Tails Kurama",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_028.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_134.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_134.jpg",
+      "faltaOk": true,
+      "pagina": 34,
+      "quadro": 2,
+      "legendas": [
+        "Pain"
+      ],
+      "ok": false
     },
     {
       "n": 91,
       "cena": 9,
       "tempo": "",
       "trecho": "E ele tinha um ódio só dele por Konoha: a guerra que destruiu a infância dele, e a morte do Yahiko, com o Danzō metido no meio.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Danzo Yahiko",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 34, quadro 3: ① Nagato · ② Pain",
       "busca": "Danzo Yahiko naruto",
-      "falta": "Danzo Yahiko",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena48_83076_1000630900.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_139.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_136.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena48_83076_1000630900.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_139.jpg",
+      "faltaOk": true,
+      "pagina": 34,
+      "quadro": 3,
+      "legendas": [
+        "Nagato",
+        "Pain"
+      ],
+      "ok": false
     },
     {
       "n": 92,
       "cena": 9,
       "tempo": "",
       "trecho": "De novo o Danzō. Esse velho tava em todo lugar que deu merda.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Danzo",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 35, quadro 1: ① Danzō com os conselheiros (sua imagem) (repetida)",
       "busca": "Danzo naruto",
-      "falta": "Danzo",
+      "falta": "Danzō",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena48_83076_1000630900.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
-      "faltaOk": true
+      "status": "falta imagem",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg",
+      "faltaOk": false,
+      "pagina": 35,
+      "quadro": 1,
+      "legendas": [
+        "Danzō com os conselheiros (sua imagem)"
+      ],
+      "ok": false
     },
     {
       "n": 93,
       "cena": 9,
       "tempo": "",
       "trecho": "Então, se o Itachi e o Jiraiya estivessem vivos, o ataque acontecia? Eu acho que talvez sim.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Jiraiya",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 35, quadro 2: ① Jiraiya (repetida) · ② Itachi (repetida)",
       "busca": "Itachi Jiraiya naruto",
-      "falta": "Itachi Jiraiya",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
+      "faltaOk": true,
+      "pagina": 35,
+      "quadro": 2,
+      "legendas": [
+        "Jiraiya",
+        "Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 94,
       "cena": 9,
       "tempo": "",
       "trecho": "Mas não daquele jeito. Com o Jiraiya vivo, o segredo do Pain já ia ter chegado em Konoha.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya Pain",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 35, quadro 3: ① Jiraiya bravo (repetida)",
       "busca": "Jiraiya Pain naruto",
-      "falta": "Jiraiya Pain",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
+      "faltaOk": true,
+      "pagina": 35,
+      "quadro": 3,
+      "legendas": [
+        "Jiraiya bravo"
+      ],
+      "ok": false
     },
     {
       "n": 95,
       "cena": 9,
       "tempo": "",
       "trecho": "E com o Itachi vivo, o Obito ia ter um Uchiha furioso dentro de casa no dia em que a vila do acordo virasse pó.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Obito mask Itachi masked man Obito",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 35, quadro 4: ① Obito (repetida) · ② Itachi (repetida)",
       "busca": "Itachi Obito mask Itachi masked man Obito naruto",
-      "falta": "Itachi Obito mask Itachi masked man Obito",
       "titulo_cena": "CENA 9 · KONOHA VIRA CRATERA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_113.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_115.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_047.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_113.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_116.jpg",
+      "faltaOk": true,
+      "pagina": 35,
+      "quadro": 4,
+      "legendas": [
+        "Obito",
+        "Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 96,
       "cena": 10,
       "tempo": "",
       "trecho": "Agora junta as três coisas estranhas. O Kakashi caído e o Itachi indo embora.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Kakashi",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 36, quadro 1: ① Itachi e Kakashi (Sharingan) (repetida) · ② Kakashi no funeral (repetida)",
       "busca": "Itachi Kakashi naruto",
-      "falta": "Itachi Kakashi",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_110.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_039.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 36,
+      "quadro": 1,
+      "legendas": [
+        "Itachi e Kakashi (Sharingan)",
+        "Kakashi no funeral"
+      ],
+      "ok": false
     },
     {
       "n": 97,
       "cena": 10,
       "tempo": "",
       "trecho": "O corvo dado de presente. E a vila que só caiu depois que ele morreu.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi crow Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 36, quadro 2: ① Corvo com Sharingan (repetida) · ② Konoha virou cratera (repetida)",
       "busca": "Itachi crow Naruto naruto",
-      "falta": "Itachi crow Naruto",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_151.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_151.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg",
+      "faltaOk": true,
+      "pagina": 36,
+      "quadro": 2,
+      "legendas": [
+        "Corvo com Sharingan",
+        "Konoha virou cratera"
+      ],
+      "ok": false
     },
     {
       "n": 98,
       "cena": 10,
       "tempo": "",
       "trecho": "As três apontam pro mesmo lugar. Mas ele não estava sozinho. A estátua dizia \"depois\".",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Gedo Statue",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 36, quadro 3: ① Estátua Gedo Mazo (repetida)",
       "busca": "Gedo Statue naruto",
-      "falta": "Gedo Statue",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
+      "faltaOk": true,
+      "pagina": 36,
+      "quadro": 3,
+      "legendas": [
+        "Estátua Gedo Mazo"
+      ],
+      "ok": false
     },
     {
       "n": 99,
       "cena": 10,
       "tempo": "",
       "trecho": "O mundo dizia \"cuidado\". O Jiraiya dizia \"nem tenta\". E um homem de capa preta, lá dentro, dizia baixinho: \"aqui não\".",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Jiraiya Akatsuki cloak",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 37, quadro 1: ① Akatsuki (membros principais) (repetida) · ② Jiraiya (repetida) · ③ Itachi de capa (repetida)",
       "busca": "Jiraiya Akatsuki cloak naruto",
-      "falta": "Jiraiya Akatsuki cloak",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_082.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_086.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_081.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
+      "faltaOk": true,
+      "pagina": 37,
+      "quadro": 1,
+      "legendas": [
+        "Akatsuki (membros principais)",
+        "Jiraiya",
+        "Itachi de capa"
+      ],
+      "ok": false
     },
     {
       "n": 100,
       "cena": 10,
       "tempo": "",
       "trecho": "A Akatsuki não esperou por um motivo. Esperou porque todos os freios estavam puxados ao mesmo tempo.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 37, quadro 2: ① Os seis Pains (repetida)",
       "busca": "Akatsuki naruto",
-      "falta": "Akatsuki",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 37,
+      "quadro": 2,
+      "legendas": [
+        "Os seis Pains"
+      ],
+      "ok": false
     },
     {
       "n": 101,
       "cena": 10,
       "tempo": "",
       "trecho": "E quando eles foram soltando, um por um, ela não andou. Ela disparou.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 38, quadro 1: ① Os seis Pains (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
+      "faltaOk": true,
+      "pagina": 38,
+      "quadro": 1,
+      "legendas": [
+        "Os seis Pains"
+      ],
+      "ok": false
     },
     {
       "n": 102,
       "cena": 10,
       "tempo": "",
       "trecho": "E o mais triste é que Konoha nunca soube quem estava segurando a porta.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 38, quadro 2: ① Konoha com o rosto dos Hokages (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
+      "faltaOk": true,
+      "pagina": 38,
+      "quadro": 2,
+      "legendas": [
+        "Konoha com o rosto dos Hokages"
+      ],
+      "ok": false
     },
     {
       "n": 103,
       "cena": 10,
       "tempo": "",
       "trecho": "Passou a vida inteira chamando ele de traidor. Agora me fala: qual desses freios você acha que foi o mais importante?",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Konoha Naruto",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 38, quadro 3: ① Itachi cansado (repetida)",
       "busca": "Konoha Naruto naruto",
-      "falta": "Konoha Naruto",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
+      "faltaOk": true,
+      "pagina": 38,
+      "quadro": 3,
+      "legendas": [
+        "Itachi cansado"
+      ],
+      "ok": false
     },
     {
       "n": 104,
       "cena": 10,
       "tempo": "",
       "trecho": "A estátua, o Jiraiya, o medo de guerra ou o Itachi? Comenta aí.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Itachi Jiraiya Gedo Statue",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 38, quadro 4: ① Estátua Gedo Mazo (repetida) · ② Jiraiya (repetida) · ③ Konoha com Kakashi e time 7 (repetida) · ④ Itachi (repetida)",
       "busca": "Itachi Jiraiya Gedo Statue naruto",
-      "falta": "Itachi Jiraiya Gedo Statue",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_038.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_056.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
+      "faltaOk": true,
+      "pagina": 38,
+      "quadro": 4,
+      "legendas": [
+        "Estátua Gedo Mazo",
+        "Jiraiya",
+        "Konoha com Kakashi e time 7",
+        "Itachi"
+      ],
+      "ok": false
     },
     {
       "n": 105,
       "cena": 10,
       "tempo": "",
       "trecho": "E se você ficou pensando no Naruto pequeno... imagina a Akatsuki indo atrás dele com oito anos.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Naruto Akatsuki",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 39, quadro 1: ① Naruto 12 anos com o Hiruzen (repetida) · ② Naruto 12 anos enfrenta o Kisame (repetida)",
       "busca": "Naruto Akatsuki naruto",
-      "falta": "Naruto Akatsuki",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
         "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_076.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_096.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
+      "status": "conferir",
       "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
-      "faltaOk": true
+      "faltaOk": true,
+      "pagina": 39,
+      "quadro": 1,
+      "legendas": [
+        "Naruto 12 anos com o Hiruzen",
+        "Naruto 12 anos enfrenta o Kisame"
+      ],
+      "ok": false
     },
     {
       "n": 106,
       "cena": 10,
       "tempo": "",
       "trecho": "Sem Kurama, sem Modo Sábio, sem nada. Esse é o próximo vídeo. Se curte investigação assim, se inscreve pra não perder.",
-      "tipo": "imagem",
-      "midia": "🖼 IMAGEM: Kurama",
+      "tipo": "manga",
+      "midia": "📖 MANGÁ pág. 39, quadro 2: ① Kurama e Naruto (repetida) · ② Naruto modo sábio",
       "busca": "Kurama naruto",
-      "falta": "Kurama",
       "titulo_cena": "CENA 10 · AS TRÊS COISAS JUNTAS E CTA",
       "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_019.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_018.jpg"
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
+        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg"
       ],
-      "status": "⚠️ conferir (achada na Narutopedia)",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
-      "faltaOk": true
+      "status": "conferir",
+      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
+      "faltaOk": true,
+      "pagina": 39,
+      "quadro": 2,
+      "legendas": [
+        "Kurama e Naruto",
+        "Naruto modo sábio"
+      ],
+      "ok": false
     }
   ],
   "frames": [],
   "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/preview.mp4",
-  "aguardando": "Envie as imagens que faltam (ver pendências) ou confirme seguir assim",
+  "aguardando": "Confirme o storyboard",
   "feedback": [],
   "liberado": false,
   "aprovadoFinal": false,
@@ -2054,7 +2590,7 @@
   "publicar7h": false,
   "criado": "2026-12-19T20:30:00Z",
   "prontoParaVideo": true,
-  "estilo": "Mistura: imagem inteira com movimento (base) + páginas de mangá (2-4 quadros) nas cenas de documento (massacre, acordo, corvo, sapo, cartas). Só imagem colorida; personagem sempre real da série; IA só cenário/objeto. VOZ: usar roteiro fonético (Sásske, Sákura, Itátchi...).",
+  "estilo": "Padrão aprovado do vídeo 06: páginas de mangá coloridas de 2-4 quadros (3,2,4,3,2,3,4), quebra de página na troca de bloco, cada quadro entra quando a fala dele começa (tremida + whoosh), fundo = imagem atual desfocada e escura em movimento, zoom/deslize contínuo, troca a cada ~2 s, legenda branca com palavra falada amarela, trilha Volatile Reaction baixa.",
   "observacao": "Áudio: gerar amostra curta dos nomes antes (pedir ok p/ crédito).",
   "link": "",
   "prontoEm": "2026-12-19T21:06:11.620Z"
