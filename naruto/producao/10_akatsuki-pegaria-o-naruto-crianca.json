@@ -53,10 +53,13 @@
    "tempo": "0:08",
    "trecho": "Três da manhã. Um menino dorme sozinho num apartamento bagunçado. Sem Modo Sábio. Sem controle da raposa. Sem saber nem que ela existe.",
    "tipo": "imagem",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg"
+   ],
    "ok": false,
-   "textoEdicao": "🔵 quarto do Naruto à noite: Claude usa um quadro do vídeo do Grok",
-   "status": "🔵 Claude"
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg",
+   "faltaOk": true
   },
   {
    "n": 4,
@@ -70,7 +73,7 @@
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "the air in the middle of this small messy bedroom at night twists into a slow blue and violet spiral vortex, a masked man in a plain black high-collar cloak and an orange spiral mask with one eye hole slowly emerges from the vortex, camera slowly pushes in, moonlight, anime style, no red, no blood",
-   "status": "🤖 gerado pelo Grok: confira",
+   "status": "🤖 vídeo do Grok: confira",
    "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797797033.mp4",
@@ -403,10 +406,13 @@
    "tempo": "2:44",
    "trecho": "Parece muita gente, né? O problema é que nenhuma dessas pessoas dorme no quarto do Naruto.",
    "tipo": "imagem",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_a.jpg"
+   ],
    "ok": false,
-   "textoEdicao": "🔵 quarto do Naruto à noite: Claude usa um quadro do vídeo do Grok",
-   "status": "🔵 Claude"
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_a.jpg",
+   "faltaOk": true
   },
   {
    "n": 29,
@@ -653,10 +659,13 @@
    "tempo": "4:28",
    "trecho": "E agora a pergunta muda. Não é mais \"quem ganha a luta\". É: alguém ia perceber?",
    "tipo": "imagem",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg"
+   ],
    "ok": false,
-   "textoEdicao": "🔵 quarto do Naruto à noite: Claude usa um quadro do vídeo do Grok",
-   "status": "🔵 Claude"
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg",
+   "faltaOk": true
   },
   {
    "n": 47,
@@ -700,7 +709,7 @@
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "inside a small messy bedroom at night with blue moonlight, a blue and violet spiral vortex opens in the air, a masked man in a plain black cloak and orange spiral mask steps out, gently touches the sleeping blond boy in the bed, and both are sucked into the spiral and vanish, the room is left empty, anime style, no red, no blood",
-   "status": "🤖 gerado pelo Grok: confira",
+   "status": "🤖 vídeo do Grok: confira",
    "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797797034.mp4",
@@ -1303,10 +1312,13 @@
    "tempo": "10:21",
    "trecho": "Então, a resposta. A Akatsuki conseguiria capturar o Naruto antes de Konoha reagir?",
    "tipo": "imagem",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_b.jpg"
+   ],
    "ok": false,
-   "textoEdicao": "🔵 quarto do Naruto à noite: Claude usa um quadro do vídeo do Grok",
-   "status": "🔵 Claude"
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_b.jpg",
+   "faltaOk": true
   },
   {
    "n": 94,
