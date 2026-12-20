@@ -1,5 +1,5 @@
 {
-"total": 928,
+"total": 931,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -8881,6 +8881,22 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Konoha",
+"Sasuke"
+],
+"desc": "Danzō (Raiz, de bandagens)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 52
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
 "tipo": "outra",
 "tags": [
@@ -13438,6 +13454,22 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena35_64336_1000631009.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto",
+"Tsunade"
+],
+"desc": "Naruto 12 anos abrindo a porta do hotel",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 35
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_078.jpg",
 "tipo": "outra",
 "tags": [
@@ -13831,6 +13863,21 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 300
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena41_7196_1000631010.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Pain"
+],
+"desc": "Kakuzu e Hidan (dupla zumbi)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 41
 }
 ]
 },
