@@ -159,6 +159,11 @@
    "txt": "Imagem da cena 69 recebida",
    "ok": true,
    "hora": "18:53"
+  },
+  {
+   "txt": "Imagem da cena 71 recebida",
+   "ok": true,
+   "hora": "19:00"
   }
  ],
  "storyboard": [
@@ -1217,13 +1222,16 @@
    "tempo": "6:21",
    "trecho": "Mas se desse certo, a única feliz nesse sequestro ia ser a Samehada.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena71_9423_1000631533.jpg"
+   ],
+   "ok": true,
    "falta": "Samehada (a espada) feliz, tremendo e sorrindo",
    "prompt": "a large living sword covered in blue scales with a toothy mouth, wiggling happily with a big smile, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena71_9423_1000631533.jpg"
   },
   {
    "n": 72,
