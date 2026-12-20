@@ -131,6 +131,11 @@
    "txt": "Imagem da cena 92 recebida",
    "ok": true,
    "hora": "21:29"
+  },
+  {
+   "txt": "Imagem da cena 66 recebida",
+   "ok": true,
+   "hora": "21:34"
   }
  ],
  "storyboard": [
@@ -1677,17 +1682,18 @@
    "falta": "Cúpula dos Cinco Kages (Naruto Shippuden, ep. 197-214, País do Ferro): mesa em semicírculo, cada Kage sentado com chapéu do seu cargo e 2 guarda-costas atrás. Na mesa: Gaara (Kazekage, cabelo ruivo, roupa bege), A (Raikage, alto, moreno, cabelo loiro claro), Ōnoki (Tsuchikage, velhinho baixo de nariz vermelho), Mei Terumī (Mizukage, cabelo ruivo longo, vestido azul), Danzō (Hokage provisório, bandagem no olho) e, no centro, Mifune (general samurai, mediador). Plano aberto da mesa inteira.",
    "titulo_cena": "CENA 6 · O QUE O OBITO GANHAVA",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena66_73194_1000631014.jpg"
    ],
-   "status": "falta imagem",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-   "faltaOk": false,
+   "faltaOk": true,
    "pagina": 24,
    "quadro": 3,
    "legendas": [
     "Akatsuki (membros principais)"
    ],
-   "ok": false
+   "ok": true
   },
   {
    "n": 67,
