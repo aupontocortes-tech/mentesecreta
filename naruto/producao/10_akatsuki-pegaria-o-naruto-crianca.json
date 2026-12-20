@@ -129,6 +129,11 @@
    "txt": "Imagem da cena 56 recebida",
    "ok": true,
    "hora": "18:34"
+  },
+  {
+   "txt": "Imagem da cena 58 recebida",
+   "ok": true,
+   "hora": "18:40"
   }
  ],
  "storyboard": [
@@ -998,13 +1003,16 @@
    "tempo": "4:53",
    "trecho": "E como ele vivia matando aula... talvez só na hora do almoço, quando o Ichiraku sentisse falta do melhor cliente.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena58_15351_1000631518.jpg"
+   ],
+   "ok": true,
    "falta": "Teuchi no Ichiraku olhando pro banco vazio, preocupado (relógio pula 03:00 → 12:00)",
    "prompt": "a middle-aged ramen chef with a white headband behind a ramen stand counter looking worried at an empty stool, noon light, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena58_15351_1000631518.jpg"
   },
   {
    "n": 59,
