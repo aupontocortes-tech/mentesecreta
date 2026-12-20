@@ -54,7 +54,11 @@ for n,s in enumerate(sb):
     if not imgs: Image.new('RGB',(1920,1080),(0,0,0)).save('/tmp/r/blk.jpg');imgs=['/tmp/r/blk.jpg']
     srcs=[]
     if len(imgs)>=1:
-        pgp=f'/tmp/r/pg{n}.jpg';pagina(imgs[:4],pgp);srcs=[pgp]
+        srcs=[]
+        for q in range(0,len(imgs),2):
+            par=imgs[q:q+2]
+            if len(par)==1 and q>0: par=[imgs[q-1],imgs[q]]
+            pgp=f'/tmp/r/pg{n}_{q}.jpg';pagina(par,pgp);srcs.append(pgp)
     else: srcs=imgs
     nseg=max(math.ceil(dur/3.2),2)
     per=dur/nseg
