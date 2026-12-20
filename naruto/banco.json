@@ -1,5 +1,5 @@
 {
-"total": 934,
+"total": 925,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -2267,20 +2267,7 @@
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_006.jpg",
 "tipo": "outra",
 "tags": [],
-"desc": "Akatsuki",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 2
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
-"tipo": "outra",
-"tags": [],
-"desc": "Akatsuki",
+"desc": "Deidara fazendo bomba de argila / explosão; Hidan (não morre); Kakuzu (corações)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -2293,7 +2280,7 @@
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_010.jpg",
 "tipo": "outra",
 "tags": [],
-"desc": "Akatsuki",
+"desc": "Deidara fazendo bomba de argila / explosão; Hidan (não morre); Kakuzu (corações)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -2303,28 +2290,33 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_150.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_101.jpg",
 "tipo": "outra",
 "tags": [],
-"desc": "Akatsuki cloak",
+"desc": "📖 MANGÁ pág. 10, quadro 2: ① Kisame de costas",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 74
+"cena": 27
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
 "tipo": "outra",
 "tags": [],
-"desc": "Akatsuki cloak",
+"desc": "📖 MANGÁ pág. 15, quadro 3: ① Os seis Pains (repetida) · ② Os seis Pains (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 74
+"cena": 43
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 100
 }
 ]
 },
@@ -4583,25 +4575,75 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Hiruzen"
+],
+"desc": "📖 MANGÁ pág. 17, quadro 3: ① Danzō com os conselheiros (sua imagem) (repetida) · ② Hiruzen e Danzō",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 47
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 92
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
 "tipo": "outra",
 "tags": [
 "Hiruzen",
-"Hokage",
-"Konoha",
-"Sasuke"
+"Hokage"
 ],
-"desc": "Hiruzen Sarutobi Hiruzen funeral Konoha",
+"desc": "📖 MANGÁ pág. 9, quadro 1: ① Hiruzen (Terceiro Hokage) · ② Hiruzen morrendo (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 24
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
+"tipo": "outra",
+"tags": [
+"Hiruzen",
+"Konoha",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 1, quadro 3: ① Konoha com o rosto dos Hokages (repetida) · ② Naruto 12 anos com o Hiruzen (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 3
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 54
+"cena": 105
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg",
+"tipo": "outra",
+"tags": [
+"Hiruzen"
+],
+"desc": "📖 MANGÁ pág. 17, quadro 3: ① Danzō com os conselheiros (sua imagem) (repetida) · ② Hiruzen e Danzō",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 47
 }
 ]
 },
@@ -4611,10 +4653,9 @@
 "tags": [
 "Hiruzen",
 "Hokage",
-"Konoha",
 "Sasuke"
 ],
-"desc": "Hiruzen Sarutobi Hiruzen funeral Konoha",
+"desc": "📖 MANGÁ pág. 9, quadro 1: ① Hiruzen (Terceiro Hokage) · ② Hiruzen morrendo (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -4629,24 +4670,84 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_075.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
+"tipo": "outra",
+"tags": [
+"Hiruzen",
+"Konoha",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 1, quadro 3: ① Konoha com o rosto dos Hokages (repetida) · ② Naruto 12 anos com o Hiruzen (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 3
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 63
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 102
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_062.jpg",
 "tipo": "outra",
 "tags": [
 "Hiruzen",
 "Itachi",
 "Sasuke"
 ],
-"desc": "Itachi Hiruzen Sarutobi Uchiha clan massacre Itachi",
+"desc": "📖 MANGÁ pág. 18, quadro 3: ① Itachi carrega o Sasuke pequeno · ② Casa dos Uchiha",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 51
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_066.jpg",
+"tipo": "outra",
+"tags": [
+"Hiruzen",
+"Itachi",
+"Sasuke"
+],
+"desc": "📖 MANGÁ pág. 18, quadro 3: ① Itachi carrega o Sasuke pequeno · ② Casa dos Uchiha",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 51
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_096.jpg",
+"tipo": "outra",
+"tags": [
+"Hiruzen",
+"Naruto"
+],
+"desc": "Naruto 12 anos gritando o plano (Naruto clássico, roupa laranja, cena de luta)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 1
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 81
+"cena": 105
 }
 ]
 },
@@ -4655,32 +4756,38 @@
 "tipo": "outra",
 "tags": [
 "Hiruzen",
-"Itachi",
-"Sasuke"
+"Kakashi",
+"Konoha"
 ],
-"desc": "Itachi Hiruzen Sarutobi Uchiha clan massacre Itachi",
+"desc": "📖 MANGÁ pág. 9, quadro 2: ① Funeral do Hiruzen · ② Kakashi no funeral (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 51
+"cena": 25
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_107.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_110.jpg",
 "tipo": "outra",
 "tags": [
 "Hiruzen",
 "Itachi",
-"Sasuke"
+"Kakashi",
+"Konoha"
 ],
-"desc": "Itachi Hiruzen Sarutobi Uchiha clan massacre Itachi",
+"desc": "📖 MANGÁ pág. 9, quadro 2: ① Funeral do Hiruzen · ② Kakashi no funeral (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 51
+"cena": 25
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 96
 }
 ]
 },
@@ -4917,19 +5024,22 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
 "tipo": "outra",
 "tags": [
 "Hokage",
+"Itachi",
 "Jiraiya",
+"Kakashi",
+"Konoha",
 "Naruto"
 ],
-"desc": "Akatsuki",
+"desc": "📖 MANGÁ pág. 12, quadro 1: ① Jiraiya (repetida) · ② Itachi e Kisame (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 11
+"cena": 32
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -4939,88 +5049,29 @@
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 43
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 100
+"cena": 104
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg",
 "tipo": "outra",
 "tags": [
 "Hokage",
 "Jiraiya",
-"Konoha",
 "Naruto"
 ],
-"desc": "Jiraiya Naruto",
+"desc": "📖 MANGÁ pág. 7, quadro 3: ① Naruto 12 anos treinando com o Jiraiya (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 40
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 64
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 66
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
-"tipo": "outra",
-"tags": [
-"Hokage",
-"Jiraiya",
-"Konoha",
-"Naruto"
-],
-"desc": "Akatsuki",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 2
+"cena": 19
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 40
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 43
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 66
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 78
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 102
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 103
 }
 ]
 },
@@ -5206,137 +5257,105 @@
 "tipo": "enviada por você",
 "tags": [
 "Itachi",
-"Konoha",
 "Madara",
+"Obito",
 "mascarado"
 ],
-"desc": "Itachi Madara",
+"desc": "📖 MANGÁ pág. 17, quadro 4: ① Danzō com os conselheiros (sua imagem) · ② Obito mascarado e Itachi (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 48
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 91
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 92
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_008.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_003.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Naruto"
+"Konoha"
 ],
-"desc": "Naruto",
+"desc": "📖 MANGÁ pág. 20, quadro 2: ① Itachi e Kisame chegando",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 19
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 70
+"cena": 55
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
+"Jiraiya",
+"Kakashi",
 "Konoha",
-"Kurama",
 "Naruto"
 ],
-"desc": "Itachi Itachi calm Nine-Tails Kurama",
+"desc": "📖 MANGÁ pág. 5, quadro 1: ① Estátua Gedo Mazo (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 16
+"cena": 12
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 61
+"cena": 98
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 104
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_025.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_017.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Konoha",
-"Kurama",
-"Naruto"
+"Kurama"
 ],
-"desc": "Itachi Itachi calm Nine-Tails Kurama",
+"desc": "📖 MANGÁ pág. 6, quadro 3: ① Itachi e Kisame na chuva · ② Itachi (repetida) · ③ Kurama na jaula",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 16
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 61
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Kurama",
-"Pain"
+"Jiraiya",
+"Kakashi",
+"Konoha"
 ],
-"desc": "Itachi Itachi calm Nine-Tails Kurama",
+"desc": "📖 MANGÁ pág. 4, quadro 1: ① Konoha com Kakashi e time 7 (repetida) · ② Konoha virou cratera (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 16
+"cena": 10
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 90
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_028.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Kurama",
-"Pain"
-],
-"desc": "Itachi Itachi calm Nine-Tails Kurama",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 16
+"cena": 64
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 90
+"cena": 104
 }
 ]
 },
@@ -5345,24 +5364,26 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Pain"
+"Jiraiya",
+"Kakashi",
+"Konoha"
 ],
-"desc": "Itachi Pain",
+"desc": "📖 MANGÁ pág. 10, quadro 1: ① Itachi (repetida) · ② Noite do massacre (repetida) · ③ Kisame (close)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 5
+"cena": 26
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 53
+"cena": 93
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 76
+"cena": 104
 }
 ]
 },
@@ -5373,17 +5394,12 @@
 "Itachi",
 "Kakashi"
 ],
-"desc": "Itachi Kakashi",
+"desc": "📖 MANGÁ pág. 3, quadro 3: ① Itachi e Kakashi (Sharingan) (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 8
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 30
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -5397,20 +5413,40 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Konoha",
 "Sasuke"
 ],
-"desc": "Itachi Might Guy",
+"desc": "📖 MANGÁ pág. 29, quadro 1: ① Itachi segura o Sasuke",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 31
+"cena": 76
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Jiraiya"
+],
+"desc": "Deidara fazendo bomba de argila / explosão; Hidan (não morre); Kakuzu (corações)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 2
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 52
+"cena": 58
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 99
 }
 ]
 },
@@ -5419,16 +5455,14 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Konoha",
-"Obito",
-"Shisui"
+"Kakashi"
 ],
-"desc": "Shisui eye Kotoamatsukami Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 10, quadro 4: ① Sharingan do Itachi (Tsukuyomi)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 68
+"cena": 29
 }
 ]
 },
@@ -5437,25 +5471,49 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
+"Jiraiya",
 "Konoha",
-"Pain"
+"Naruto"
 ],
-"desc": "Itachi Pain",
+"desc": "📖 MANGÁ pág. 2, quadro 1: ① Itachi e Kisame (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 5
+"cena": 4
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 55
+"cena": 32
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 76
+"cena": 57
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Madara",
+"Obito",
+"mascarado"
+],
+"desc": "📖 MANGÁ pág. 17, quadro 4: ① Danzō com os conselheiros (sua imagem) · ② Obito mascarado e Itachi (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 48
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 67
 }
 ]
 },
@@ -5465,7 +5523,7 @@
 "tags": [
 "Itachi"
 ],
-"desc": "Itachi Amaterasu black flames",
+"desc": "📖 MANGÁ pág. 14, quadro 2: ① Chamas negras (Amaterasu) · ② Olho do Itachi sangrando (Amaterasu) (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -5480,52 +5538,25 @@
 "tags": [
 "Itachi",
 "Konoha",
-"Naruto"
+"Kurama",
+"Obito"
 ],
-"desc": "Itachi Naruto",
+"desc": "📖 MANGÁ pág. 6, quadro 3: ① Itachi e Kisame na chuva · ② Itachi (repetida) · ③ Kurama na jaula",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 9
+"cena": 16
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 55
+"cena": 68
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 76
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_048.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto",
-"Obito",
-"Sasuke"
-],
-"desc": "Itachi Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 9
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 67
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 84
+"cena": 95
 }
 ]
 },
@@ -5533,42 +5564,35 @@
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg",
 "tipo": "outra",
 "tags": [
-"Itachi",
-"Naruto",
-"Obito",
-"Sasuke"
+"Itachi"
 ],
-"desc": "Itachi Naruto",
+"desc": "📖 MANGÁ pág. 4, quadro 2: ① Itachi de capa (repetida) · ② Itachi (close) (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 9
+"cena": 11
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 67
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 84
+"cena": 31
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_051.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_050.jpg",
 "tipo": "outra",
 "tags": [
-"Itachi"
+"Itachi",
+"Pain"
 ],
-"desc": "Itachi Amaterasu black flames",
+"desc": "📖 MANGÁ pág. 2, quadro 2: ① Pain · ② Itachi ferido",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 38
+"cena": 5
 }
 ]
 },
@@ -5577,14 +5601,15 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Konoha"
+"Konoha",
+"Sasuke"
 ],
-"desc": "Itachi",
+"desc": "📖 MANGÁ pág. 17, quadro 1: ① Clã Uchiha · ② Família Uchiha (Fugaku, Mikoto, Itachi, Sasuke)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 46
+"cena": 45
 }
 ]
 },
@@ -5593,143 +5618,10 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Jiraiya",
-"Kakashi",
-"Konoha",
+"Obito",
 "Sasuke"
 ],
-"desc": "Itachi Kakashi Itachi Tsukuyomi Kakashi",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 29
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 52
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 104
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto"
-],
-"desc": "Itachi Might Guy",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 31
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 70
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Jiraiya",
-"Kakashi"
-],
-"desc": "Itachi Kakashi Itachi Tsukuyomi Kakashi",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 29
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 53
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 104
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Obito"
-],
-"desc": "Itachi Might Guy",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 31
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 67
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_060.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Konoha",
-"Obito",
-"Shisui"
-],
-"desc": "Shisui eye Kotoamatsukami Itachi masked man Obito",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 68
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_061.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Konoha",
-"Obito",
-"Shisui"
-],
-"desc": "Shisui eye Kotoamatsukami Itachi masked man Obito",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 68
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_062.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Sasuke"
-],
-"desc": "Itachi Kisame",
+"desc": "📖 MANGÁ pág. 13, quadro 3: ① Itachi e Sasuke · ② Itachi e Sasuke (repetida) · ③ Itachi e Sasuke",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -5739,7 +5631,114 @@
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 82
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_057.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Sasuke"
+],
+"desc": "📖 MANGÁ pág. 20, quadro 3: ① Itachi cansado (repetida) · ② Olho do Itachi (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 56
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 77
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 103
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Jiraiya",
+"Konoha",
+"Obito"
+],
+"desc": "📖 MANGÁ pág. 4, quadro 2: ① Itachi de capa (repetida) · ② Itachi (close) (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 11
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 59
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 99
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_059.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Sasuke"
+],
+"desc": "📖 MANGÁ pág. 19, quadro 2: ① Itachi doente (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 53
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 77
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_060.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Kakashi"
+],
+"desc": "📖 MANGÁ pág. 11, quadro 1: ① Itachi (Sharingan) · ② Mangekyō do Itachi",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_061.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Konoha"
+],
+"desc": "📖 MANGÁ pág. 25, quadro 1: ① Mangekyō do Itachi · ② Itachi (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 68
 }
 ]
 },
@@ -5748,19 +5747,16 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Obito"
+"Jiraiya",
+"Obito",
+"mascarado"
 ],
-"desc": "Obito mask Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 3, quadro 1: ① Obito mascarado e Itachi · ② Jiraiya (close) (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 49
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 65
+"cena": 6
 }
 ]
 },
@@ -5771,12 +5767,12 @@
 "Itachi",
 "Sasuke"
 ],
-"desc": "Itachi Kisame",
+"desc": "📖 MANGÁ pág. 25, quadro 2: ① Itachi e Sasuke na última luta (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 36
+"cena": 69
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -5786,34 +5782,39 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_067.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_065.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Obito"
+"Naruto"
 ],
-"desc": "Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 3, quadro 4: ① Naruto encontra o Itachi (repetida) · ② Corvo com Sharingan (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 69
+"cena": 9
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 70
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_068.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_067.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Obito"
+"Sasuke"
 ],
-"desc": "Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 32, quadro 1: ① Itachi toca a testa do Sasuke",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 69
+"cena": 84
 }
 ]
 },
@@ -5824,17 +5825,27 @@
 "Itachi",
 "Sasuke"
 ],
-"desc": "Itachi Kisame",
+"desc": "📖 MANGÁ pág. 13, quadro 3: ① Itachi e Sasuke · ② Itachi e Sasuke (repetida) · ③ Itachi e Sasuke",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 36
+}
+]
 },
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_071.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "Might Guy chegando voando contra Itachi e Kisame",
+"usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 77
+"cena": 31
 }
 ]
 },
@@ -5845,17 +5856,64 @@
 "Itachi",
 "Sasuke"
 ],
-"desc": "Itachi Kisame",
+"desc": "📖 MANGÁ pág. 13, quadro 3: ① Itachi e Sasuke · ② Itachi e Sasuke (repetida) · ③ Itachi e Sasuke",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_073.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Kakashi"
+],
+"desc": "📖 MANGÁ pág. 11, quadro 1: ① Itachi (Sharingan) · ② Mangekyō do Itachi",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_074.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "📖 MANGÁ pág. 20, quadro 3: ① Itachi cansado (repetida) · ② Olho do Itachi (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 56
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 77
+"cena": 78
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_075.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Sasuke"
+],
+"desc": "📖 MANGÁ pág. 31, quadro 1: ① Itachi e Sasuke (mangá colorido) · ② Itachi e Sasuke na última luta (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 81
 }
 ]
 },
@@ -5864,20 +5922,24 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Jiraiya",
-"Obito"
+"Jiraiya"
 ],
-"desc": "Jiraiya Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 14, quadro 1: ① Jiraiya em cima do sapo · ② Jiraiya (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 6
+"cena": 37
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 42
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 93
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -5892,9 +5954,10 @@
 "tags": [
 "Itachi",
 "Jiraiya",
-"Obito"
+"Obito",
+"mascarado"
 ],
-"desc": "Jiraiya Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 3, quadro 1: ① Obito mascarado e Itachi · ② Jiraiya (close) (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -5904,171 +5967,7 @@
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 42
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 99
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Jiraiya",
-"Obito"
-],
-"desc": "Jiraiya Itachi masked man Obito",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 6
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 93
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 99
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Jiraiya",
-"Naruto"
-],
-"desc": "Itachi Kisame",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 32
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 93
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 99
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Jiraiya",
-"Konoha",
-"Naruto",
-"Pain"
-],
-"desc": "Itachi Kisame",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 32
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 94
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_089.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto",
-"Obito"
-],
-"desc": "Naruto Akatsuki",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 17
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 57
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_095.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Jiraiya",
-"Konoha"
-],
-"desc": "Itachi Kisame",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 4
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 39
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_096.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Jiraiya",
-"Konoha"
-],
-"desc": "Itachi Kisame",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 4
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 39
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_097.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi"
-],
-"desc": "Itachi Kisame",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 26
 }
 ]
 },
@@ -6078,7 +5977,7 @@
 "tags": [
 "Itachi"
 ],
-"desc": "Itachi Kisame",
+"desc": "📖 MANGÁ pág. 10, quadro 1: ① Itachi (repetida) · ② Noite do massacre (repetida) · ③ Kisame (close)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -6091,100 +5990,36 @@
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_099.jpg",
 "tipo": "outra",
 "tags": [
-"Itachi"
+"Itachi",
+"Jiraiya"
 ],
-"desc": "Itachi Kisame",
+"desc": "Might Guy chegando voando contra Itachi e Kisame",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 26
+"cena": 31
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 39
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_101.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_100.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Jiraiya",
-"Naruto"
+"Kurama"
 ],
-"desc": "Itachi Kisame",
+"desc": "📖 MANGÁ pág. 6, quadro 3: ① Itachi e Kisame na chuva · ② Itachi (repetida) · ③ Kurama na jaula",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 32
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_110.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Kakashi"
-],
-"desc": "Itachi Kakashi",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 8
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 30
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 96
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_111.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto",
-"Obito"
-],
-"desc": "Naruto Akatsuki",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 17
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 57
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto"
-],
-"desc": "Naruto Akatsuki",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 17
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 70
+"cena": 16
 }
 ]
 },
@@ -6196,61 +6031,12 @@
 "Konoha",
 "Obito"
 ],
-"desc": "Itachi Obito mask",
+"desc": "📖 MANGÁ pág. 22, quadro 1: ① Obito · ② Itachi de capa (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 59
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 95
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Madara",
-"Obito",
-"mascarado"
-],
-"desc": "Itachi Madara",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 48
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 60
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_115.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Obito"
-],
-"desc": "Obito mask",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 60
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 95
 }
 ]
 },
@@ -6262,12 +6048,17 @@
 "Konoha",
 "Obito"
 ],
-"desc": "Itachi Obito mask",
+"desc": "📖 MANGÁ pág. 18, quadro 2: ① Obito (repetida) · ② Massacre Uchiha",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 59
+"cena": 50
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 83
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -6277,82 +6068,34 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_117.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_125.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Obito"
+"Pain"
 ],
-"desc": "Obito mask Itachi masked man Obito",
+"desc": "📖 MANGÁ pág. 2, quadro 2: ① Pain · ② Itachi ferido",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 49
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 83
+"cena": 5
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_134.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Konoha",
-"Obito"
+"Pain"
 ],
-"desc": "Itachi Obito mask",
+"desc": "📖 MANGÁ pág. 34, quadro 2: ① Pain",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 59
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 83
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto"
-],
-"desc": "Naruto Itachi crow Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 72
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 97
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_141.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto"
-],
-"desc": "Naruto Itachi crow Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 72
+"cena": 90
 }
 ]
 },
@@ -6361,31 +6104,15 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Naruto"
-],
-"desc": "Naruto Itachi crow Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 72
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_143.jpg",
-"tipo": "outra",
-"tags": [
-"Itachi",
-"Naruto",
+"Konoha",
 "Shisui"
 ],
-"desc": "Shisui Itachi crow Naruto Shisui eye Kotoamatsukami",
+"desc": "📖 MANGÁ pág. 28, quadro 1: ① Shisui · ② Itachi, Shisui e o corvo",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 73
+"cena": 75
 }
 ]
 },
@@ -6394,15 +6121,15 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Naruto",
+"Konoha",
 "Shisui"
 ],
-"desc": "Shisui Itachi crow Naruto Shisui eye Kotoamatsukami",
+"desc": "📖 MANGÁ pág. 28, quadro 1: ① Shisui · ② Itachi, Shisui e o corvo",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 73
+"cena": 75
 }
 ]
 },
@@ -6412,20 +6139,14 @@
 "tags": [
 "Itachi",
 "Konoha",
-"Naruto",
 "Sasuke"
 ],
-"desc": "Konoha Naruto",
+"desc": "📖 MANGÁ pág. 17, quadro 1: ① Clã Uchiha · ② Família Uchiha (Fugaku, Mikoto, Itachi, Sasuke)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 45
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 85
 }
 ]
 },
@@ -6435,15 +6156,14 @@
 "tags": [
 "Itachi",
 "Konoha",
-"Naruto",
 "Sasuke"
 ],
-"desc": "Konoha Naruto",
+"desc": "📖 MANGÁ pág. 10, quadro 1: ① Itachi (repetida) · ② Noite do massacre (repetida) · ③ Kisame (close)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 45
+"cena": 26
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -6457,20 +6177,14 @@
 "tipo": "outra",
 "tags": [
 "Itachi",
-"Konoha",
-"Sasuke"
+"Konoha"
 ],
-"desc": "Itachi",
+"desc": "📖 MANGÁ pág. 17, quadro 2: ① Itachi e Fugaku · ② Uchiha",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 46
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 85
 }
 ]
 },
@@ -6481,7 +6195,7 @@
 "Itachi",
 "Konoha"
 ],
-"desc": "Itachi",
+"desc": "📖 MANGÁ pág. 17, quadro 2: ① Itachi e Fugaku · ② Uchiha",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -6491,14 +6205,62 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_151.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_149.jpg",
 "tipo": "outra",
 "tags": [
 "Itachi",
+"Obito",
+"Sasuke"
+],
+"desc": "📖 MANGÁ pág. 14, quadro 2: ① Chamas negras (Amaterasu) · ② Olho do Itachi sangrando (Amaterasu) (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 38
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 82
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_150.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi"
+],
+"desc": "📖 MANGÁ pág. 26, quadro 2: ① Corvos do Itachi",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 71
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_152.jpg",
+"tipo": "outra",
+"tags": [
+"Itachi",
+"Konoha",
 "Naruto"
 ],
-"desc": "Itachi crow Naruto",
+"desc": "📖 MANGÁ pág. 3, quadro 4: ① Naruto encontra o Itachi (repetida) · ② Corvo com Sharingan (repetida)",
 "usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 9
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 72
+},
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
@@ -7791,43 +7553,18 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_078.jpg",
-"tipo": "outra",
-"tags": [
-"Jiraiya"
-],
-"desc": "Jiraiya giant toad Jiraiya",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 37
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 87
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_079.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_077.jpg",
 "tipo": "outra",
 "tags": [
 "Jiraiya",
 "Pain"
 ],
-"desc": "giant toad Jiraiya Jiraiya dying Pain",
+"desc": "📖 MANGÁ pág. 30, quadro 2: ① Pain derrota o Jiraiya · ② Código do Jiraiya nas costas do sapo",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 80
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 87
 }
 ]
 },
@@ -7836,19 +7573,53 @@
 "tipo": "outra",
 "tags": [
 "Jiraiya",
+"Naruto",
 "Tsunade"
 ],
-"desc": "Jiraiya Tsunade",
+"desc": "📖 MANGÁ pág. 12, quadro 2: ① Jiraiya e Naruto 12 anos · ② Jiraiya, Tsunade e Naruto 12 anos",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 33
+}
+]
 },
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_084.jpg",
+"tipo": "outra",
+"tags": [
+"Jiraiya"
+],
+"desc": "📖 MANGÁ pág. 14, quadro 1: ① Jiraiya em cima do sapo · ② Jiraiya (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_085.jpg",
+"tipo": "outra",
+"tags": [
+"Jiraiya",
+"Konoha",
+"Pain",
+"Tsunade"
+],
+"desc": "📖 MANGÁ pág. 13, quadro 1: ① Jiraiya bravo (repetida) · ② Jiraiya e Tsunade",
+"usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 34
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 94
 }
 ]
 },
@@ -7857,24 +7628,15 @@
 "tipo": "outra",
 "tags": [
 "Jiraiya",
-"Naruto"
+"Naruto",
+"Tsunade"
 ],
-"desc": "Naruto Akatsuki",
+"desc": "📖 MANGÁ pág. 12, quadro 2: ① Jiraiya e Naruto 12 anos · ② Jiraiya, Tsunade e Naruto 12 anos",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 17
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 35
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 99
+"cena": 33
 }
 ]
 },
@@ -7885,13 +7647,8 @@
 "Jiraiya",
 "Tsunade"
 ],
-"desc": "Jiraiya Tsunade",
+"desc": "📖 MANGÁ pág. 13, quadro 1: ① Jiraiya bravo (repetida) · ② Jiraiya e Tsunade",
 "usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 33
-},
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
@@ -7900,35 +7657,13 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_090.jpg",
-"tipo": "outra",
-"tags": [
-"Jiraiya",
-"Konoha",
-"Pain"
-],
-"desc": "Jiraiya giant toad Jiraiya",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 37
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 94
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_091.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_126.jpg",
 "tipo": "outra",
 "tags": [
 "Jiraiya",
 "Pain"
 ],
-"desc": "giant toad Jiraiya Jiraiya dying Pain",
+"desc": "📖 MANGÁ pág. 30, quadro 2: ① Pain derrota o Jiraiya · ② Código do Jiraiya nas costas do sapo",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -7938,55 +7673,13 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_092.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg",
 "tipo": "outra",
 "tags": [
 "Jiraiya",
 "Pain"
 ],
-"desc": "giant toad Jiraiya Jiraiya dying Pain",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 80
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg",
-"tipo": "outra",
-"tags": [
-"Jiraiya",
-"Naruto"
-],
-"desc": "Naruto Five Kage Summit Naruto ramen",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 3
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 23
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 34
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_127.jpg",
-"tipo": "outra",
-"tags": [
-"Jiraiya",
-"Pain"
-],
-"desc": "Jiraiya Pain",
+"desc": "📖 MANGÁ pág. 30, quadro 1: ① Vila da Chuva · ② Jiraiya contra o Pain",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -7996,60 +7689,18 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_128.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_132.jpg",
 "tipo": "outra",
 "tags": [
 "Jiraiya",
 "Pain"
 ],
-"desc": "Jiraiya Pain",
+"desc": "📖 MANGÁ pág. 30, quadro 1: ① Vila da Chuva · ② Jiraiya contra o Pain",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 79
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_133.jpg",
-"tipo": "outra",
-"tags": [
-"Jiraiya",
-"Konoha",
-"Naruto"
-],
-"desc": "Naruto Jiraiya peeping woman",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 35
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 78
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 100
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 101
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 102
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 103
 }
 ]
 },
@@ -8454,38 +8105,59 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_045.jpg",
-"tipo": "outra",
-"tags": [
-"Kakashi",
-"Obito"
-],
-"desc": "Kakashi Asuma",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 28
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 65
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_103.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_106.jpg",
 "tipo": "outra",
 "tags": [
 "Kakashi"
 ],
-"desc": "Kakashi Asuma",
+"desc": "📖 MANGÁ pág. 10, quadro 3: ① Asuma, Kurenai e Kakashi · ② Asuma",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_109.jpg",
+"tipo": "outra",
+"tags": [
+"Kakashi"
+],
+"desc": "📖 MANGÁ pág. 10, quadro 3: ① Asuma, Kurenai e Kakashi · ② Asuma",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 28
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg",
+"tipo": "outra",
+"tags": [
+"Kakashi",
+"Konoha",
+"Pain"
+],
+"desc": "📖 MANGÁ pág. 4, quadro 1: ① Konoha com Kakashi e time 7 (repetida) · ② Konoha virou cratera (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 10
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 89
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 97
 }
 ]
 },
@@ -9181,305 +8853,18 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena47_15553_1000630900.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Konoha Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 47
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 91
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_002.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Akatsuki cloak",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 1
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 7
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 27
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 58
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 71
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_005.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Akatsuki cloak",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 1
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 11
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 27
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 58
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 75
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_015.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Gedo Statue",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 13
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 20
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_018.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Kurama",
-"Naruto"
-],
-"desc": "Konoha Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 20
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 106
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_019.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Kurama",
-"Naruto"
-],
-"desc": "Konoha Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 18
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 106
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Kurama",
-"Naruto"
-],
-"desc": "Konoha Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 18
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 106
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_033.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha"
-],
-"desc": "Akatsuki cloak",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 25
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 91
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_035.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 19
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 63
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 64
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_037.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha"
-],
-"desc": "Akatsuki cloak",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 25
-}
-]
-},
-{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_040.jpg",
 "tipo": "outra",
 "tags": [
 "Konoha",
 "Sasuke"
 ],
-"desc": "Sasuke Danzo",
+"desc": "Danzō (Raiz, de bandagens)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 52
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 92
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_042.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Akatsuki cloak",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 1
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 7
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 21
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 44
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 71
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 75
 }
 ]
 },
@@ -9488,25 +8873,9 @@
 "tipo": "outra",
 "tags": [
 "Konoha",
-"Naruto"
+"Obito"
 ],
-"desc": "Konoha Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 47
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_055.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Konoha Naruto",
+"desc": "📖 MANGÁ pág. 18, quadro 2: ① Obito (repetida) · ② Massacre Uchiha",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -9516,86 +8885,36 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_066.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Konoha Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 50
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_104.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha"
-],
-"desc": "Akatsuki cloak",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 25
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_124.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Pain"
-],
-"desc": "Konoha crater Pain",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 10
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 62
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 89
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_129.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_122.jpg",
 "tipo": "outra",
 "tags": [
 "Konoha",
 "Naruto",
 "Pain"
 ],
-"desc": "Konoha crater Pain",
+"desc": "📖 MANGÁ pág. 32, quadro 3: ① Pain · ② Pain e Naruto",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 10
+"cena": 86
+}
+]
 },
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_128.jpg",
+"tipo": "outra",
+"tags": [
+"Konoha",
+"Naruto",
+"Pain"
+],
+"desc": "📖 MANGÁ pág. 32, quadro 3: ① Pain · ② Pain e Naruto",
+"usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 14
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 63
+"cena": 86
 }
 ]
 },
@@ -9606,108 +8925,8 @@
 "Konoha",
 "Pain"
 ],
-"desc": "Konoha crater Pain",
+"desc": "📖 MANGÁ pág. 34, quadro 1: ① Pain sobre Konoha destruída · ② Konoha virou cratera (repetida)",
 "usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 10
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 62
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 89
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto"
-],
-"desc": "Akatsuki",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 2
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 21
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 43
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 66
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 75
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 101
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 103
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_134.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto",
-"Pain"
-],
-"desc": "Naruto Pain",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 86
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_135.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Naruto",
-"Pain"
-],
-"desc": "Naruto",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 19
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 62
-},
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
@@ -9720,31 +8939,14 @@
 "tipo": "outra",
 "tags": [
 "Konoha",
-"Naruto",
 "Pain"
 ],
-"desc": "Naruto Pain",
+"desc": "📖 MANGÁ pág. 34, quadro 3: ① Nagato · ② Pain",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 86
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_138.jpg",
-"tipo": "outra",
-"tags": [
-"Konoha",
-"Pain"
-],
-"desc": "Pain Pain Shinra Tensei Konoha crater",
-"usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 88
+"cena": 91
 }
 ]
 },
@@ -9755,12 +8957,12 @@
 "Konoha",
 "Pain"
 ],
-"desc": "Pain Pain Shinra Tensei Konoha crater",
+"desc": "📖 MANGÁ pág. 34, quadro 3: ① Nagato · ② Pain",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 88
+"cena": 91
 }
 ]
 },
@@ -9829,12 +9031,29 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_008.jpg",
 "tipo": "outra",
 "tags": [
-"Kurama"
+"Kurama",
+"Naruto"
 ],
-"desc": "Gedo Statue",
+"desc": "📖 MANGÁ pág. 7, quadro 1: ① Os seis Pains (repetida) · ② Kurama na jaula com Naruto · ③ Naruto (clones)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 5, quadro 2: ① Kurama e Naruto (repetida) · ② Estátua Gedo Mazo (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -9844,47 +9063,209 @@
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 56
+"cena": 61
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_017.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_016.jpg",
 "tipo": "outra",
 "tags": [
 "Kurama"
 ],
-"desc": "Gedo Statue Nine-Tails Kurama",
+"desc": "📖 MANGÁ pág. 6, quadro 1: ① Kurama atacando",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_019.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 7, quadro 4: ① Naruto no manto da Kurama · ② Kurama em luta",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_021.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama"
+],
+"desc": "📖 MANGÁ pág. 8, quadro 2: ① Kurama solta",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_022.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama"
+],
+"desc": "📖 MANGÁ pág. 6, quadro 2: ① Kurama sorrindo",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 15
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 56
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_020.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_024.jpg",
 "tipo": "outra",
 "tags": [
-"Kurama"
+"Kurama",
+"Naruto"
 ],
-"desc": "Gedo Statue Nine-Tails Kurama",
+"desc": "📖 MANGÁ pág. 7, quadro 4: ① Naruto no manto da Kurama · ② Kurama em luta",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 15
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_025.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 7, quadro 1: ① Os seis Pains (repetida) · ② Kurama na jaula com Naruto · ③ Naruto (clones)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_026.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 5, quadro 2: ① Kurama e Naruto (repetida) · ② Estátua Gedo Mazo (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 13
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 56
+"cena": 106
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_027.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 7, quadro 2: ① Kurama preso com Naruto",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 18
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_028.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama"
+],
+"desc": "📖 MANGÁ pág. 22, quadro 3: ① Estátua Gedo Mazo (repetida) · ② Kurama",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 61
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama"
+],
+"desc": "📖 MANGÁ pág. 8, quadro 1: ① Kurama",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 21
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 39, quadro 2: ① Kurama e Naruto (repetida) · ② Naruto modo sábio",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 106
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_131.jpg",
+"tipo": "outra",
+"tags": [
+"Kurama",
+"Naruto"
+],
+"desc": "📖 MANGÁ pág. 7, quadro 1: ① Os seis Pains (repetida) · ② Kurama na jaula com Naruto · ③ Naruto (clones)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 17
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 43
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 101
 }
 ]
 },
@@ -14014,178 +13395,159 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_004.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_078.jpg",
 "tipo": "outra",
 "tags": [
 "Naruto"
 ],
-"desc": "Naruto Akatsuki Gedo Statue",
+"desc": "📖 MANGÁ pág. 33, quadro 1: ① Naruto e Fukasaku (treino com os sapos) · ② Fukasaku",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 12
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 14
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 98
+"cena": 87
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_079.jpg",
 "tipo": "outra",
 "tags": [
 "Naruto"
 ],
-"desc": "Naruto Akatsuki Gedo Statue",
+"desc": "📖 MANGÁ pág. 33, quadro 1: ① Naruto e Fukasaku (treino com os sapos) · ② Fukasaku",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 12
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 22
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 98
+"cena": 87
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_012.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg",
 "tipo": "outra",
 "tags": [
-"Naruto"
+"Naruto",
+"Tsunade"
 ],
-"desc": "Naruto Akatsuki Gedo Statue",
+"desc": "Naruto 12 anos abrindo a porta do hotel",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 12
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 22
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 98
+"cena": 35
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_032.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_097.jpg",
 "tipo": "outra",
 "tags": [
 "Naruto"
 ],
-"desc": "Naruto Five Kage Summit Naruto ramen",
+"desc": "📖 MANGÁ pág. 8, quadro 3: ① Kisame",
 "usos": [
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 3
-},
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 23
-},
-{
-"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
-"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 105
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_076.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_102.jpg",
 "tipo": "outra",
 "tags": [
 "Naruto"
 ],
-"desc": "Naruto Five Kage Summit Naruto ramen",
+"desc": "Naruto 12 anos gritando o plano (Naruto clássico, roupa laranja, cena de luta)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 3
+"cena": 1
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 23
+"cena": 62
 },
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 105
+"cena": 66
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_119.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_151.jpg",
 "tipo": "outra",
 "tags": [
-"Obito",
-"Sasuke",
-"Shisui"
+"Naruto"
 ],
-"desc": "Sasuke Obito mask Amaterasu black flames Shisui eye Kotoamatsukami",
+"desc": "📖 MANGÁ pág. 27, quadro 1: ① Corvo com Sharingan (repetida) · ② Corvos",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 82
+"cena": 72
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_120.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg",
 "tipo": "outra",
 "tags": [
-"Obito",
-"Sasuke",
-"Shisui"
+"Obito"
 ],
-"desc": "Sasuke Obito mask Amaterasu black flames Shisui eye Kotoamatsukami",
+"desc": "📖 MANGÁ pág. 3, quadro 2: ① Tobi (máscara laranja) (repetida)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 82
+"cena": 7
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 60
 }
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_149.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_117.jpg",
 "tipo": "outra",
 "tags": [
-"Obito",
-"Sasuke",
-"Shisui"
+"Obito"
 ],
-"desc": "Sasuke Obito mask Amaterasu black flames Shisui eye Kotoamatsukami",
+"desc": "📖 MANGÁ pág. 18, quadro 1: ① Obito (Sharingan)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 82
+"cena": 49
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_118.jpg",
+"tipo": "outra",
+"tags": [
+"Obito",
+"mascarado"
+],
+"desc": "📖 MANGÁ pág. 16, quadro 1: ① Obito mascarado (Rinnegan) (repetida)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 44
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 65
 }
 ]
 },
@@ -14430,12 +13792,32 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_122.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_009.jpg",
 "tipo": "outra",
 "tags": [
 "Pain"
 ],
-"desc": "Pain Deidara",
+"desc": "Kakuzu e Hidan (dupla zumbi)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 41
+},
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 62
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_103.jpg",
+"tipo": "outra",
+"tags": [
+"Pain"
+],
+"desc": "Kakuzu e Hidan (dupla zumbi)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -14450,7 +13832,7 @@
 "tags": [
 "Pain"
 ],
-"desc": "Pain Deidara",
+"desc": "Kakuzu e Hidan (dupla zumbi)",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
@@ -14460,17 +13842,32 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_125.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_124.jpg",
 "tipo": "outra",
 "tags": [
 "Pain"
 ],
-"desc": "Pain Deidara",
+"desc": "📖 MANGÁ pág. 33, quadro 2: ① Pain · ② Shinra Tensei: impacto",
 "usos": [
 {
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
-"cena": 41
+"cena": 88
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_127.jpg",
+"tipo": "outra",
+"tags": [
+"Pain"
+],
+"desc": "📖 MANGÁ pág. 33, quadro 2: ① Pain · ② Shinra Tensei: impacto",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 88
 }
 ]
 },
@@ -14858,6 +14255,51 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 61
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_140.jpg",
+"tipo": "outra",
+"tags": [
+"Shisui"
+],
+"desc": "📖 MANGÁ pág. 27, quadro 2: ① Shisui e o corvo · ② Olho do Shisui (Kotoamatsukami)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 73
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_141.jpg",
+"tipo": "outra",
+"tags": [
+"Shisui"
+],
+"desc": "📖 MANGÁ pág. 27, quadro 3: ① Shisui",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 74
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_143.jpg",
+"tipo": "outra",
+"tags": [
+"Shisui"
+],
+"desc": "📖 MANGÁ pág. 27, quadro 2: ① Shisui e o corvo · ② Olho do Shisui (Kotoamatsukami)",
+"usos": [
+{
+"video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
+"titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
+"cena": 73
 }
 ]
 },
