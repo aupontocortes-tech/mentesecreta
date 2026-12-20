@@ -99,6 +99,11 @@
    "txt": "Imagem da cena 33 recebida",
    "ok": true,
    "hora": "18:24"
+  },
+  {
+   "txt": "Imagem da cena 36 recebida",
+   "ok": true,
+   "hora": "18:26"
   }
  ],
  "storyboard": [
@@ -638,13 +643,16 @@
    "tempo": "3:03",
    "trecho": "A única ninja do mundo que consegue dar medo usando material de papelaria.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena36_95900_1000631511.jpg"
+   ],
+   "ok": true,
    "falta": "Estojo escolar aberto com papéis e tesoura (piada do 'material de papelaria')",
    "prompt": "an open school pencil case on a desk with colorful paper sheets, scissors and pencils, dramatic lighting as if it were a weapon, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena36_95900_1000631511.jpg"
   },
   {
    "n": 37,
