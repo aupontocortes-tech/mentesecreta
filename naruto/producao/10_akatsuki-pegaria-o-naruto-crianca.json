@@ -286,10 +286,14 @@
    "trecho": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou na obra.",
    "tipo": "imagem",
    "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_itachi.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kisame.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_konan.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w011.jpg"
    ],
    "ok": false,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w011.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
    "faltaOk": true,
    "status": "imagens achadas por Claude: confira"
   },
@@ -300,12 +304,14 @@
    "trecho": "Do lado de Konoha, o Hokage, o Jiraiya, o Danzō, o Kakashi e o Guy. E nenhum deles está naquele quarto.",
    "tipo": "imagem",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w012.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w013.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w014.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_jiraiya.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_danzo.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_guy.jpg"
    ],
    "ok": false,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w012.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
    "faltaOk": true,
    "status": "imagens achadas por Claude: confira"
   },
@@ -1708,7 +1714,6 @@
  "estilo": "padrão v8 (mistura tela cheia + quadrinho 2 imagens)",
  "marcacoes": {
   "quadro": [
-   6,
    11,
    22,
    24,
@@ -1758,6 +1763,68 @@
    "5": "HIPÓTESE",
    "57": "HIPÓTESE",
    "77": "INTERPRETAÇÃO"
+  },
+  "nomes": {
+   "5": [
+    [
+     "pain",
+     "PAIN"
+    ],
+    [
+     "itachi",
+     "ITACHI"
+    ],
+    [
+     "kisame",
+     "KISAME"
+    ],
+    [
+     "konan",
+     "KONAN"
+    ],
+    [
+     "homem",
+     "OBITO"
+    ]
+   ],
+   "6": [
+    [
+     "hokage",
+     "HIRUZEN"
+    ],
+    [
+     "jiraiya",
+     "JIRAIYA"
+    ],
+    [
+     "danz",
+     "DANZŌ"
+    ],
+    [
+     "kakashi",
+     "KAKASHI"
+    ],
+    [
+     "guy",
+     "GUY"
+    ]
+   ]
+  },
+  "frases": {
+   "3": [
+    [
+     "sem",
+     "SEM MODO SÁBIO"
+    ],
+    [
+     "sem",
+     "SEM CONTROLE DA RAPOSA"
+    ],
+    [
+     "sem",
+     "SEM SABER NEM QUE ELA EXISTE"
+    ]
+   ]
   }
  },
  "prontoParaVideo": true,

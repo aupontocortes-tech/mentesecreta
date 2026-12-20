@@ -58,7 +58,7 @@ def clip_pagina(par,per,zin,out,tag):
     subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-framerate','25','-t',str(da+0.3),'-i',A,'-loop','1','-framerate','25','-t',str(db+0.3),'-i',B,
         '-filter_complex',fc,'-map','[o]','-t',str(per),'-c:v','libx264','-preset','veryfast','-crf','24',out],check=True)
 FOC=[(0.5,0.5),(0.3,0.4),(0.7,0.5),(0.5,0.3),(0.4,0.65),(0.65,0.35)]
-clips=[];i=0
+clips=[];i=0;NOMES_EV=[]
 def clip(src,fr,foco,zin,out,rate=0.0008,zmax=1.22):
     CB=globals()['CB']
     fx,fy=foco
@@ -81,6 +81,18 @@ for n,s in enumerate(sb):
     dur=t[n+1]-t[n]
     if n==0: dur+=t[0]
     num=s['n'];CB=CORES[ci[n]%len(CORES)]
+    if str(num) in MARC.get('nomes',{}) and len(imgs)>=len(MARC['nomes'][str(num)]):   # lista de personagens: 1 imagem por nome, no instante em que o nome é dito
+        NM=MARC['nomes'][str(num)];k0=sum(len(x['trecho'].split()) for x in sb[:n]);tw=sb[n]['trecho'].split();ts_=[]
+        for key,rot in NM:
+            j=next((q for q,w_ in enumerate(tw) if re.sub(r'[^\wÀ-ÿ]','',w_).lower().startswith(key)),None)
+            ts_.append(words[k0+j][1] if j is not None else None)
+        ts_=[x if x is not None else (ts_[q-1] or t[n])+1.2 for q,x in enumerate(ts_)]
+        st=[t[n]]+ts_[1:]+[t[n+1]]
+        for q,(key,rot) in enumerate(NM):
+            a,b=st[q],st[q+1];out=f'/tmp/r/{i:04d}.mp4'
+            clip(imgs[q],max(int(round((b-a)*25)),8),(0.5,0.3),(q%2)==0,out,0.0008,1.12);clips.append(out);i+=1
+            NOMES_EV.append((ts_[q],b,rot))
+        continue
     if not imgs and num==59:   # FIM falso: cena anterior quase toda, tela FIM só no final (0,6 s)
         import grafico_v10 as G
         G.fazer(59,'/tmp/r/g59.jpg');prev=[local(u) for u in (sb[n-1].get('imgs') or []) if os.path.exists(local(u))]
@@ -180,10 +192,20 @@ fc=';'.join(fl)+';[0:a]'+''.join(f'[e{k}]' for k in range(len(SFX)))+f'[m]amix=i
 subprocess.run(['ffmpeg','-loglevel','error','-y']+ins+['-filter_complex',fc,'-map','[o]','-t',str(TOT),'/tmp/r/narr.wav'],check=True)
 # frases de impacto no centro
 TXT=[f"Dialogue: 2,{ts(t[n])},{ts(t[n]+2.8)},T,,0,0,0,,{{\\fad(300,500)}}{MARC['texto'][str(sb[n]['n'])]}" for n in range(len(sb)) if str(sb[n]['n']) in MARC.get('texto',{}) and t[n]<END]
+FR=[]
+for _n,_L in MARC.get('frases',{}).items():
+    _i=next(q for q,x in enumerate(sb) if str(x['n'])==_n)
+    if t[_i]>=END: continue
+    _k0=sum(len(x['trecho'].split()) for x in sb[:_i]);_tw=sb[_i]['trecho'].split();_pos=[]
+    for key,_ in _L:
+        _j=next((q for q,w_ in enumerate(_tw) if q not in _pos and re.sub(r'[^\wÀ-ÿ]','',w_).lower()==key),None);_pos.append(_j)
+    _tm=[words[_k0+q][1] for q in _pos]+[t[_i+1]]
+    for q,(key,txt) in enumerate(_L): FR.append(f"Dialogue: 3,{ts(_tm[q])},{ts(_tm[q+1]-0.05)},E,,0,0,0,,{{\\fad(120,150)\\fscx60\\fscy60\\t(0,160,\\fscx100\\fscy100)}}{txt}")
+NM_EV=[f"Dialogue: 2,{ts(a)},{ts(b-0.05)},N,,0,0,0,,{{\\fad(100,120)\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{r}" for a,b,r in NOMES_EV if a<END]
 imp=[f"Dialogue: 1,{ts(T)},{ts(T+1.8)},I,,0,0,0,,{{\\fad(80,200)}}{REV[sb[n]['n']].upper()}" for n in range(len(sb)) if sb[n]['n'] in REV and t[n]<END for T in [t[n]]]
-ass=open('/tmp/r/c.ass').read().replace("[Events]","Style: T,Anton,58,&H00F0F0F0,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,5,2,7,60,60,50,1\nStyle: I,Anton,150,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,5,80,80,80,1\n[Events]")
+ass=open('/tmp/r/c.ass').read().replace("[Events]","Style: E,Anton,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,3,8,80,80,150,1\nStyle: N,Anton,130,&H0000E6FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,3,8,80,80,70,1\nStyle: T,Anton,58,&H00F0F0F0,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,5,2,7,60,60,50,1\nStyle: I,Anton,150,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,5,80,80,80,1\n[Events]")
 ass='\n'.join(l for l in ass.split('\n') if not l.startswith('Dialogue') or float(l.split(',')[1].split(':')[1])*60+float(l.split(',')[1].split(':')[2])+3600*int(l.split(',')[1].split(':')[0][-1])<END)
-ass+="\n"+"\n".join(imp+TXT)+"\n"
+ass+="\n"+"\n".join(imp+TXT+FR+NM_EV)+"\n"
 # sem legenda durante a frase de impacto
 open('/tmp/r/c.ass','w').write(ass)
 fl_t=[0.0]+TR
