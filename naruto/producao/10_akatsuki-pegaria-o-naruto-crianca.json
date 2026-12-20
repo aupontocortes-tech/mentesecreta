@@ -56,6 +56,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "17:45"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "17:48"
   }
  ],
  "storyboard": [
@@ -314,12 +319,15 @@
    "tempo": "1:26",
    "trecho": "Agora, quem está de olho nesse menino? O Hiruzen. Ele vigia o Naruto pela bola de cristal.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena18_18588_1000631492.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi crystal ball, Telescope Technique",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena18_18588_1000631492.jpg"
   },
   {
    "n": 19,
