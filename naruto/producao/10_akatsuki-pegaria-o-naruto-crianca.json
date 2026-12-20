@@ -144,6 +144,11 @@
    "txt": "Imagem da cena 63 recebida",
    "ok": true,
    "hora": "18:44"
+  },
+  {
+   "txt": "Imagem da cena 65 recebida",
+   "ok": true,
+   "hora": "18:45"
   }
  ],
  "storyboard": [
@@ -1109,12 +1114,15 @@
    "tempo": "5:41",
    "trecho": "Imagina o tamanho disso. Uma criança hiperativa, com uma raposa de nove caudas lá dentro. E a raposa vaza quando ele fica com raiva ou com medo. Com doze anos, só de achar que o Sasuke tinha morrido, o chakra vermelho já explodiu pra fora.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena65_7268_1000631521.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Naruto Nine-Tails chakra, Naruto vs Haku",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena65_7268_1000631521.jpg"
   },
   {
    "n": 66,
