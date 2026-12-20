@@ -124,6 +124,11 @@
    "txt": "Imagem da cena 55 recebida",
    "ok": true,
    "hora": "18:32"
+  },
+  {
+   "txt": "Imagem da cena 56 recebida",
+   "ok": true,
+   "hora": "18:34"
   }
  ],
  "storyboard": [
@@ -962,13 +967,16 @@
    "tempo": "4:42",
    "trecho": "Às três da manhã, um velho de sessenta e poucos anos está dormindo. Com toda razão.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena56_81993_1000631516.jpg"
+   ],
+   "ok": true,
    "falta": "Bola de cristal sobre a mesa vazia do Hokage, cachimbo apagado, de noite (o velho dormindo)",
    "prompt": "a crystal ball on an empty wooden desk in a dark office at night, an unlit smoking pipe beside it, moonlight from the window, comedic quiet mood, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena56_81993_1000631516.jpg"
   },
   {
    "n": 57,
