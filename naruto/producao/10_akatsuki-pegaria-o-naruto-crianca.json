@@ -36,6 +36,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "17:40"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "17:43"
   }
  ],
  "storyboard": [
@@ -246,13 +251,16 @@
    "tempo": "1:13",
    "trecho": "A dieta dele é lámen instantâneo e leite vencido.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_25574_1000631486.jpg"
+   ],
+   "ok": true,
    "falta": "Kakashi cheirando a caixa de leite vencido no apartamento do Naruto, cara de nojo",
    "prompt": "a silver-haired masked ninja in a green flak vest holding an expired milk carton in a messy small apartment, sniffing it with a disgusted face, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_25574_1000631486.jpg"
   },
   {
    "n": 16,
