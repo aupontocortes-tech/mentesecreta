@@ -51,6 +51,11 @@
    "txt": "Imagem excluída da cena 15",
    "ok": true,
    "hora": "17:45"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "17:45"
   }
  ],
  "storyboard": [
@@ -278,13 +283,16 @@
    "tempo": "1:16",
    "trecho": "Sinceramente, a Akatsuki ia sequestrar o menino e ainda melhorar a alimentação dele.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena16_50737_1000631488.jpg"
+   ],
+   "ok": true,
    "falta": "Naruto criança comendo lámen instantâneo feliz no apartamento bagunçado",
    "prompt": "a small 8-year-old boy with spiky blond hair and three whisker marks on each cheek eating a cup of instant ramen happily in a messy apartment, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena16_50737_1000631488.jpg"
   },
   {
    "n": 17,
