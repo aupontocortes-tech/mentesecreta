@@ -30,11 +30,8 @@
    "tempo": "0:00",
    "trecho": "Cinco segundos.",
    "tipo": "imagem",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w001.jpg"
-   ],
+   "imgs": [],
    "ok": false,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w001.jpg",
    "textoEdicao": "Relógio de parede às 03:00, ponteiros param + texto grande 5 SEGUNDOS",
    "status": "🔵 gráfico feito por Claude na edição"
   },
@@ -45,12 +42,12 @@
    "trecho": "Era o tempo que a Akatsuki precisava pra sumir com o Naruto de oito anos. Então por que ninguém fez isso?",
    "tipo": "imagem",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w002.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg"
    ],
    "ok": false,
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w002.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg",
    "faltaOk": true,
-   "status": "imagens achadas por Claude: confira"
+   "status": "Naruto criança (imagem do Thiago): ok"
   },
   {
    "n": 3,
@@ -218,7 +215,6 @@
    "tipo": "imagem",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg"
    ],
    "ok": false,
@@ -292,7 +288,7 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
    ],
    "ok": false,
-   "prompt": "a small blond spiky-haired boy with whisker marks hanging from a rope painting graffiti on a giant mountain carved with stone faces, paint buckets, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "prompt": "a small blond spiky-haired boy with whisker marks hanging from a rope painting graffiti on a giant mountain carved with stone faces, paint buckets, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, NOT a teenager, NOT 12 years old.",
    "faltaOk": true,
    "status": "imagens do Thiago (Naruto criança): ok",
    "humor": true,
@@ -1381,10 +1377,10 @@
    "tipo": "imagem",
    "imgs": [],
    "ok": false,
-   "falta": "Não achei imagem certa. Buscar: Naruto Uzumaki smiling young, Naruto Uzumaki childhood",
-   "prompt": "",
+   "falta": "Naruto criança (8 anos) sorrindo sozinho: manda uma imagem ou gere com o prompt",
+   "prompt": "a small 8-year-old boy with loose spiky blond hair, round baby face, three thin whisker marks per cheek, NO forehead protector, oversized white t-shirt with a red-orange swirl, smiling alone, soft warm evening light, like the young Naruto from the beginning of the anime, NOT a teenager, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, no red tones, no text, 16:9",
    "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "status": "🟡 falta imagem do Naruto criança"
   },
   {
    "n": 98,
