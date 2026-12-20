@@ -31,6 +31,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "17:38"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:40"
   }
  ],
  "storyboard": [
@@ -224,7 +229,7 @@
    "trecho": "E o Naruto? Mora sozinho. Não tem pai, não tem mãe, não tem nem vizinho que goste dele. Passa o dia pichando muro e fugindo de professor.",
    "tipo": "imagem",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_45379_1000631484.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_8541_1000631450.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_12500_1000631473.jpg"
@@ -233,7 +238,7 @@
    "prompt": "",
    "faltaOk": true,
    "status": "imagem sua recebida",
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_45379_1000631484.jpg"
   },
   {
    "n": 15,
