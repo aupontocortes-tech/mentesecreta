@@ -1,3 +1,4 @@
+# IMPORTANTE: antes de mexer neste montador, leia naruto/LEIA_ANTES_DE_RENDERIZAR.md (regras obrigatórias do estilo).
 # Renderiza vídeo longo: imagens do storyboard com movimento + narração de audio_XX/c. Uso: render_longo.py ID PASTA_AUDIO SAIDA.mp4
 import json,sys,os,subprocess,glob,re
 ID,AUD,OUT=sys.argv[1:4]
