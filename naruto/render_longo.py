@@ -39,6 +39,7 @@ def pagina(ps,out,fase=2):
     d.rectangle([0,0,W-1,H-1],outline=(240,240,240),width=4)
     pg.save(out,quality=92)
 def clip_pagina(par,per,zin,out,tag):
+    CB=globals()['CB']
     A=f'/tmp/r/{tag}A.jpg';B=f'/tmp/r/{tag}B.jpg';pagina(par,A,1);pagina(par,B,2)
     da=round(per*0.45,2);db=round(per-da,2)
     z="min(1.0+0.0006*on,1.12)" if zin else "max(1.12-0.0006*on,1.0)"
@@ -46,17 +47,26 @@ def clip_pagina(par,per,zin,out,tag):
         f"[a][b]xfade=transition=wipeleft:duration=0.25:offset={da}[x];"
         f"[x]scale=2400:1350,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=25[z];"
         f"color=white:s=1920x1080:r=25:d={per+0.3},format=rgba,colorchannelmixer=aa=0.55,fade=out:st=0:d=0.15:alpha=1,fade=in:st={da}:d=0.05:alpha=1,fade=out:st={da+0.05}:d=0.2:alpha=1[w];"
-        f"[z][w]overlay=shortest=1,format=yuv420p[o]")
+        f"[z][w]overlay=shortest=1,{CB},format=yuv420p[o]")
     subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-framerate','25','-t',str(da+0.3),'-i',A,'-loop','1','-framerate','25','-t',str(db+0.3),'-i',B,
         '-filter_complex',fc,'-map','[o]','-t',str(per),'-c:v','libx264','-preset','veryfast','-crf','24',out],check=True)
 FOC=[(0.5,0.5),(0.3,0.4),(0.7,0.5),(0.5,0.3),(0.4,0.65),(0.65,0.35)]
 clips=[];i=0
-def clip(src,fr,foco,zin,out):
+def clip(src,fr,foco,zin,out,rate=0.0008,zmax=1.22):
+    CB=globals()['CB']
     fx,fy=foco
-    z="min(1.0+0.0008*on,1.22)" if zin else "max(1.22-0.0008*on,1.0)"
-    vf=f"scale=2400:1350:force_original_aspect_ratio=increase,crop=2400:1350,zoompan=z='{z}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d={fr}:s=1920x1080:fps=25,format=yuv420p"
+    z=f"min(1.0+{rate}*on,{zmax})" if zin else f"max({zmax}-{rate}*on,1.0)"
+    vf=f"scale=2400:1350:force_original_aspect_ratio=increase,crop=2400:1350,zoompan=z='{z}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d={fr}:s=1920x1080:fps=25,{CB},format=yuv420p"
     subprocess.run(['ffmpeg','-loglevel','error','-y','-loop','1','-framerate','25','-i',src,'-vf',vf,'-frames:v',str(fr),'-c:v','libx264','-preset','veryfast','-crf','27',out],check=True)
 LIM=float(os.environ.get('LIMITE','0'))
+MARC=d.get('marcacoes',{})
+QUADRO=set(MARC.get('quadro',[]));HUMOR=set(MARC.get('humor',[]));REV={int(k):v for k,v in MARC.get('revelacao',{}).items()}
+CORES=['colorbalance=bs=0.06:bm=0.03','colorbalance=rs=0.05:rm=0.02','colorbalance=bs=0.03,eq=saturation=1.08']
+ci=[];c_=0
+for n,s_ in enumerate(sb):
+    if n and s_['cena']!=sb[n-1]['cena']: c_+=1
+    ci.append(c_)
+CB=''
 for n,s in enumerate(sb):
     if LIM and t[n]>LIM: break
     imgs=[local(u) for u in (s.get('imgs') or [])]
@@ -64,10 +74,22 @@ for n,s in enumerate(sb):
     dur=t[n+1]-t[n]
     if n==0: dur+=t[0]
     if not imgs: Image.new('RGB',(1920,1080),(0,0,0)).save('/tmp/r/blk.jpg');imgs=['/tmp/r/blk.jpg']
-    if n%2==0:
+    CB=CORES[ci[n]%len(CORES)]
+    num=s['n']
+    if num in HUMOR:
         nseg=max(len(imgs),math.ceil(dur/3.0));per=dur/nseg
         for j in range(nseg):
-            out=f'/tmp/r/{i:04d}.mp4';clip(imgs[j%len(imgs)],max(int(round(per*25)),8),FOC[i%len(FOC)],(i%2)==0,out);clips.append(out);i+=1
+            out=f'/tmp/r/{i:04d}.mp4'
+            if j==0: clip(imgs[0],max(int(round(per*25)),8),(0.5,0.35),True,out,0.012,1.45)
+            else: clip(imgs[j%len(imgs)],max(int(round(per*25)),8),FOC[i%len(FOC)],(i%2)==0,out)
+            clips.append(out);i+=1
+        continue
+    if num not in QUADRO or len(imgs)<2:
+        nseg=max(len(imgs),math.ceil(dur/3.0));per=dur/nseg;um=len(imgs)==1
+        for j in range(nseg):
+            out=f'/tmp/r/{i:04d}.mp4'
+            clip(imgs[j%len(imgs)],max(int(round(per*25)),8),FOC[(i+j)%len(FOC)],(j%2)==0,out,0.0016 if um else 0.0008,1.38 if um else 1.22)
+            clips.append(out);i+=1
         continue
     pares=[imgs[q:q+2] if len(imgs[q:q+2])==2 else [imgs[q-1],imgs[q]] if q>0 else [imgs[q],imgs[q]] for q in range(0,len(imgs),2)]
     npg=max(len(pares),math.ceil(dur/6.0));per=dur/npg
@@ -75,6 +97,20 @@ for n,s in enumerate(sb):
         par=pares[j%len(pares)]
         if j>=len(pares): par=par[::-1]
         out=f'/tmp/r/{i:04d}.mp4';clip_pagina(par,per,(i%2)==0,out,f'p{i}');clips.append(out);i+=1
+# tela final 20 s
+ult=[local(u) for u in (sb[-1].get('imgs') or []) if os.path.exists(local(u))]
+from PIL import ImageFont
+fb=cover(ult[0],1920,1080).filter(ImageFilter.GaussianBlur(22)).point(lambda v:int(v*0.4)) if ult else Image.new('RGB',(1920,1080),(15,15,20))
+d=ImageDraw.Draw(fb)
+try: F=ImageFont.truetype(os.path.expanduser('~/.fonts/Anton.ttf'),90);F2=ImageFont.truetype(os.path.expanduser('~/.fonts/Anton.ttf'),60)
+except Exception:
+    import glob as g_;ff=[x for x in g_.glob('/usr/share/fonts/**/*Anton*',recursive=True)];F=ImageFont.truetype(ff[0],90) if ff else ImageFont.load_default();F2=ImageFont.truetype(ff[0],60) if ff else F
+d.text((960,130),"ASSISTA TAMBÉM",font=F,fill=(255,214,0),anchor='mm',stroke_width=5,stroke_fill=(0,0,0))
+d.rectangle([140,280,1100,820],outline=(255,255,255),width=6)
+d.ellipse([1300,330,1760,790],outline=(255,255,255),width=6)
+d.text((1530,880),"INSCREVA-SE",font=F2,fill=(255,255,255),anchor='mm',stroke_width=4,stroke_fill=(0,0,0))
+fb.save('/tmp/r/final.jpg',quality=92)
+out=f'/tmp/r/{i:04d}.mp4';clip('/tmp/r/final.jpg',500,(0.5,0.5),True,out,0.0002,1.1);clips.append(out);i+=1
 open('/tmp/r/l.txt','w').write(''.join(f"file '{c}'\n" for c in clips))
 subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i','/tmp/r/l.txt','-c','copy','/tmp/r/mudo.mp4'],check=True)
 # áudio
@@ -95,22 +131,39 @@ for g in range(0,len(nw),3):
     idx=list(range(g,min(g+3,len(nw))))
     for q,wi in enumerate(idx):
         a=words[wi][1];b=words[idx[q+1]][1] if q+1<len(idx) else (words[idx[-1]+1][1] if idx[-1]+1<len(words) else total)
-        b=min(b,a+1.2) if q==len(idx)-1 else b
-        txt=' '.join((('{\\c&H00E6FF&}'+re.sub(r"[{}]","",nw[k]).upper()+'{\\c&HFFFFFF&}') if k==wi else re.sub(r"[{}]","",nw[k]).upper()) for k in idx)
+        b=min(b,a+0.9) if q==len(idx)-1 else min(b,a+1.0)
+        txt=' '.join(((('{\\fs104\\c&H00E6FF&}' if (nw[k][:1].isupper() and k>0 and not nw[k-1].endswith(('.','?','!'))) or any(ch.isdigit() for ch in nw[k]) else '{\\c&H00E6FF&}')+re.sub(r"[{}]","",nw[k]).upper()+'{\\fs84\\c&HFFFFFF&}') if k==wi else re.sub(r"[{}]","",nw[k]).upper()) for k in idx)
         ev.append(f"Dialogue: 0,{ts(a)},{ts(b)},C,,0,0,0,,{txt}")
 open('/tmp/r/c.ass','w').write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n[V4+ Styles]\nFormat: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\nStyle: C,Anton,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,6,2,2,60,60,110,1\n[Events]\nFormat: Layer,Start,End,Style,MarginL,MarginR,MarginV,Effect,Text\n".replace("Layer,Start,End,Style,MarginL","Layer,Start,End,Style,Name,MarginL")+"\n".join(ev)+"\n")
 os.makedirs(os.path.dirname(OUT),exist_ok=True)
-TR=[t[n] for n in range(1,len(sb)) if sb[n]['cena']!=sb[n-1]['cena'] and t[n]<(LIM or 1e9)]
-WH='naruto/musica/whoosh.wav'
-if TR and os.path.exists(WH):
-    ins=['-i','/tmp/r/narr.wav'];fl=[]
-    for k,T in enumerate(TR):
-        ins+=['-i',WH];fl.append(f'[{k+1}:a]adelay={int(max(T-0.35,0)*1000)},volume=0.5[w{k}]')
-    fc=';'.join(fl)+';[0:a]'+''.join(f'[w{k}]' for k in range(len(TR)))+f'amix=inputs={len(TR)+1}:duration=first:normalize=0[o]'
-    subprocess.run(['ffmpeg','-loglevel','error','-y']+ins+['-filter_complex',fc,'-map','[o]','/tmp/r/narr3.wav'],check=True);os.replace('/tmp/r/narr3.wav','/tmp/r/narr.wav')
-MUS='naruto/musica/trilha_09.mp3'
-if os.path.exists(MUS):
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-stream_loop','-1','-i',MUS,'-i','/tmp/r/narr.wav','-filter_complex','[0:a]volume=0.10,aresample=44100,aformat=channel_layouts=mono[m];[1:a]aformat=channel_layouts=mono[v];[m][v]amix=inputs=2:duration=shortest:normalize=0[o]','-map','[o]','-t',str(total),'/tmp/r/narr2.wav'],check=True)
-    os.replace('/tmp/r/narr2.wav','/tmp/r/narr.wav')
-subprocess.run(['ffmpeg','-loglevel','error','-y','-i','/tmp/r/mudo.mp4','-i','/tmp/r/narr.wav','-vf',(f"drawbox=x=0:y=0:w=iw:h=ih:color=white@0.7:t=fill:enable='{'+'.join(f'between(t,{T:.2f},{T+0.12:.2f})' for T in TR)}'," if TR else '')+'ass=/tmp/r/c.ass','-c:v','libx264','-preset','veryfast','-crf','24','-c:a','aac','-b:a','160k','-shortest',OUT],check=True)
+END=(min(LIM,total) if LIM else total)
+# usar o fim real da última cena renderizada
+END=sum(0 for _ in [0]) or END
+LAST=max(n for n in range(len(sb)) if not LIM or t[n]<=LIM);END=t[LAST+1]
+TRV=[t[n-1] for n in range(1,len(sb)+1) if sb[n-1]['n'] in REV and t[n-1]<END]
+TR=[t[n] for n in range(1,len(sb)) if sb[n]['cena']!=sb[n-1]['cena'] and t[n]<END and all(abs(t[n]-T)>2.0 for T in TRV)]
+SFX=[('naruto/musica/stinger.wav',0.0,0.8)]+[('naruto/musica/whoosh.wav',max(T-0.35,0),0.5) for T in TR]
+SFX+=[('naruto/musica/riser.wav',max(T-1.3,0),0.45) for T in TRV]+[('naruto/musica/stinger.wav',T,0.8) for T in TRV]
+SFX=[x for x in SFX if os.path.exists(x[0])]
+TOT=END+20
+subprocess.run(['ffmpeg','-loglevel','error','-y','-i','/tmp/r/narr.wav','-af',f'atrim=0:{END},apad,atrim=0:{TOT}','/tmp/r/n0.wav'],check=True)
+ins=['-i','/tmp/r/n0.wav'];fl=[]
+for k,(fx,T,vol) in enumerate(SFX):
+    ins+=['-i',fx];fl.append(f'[{k+1}:a]aformat=channel_layouts=mono,adelay={int(T*1000)},volume={vol}[e{k}]')
+cortes='+'.join(f'between(t,{T-0.55:.2f},{T:.2f})' for T in TR+TRV) or '0'
+MUS='naruto/musica/trilha_09.mp3';mi=len(SFX)+1
+ins+=['-stream_loop','-1','-i',MUS]
+fl.append(f"[{mi}:a]aformat=channel_layouts=mono,volume=0.10,volume=enable='{cortes}':volume=0,afade=t=out:st={TOT-3}:d=3[m]")
+fc=';'.join(fl)+';[0:a]'+''.join(f'[e{k}]' for k in range(len(SFX)))+f'[m]amix=inputs={len(SFX)+2}:duration=first:normalize=0[o]'
+subprocess.run(['ffmpeg','-loglevel','error','-y']+ins+['-filter_complex',fc,'-map','[o]','-t',str(TOT),'/tmp/r/narr.wav'],check=True)
+# frases de impacto no centro
+imp=[f"Dialogue: 1,{ts(T)},{ts(T+1.8)},I,,0,0,0,,{{\\fad(80,200)}}{REV[sb[n]['n']].upper()}" for n in range(len(sb)) if sb[n]['n'] in REV and t[n]<END for T in [t[n]]]
+ass=open('/tmp/r/c.ass').read().replace("[Events]","Style: I,Anton,150,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,9,4,5,80,80,80,1\n[Events]")
+ass='\n'.join(l for l in ass.split('\n') if not l.startswith('Dialogue') or float(l.split(',')[1].split(':')[1])*60+float(l.split(',')[1].split(':')[2])+3600*int(l.split(',')[1].split(':')[0][-1])<END)
+ass+="\n"+"\n".join(imp)+"\n"
+# sem legenda durante a frase de impacto
+open('/tmp/r/c.ass','w').write(ass)
+fl_t=[0.0]+TR
+flash="drawbox=x=0:y=0:w=iw:h=ih:color=white@0.7:t=fill:enable='"+'+'.join(f'between(t,{T:.2f},{T+0.12:.2f})' for T in fl_t)+"',"
+subprocess.run(['ffmpeg','-loglevel','error','-y','-i','/tmp/r/mudo.mp4','-i','/tmp/r/narr.wav','-vf',flash+'ass=/tmp/r/c.ass','-c:v','libx264','-preset','veryfast','-crf','24','-c:a','aac','-b:a','160k','-t',str(TOT),OUT],check=True)
 print('ok',OUT,total)

@@ -2656,5 +2656,50 @@
  "estilo": "Padrão aprovado do vídeo 06: páginas de mangá coloridas de 2-4 quadros (3,2,4,3,2,3,4), quebra de página na troca de bloco, cada quadro entra quando a fala dele começa (tremida + whoosh), fundo = imagem atual desfocada e escura em movimento, zoom/deslize contínuo, troca a cada ~2 s, legenda branca com palavra falada amarela, trilha Volatile Reaction baixa.",
  "observacao": "Áudio: gerar amostra curta dos nomes antes (pedir ok p/ crédito).",
  "link": "",
- "prontoEm": "2026-12-19T21:06:11.620Z"
+ "prontoEm": "2026-12-19T21:06:11.620Z",
+ "marcacoes": {
+  "quadro": [
+   2,
+   8,
+   9,
+   10,
+   26,
+   28,
+   36,
+   41,
+   46,
+   50,
+   61,
+   68,
+   96,
+   97,
+   99,
+   104
+  ],
+  "humor": [
+   14,
+   21,
+   27,
+   34,
+   37,
+   72,
+   83,
+   87,
+   92
+  ],
+  "revelacao": {
+   "7": "Três coisas estranhas",
+   "30": "A primeira coisa estranha",
+   "35": "Era uma isca",
+   "44": "Alguém não quer",
+   "49": "Era o Obito",
+   "53": "Vigia por dentro",
+   "57": "O acordo continua",
+   "66": "A primeira aliança",
+   "73": "O olho do Shisui",
+   "78": "Era um freio",
+   "89": "Cratera em segundos",
+   "100": "Todos os freios puxados"
+  }
+ }
 }
