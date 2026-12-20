@@ -86,6 +86,10 @@
    "txt": "Imagem da cena 31 recebida",
    "ok": true,
    "hora": "18:02"
+  },
+  {
+   "txt": "Grok: 2 prontos",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -134,14 +138,17 @@
    "tempo": "0:14",
    "trecho": "E bem no meio do quarto, o espaço começa a se torcer. Como um redemoinho abrindo um buraco no ar.",
    "tipo": "video",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797800736.mp4"
+   ],
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "In the dark bedroom the air in the middle of the room warps and twists inward into a dark grey and black spiral, the space itself stretching like a whirlpool around one point, furniture and shadows pulled slightly toward it. A man in a plain black high-collar cloak and an orange spiral mask with a single eye hole is pulled out of the spiral: his body untwists out of the distortion starting from the mask's eye hole, until he stands still in the room beside the bed. The sleeping boy does not wake. Camera slowly pushes in. Fiel ao anime Naruto Shippuden: Kamui is a grey and black twisting distortion of space spiraling toward a single point, never a glowing blue portal. Anime style, cel-shaded, dark night room, no red, no blood, no text.",
-   "status": "🔵 regerando no Grok (Kamui fiel ao anime)",
+   "status": "🤖 gerado pelo Grok: confira",
    "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg",
-   "faltaOk": false
+   "faltaOk": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797800736.mp4"
   },
   {
    "n": 5,
@@ -801,14 +808,17 @@
    "tempo": "3:59",
    "trecho": "Agora volta pro quarto. Três da manhã. O redemoinho se abre. Um homem de máscara aparece, encosta no menino... e os dois somem.",
    "tipo": "video",
-   "imgs": [],
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797800737.mp4"
+   ],
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "Same dark bedroom, the space in the air twists into a dark grey and black Kamui spiral and the masked man in black cloak and orange spiral mask comes out of it and stands beside the bed. He gently touches the sleeping blond boy's shoulder. Then both of their bodies stretch, twist and spiral together and are sucked into the single eye hole of the mask like a whirlpool draining, the distortion shrinks to a point and closes. The bed and the room are left empty and quiet. Fiel ao anime Naruto Shippuden: Kamui is a grey and black twisting distortion of space spiraling toward a single point, never a glowing blue portal. Anime style, cel-shaded, dark night room, no red, no blood, no text.",
-   "status": "🔵 regerando no Grok (Kamui fiel ao anime)",
+   "status": "🤖 gerado pelo Grok: confira",
    "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
    "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg",
-   "faltaOk": false
+   "faltaOk": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797800737.mp4"
   },
   {
    "n": 50,
