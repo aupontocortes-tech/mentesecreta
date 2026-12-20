@@ -184,6 +184,11 @@
    "txt": "Imagem da cena 81 recebida",
    "ok": true,
    "hora": "19:06"
+  },
+  {
+   "txt": "Imagem da cena 84 recebida",
+   "ok": true,
+   "hora": "19:07"
   }
  ],
  "storyboard": [
@@ -1440,13 +1445,16 @@
    "tempo": "7:33",
    "trecho": "O Danzō fica puto, não pelo menino, mas porque roubaram a arma dele.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg"
+   ],
+   "ok": true,
    "falta": "Danzō de cara fechada, zoom no rosto bravo",
    "prompt": "close-up of an old stern ninja with bandages over one eye and a cross scar on his chin, angry frown, dark robes, comedic zoom, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-   "faltaOk": false,
-   "status": "🟡 cena engraçada: gere com o prompt",
-   "humor": true
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg"
   },
   {
    "n": 85,
