@@ -26,6 +26,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "17:36"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:38"
   }
  ],
  "storyboard": [
@@ -221,7 +226,8 @@
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_2.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_8541_1000631450.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_8541_1000631450.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_12500_1000631473.jpg"
    ],
    "ok": true,
    "prompt": "",
