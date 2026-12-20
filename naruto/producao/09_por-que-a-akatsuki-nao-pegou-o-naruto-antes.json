@@ -111,6 +111,11 @@
    "txt": "Imagem da cena 31 recebida",
    "ok": true,
    "hora": "21:21"
+  },
+  {
+   "txt": "Imagem da cena 35 recebida",
+   "ok": true,
+   "hora": "21:22"
   }
  ],
  "storyboard": [
@@ -931,17 +936,18 @@
    "falta": "Naruto 12 anos abrindo a porta do hotel",
    "titulo_cena": "CENA 4 · SUSPEITO 2: O JIRAIYA",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena35_64336_1000631009.jpg"
    ],
-   "status": "falta imagem",
+   "status": "imagem sua recebida",
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_094.jpg",
-   "faltaOk": false,
+   "faltaOk": true,
    "pagina": 13,
    "quadro": 2,
    "legendas": [
     "Naruto 12 anos e Tsunade"
    ],
-   "ok": false
+   "ok": true
   },
   {
    "n": 36,
