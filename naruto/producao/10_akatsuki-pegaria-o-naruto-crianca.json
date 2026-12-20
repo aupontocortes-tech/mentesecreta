@@ -76,6 +76,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "17:54"
+  },
+  {
+   "txt": "Imagem da cena 29 recebida",
+   "ok": true,
+   "hora": "18:01"
   }
  ],
  "storyboard": [
@@ -505,12 +510,15 @@
    "tempo": "2:21",
    "trecho": "Então vamos pro plano óbvio. A Akatsuki inteira chega junta.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Gedo Statue Akatsuki, Akatsuki",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
   },
   {
    "n": 30,
