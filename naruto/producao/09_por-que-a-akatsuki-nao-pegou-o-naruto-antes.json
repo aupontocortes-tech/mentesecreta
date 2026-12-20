@@ -136,6 +136,11 @@
    "txt": "Imagem da cena 66 recebida",
    "ok": true,
    "hora": "21:34"
+  },
+  {
+   "txt": "Você liberou: pode seguir",
+   "ok": true,
+   "hora": "21:34"
   }
  ],
  "storyboard": [
@@ -2630,9 +2635,9 @@
  ],
  "frames": [],
  "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/preview.mp4",
- "aguardando": "Confirme o storyboard",
+ "aguardando": "",
  "feedback": [],
- "liberado": false,
+ "liberado": true,
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": false,
