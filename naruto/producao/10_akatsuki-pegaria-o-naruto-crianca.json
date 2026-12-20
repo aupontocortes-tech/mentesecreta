@@ -64,7 +64,8 @@
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "the air in the middle of this small messy bedroom at night twists into a slow blue and violet spiral vortex, a masked man in a plain black high-collar cloak and an orange spiral mask with one eye hole slowly emerges from the vortex, camera slowly pushes in, moonlight, anime style, no red, no blood",
-   "status": "🔵 Grok (Claude)"
+   "status": "🔵 Grok (Claude)",
+   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9"
   },
   {
    "n": 5,
@@ -688,7 +689,8 @@
    "ok": false,
    "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
    "prompt": "inside a small messy bedroom at night with blue moonlight, a blue and violet spiral vortex opens in the air, a masked man in a plain black cloak and orange spiral mask steps out, gently touches the sleeping blond boy in the bed, and both are sucked into the spiral and vanish, the room is left empty, anime style, no red, no blood",
-   "status": "🔵 Grok (Claude)"
+   "status": "🔵 Grok (Claude)",
+   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small blond boy sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9"
   },
   {
    "n": 50,

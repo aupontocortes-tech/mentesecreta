@@ -18,7 +18,8 @@ def salvar(c,f):
 cena=lambda n:next(x for x in d['storyboard'] if x['n']==n)
 REFM=[RAW+f for f in ('ref_madara_1.jpg','ref_madara_2.jpg','ref_madara_3.jpg')];REFB=[RAW+f for f in ('ref_boruto_oficial.jpg','ref_boruto_1.jpg','ref_boruto_2.jpg')]
 def refs(c):
-    a=c.get('aparece','');L=(REFM if 'Madara' in a else [])+(REFB if 'Boruto' in a else [])
+    L0=[RAW+x for x in c.get('refs',[])]
+    a=c.get('aparece','');L=L0+(REFM if 'Madara' in a else [])+(REFB if 'Boruto' in a else [])
     return [{'url':u} for u in L[:6]]
 NS=[n for n in NS if not cena(n).get('imgs')]   # o que já tem imagem/vídeo no app não é gerado de novo
 def pedir(n):
@@ -28,6 +29,17 @@ def pedir(n):
         except Exception: o=''
         dur=min(15,max(2,int(float(o)+1.5))) if re.match(r'^[0-9.]+$',o or '') else 4
     return req('POST','https://api.x.ai/v1/videos/generations',dict({'model':MOD_V,'prompt':c['prompt'][:4000],'image':{'url':c['cenario']},'duration':dur,'resolution':RES,'generate_audio':False},**({'reference_images':refs(c)} if refs(c) else {})))
+def cenario_txt(n):   # vídeo sem imagem inicial: gera o cenário primeiro (texto -> imagem)
+    c=cena(n)
+    if c.get('cenario') or not c.get('prompt_cenario'): return
+    r=req('POST','https://api.x.ai/v1/images/generations',{'model':os.environ.get('MOD_I','grok-imagine-image-2.0'),'prompt':c['prompt_cenario'][:4000],'aspect_ratio':'16:9','n':1})
+    u=((r.get('data') or [{}])[0]).get('url')
+    if not u: print('FALHOU cenario',n,str(r)[:300],flush=True);return
+    f=f'{D}/grok_cen{n:02d}_{int(time.time())}.jpg';urllib.request.urlretrieve(u,f+'.t');subprocess.run(['convert',f+'.t','-quality','90',f]);os.remove(f+'.t')
+    subprocess.run(['git','add',f]);subprocess.run(['git','-c','user.name=bot','-c','user.email=bot@x','commit','-qm','cenario grok']);subprocess.run(['git','pull','-q','--rebase']);subprocess.run(['git','push','-q'])
+    time.sleep(8);c['cenario']=RAW+os.path.basename(f);print('cenario ok',n,flush=True)
+for n in NS:
+    if cena(n)['tipo']=='video': cenario_txt(n)
 fila=[n for n in NS if cena(n)['tipo']=='video'];pend={};t0=time.time();sem_saldo=False
 while (fila or pend) and time.time()-t0<3000:
     while fila and not sem_saldo:   # pede enquanto o saldo deixar (o Grok limita quantos rodam juntos pelo saldo)
