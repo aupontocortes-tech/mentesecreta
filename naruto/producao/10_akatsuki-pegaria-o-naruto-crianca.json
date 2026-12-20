@@ -189,6 +189,11 @@
    "txt": "Imagem da cena 84 recebida",
    "ok": true,
    "hora": "19:07"
+  },
+  {
+   "txt": "Imagem da cena 87 recebida",
+   "ok": true,
+   "hora": "19:08"
   }
  ],
  "storyboard": [
@@ -1492,12 +1497,15 @@
    "tempo": "7:47",
    "trecho": "E foi isso que aconteceu de verdade quando eles finalmente se mostraram: as nações se uniram contra eles. Por isso ele fazia de tudo pra não chamar atenção.",
    "tipo": "imagem",
-   "imgs": [],
-   "ok": false,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena87_78721_1000631539.jpg"
+   ],
+   "ok": true,
    "falta": "Não achei imagem certa. Buscar: Allied Shinobi Forces, Fourth Shinobi World War",
    "prompt": "",
-   "faltaOk": false,
-   "status": "🟡 falta imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena87_78721_1000631539.jpg"
   },
   {
    "n": 88,
