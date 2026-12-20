@@ -1,1839 +1,1899 @@
 {
-  "id": "10_akatsuki-pegaria-o-naruto-crianca",
-  "num": "10",
-  "titulo": "Akatsuki pegaria o Naruto criança?",
-  "capaTexto": "SÓ 5 SEGUNDOS",
-  "descricao": "",
-  "roteiro": "Cinco segundos. Era o tempo que a Akatsuki precisava pra sumir com o Naruto de oito anos. Então por que ninguém fez isso? Três da manhã. Um menino dorme sozinho num apartamento bagunçado. Sem Modo Sábio. Sem controle da raposa. Sem saber nem que ela existe. E bem no meio do quarto, o espaço começa a",
-  "aprovado": true,
-  "etapa": "previa",
-  "pendencias": [],
-  "log": [
-    {
-      "txt": "Cenas e imagens montadas por Claude",
-      "ok": true
-    },
-    {
-      "txt": "Grok: 2 prontos",
-      "ok": true
-    },
-    {
-      "txt": "Imagem da cena 7 recebida",
-      "ok": true,
-      "hora": "17:23"
-    },
-    {
-      "txt": "Imagem da cena 14 recebida",
-      "ok": true,
-      "hora": "17:36"
-    },
-    {
-      "txt": "Imagem da cena 14 recebida",
-      "ok": true,
-      "hora": "17:38"
-    },
-    {
-      "txt": "Imagem da cena 14 recebida",
-      "ok": true,
-      "hora": "17:40"
-    },
-    {
-      "txt": "Imagem da cena 15 recebida",
-      "ok": true,
-      "hora": "17:43"
-    },
-    {
-      "txt": "Imagem da cena 15 recebida",
-      "ok": true,
-      "hora": "17:43"
-    },
-    {
-      "txt": "Imagem excluída da cena 15",
-      "ok": true,
-      "hora": "17:45"
-    },
-    {
-      "txt": "Imagem da cena 16 recebida",
-      "ok": true,
-      "hora": "17:45"
-    },
-    {
-      "txt": "Imagem da cena 18 recebida",
-      "ok": true,
-      "hora": "17:48"
-    },
-    {
-      "txt": "Imagem da cena 21 recebida",
-      "ok": true,
-      "hora": "17:51"
-    },
-    {
-      "txt": "Imagem da cena 25 recebida",
-      "ok": true,
-      "hora": "17:53"
-    },
-    {
-      "txt": "Imagem da cena 26 recebida",
-      "ok": true,
-      "hora": "17:54"
-    },
-    {
-      "txt": "Imagem da cena 29 recebida",
-      "ok": true,
-      "hora": "18:01"
-    },
-    {
-      "txt": "Imagem da cena 31 recebida",
-      "ok": true,
-      "hora": "18:02"
-    },
-    {
-      "txt": "Grok: 2 prontos",
-      "ok": true
-    },
-    {
-      "txt": "Grok: 2 prontos",
-      "ok": true
-    },
-    {
-      "txt": "Imagem da cena 33 recebida",
-      "ok": true,
-      "hora": "18:24"
-    },
-    {
-      "txt": "Imagem da cena 36 recebida",
-      "ok": true,
-      "hora": "18:26"
-    },
-    {
-      "txt": "Imagem da cena 41 recebida",
-      "ok": true,
-      "hora": "18:27"
-    },
-    {
-      "txt": "Imagem da cena 42 recebida",
-      "ok": true,
-      "hora": "18:30"
-    },
-    {
-      "txt": "Imagem da cena 53 recebida",
-      "ok": true,
-      "hora": "18:31"
-    },
-    {
-      "txt": "Imagem da cena 55 recebida",
-      "ok": true,
-      "hora": "18:32"
-    },
-    {
-      "txt": "Imagem da cena 56 recebida",
-      "ok": true,
-      "hora": "18:34"
-    },
-    {
-      "txt": "Imagem da cena 58 recebida",
-      "ok": true,
-      "hora": "18:40"
-    },
-    {
-      "txt": "Imagem da cena 63 recebida",
-      "ok": true,
-      "hora": "18:43"
-    },
-    {
-      "txt": "Imagem da cena 63 recebida",
-      "ok": true,
-      "hora": "18:44"
-    },
-    {
-      "txt": "Imagem da cena 65 recebida",
-      "ok": true,
-      "hora": "18:45"
-    },
-    {
-      "txt": "Imagem da cena 66 recebida",
-      "ok": true,
-      "hora": "18:45"
-    },
-    {
-      "txt": "Imagem da cena 69 recebida",
-      "ok": true,
-      "hora": "18:53"
-    },
-    {
-      "txt": "Imagem da cena 71 recebida",
-      "ok": true,
-      "hora": "19:00"
-    },
-    {
-      "txt": "Imagem da cena 73 recebida",
-      "ok": true,
-      "hora": "19:01"
-    },
-    {
-      "txt": "Imagem da cena 76 recebida",
-      "ok": true,
-      "hora": "19:02"
-    },
-    {
-      "txt": "Imagem da cena 80 recebida",
-      "ok": true,
-      "hora": "19:03"
-    },
-    {
-      "txt": "Imagem da cena 81 recebida",
-      "ok": true,
-      "hora": "19:06"
-    },
-    {
-      "txt": "Imagem da cena 84 recebida",
-      "ok": true,
-      "hora": "19:07"
-    },
-    {
-      "txt": "Imagem da cena 87 recebida",
-      "ok": true,
-      "hora": "19:08"
-    },
-    {
-      "txt": "Imagem da cena 88 recebida",
-      "ok": true,
-      "hora": "19:09"
-    },
-    {
-      "txt": "Imagem da cena 92 recebida",
-      "ok": true,
-      "hora": "19:10"
-    },
-    {
-      "txt": "Imagem da cena 97 recebida",
-      "ok": true,
-      "hora": "19:10"
-    },
-    {
-      "txt": "Você terminou as imagens: pode fazer o vídeo",
-      "ok": true,
-      "hora": "19:11"
-    },
-    {
-      "txt": "Você liberou: pode seguir",
-      "ok": true,
-      "hora": "19:12"
-    },
-    {
-      "txt": "Voz (ElevenLabs, 68 trechos) e tempos das palavras prontos; prévia de ~1 min (início do vídeo) renderizada no padrão v8. Obs.: as nuvens da Akatsuki nas imagens são vermelhas (vêm do anime).",
-      "ok": true,
-      "hora": "23:06"
-    }
-  ],
-  "storyboard": [
-    {
-      "n": 1,
-      "cena": 1,
-      "tempo": "0:00",
-      "trecho": "Cinco segundos.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Relógio de parede às 03:00, ponteiros param + texto grande 5 SEGUNDOS",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 2,
-      "cena": 2,
-      "tempo": "0:01",
-      "trecho": "Era o tempo que a Akatsuki precisava pra sumir com o Naruto de oito anos. Então por que ninguém fez isso?",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg",
-      "faltaOk": true,
-      "status": "Naruto criança (imagem do Thiago): ok"
-    },
-    {
-      "n": 3,
-      "cena": 3,
-      "tempo": "0:06",
-      "trecho": "Três da manhã. Um menino dorme sozinho num apartamento bagunçado. Sem Modo Sábio. Sem controle da raposa. Sem saber nem que ela existe.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg"
-      ],
-      "ok": false,
-      "status": "🤖 quarto do Grok: confira",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg",
-      "faltaOk": true
-    },
-    {
-      "n": 4,
-      "cena": 4,
-      "tempo": "0:14",
-      "trecho": "E bem no meio do quarto, o espaço começa a se torcer. Como um redemoinho abrindo um buraco no ar.",
-      "tipo": "video",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797801041.mp4"
-      ],
-      "ok": false,
-      "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
-      "prompt": "In the dark bedroom the air in the middle of the room warps and twists inward into a dark grey and black spiral, the space itself stretching like a whirlpool around one point, furniture and shadows pulled slightly toward it. A man in the black Akatsuki cloak with red clouds and an orange spiral mask with a single eye hole is pulled out of the spiral: his body untwists out of the distortion starting from the mask's eye hole, until he stands still in the room beside the bed. The sleeping boy does not wake. Camera slowly pushes in. Fiel ao anime Naruto Shippuden: Kamui is a grey and black twisting distortion of space spiraling toward a single point, never a glowing blue portal. Anime style, cel-shaded, dark night room, no red, no blood, no text. The long black cloak is the Akatsuki cloak: black with a high collar and a clear pattern of large red clouds with white outlines all over it, clearly visible and in focus.",
-      "status": "🤖 gerado pelo Grok: confira",
-      "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small 8-year-old blond boy with bare forehead and NO headband sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
-      "faltaOk": true,
-      "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797800961.jpg",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797801041.mp4"
-    },
-    {
-      "n": 5,
-      "cena": 5,
-      "tempo": "0:19",
-      "trecho": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou na obra.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_itachi.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kisame.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_konan.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w011.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 6,
-      "cena": 6,
-      "tempo": "0:28",
-      "trecho": "Do lado de Konoha, o Hokage, o Jiraiya, o Danzō, o Kakashi e o Guy. E nenhum deles está naquele quarto.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_jiraiya.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_danzo.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_guy.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 7,
-      "cena": 7,
-      "tempo": "0:36",
-      "trecho": "E Konoha só ia perceber na hora do almoço.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena07_97424_1000631444.jpg"
-      ],
-      "ok": true,
-      "falta": "Fachada do Ichiraku Ramen de dia, balcão vazio, ninguém sentado (piada: só iam perceber na hora do almoço)",
-      "prompt": "Ichiraku ramen stand in a ninja village at noon, empty counter stools, steam from the pot, nobody sitting, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena07_97424_1000631444.jpg"
-    },
-    {
-      "n": 8,
-      "cena": 8,
-      "tempo": "0:39",
-      "trecho": "Mas essa história tem três coisas estranhas.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Infográfico: 3 ícones apagados no canto (menino, capa preta, grupo)",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 9,
-      "cena": 9,
-      "tempo": "0:41",
-      "trecho": "Primeira: o maior perigo pra Akatsuki nessa noite não é o Hokage. É o próprio menino.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w016.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w016.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 10,
-      "cena": 10,
-      "tempo": "0:46",
-      "trecho": "Segunda: um dos caras de capa preta pode estar torcendo pra missão dar errado.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w020.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w020.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 11,
-      "cena": 11,
-      "tempo": "0:51",
-      "trecho": "Terceira: mandar a Akatsuki inteira seria o jeito mais burro de fazer isso.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w024.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w025.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w024.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 12,
-      "cena": 12,
-      "tempo": "0:55",
-      "trecho": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Relógio da abertura volta a andar",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 13,
-      "cena": 13,
-      "tempo": "1:02",
-      "trecho": "Oito anos é mais ou menos a época do massacre Uchiha.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w030.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w030.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 14,
-      "cena": 14,
-      "tempo": "1:06",
-      "trecho": "E o Naruto? Mora sozinho. Não tem pai, não tem mãe, não tem nem vizinho que goste dele. Passa o dia pichando muro e fugindo de professor.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_45379_1000631484.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_8541_1000631450.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_12500_1000631473.jpg"
-      ],
-      "ok": true,
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_45379_1000631484.jpg"
-    },
-    {
-      "n": 15,
-      "cena": 15,
-      "tempo": "1:13",
-      "trecho": "A dieta dele é lámen instantâneo e leite vencido.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_34194_1000631485.jpg"
-      ],
-      "ok": true,
-      "falta": "Kakashi cheirando a caixa de leite vencido no apartamento do Naruto, cara de nojo",
-      "prompt": "a silver-haired masked ninja in a green flak vest holding an expired milk carton in a messy small apartment, sniffing it with a disgusted face, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_34194_1000631485.jpg"
-    },
-    {
-      "n": 16,
-      "cena": 16,
-      "tempo": "1:16",
-      "trecho": "Sinceramente, a Akatsuki ia sequestrar o menino e ainda melhorar a alimentação dele.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena16_50737_1000631488.jpg"
-      ],
-      "ok": true,
-      "falta": "Naruto criança comendo lámen instantâneo feliz no apartamento bagunçado",
-      "prompt": "a small 8-year-old boy with spiky blond hair and three whisker marks on each cheek eating a cup of instant ramen happily in a messy apartment, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena16_50737_1000631488.jpg"
-    },
-    {
-      "n": 17,
-      "cena": 17,
-      "tempo": "1:20",
-      "trecho": "E dentro dele está a Nove-Caudas, selada pelo Minato. Guarda esse selo, porque ele vai importar daqui a pouco.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w035.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w035.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 18,
-      "cena": 18,
-      "tempo": "1:26",
-      "trecho": "Agora, quem está de olho nesse menino? O Hiruzen. Ele vigia o Naruto pela bola de cristal.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena18_18588_1000631492.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi crystal ball, Telescope Technique",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena18_18588_1000631492.jpg"
-    },
-    {
-      "n": 19,
-      "cena": 19,
-      "tempo": "1:31",
-      "trecho": "Basicamente, a câmera de segurança mais cara da vila, apontada pra um menino que picha muro.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
-      ],
-      "ok": false,
-      "prompt": "a small blond spiky-haired boy with whisker marks hanging from a rope painting graffiti on a giant mountain carved with stone faces, paint buckets, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, NOT a teenager, NOT 12 years old.",
-      "faltaOk": true,
-      "status": "imagens do Thiago (Naruto criança): ok",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
-    },
-    {
-      "n": 20,
-      "cena": 20,
-      "tempo": "1:36",
-      "trecho": "O Jiraiya. O mais forte disponível pra vila nessa época. Só tem um problema: ele quase nunca está lá. Vive viajando e escrevendo os livros dele.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w042.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w045.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w046.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w042.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 21,
-      "cena": 21,
-      "tempo": "1:44",
-      "trecho": "Os mesmos livros que o Kakashi lê em público, sem vergonha nenhuma.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena21_72243_1000631493.jpg"
-      ],
-      "ok": true,
-      "falta": "Kakashi andando na rua lendo o livro laranja, zoom no livro",
-      "prompt": "a silver-haired masked ninja walking down a sunny village street reading a small orange book, totally relaxed, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena21_72243_1000631493.jpg"
-    },
-    {
-      "n": 22,
-      "cena": 22,
-      "tempo": "1:47",
-      "trecho": "Ou seja: na lista de defensores do Naruto tem o autor e o fã número um do mesmo livro.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w047.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w049.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w047.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 23,
-      "cena": 23,
-      "tempo": "1:52",
-      "trecho": "O Danzō e a Raiz. Mas guarda o principal: o Danzō não protege pessoas. Ele protege armas. E o Naruto, pra ele, é uma arma.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w054.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w054.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 24,
-      "cena": 24,
-      "tempo": "2:00",
-      "trecho": "O Kakashi, com o Sharingan e os cães ninja.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w058.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w059.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w060.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w058.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 25,
-      "cena": 25,
-      "tempo": "2:03",
-      "trecho": "O Guy, com os Portões.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Eight Gates, Might Guy",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg"
-    },
-    {
-      "n": 26,
-      "cena": 26,
-      "tempo": "2:04",
-      "trecho": "E, conhecendo o Guy, ele ia transformar o resgate em mais uma competição com o Kakashi. Quem salvar o Naruto primeiro ganha um ponto. Com placar anotado, claro.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena26_53923_1000631495.jpg"
-      ],
-      "ok": true,
-      "falta": "Guy fazendo joinha com o dente brilhando, placar 'GUY 1' ao lado",
-      "prompt": "a ninja with a shiny black bowl haircut, thick eyebrows and a green jumpsuit giving a thumbs up with a sparkling tooth smile next to a small scoreboard, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena26_53923_1000631495.jpg"
-    },
-    {
-      "n": 27,
-      "cena": 27,
-      "tempo": "2:12",
-      "trecho": "E a ANBU, mais a barreira sensora que avisa quando alguém estranho entra na vila.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w070.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w070.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 28,
-      "cena": 28,
-      "tempo": "2:17",
-      "trecho": "Parece muita gente, né? O problema é que nenhuma dessas pessoas dorme no quarto do Naruto.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_a.jpg"
-      ],
-      "ok": false,
-      "status": "🤖 quarto do Grok: confira",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_a.jpg",
-      "faltaOk": true
-    },
-    {
-      "n": 29,
-      "cena": 29,
-      "tempo": "2:21",
-      "trecho": "Então vamos pro plano óbvio. A Akatsuki inteira chega junta.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Gedo Statue Akatsuki, Akatsuki",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
-    },
-    {
-      "n": 30,
-      "cena": 30,
-      "tempo": "2:25",
-      "trecho": "O Pain abre o caminho. No ataque de verdade, ele arrancou informação dos ninjas da Folha lendo a mente deles, e depois apagou a vila do mapa com o Shinra Tensei. Só que aqui o alvo é uma criança que precisa sair viva.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w074.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w076.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w074.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 31,
-      "cena": 31,
-      "tempo": "2:35",
-      "trecho": "Usar o Pain nessa missão é tipo abrir uma lata de sardinha com uma bazuca. Funciona... mas você não come a sardinha.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena31_22156_1000631499.jpg"
-      ],
-      "ok": true,
-      "falta": "Lata de sardinha explodindo em câmera lenta",
-      "prompt": "a small tin can of sardines exploding in slow motion on a wooden table, sardines flying, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena31_22156_1000631499.jpg"
-    },
-    {
-      "n": 32,
-      "cena": 32,
-      "tempo": "2:41",
-      "trecho": "Aí vem o Kisame, com a Samehada. E o Kisame, sempre muito educado, já sugeriu na obra cortar as pernas do Naruto pra ele não fugir.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w078.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w079.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w078.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 33,
-      "cena": 33,
-      "tempo": "2:48",
-      "trecho": "Babá dos sonhos.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg"
-      ],
-      "ok": true,
-      "falta": "Close no sorriso de tubarão do Kisame (cara de 'babá dos sonhos')",
-      "prompt": "close-up of a tall blue-skinned shark-like ninja with gills and pointy teeth giving a creepy wide grin, wrapped bandaged greatsword on his shoulder, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg"
-    },
-    {
-      "n": 34,
-      "cena": 34,
-      "tempo": "2:49",
-      "trecho": "E a espada dele não tem lealdade nenhuma: na luta contra o Killer Bee, ela provou o chakra da besta dele e gostou tanto que largou o próprio Kisame pra ficar com o Bee.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w082.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w082.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 35,
-      "cena": 35,
-      "tempo": "2:59",
-      "trecho": "A Konan, com papel que vira lança, asa e até uma explosão gigantesca.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w089.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w092.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w094.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w089.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 36,
-      "cena": 36,
-      "tempo": "3:03",
-      "trecho": "A única ninja do mundo que consegue dar medo usando material de papelaria.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena36_95900_1000631511.jpg"
-      ],
-      "ok": true,
-      "falta": "Estojo escolar aberto com papéis e tesoura (piada do 'material de papelaria')",
-      "prompt": "an open school pencil case on a desk with colorful paper sheets, scissors and pencils, dramatic lighting as if it were a weapon, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena36_95900_1000631511.jpg"
-    },
-    {
-      "n": 37,
-      "cena": 37,
-      "tempo": "3:06",
-      "trecho": "E o Itachi, que bota qualquer um num pesadelo em um segundo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w095.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w098.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w095.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 38,
-      "cena": 38,
-      "tempo": "3:10",
-      "trecho": "Beleza. Agora simula. A barreira dispara o alarme.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w099.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w099.jpg",
-      "textoEdicao": "Mapa de Konoha visto de cima, alarme piscando em ciano + texto ALARME",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 39,
-      "cena": 39,
-      "tempo": "3:13",
-      "trecho": "A ANBU cai em cima.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w102.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w102.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 40,
-      "cena": 40,
-      "tempo": "3:15",
-      "trecho": "O Guy chega voando e segura o Kisame.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w103.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w105.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w103.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 41,
-      "cena": 41,
-      "tempo": "3:17",
-      "trecho": "O Hiruzen pega o Naruto e some com ele.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena41_46235_1000631512.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi fighting",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena41_46235_1000631512.jpg"
-    },
-    {
-      "n": 42,
-      "cena": 42,
-      "tempo": "3:19",
-      "trecho": "E se o Pain resolver apertar o botão grande, ele arrisca matar o próprio alvo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena42_184_1000631513.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Shinra Tensei",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena42_184_1000631513.jpg"
-    },
-    {
-      "n": 43,
-      "cena": 43,
-      "tempo": "3:23",
-      "trecho": "E mesmo que eles vençam essa briga... eles transformaram um sequestro numa guerra. Com Konoha inteira acordada.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w118.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 44,
-      "cena": 44,
-      "tempo": "3:30",
-      "trecho": "E aí entra a terceira coisa estranha: mandar todo mundo é o pior plano. Porque a Akatsuki tinha um membro que não precisava brigar com ninguém.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "3º ícone (grupo) acende em ciano + riser",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 45,
-      "cena": 45,
-      "tempo": "3:36",
-      "trecho": "O homem da máscara. O Obito.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w123.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w123.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 46,
-      "cena": 46,
-      "tempo": "3:39",
-      "trecho": "E agora a pergunta muda. Não é mais \"quem ganha a luta\". É: alguém ia perceber?",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg"
-      ],
-      "ok": false,
-      "status": "🤖 quarto do Grok: confira",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg",
-      "faltaOk": true
-    },
-    {
-      "n": 47,
-      "cena": 47,
-      "tempo": "3:44",
-      "trecho": "Com o Kamui, o Obito já levou o Sasuke embora no meio da Reunião dos Cinco Kages, na frente de todo mundo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w128.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w129.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w128.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 48,
-      "cena": 48,
-      "tempo": "3:50",
-      "trecho": "E tem outro fato. Na noite em que o Naruto nasceu, o Obito invadiu um esconderijo secreto, protegido por barreira e cheio de ANBU. Pegou o bebê no colo. E arrancou a raposa da mãe dele.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w132.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w136.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w132.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 49,
-      "cena": 49,
-      "tempo": "3:59",
-      "trecho": "Agora volta pro quarto. Três da manhã. O redemoinho se abre. Um homem de máscara aparece, encosta no menino... e os dois somem.",
-      "tipo": "video",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797801042.mp4"
-      ],
-      "ok": false,
-      "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
-      "prompt": "Same dark bedroom, the space in the air twists into a dark grey and black Kamui spiral (never blue, no glow) and the masked man in black cloak and orange spiral mask comes out of it and stands beside the bed. He gently touches the sleeping blond boy's shoulder. Then both of their bodies stretch, twist and spiral together and are sucked into the single eye hole of the mask like a whirlpool draining, the distortion shrinks to a point and closes. The bed and the room are left empty and quiet. Fiel ao anime Naruto Shippuden: Kamui is a grey and black twisting distortion of space spiraling toward a single point, never a glowing blue portal. Anime style, cel-shaded, dark night room, no red, no blood, no text. The long black cloak is the Akatsuki cloak: black with a high collar and a clear pattern of large red clouds with white outlines all over it, clearly visible and in focus.",
-      "status": "🤖 gerado pelo Grok: confira",
-      "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small 8-year-old blond boy with bare forehead and NO headband sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
-      "faltaOk": true,
-      "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797800997.jpg",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797801042.mp4"
-    },
-    {
-      "n": 50,
-      "cena": 50,
-      "tempo": "4:07",
-      "trecho": "Sem luta. Sem explosão. E é aqui que a defesa de Konoha começa a falhar.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w138.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w138.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 51,
-      "cena": 51,
-      "tempo": "4:12",
-      "trecho": "A barreira avisa quando alguém atravessa a borda da vila. Mas será que ela pegaria alguém que aparece direto lá dentro, pelo Kamui? A obra não mostra isso. A minha hipótese é que não pegaria, por causa da noite do nascimento. Mas é hipótese, não fato.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w142.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w142.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 52,
-      "cena": 52,
-      "tempo": "4:25",
-      "trecho": "Os cães do Kakashi rastreiam cheiro.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w511.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w511.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 53,
-      "cena": 53,
-      "tempo": "4:27",
-      "trecho": "Mas o cheiro termina no meio do quarto. Literalmente no ar.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena53_71043_1000631514.jpg"
-      ],
-      "ok": true,
-      "falta": "Pakkun (cão ninja) com cara confusa farejando o ar no meio do quarto",
-      "prompt": "a small pug ninja dog with a blue vest and leaf headband sniffing the air in the middle of a bedroom, looking very confused, question mark mood, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena53_71043_1000631514.jpg"
-    },
-    {
-      "n": 54,
-      "cena": 54,
-      "tempo": "4:31",
-      "trecho": "O Kakashi tem o olho que um dia vai usar essa mesma técnica. Só que ele nem sabe disso ainda. Nessa época, o Kamui é um segredo até pro próprio dono.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w148.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w149.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w148.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 55,
-      "cena": 55,
-      "tempo": "4:38",
-      "trecho": "E a bola de cristal do Hiruzen? Ela mostra. Mas só se ele estiver olhando naquela hora.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena55_61623_1000631515.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi crystal ball",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena55_61623_1000631515.jpg"
-    },
-    {
-      "n": 56,
-      "cena": 56,
-      "tempo": "4:42",
-      "trecho": "Às três da manhã, um velho de sessenta e poucos anos está dormindo. Com toda razão.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena56_81993_1000631516.jpg"
-      ],
-      "ok": true,
-      "falta": "Bola de cristal sobre a mesa vazia do Hokage, cachimbo apagado, de noite (o velho dormindo)",
-      "prompt": "a crystal ball on an empty wooden desk in a dark office at night, an unlit smoking pipe beside it, moonlight from the window, comedic quiet mood, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena56_81993_1000631516.jpg"
-    },
-    {
-      "n": 57,
-      "cena": 57,
-      "tempo": "4:47",
-      "trecho": "Então quando Konoha ia perceber? Se a minha hipótese estiver certa, de manhã. Quando o Naruto não aparecesse na Academia.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w159.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w159.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 58,
-      "cena": 58,
-      "tempo": "4:53",
-      "trecho": "E como ele vivia matando aula... talvez só na hora do almoço, quando o Ichiraku sentisse falta do melhor cliente.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena58_15351_1000631518.jpg"
-      ],
-      "ok": true,
-      "falta": "Teuchi no Ichiraku olhando pro banco vazio, preocupado (relógio pula 03:00 → 12:00)",
-      "prompt": "a middle-aged ramen chef with a white headband behind a ramen stand counter looking worried at an empty stool, noon light, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena58_15351_1000631518.jpg"
-    },
-    {
-      "n": 59,
-      "cena": 59,
-      "tempo": "4:59",
-      "trecho": "Então é isso? Capturaram antes de Konoha reagir, vídeo encerrado?",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Tela 'FIM' falsa por 0,5 s e corta",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 60,
-      "cena": 60,
-      "tempo": "5:04",
-      "trecho": "Calma. Porque pegar o menino era a parte fácil. A cagada vem depois.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w163.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w163.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 61,
-      "cena": 61,
-      "tempo": "5:08",
-      "trecho": "E aqui entra a primeira coisa estranha. A pessoa mais perigosa é o próprio Naruto.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "1º ícone (menino) acende em ciano",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 62,
-      "cena": 62,
-      "tempo": "5:12",
-      "trecho": "A Akatsuki não queria um menino. Queria a raposa. E pra tirar a raposa, eles precisavam da estátua gigante e de vários membros concentrados juntos. Com o Gaara, isso levou três dias seguidos. E quando a besta sai, o jinchūriki morre.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w168.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w170.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w168.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 63,
-      "cena": 63,
-      "tempo": "5:25",
-      "trecho": "Só que tem um problema maior. Pela própria fala do Itachi numa reunião da Akatsuki, a Nove-Caudas tinha que ser a última. E nessa época, eles não tinham nenhuma besta. Zero de nove.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_39090_1000631519.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Itachi Uchiha Akatsuki meeting, Akatsuki meeting",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg"
-    },
-    {
-      "n": 64,
-      "cena": 64,
-      "tempo": "5:34",
-      "trecho": "Ou seja: sequestrar o Naruto com oito anos significava guardar o menino vivo por anos. Esperando eles caçarem as outras oito.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Calendário passando 4 anos",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 65,
-      "cena": 65,
-      "tempo": "5:41",
-      "trecho": "Imagina o tamanho disso. Uma criança hiperativa, com uma raposa de nove caudas lá dentro. E a raposa vaza quando ele fica com raiva ou com medo. Com doze anos, só de achar que o Sasuke tinha morrido, o chakra vermelho já explodiu pra fora.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena65_7268_1000631521.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Naruto Nine-Tails chakra, Naruto vs Haku",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena65_7268_1000631521.jpg"
-    },
-    {
-      "n": 66,
-      "cena": 66,
-      "tempo": "5:52",
-      "trecho": "Agora pensa num menino de oito, sequestrado, com saudade de lámen.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena66_56941_1000631524.jpg"
-      ],
-      "ok": true,
-      "falta": "Naruto criança chorando de fome, com saudade de lámen",
-      "prompt": "a small blond spiky-haired boy with whisker marks crying dramatically with big tears, hugging an empty instant ramen cup, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena66_56941_1000631524.jpg"
-    },
-    {
-      "n": 67,
-      "cena": 67,
-      "tempo": "5:56",
-      "trecho": "E lembra do selo? Ele tem uma trava que nem a Akatsuki conhecia. O Minato deixou um pedaço do próprio chakra lá dentro. No ataque do Pain, quando a raposa quase escapou, foi ele que apareceu e fechou tudo de novo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w183.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w186.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w183.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 68,
-      "cena": 68,
-      "tempo": "6:07",
-      "trecho": "E a chave desse selo estava com o Jiraiya.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w188.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w189.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w188.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 69,
-      "cena": 69,
-      "tempo": "6:10",
-      "trecho": "Mas sendo justo com a Akatsuki: eles tinham algumas ferramentas.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena69_90123_1000631530.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Akatsuki",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena69_90123_1000631530.jpg"
-    },
-    {
-      "n": 70,
-      "cena": 70,
-      "tempo": "6:13",
-      "trecho": "A Samehada come chakra. Se a raposa vazasse, talvez ela ajudasse a drenar uma parte. Talvez. A obra nunca mostrou isso, então é possibilidade, não garantia.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w196.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w196.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 71,
-      "cena": 71,
-      "tempo": "6:21",
-      "trecho": "Mas se desse certo, a única feliz nesse sequestro ia ser a Samehada.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena71_9423_1000631533.jpg"
-      ],
-      "ok": true,
-      "falta": "Samehada (a espada) feliz, tremendo e sorrindo",
-      "prompt": "a large living sword covered in blue scales with a toothy mouth, wiggling happily with a big smile, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena71_9423_1000631533.jpg"
-    },
-    {
-      "n": 72,
-      "cena": 72,
-      "tempo": "6:26",
-      "trecho": "O Sharingan também pesa. O Sasuke, ainda adolescente, entrou na mente do Naruto e calou a raposa com o olhar.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w198.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w198.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 73,
-      "cena": 73,
-      "tempo": "6:31",
-      "trecho": "E o Obito controlou essa mesma raposa na noite do nascimento, quando ela estava solta. Se dava pra segurar o menino quatro anos assim? Talvez. Mas imagina viver quatro anos à base de \"talvez\".",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena73_4949_1000631534.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Tobi controls Nine-Tails, Obito Nine-Tails attack",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena73_4949_1000631534.jpg"
-    },
-    {
-      "n": 74,
-      "cena": 74,
-      "tempo": "6:41",
-      "trecho": "E aí vem a segunda coisa estranha. O cara de capa preta que talvez não quisesse que isso desse certo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w204.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w204.jpg",
-      "textoEdicao": "2º ícone (capa preta) acende em ciano",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 75,
-      "cena": 75,
-      "tempo": "6:46",
-      "trecho": "O Itachi. Por volta dessa época, ele faz o acordo com o Obito: eu te ajudo com o massacre, e você deixa Konoha em paz. Isso é fato.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w205.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w205.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 76,
-      "cena": 76,
-      "tempo": "6:54",
-      "trecho": "Agora repara: tecnicamente, sequestrar o Naruto não é destruir a vila. Então o acordo não proíbe.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Itachi Uchiha Konoha",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
-    },
-    {
-      "n": 77,
-      "cena": 77,
-      "tempo": "6:59",
-      "trecho": "Daqui pra frente é interpretação minha. A obra não diz em lugar nenhum que o Itachi atrapalharia essa missão. Mas olha o que ele fez quando a caçada foi real.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w214.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w214.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 78,
-      "cena": 78,
-      "tempo": "7:07",
-      "trecho": "Ele foi atrás do Naruto anos depois, com o Kisame... e voltou de mãos vazias. Recuou diante do Jiraiya sem muita briga.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w216.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w216.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 79,
-      "cena": 79,
-      "tempo": "7:14",
-      "trecho": "E mais tarde, ainda deu um presente pro Naruto: o corvo com o olho do Shisui.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w219.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w220.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w221.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w219.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 80,
-      "cena": 80,
-      "tempo": "7:18",
-      "trecho": "Um caçador muito ruim. Ou um caçador que não queria pegar a presa.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena80_16674_1000631536.jpg"
-      ],
-      "ok": true,
-      "falta": "Itachi com um leve sorriso de canto",
-      "prompt": "close-up of a calm young ninja with long black hair tied back and lines under his eyes, black high-collar cloak with no pattern, a very slight knowing smile, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena80_16674_1000631536.jpg"
-    },
-    {
-      "n": 81,
-      "cena": 81,
-      "tempo": "7:22",
-      "trecho": "Eu não posso provar. Mas se o Itachi estivesse nessa missão, eu não confiaria nele nem pra segurar a porta.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena81_67463_1000631537.jpg"
-      ],
-      "ok": true,
-      "falta": "Itachi de olhos fechados enquanto uma porta se fecha (piada: nem pra segurar a porta)",
-      "prompt": "a calm young ninja with long black hair, eyes closed, standing beside a wooden door that is swinging shut, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena81_67463_1000631537.jpg"
-    },
-    {
-      "n": 82,
-      "cena": 82,
-      "tempo": "7:27",
-      "trecho": "E tem o lado de Konoha acordando. Quando descobrem, o Hiruzen move tudo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w222.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w222.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 83,
-      "cena": 83,
-      "tempo": "7:31",
-      "trecho": "O Jiraiya volta com a rede de espiões.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w232.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w235.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w232.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 84,
-      "cena": 84,
-      "tempo": "7:33",
-      "trecho": "O Danzō fica puto, não pelo menino, mas porque roubaram a arma dele.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg"
-      ],
-      "ok": true,
-      "falta": "Danzō de cara fechada, zoom no rosto bravo",
-      "prompt": "close-up of an old stern ninja with bandages over one eye and a cross scar on his chin, angry frown, dark robes, comedic zoom, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg"
-    },
-    {
-      "n": 85,
-      "cena": 85,
-      "tempo": "7:37",
-      "trecho": "E um jinchūriki desaparecido assusta as outras vilas também.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w241.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w241.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 86,
-      "cena": 86,
-      "tempo": "7:40",
-      "trecho": "Era tudo o que o Obito não queria. Os planos dele precisavam que a Akatsuki parecesse um bando de mercenários, não um inimigo do mundo.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w243.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w244.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w247.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w243.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 87,
-      "cena": 87,
-      "tempo": "7:47",
-      "trecho": "E foi isso que aconteceu de verdade quando eles finalmente se mostraram: as nações se uniram contra eles. Por isso ele fazia de tudo pra não chamar atenção.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena87_78721_1000631539.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Allied Shinobi Forces, Fourth Shinobi World War",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena87_78721_1000631539.jpg"
-    },
-    {
-      "n": 88,
-      "cena": 88,
-      "tempo": "7:54",
-      "trecho": "Ele levava o disfarce tão a sério que, anos depois, ia se fingir de bobo com o nome de Tobi e voz de menino animado. O cara mais perigoso da organização, se passando por estagiário.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena88_58308_1000631540.jpg"
-      ],
-      "ok": true,
-      "falta": "Tobi pulando animado atrás do Deidara",
-      "prompt": "a goofy ninja in an orange spiral mask and black cloak jumping around excitedly behind an annoyed blond ninja with a ponytail, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "humor": true,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena88_58308_1000631540.jpg"
-    },
-    {
-      "n": 89,
-      "cena": 89,
-      "tempo": "8:04",
-      "trecho": "Então junta as três coisas.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Os 3 ícones acesos se ligam com fio ciano + riser",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 90,
-      "cena": 90,
-      "tempo": "8:06",
-      "trecho": "O menino era a bomba. A raposa tinha que ser a última, e cada dia preso era um dia de risco.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w254.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w254.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 91,
-      "cena": 91,
-      "tempo": "8:12",
-      "trecho": "O Itachi, na minha leitura, podia ser um freio dentro da própria Akatsuki.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w259.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w259.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 92,
-      "cena": 92,
-      "tempo": "8:16",
-      "trecho": "E a Akatsuki inteira fazia barulho demais, enquanto um homem sozinho não fazia barulho nenhum.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena92_3956_1000631541.jpg"
-      ],
-      "ok": true,
-      "falta": "Não achei imagem certa. Buscar: Akatsuki, Tobi",
-      "prompt": "",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena92_3956_1000631541.jpg"
-    },
-    {
-      "n": 93,
-      "cena": 93,
-      "tempo": "8:20",
-      "trecho": "Então, a resposta. A Akatsuki conseguiria capturar o Naruto antes de Konoha reagir?",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_b.jpg"
-      ],
-      "ok": false,
-      "status": "🤖 quarto do Grok: confira",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_b.jpg",
-      "faltaOk": true
-    },
-    {
-      "n": 94,
-      "cena": 94,
-      "tempo": "8:24",
-      "trecho": "Eu acho que sim. Muito provavelmente sim. Se o Obito fosse sozinho, com o Kamui, de madrugada, Konoha só ia perceber depois que o menino já estivesse em outra dimensão.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w276.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w276.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 95,
-      "cena": 95,
-      "tempo": "8:33",
-      "trecho": "Mas o que protegeu o Naruto aos oito anos não foi o Hokage, nem a ANBU, nem a barreira. Foi a agenda da Akatsuki.",
-      "tipo": "imagem",
-      "imgs": [],
-      "ok": false,
-      "textoEdicao": "Agenda/pergaminho com 9 marcações, Nove-Caudas por último + texto A AGENDA (stinger)",
-      "status": "🔵 gráfico feito por Claude na edição"
-    },
-    {
-      "n": 96,
-      "cena": 96,
-      "tempo": "8:40",
-      "trecho": "Pegar a Nove-Caudas tão cedo era como roubar a sobremesa antes do almoço e ficar quatro anos segurando ela no colo, com a vila inteira te procurando. Eles podiam. Só não valia a pena.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w279.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w279.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 97,
-      "cena": 97,
-      "tempo": "8:49",
-      "trecho": "E o mais irônico? O menino mais fácil de sequestrar do mundo ninja era também o pior de guardar.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena97_38798_1000631542.jpg"
-      ],
-      "ok": true,
-      "falta": "Naruto criança (8 anos) sorrindo sozinho: manda uma imagem ou gere com o prompt",
-      "prompt": "a small 8-year-old boy with loose spiky blond hair, round baby face, three thin whisker marks per cheek, NO forehead protector, oversized white t-shirt with a red-orange swirl, smiling alone, soft warm evening light, like the young Naruto from the beginning of the anime, NOT a teenager, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, no red tones, no text, 16:9",
-      "faltaOk": true,
-      "status": "imagem sua recebida",
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena97_38798_1000631542.jpg"
-    },
-    {
-      "n": 98,
-      "cena": 98,
-      "tempo": "8:54",
-      "trecho": "Agora me conta: quem você acha que ia perceber primeiro? O Hiruzen na bola de cristal, o Kakashi, ou o Ichiraku sentindo falta do melhor cliente? Comenta aí.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w288.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w288.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    },
-    {
-      "n": 99,
-      "cena": 99,
-      "tempo": "9:04",
-      "trecho": "E se você acha que a Akatsuki inteira não daria conta de uma criança... imagina ela inteira atacando Konoha de surpresa, na época do Pain, sem o Jiraiya pra ajudar. Esse é o próximo vídeo. Se inscreve pra não perder.",
-      "tipo": "imagem",
-      "imgs": [
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w521.jpg",
-        "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w522.jpg"
-      ],
-      "ok": false,
-      "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w521.jpg",
-      "faltaOk": true,
-      "status": "imagens achadas por Claude: confira"
-    }
-  ],
-  "aguardando": "Confirme a prévia",
-  "criado": "2026-12-20",
-  "estilo": "padrão v8 (mistura tela cheia + quadrinho 2 imagens)",
-  "marcacoes": {
-    "quadro": [
-      11,
-      22,
-      24,
-      35,
-      47,
-      54,
-      62,
-      67,
-      79,
-      86,
-      99
-    ],
-    "humor": [
-      7,
-      15,
-      16,
-      19,
-      21,
-      26,
-      31,
-      33,
-      36,
-      53,
-      56,
-      58,
-      66,
-      71,
-      80,
-      81,
-      84,
-      88
-    ],
-    "revelacao": {
-      "45": "O Obito",
-      "89": "As três coisas",
-      "95": "A agenda"
-    },
-    "atos": [
-      13,
-      29,
-      45,
-      60,
-      74,
-      89
-    ],
-    "texto": {
-      "5": "HIPÓTESE",
-      "57": "HIPÓTESE",
-      "77": "INTERPRETAÇÃO"
-    },
-    "nomes": {
-      "5": [
-        [
-          "pain",
-          "PAIN"
-        ],
-        [
-          "itachi",
-          "ITACHI"
-        ],
-        [
-          "kisame",
-          "KISAME"
-        ],
-        [
-          "konan",
-          "KONAN"
-        ],
-        [
-          "homem",
-          "OBITO"
-        ]
-      ],
-      "6": [
-        [
-          "hokage",
-          "HIRUZEN"
-        ],
-        [
-          "jiraiya",
-          "JIRAIYA"
-        ],
-        [
-          "danz",
-          "DANZŌ"
-        ],
-        [
-          "kakashi",
-          "KAKASHI"
-        ],
-        [
-          "guy",
-          "GUY"
-        ]
-      ]
-    },
-    "frases": {
-      "3": [
-        [
-          "sem",
-          "SEM MODO SÁBIO"
-        ],
-        [
-          "sem",
-          "SEM CONTROLE DA RAPOSA"
-        ],
-        [
-          "sem",
-          "SEM SABER NEM QUE ELA EXISTE"
-        ]
-      ]
-    }
+ "id": "10_akatsuki-pegaria-o-naruto-crianca",
+ "num": "10",
+ "titulo": "Akatsuki pegaria o Naruto criança?",
+ "capaTexto": "SÓ 5 SEGUNDOS",
+ "descricao": "",
+ "roteiro": "Cinco segundos. Era o tempo que a Akatsuki precisava pra sumir com o Naruto de oito anos. Então por que ninguém fez isso? Três da manhã. Um menino dorme sozinho num apartamento bagunçado. Sem Modo Sábio. Sem controle da raposa. Sem saber nem que ela existe. E bem no meio do quarto, o espaço começa a",
+ "aprovado": true,
+ "etapa": "previa",
+ "pendencias": [],
+ "log": [
+  {
+   "txt": "Cenas e imagens montadas por Claude",
+   "ok": true
   },
-  "prontoParaVideo": true,
-  "prontoEm": "2026-12-20T22:11:52.131Z",
-  "liberado": false,
-  "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/10_akatsuki-pegaria-o-naruto-crianca/preview.mp4"
+  {
+   "txt": "Grok: 2 prontos",
+   "ok": true
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "17:23"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:36"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:38"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "17:40"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "17:43"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "17:43"
+  },
+  {
+   "txt": "Imagem excluída da cena 15",
+   "ok": true,
+   "hora": "17:45"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "17:45"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "17:48"
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "17:51"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "17:53"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "17:54"
+  },
+  {
+   "txt": "Imagem da cena 29 recebida",
+   "ok": true,
+   "hora": "18:01"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "18:02"
+  },
+  {
+   "txt": "Grok: 2 prontos",
+   "ok": true
+  },
+  {
+   "txt": "Grok: 2 prontos",
+   "ok": true
+  },
+  {
+   "txt": "Imagem da cena 33 recebida",
+   "ok": true,
+   "hora": "18:24"
+  },
+  {
+   "txt": "Imagem da cena 36 recebida",
+   "ok": true,
+   "hora": "18:26"
+  },
+  {
+   "txt": "Imagem da cena 41 recebida",
+   "ok": true,
+   "hora": "18:27"
+  },
+  {
+   "txt": "Imagem da cena 42 recebida",
+   "ok": true,
+   "hora": "18:30"
+  },
+  {
+   "txt": "Imagem da cena 53 recebida",
+   "ok": true,
+   "hora": "18:31"
+  },
+  {
+   "txt": "Imagem da cena 55 recebida",
+   "ok": true,
+   "hora": "18:32"
+  },
+  {
+   "txt": "Imagem da cena 56 recebida",
+   "ok": true,
+   "hora": "18:34"
+  },
+  {
+   "txt": "Imagem da cena 58 recebida",
+   "ok": true,
+   "hora": "18:40"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "18:43"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "18:44"
+  },
+  {
+   "txt": "Imagem da cena 65 recebida",
+   "ok": true,
+   "hora": "18:45"
+  },
+  {
+   "txt": "Imagem da cena 66 recebida",
+   "ok": true,
+   "hora": "18:45"
+  },
+  {
+   "txt": "Imagem da cena 69 recebida",
+   "ok": true,
+   "hora": "18:53"
+  },
+  {
+   "txt": "Imagem da cena 71 recebida",
+   "ok": true,
+   "hora": "19:00"
+  },
+  {
+   "txt": "Imagem da cena 73 recebida",
+   "ok": true,
+   "hora": "19:01"
+  },
+  {
+   "txt": "Imagem da cena 76 recebida",
+   "ok": true,
+   "hora": "19:02"
+  },
+  {
+   "txt": "Imagem da cena 80 recebida",
+   "ok": true,
+   "hora": "19:03"
+  },
+  {
+   "txt": "Imagem da cena 81 recebida",
+   "ok": true,
+   "hora": "19:06"
+  },
+  {
+   "txt": "Imagem da cena 84 recebida",
+   "ok": true,
+   "hora": "19:07"
+  },
+  {
+   "txt": "Imagem da cena 87 recebida",
+   "ok": true,
+   "hora": "19:08"
+  },
+  {
+   "txt": "Imagem da cena 88 recebida",
+   "ok": true,
+   "hora": "19:09"
+  },
+  {
+   "txt": "Imagem da cena 92 recebida",
+   "ok": true,
+   "hora": "19:10"
+  },
+  {
+   "txt": "Imagem da cena 97 recebida",
+   "ok": true,
+   "hora": "19:10"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "19:11"
+  },
+  {
+   "txt": "Você liberou: pode seguir",
+   "ok": true,
+   "hora": "19:12"
+  },
+  {
+   "txt": "Voz (ElevenLabs, 68 trechos) e tempos das palavras prontos; prévia de ~1 min (início do vídeo) renderizada no padrão v8. Obs.: as nuvens da Akatsuki nas imagens são vermelhas (vêm do anime).",
+   "ok": true,
+   "hora": "23:06"
+  }
+ ],
+ "storyboard": [
+  {
+   "n": 1,
+   "cena": 1,
+   "tempo": "0:00",
+   "trecho": "Cinco segundos.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_abertura.jpg"
+   ],
+   "ok": false,
+   "textoEdicao": "Relógio de parede às 03:00, ponteiros param + texto grande 5 SEGUNDOS",
+   "status": "imagens achadas por Claude: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_abertura.jpg",
+   "faltaOk": true
+  },
+  {
+   "n": 2,
+   "cena": 2,
+   "tempo": "0:01",
+   "trecho": "Era o tempo que a Akatsuki precisava pra sumir com o Naruto de oito anos. Então por que ninguém fez isso?",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_3.jpg",
+   "faltaOk": true,
+   "status": "Naruto criança (imagem do Thiago): ok"
+  },
+  {
+   "n": 3,
+   "cena": 3,
+   "tempo": "0:06",
+   "trecho": "Três da manhã. Um menino dorme sozinho num apartamento bagunçado. Sem Modo Sábio. Sem controle da raposa. Sem saber nem que ela existe.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg"
+   ],
+   "ok": false,
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797796956.jpg",
+   "faltaOk": true
+  },
+  {
+   "n": 4,
+   "cena": 4,
+   "tempo": "0:14",
+   "trecho": "E bem no meio do quarto, o espaço começa a se torcer. Como um redemoinho abrindo um buraco no ar.",
+   "tipo": "video",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797801041.mp4"
+   ],
+   "ok": false,
+   "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
+   "prompt": "In the dark bedroom the air in the middle of the room warps and twists inward into a dark grey and black spiral, the space itself stretching like a whirlpool around one point, furniture and shadows pulled slightly toward it. A man in the black Akatsuki cloak with red clouds and an orange spiral mask with a single eye hole is pulled out of the spiral: his body untwists out of the distortion starting from the mask's eye hole, until he stands still in the room beside the bed. The sleeping boy does not wake. Camera slowly pushes in. Fiel ao anime Naruto Shippuden: Kamui is a grey and black twisting distortion of space spiraling toward a single point, never a glowing blue portal. Anime style, cel-shaded, dark night room, no red, no blood, no text. The long black cloak is the Akatsuki cloak: black with a high collar and a clear pattern of large red clouds with white outlines all over it, clearly visible and in focus.",
+   "status": "🤖 gerado pelo Grok: confira",
+   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small 8-year-old blond boy with bare forehead and NO headband sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
+   "faltaOk": true,
+   "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797800961.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n04_1797801041.mp4"
+  },
+  {
+   "n": 5,
+   "cena": 5,
+   "tempo": "0:19",
+   "trecho": "Do outro lado, Pain, Itachi, Kisame, Konan... e um homem de máscara que atravessa paredes. Hipótese pura, mas cada um só com o que mostrou na obra.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_itachi.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kisame.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_konan.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w011.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_pain.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 6,
+   "cena": 6,
+   "tempo": "0:28",
+   "trecho": "Do lado de Konoha, o Hokage, o Jiraiya, o Danzō, o Kakashi e o Guy. E nenhum deles está naquele quarto.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_jiraiya.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_danzo.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_guy.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_hiruzen.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 7,
+   "cena": 7,
+   "tempo": "0:36",
+   "trecho": "E Konoha só ia perceber na hora do almoço.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena07_97424_1000631444.jpg"
+   ],
+   "ok": true,
+   "falta": "Fachada do Ichiraku Ramen de dia, balcão vazio, ninguém sentado (piada: só iam perceber na hora do almoço)",
+   "prompt": "Ichiraku ramen stand in a ninja village at noon, empty counter stools, steam from the pot, nobody sitting, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena07_97424_1000631444.jpg"
+  },
+  {
+   "n": 8,
+   "cena": 8,
+   "tempo": "0:39",
+   "trecho": "Mas essa história tem três coisas estranhas.",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "Infográfico: 3 ícones apagados no canto (menino, capa preta, grupo)",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 9,
+   "cena": 9,
+   "tempo": "0:41",
+   "trecho": "Primeira: o maior perigo pra Akatsuki nessa noite não é o Hokage. É o próprio menino.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w016.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w016.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 10,
+   "cena": 10,
+   "tempo": "0:46",
+   "trecho": "Segunda: um dos caras de capa preta pode estar torcendo pra missão dar errado.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w020.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w020.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 11,
+   "cena": 11,
+   "tempo": "0:51",
+   "trecho": "Terceira: mandar a Akatsuki inteira seria o jeito mais burro de fazer isso.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w024.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w025.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w024.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 12,
+   "cena": 12,
+   "tempo": "0:55",
+   "trecho": "Até o fim do vídeo, as três vão se encaixar. E a resposta pra pergunta do começo é bem mais irônica do que parece. Vamos começar pelo alvo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_akatsuki.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_kamui.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_olho.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_kurama1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_kurama2.jpg"
+   ],
+   "ok": false,
+   "textoEdicao": "Relógio da abertura volta a andar",
+   "status": "imagens achadas por Claude: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/t_akatsuki.jpg",
+   "faltaOk": true
+  },
+  {
+   "n": 13,
+   "cena": 13,
+   "tempo": "1:02",
+   "trecho": "Oito anos é mais ou menos a época do massacre Uchiha.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w030.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w030.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 14,
+   "cena": 14,
+   "tempo": "1:06",
+   "trecho": "E o Naruto? Mora sozinho. Não tem pai, não tem mãe, não tem nem vizinho que goste dele. Passa o dia pichando muro e fugindo de professor.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_45379_1000631484.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_1.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_8541_1000631450.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_12500_1000631473.jpg"
+   ],
+   "ok": true,
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena14_45379_1000631484.jpg"
+  },
+  {
+   "n": 15,
+   "cena": 15,
+   "tempo": "1:13",
+   "trecho": "A dieta dele é lámen instantâneo e leite vencido.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_34194_1000631485.jpg"
+   ],
+   "ok": true,
+   "falta": "Kakashi cheirando a caixa de leite vencido no apartamento do Naruto, cara de nojo",
+   "prompt": "a silver-haired masked ninja in a green flak vest holding an expired milk carton in a messy small apartment, sniffing it with a disgusted face, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena15_34194_1000631485.jpg"
+  },
+  {
+   "n": 16,
+   "cena": 16,
+   "tempo": "1:16",
+   "trecho": "Sinceramente, a Akatsuki ia sequestrar o menino e ainda melhorar a alimentação dele.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena16_50737_1000631488.jpg"
+   ],
+   "ok": true,
+   "falta": "Naruto criança comendo lámen instantâneo feliz no apartamento bagunçado",
+   "prompt": "a small 8-year-old boy with spiky blond hair and three whisker marks on each cheek eating a cup of instant ramen happily in a messy apartment, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena16_50737_1000631488.jpg"
+  },
+  {
+   "n": 17,
+   "cena": 17,
+   "tempo": "1:20",
+   "trecho": "E dentro dele está a Nove-Caudas, selada pelo Minato. Guarda esse selo, porque ele vai importar daqui a pouco.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w035.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w035.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 18,
+   "cena": 18,
+   "tempo": "1:26",
+   "trecho": "Agora, quem está de olho nesse menino? O Hiruzen. Ele vigia o Naruto pela bola de cristal.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena18_18588_1000631492.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi crystal ball, Telescope Technique",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena18_18588_1000631492.jpg"
+  },
+  {
+   "n": 19,
+   "cena": 19,
+   "tempo": "1:31",
+   "trecho": "Basicamente, a câmera de segurança mais cara da vila, apontada pra um menino que picha muro.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
+   ],
+   "ok": false,
+   "prompt": "a small blond spiky-haired boy with whisker marks hanging from a rope painting graffiti on a giant mountain carved with stone faces, paint buckets, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, NOT a teenager, NOT 12 years old.",
+   "faltaOk": true,
+   "status": "imagens do Thiago (Naruto criança): ok",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/naruto_kid_4.jpg"
+  },
+  {
+   "n": 20,
+   "cena": 20,
+   "tempo": "1:36",
+   "trecho": "O Jiraiya. O mais forte disponível pra vila nessa época. Só tem um problema: ele quase nunca está lá. Vive viajando e escrevendo os livros dele.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w042.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w045.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w046.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w042.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 21,
+   "cena": 21,
+   "tempo": "1:44",
+   "trecho": "Os mesmos livros que o Kakashi lê em público, sem vergonha nenhuma.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena21_72243_1000631493.jpg"
+   ],
+   "ok": true,
+   "falta": "Kakashi andando na rua lendo o livro laranja, zoom no livro",
+   "prompt": "a silver-haired masked ninja walking down a sunny village street reading a small orange book, totally relaxed, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena21_72243_1000631493.jpg"
+  },
+  {
+   "n": 22,
+   "cena": 22,
+   "tempo": "1:47",
+   "trecho": "Ou seja: na lista de defensores do Naruto tem o autor e o fã número um do mesmo livro.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w047.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w049.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w047.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 23,
+   "cena": 23,
+   "tempo": "1:52",
+   "trecho": "O Danzō e a Raiz. Mas guarda o principal: o Danzō não protege pessoas. Ele protege armas. E o Naruto, pra ele, é uma arma.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w054.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w054.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 24,
+   "cena": 24,
+   "tempo": "2:00",
+   "trecho": "O Kakashi, com o Sharingan e os cães ninja.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w058.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w059.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w060.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w058.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 25,
+   "cena": 25,
+   "tempo": "2:03",
+   "trecho": "O Guy, com os Portões.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Eight Gates, Might Guy",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg"
+  },
+  {
+   "n": 26,
+   "cena": 26,
+   "tempo": "2:04",
+   "trecho": "E, conhecendo o Guy, ele ia transformar o resgate em mais uma competição com o Kakashi. Quem salvar o Naruto primeiro ganha um ponto. Com placar anotado, claro.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena26_53923_1000631495.jpg"
+   ],
+   "ok": true,
+   "falta": "Guy fazendo joinha com o dente brilhando, placar 'GUY 1' ao lado",
+   "prompt": "a ninja with a shiny black bowl haircut, thick eyebrows and a green jumpsuit giving a thumbs up with a sparkling tooth smile next to a small scoreboard, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena26_53923_1000631495.jpg"
+  },
+  {
+   "n": 27,
+   "cena": 27,
+   "tempo": "2:12",
+   "trecho": "E a ANBU, mais a barreira sensora que avisa quando alguém estranho entra na vila.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w070.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w070.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 28,
+   "cena": 28,
+   "tempo": "2:17",
+   "trecho": "Parece muita gente, né? O problema é que nenhuma dessas pessoas dorme no quarto do Naruto.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_a.jpg"
+   ],
+   "ok": false,
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_a.jpg",
+   "faltaOk": true
+  },
+  {
+   "n": 29,
+   "cena": 29,
+   "tempo": "2:21",
+   "trecho": "Então vamos pro plano óbvio. A Akatsuki inteira chega junta.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Gedo Statue Akatsuki, Akatsuki",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
+  },
+  {
+   "n": 30,
+   "cena": 30,
+   "tempo": "2:25",
+   "trecho": "O Pain abre o caminho. No ataque de verdade, ele arrancou informação dos ninjas da Folha lendo a mente deles, e depois apagou a vila do mapa com o Shinra Tensei. Só que aqui o alvo é uma criança que precisa sair viva.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w074.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w076.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w074.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 31,
+   "cena": 31,
+   "tempo": "2:35",
+   "trecho": "Usar o Pain nessa missão é tipo abrir uma lata de sardinha com uma bazuca. Funciona... mas você não come a sardinha.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena31_22156_1000631499.jpg"
+   ],
+   "ok": true,
+   "falta": "Lata de sardinha explodindo em câmera lenta",
+   "prompt": "a small tin can of sardines exploding in slow motion on a wooden table, sardines flying, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena31_22156_1000631499.jpg"
+  },
+  {
+   "n": 32,
+   "cena": 32,
+   "tempo": "2:41",
+   "trecho": "Aí vem o Kisame, com a Samehada. E o Kisame, sempre muito educado, já sugeriu na obra cortar as pernas do Naruto pra ele não fugir.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w078.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w079.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w078.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 33,
+   "cena": 33,
+   "tempo": "2:48",
+   "trecho": "Babá dos sonhos.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg"
+   ],
+   "ok": true,
+   "falta": "Close no sorriso de tubarão do Kisame (cara de 'babá dos sonhos')",
+   "prompt": "close-up of a tall blue-skinned shark-like ninja with gills and pointy teeth giving a creepy wide grin, wrapped bandaged greatsword on his shoulder, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg"
+  },
+  {
+   "n": 34,
+   "cena": 34,
+   "tempo": "2:49",
+   "trecho": "E a espada dele não tem lealdade nenhuma: na luta contra o Killer Bee, ela provou o chakra da besta dele e gostou tanto que largou o próprio Kisame pra ficar com o Bee.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w082.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w082.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 35,
+   "cena": 35,
+   "tempo": "2:59",
+   "trecho": "A Konan, com papel que vira lança, asa e até uma explosão gigantesca.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w089.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w092.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w094.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w089.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 36,
+   "cena": 36,
+   "tempo": "3:03",
+   "trecho": "A única ninja do mundo que consegue dar medo usando material de papelaria.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena36_95900_1000631511.jpg"
+   ],
+   "ok": true,
+   "falta": "Estojo escolar aberto com papéis e tesoura (piada do 'material de papelaria')",
+   "prompt": "an open school pencil case on a desk with colorful paper sheets, scissors and pencils, dramatic lighting as if it were a weapon, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena36_95900_1000631511.jpg"
+  },
+  {
+   "n": 37,
+   "cena": 37,
+   "tempo": "3:06",
+   "trecho": "E o Itachi, que bota qualquer um num pesadelo em um segundo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w095.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w098.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w095.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 38,
+   "cena": 38,
+   "tempo": "3:10",
+   "trecho": "Beleza. Agora simula. A barreira dispara o alarme.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w099.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w099.jpg",
+   "textoEdicao": "Mapa de Konoha visto de cima, alarme piscando em ciano + texto ALARME",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 39,
+   "cena": 39,
+   "tempo": "3:13",
+   "trecho": "A ANBU cai em cima.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w102.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w102.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 40,
+   "cena": 40,
+   "tempo": "3:15",
+   "trecho": "O Guy chega voando e segura o Kisame.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w103.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w105.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w103.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 41,
+   "cena": 41,
+   "tempo": "3:17",
+   "trecho": "O Hiruzen pega o Naruto e some com ele.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena41_46235_1000631512.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi fighting",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena41_46235_1000631512.jpg"
+  },
+  {
+   "n": 42,
+   "cena": 42,
+   "tempo": "3:19",
+   "trecho": "E se o Pain resolver apertar o botão grande, ele arrisca matar o próprio alvo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena42_184_1000631513.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Shinra Tensei",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena42_184_1000631513.jpg"
+  },
+  {
+   "n": 43,
+   "cena": 43,
+   "tempo": "3:23",
+   "trecho": "E mesmo que eles vençam essa briga... eles transformaram um sequestro numa guerra. Com Konoha inteira acordada.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w118.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 44,
+   "cena": 44,
+   "tempo": "3:30",
+   "trecho": "E aí entra a terceira coisa estranha: mandar todo mundo é o pior plano. Porque a Akatsuki tinha um membro que não precisava brigar com ninguém.",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "3º ícone (grupo) acende em ciano + riser",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 45,
+   "cena": 45,
+   "tempo": "3:36",
+   "trecho": "O homem da máscara. O Obito.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w123.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w123.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 46,
+   "cena": 46,
+   "tempo": "3:39",
+   "trecho": "E agora a pergunta muda. Não é mais \"quem ganha a luta\". É: alguém ia perceber?",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg"
+   ],
+   "ok": false,
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797796990.jpg",
+   "faltaOk": true
+  },
+  {
+   "n": 47,
+   "cena": 47,
+   "tempo": "3:44",
+   "trecho": "Com o Kamui, o Obito já levou o Sasuke embora no meio da Reunião dos Cinco Kages, na frente de todo mundo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w128.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w129.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w128.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 48,
+   "cena": 48,
+   "tempo": "3:50",
+   "trecho": "E tem outro fato. Na noite em que o Naruto nasceu, o Obito invadiu um esconderijo secreto, protegido por barreira e cheio de ANBU. Pegou o bebê no colo. E arrancou a raposa da mãe dele.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w132.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w136.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w132.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 49,
+   "cena": 49,
+   "tempo": "3:59",
+   "trecho": "Agora volta pro quarto. Três da manhã. O redemoinho se abre. Um homem de máscara aparece, encosta no menino... e os dois somem.",
+   "tipo": "video",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797801042.mp4"
+   ],
+   "ok": false,
+   "textoEdicao": "🔵 vídeo do Obito no quarto, gerado no Grok por Claude",
+   "prompt": "Same dark bedroom, the space in the air twists into a dark grey and black Kamui spiral (never blue, no glow) and the masked man in black cloak and orange spiral mask comes out of it and stands beside the bed. He gently touches the sleeping blond boy's shoulder. Then both of their bodies stretch, twist and spiral together and are sucked into the single eye hole of the mask like a whirlpool draining, the distortion shrinks to a point and closes. The bed and the room are left empty and quiet. Fiel ao anime Naruto Shippuden: Kamui is a grey and black twisting distortion of space spiraling toward a single point, never a glowing blue portal. Anime style, cel-shaded, dark night room, no red, no blood, no text. The long black cloak is the Akatsuki cloak: black with a high collar and a clear pattern of large red clouds with white outlines all over it, clearly visible and in focus.",
+   "status": "🤖 gerado pelo Grok: confira",
+   "prompt_cenario": "anime style background art of a small messy one-room apartment bedroom at night in a ninja village, futon bed with a small 8-year-old blond boy with bare forehead and NO headband sleeping under a blanket, instant ramen cups on the floor and nightstand, posters on the wall, cool blue moonlight through the window, cel-shaded, Naruto anime look, no people standing, no red, 16:9",
+   "faltaOk": true,
+   "cenario": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen49_1797800997.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_n49_1797801042.mp4"
+  },
+  {
+   "n": 50,
+   "cena": 50,
+   "tempo": "4:07",
+   "trecho": "Sem luta. Sem explosão. E é aqui que a defesa de Konoha começa a falhar.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w138.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w138.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 51,
+   "cena": 51,
+   "tempo": "4:12",
+   "trecho": "A barreira avisa quando alguém atravessa a borda da vila. Mas será que ela pegaria alguém que aparece direto lá dentro, pelo Kamui? A obra não mostra isso. A minha hipótese é que não pegaria, por causa da noite do nascimento. Mas é hipótese, não fato.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w142.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w142.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 52,
+   "cena": 52,
+   "tempo": "4:25",
+   "trecho": "Os cães do Kakashi rastreiam cheiro.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w511.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w511.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 53,
+   "cena": 53,
+   "tempo": "4:27",
+   "trecho": "Mas o cheiro termina no meio do quarto. Literalmente no ar.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena53_71043_1000631514.jpg"
+   ],
+   "ok": true,
+   "falta": "Pakkun (cão ninja) com cara confusa farejando o ar no meio do quarto",
+   "prompt": "a small pug ninja dog with a blue vest and leaf headband sniffing the air in the middle of a bedroom, looking very confused, question mark mood, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena53_71043_1000631514.jpg"
+  },
+  {
+   "n": 54,
+   "cena": 54,
+   "tempo": "4:31",
+   "trecho": "O Kakashi tem o olho que um dia vai usar essa mesma técnica. Só que ele nem sabe disso ainda. Nessa época, o Kamui é um segredo até pro próprio dono.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w148.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w149.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w148.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 55,
+   "cena": 55,
+   "tempo": "4:38",
+   "trecho": "E a bola de cristal do Hiruzen? Ela mostra. Mas só se ele estiver olhando naquela hora.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena55_61623_1000631515.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Hiruzen Sarutobi crystal ball",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena55_61623_1000631515.jpg"
+  },
+  {
+   "n": 56,
+   "cena": 56,
+   "tempo": "4:42",
+   "trecho": "Às três da manhã, um velho de sessenta e poucos anos está dormindo. Com toda razão.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena56_81993_1000631516.jpg"
+   ],
+   "ok": true,
+   "falta": "Bola de cristal sobre a mesa vazia do Hokage, cachimbo apagado, de noite (o velho dormindo)",
+   "prompt": "a crystal ball on an empty wooden desk in a dark office at night, an unlit smoking pipe beside it, moonlight from the window, comedic quiet mood, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena56_81993_1000631516.jpg"
+  },
+  {
+   "n": 57,
+   "cena": 57,
+   "tempo": "4:47",
+   "trecho": "Então quando Konoha ia perceber? Se a minha hipótese estiver certa, de manhã. Quando o Naruto não aparecesse na Academia.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w159.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w159.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 58,
+   "cena": 58,
+   "tempo": "4:53",
+   "trecho": "E como ele vivia matando aula... talvez só na hora do almoço, quando o Ichiraku sentisse falta do melhor cliente.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena58_15351_1000631518.jpg"
+   ],
+   "ok": true,
+   "falta": "Teuchi no Ichiraku olhando pro banco vazio, preocupado (relógio pula 03:00 → 12:00)",
+   "prompt": "a middle-aged ramen chef with a white headband behind a ramen stand counter looking worried at an empty stool, noon light, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena58_15351_1000631518.jpg"
+  },
+  {
+   "n": 59,
+   "cena": 59,
+   "tempo": "4:59",
+   "trecho": "Então é isso? Capturaram antes de Konoha reagir, vídeo encerrado?",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "Tela 'FIM' falsa por 0,5 s e corta",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 60,
+   "cena": 60,
+   "tempo": "5:04",
+   "trecho": "Calma. Porque pegar o menino era a parte fácil. A cagada vem depois.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w163.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w163.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 61,
+   "cena": 61,
+   "tempo": "5:08",
+   "trecho": "E aqui entra a primeira coisa estranha. A pessoa mais perigosa é o próprio Naruto.",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "1º ícone (menino) acende em ciano",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 62,
+   "cena": 62,
+   "tempo": "5:12",
+   "trecho": "A Akatsuki não queria um menino. Queria a raposa. E pra tirar a raposa, eles precisavam da estátua gigante e de vários membros concentrados juntos. Com o Gaara, isso levou três dias seguidos. E quando a besta sai, o jinchūriki morre.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w168.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w170.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w168.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 63,
+   "cena": 63,
+   "tempo": "5:25",
+   "trecho": "Só que tem um problema maior. Pela própria fala do Itachi numa reunião da Akatsuki, a Nove-Caudas tinha que ser a última. E nessa época, eles não tinham nenhuma besta. Zero de nove.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_39090_1000631519.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Itachi Uchiha Akatsuki meeting, Akatsuki meeting",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg"
+  },
+  {
+   "n": 64,
+   "cena": 64,
+   "tempo": "5:34",
+   "trecho": "Ou seja: sequestrar o Naruto com oito anos significava guardar o menino vivo por anos. Esperando eles caçarem as outras oito.",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "Calendário passando 4 anos",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 65,
+   "cena": 65,
+   "tempo": "5:41",
+   "trecho": "Imagina o tamanho disso. Uma criança hiperativa, com uma raposa de nove caudas lá dentro. E a raposa vaza quando ele fica com raiva ou com medo. Com doze anos, só de achar que o Sasuke tinha morrido, o chakra vermelho já explodiu pra fora.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena65_7268_1000631521.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Naruto Nine-Tails chakra, Naruto vs Haku",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena65_7268_1000631521.jpg"
+  },
+  {
+   "n": 66,
+   "cena": 66,
+   "tempo": "5:52",
+   "trecho": "Agora pensa num menino de oito, sequestrado, com saudade de lámen.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena66_56941_1000631524.jpg"
+   ],
+   "ok": true,
+   "falta": "Naruto criança chorando de fome, com saudade de lámen",
+   "prompt": "a small blond spiky-haired boy with whisker marks crying dramatically with big tears, hugging an empty instant ramen cup, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9 The boy is clearly 8 years old: small child, short body, round baby face, big eyes, three thin whisker marks per cheek, loose short spiky blond hair, NO forehead protector, oversized plain white t-shirt with a red-orange swirl, like the young Naruto from the beginning of the anime. NOT a teenager, NOT 12 years old.",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena66_56941_1000631524.jpg"
+  },
+  {
+   "n": 67,
+   "cena": 67,
+   "tempo": "5:56",
+   "trecho": "E lembra do selo? Ele tem uma trava que nem a Akatsuki conhecia. O Minato deixou um pedaço do próprio chakra lá dentro. No ataque do Pain, quando a raposa quase escapou, foi ele que apareceu e fechou tudo de novo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w183.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w186.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w183.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 68,
+   "cena": 68,
+   "tempo": "6:07",
+   "trecho": "E a chave desse selo estava com o Jiraiya.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w188.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w189.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w188.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 69,
+   "cena": 69,
+   "tempo": "6:10",
+   "trecho": "Mas sendo justo com a Akatsuki: eles tinham algumas ferramentas.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena69_90123_1000631530.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Akatsuki",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena69_90123_1000631530.jpg"
+  },
+  {
+   "n": 70,
+   "cena": 70,
+   "tempo": "6:13",
+   "trecho": "A Samehada come chakra. Se a raposa vazasse, talvez ela ajudasse a drenar uma parte. Talvez. A obra nunca mostrou isso, então é possibilidade, não garantia.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w196.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w196.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 71,
+   "cena": 71,
+   "tempo": "6:21",
+   "trecho": "Mas se desse certo, a única feliz nesse sequestro ia ser a Samehada.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena71_9423_1000631533.jpg"
+   ],
+   "ok": true,
+   "falta": "Samehada (a espada) feliz, tremendo e sorrindo",
+   "prompt": "a large living sword covered in blue scales with a toothy mouth, wiggling happily with a big smile, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena71_9423_1000631533.jpg"
+  },
+  {
+   "n": 72,
+   "cena": 72,
+   "tempo": "6:26",
+   "trecho": "O Sharingan também pesa. O Sasuke, ainda adolescente, entrou na mente do Naruto e calou a raposa com o olhar.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w198.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w198.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 73,
+   "cena": 73,
+   "tempo": "6:31",
+   "trecho": "E o Obito controlou essa mesma raposa na noite do nascimento, quando ela estava solta. Se dava pra segurar o menino quatro anos assim? Talvez. Mas imagina viver quatro anos à base de \"talvez\".",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena73_4949_1000631534.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Tobi controls Nine-Tails, Obito Nine-Tails attack",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena73_4949_1000631534.jpg"
+  },
+  {
+   "n": 74,
+   "cena": 74,
+   "tempo": "6:41",
+   "trecho": "E aí vem a segunda coisa estranha. O cara de capa preta que talvez não quisesse que isso desse certo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w204.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w204.jpg",
+   "textoEdicao": "2º ícone (capa preta) acende em ciano",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 75,
+   "cena": 75,
+   "tempo": "6:46",
+   "trecho": "O Itachi. Por volta dessa época, ele faz o acordo com o Obito: eu te ajudo com o massacre, e você deixa Konoha em paz. Isso é fato.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w205.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w205.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 76,
+   "cena": 76,
+   "tempo": "6:54",
+   "trecho": "Agora repara: tecnicamente, sequestrar o Naruto não é destruir a vila. Então o acordo não proíbe.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Itachi Uchiha Konoha",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
+  },
+  {
+   "n": 77,
+   "cena": 77,
+   "tempo": "6:59",
+   "trecho": "Daqui pra frente é interpretação minha. A obra não diz em lugar nenhum que o Itachi atrapalharia essa missão. Mas olha o que ele fez quando a caçada foi real.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w214.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w214.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 78,
+   "cena": 78,
+   "tempo": "7:07",
+   "trecho": "Ele foi atrás do Naruto anos depois, com o Kisame... e voltou de mãos vazias. Recuou diante do Jiraiya sem muita briga.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w216.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w216.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 79,
+   "cena": 79,
+   "tempo": "7:14",
+   "trecho": "E mais tarde, ainda deu um presente pro Naruto: o corvo com o olho do Shisui.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w219.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w220.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w221.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w219.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 80,
+   "cena": 80,
+   "tempo": "7:18",
+   "trecho": "Um caçador muito ruim. Ou um caçador que não queria pegar a presa.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena80_16674_1000631536.jpg"
+   ],
+   "ok": true,
+   "falta": "Itachi com um leve sorriso de canto",
+   "prompt": "close-up of a calm young ninja with long black hair tied back and lines under his eyes, black high-collar cloak with no pattern, a very slight knowing smile, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena80_16674_1000631536.jpg"
+  },
+  {
+   "n": 81,
+   "cena": 81,
+   "tempo": "7:22",
+   "trecho": "Eu não posso provar. Mas se o Itachi estivesse nessa missão, eu não confiaria nele nem pra segurar a porta.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena81_67463_1000631537.jpg"
+   ],
+   "ok": true,
+   "falta": "Itachi de olhos fechados enquanto uma porta se fecha (piada: nem pra segurar a porta)",
+   "prompt": "a calm young ninja with long black hair, eyes closed, standing beside a wooden door that is swinging shut, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena81_67463_1000631537.jpg"
+  },
+  {
+   "n": 82,
+   "cena": 82,
+   "tempo": "7:27",
+   "trecho": "E tem o lado de Konoha acordando. Quando descobrem, o Hiruzen move tudo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w222.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w222.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 83,
+   "cena": 83,
+   "tempo": "7:31",
+   "trecho": "O Jiraiya volta com a rede de espiões.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w232.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w235.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w232.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 84,
+   "cena": 84,
+   "tempo": "7:33",
+   "trecho": "O Danzō fica puto, não pelo menino, mas porque roubaram a arma dele.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg"
+   ],
+   "ok": true,
+   "falta": "Danzō de cara fechada, zoom no rosto bravo",
+   "prompt": "close-up of an old stern ninja with bandages over one eye and a cross scar on his chin, angry frown, dark robes, comedic zoom, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg"
+  },
+  {
+   "n": 85,
+   "cena": 85,
+   "tempo": "7:37",
+   "trecho": "E um jinchūriki desaparecido assusta as outras vilas também.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w241.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w241.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 86,
+   "cena": 86,
+   "tempo": "7:40",
+   "trecho": "Era tudo o que o Obito não queria. Os planos dele precisavam que a Akatsuki parecesse um bando de mercenários, não um inimigo do mundo.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w243.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w244.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w247.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w243.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 87,
+   "cena": 87,
+   "tempo": "7:47",
+   "trecho": "E foi isso que aconteceu de verdade quando eles finalmente se mostraram: as nações se uniram contra eles. Por isso ele fazia de tudo pra não chamar atenção.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena87_78721_1000631539.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Allied Shinobi Forces, Fourth Shinobi World War",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena87_78721_1000631539.jpg"
+  },
+  {
+   "n": 88,
+   "cena": 88,
+   "tempo": "7:54",
+   "trecho": "Ele levava o disfarce tão a sério que, anos depois, ia se fingir de bobo com o nome de Tobi e voz de menino animado. O cara mais perigoso da organização, se passando por estagiário.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena88_58308_1000631540.jpg"
+   ],
+   "ok": true,
+   "falta": "Tobi pulando animado atrás do Deidara",
+   "prompt": "a goofy ninja in an orange spiral mask and black cloak jumping around excitedly behind an annoyed blond ninja with a ponytail, comedic, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, NO red, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "humor": true,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena88_58308_1000631540.jpg"
+  },
+  {
+   "n": 89,
+   "cena": 89,
+   "tempo": "8:04",
+   "trecho": "Então junta as três coisas.",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "Os 3 ícones acesos se ligam com fio ciano + riser",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 90,
+   "cena": 90,
+   "tempo": "8:06",
+   "trecho": "O menino era a bomba. A raposa tinha que ser a última, e cada dia preso era um dia de risco.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w254.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w254.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 91,
+   "cena": 91,
+   "tempo": "8:12",
+   "trecho": "O Itachi, na minha leitura, podia ser um freio dentro da própria Akatsuki.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w259.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w259.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 92,
+   "cena": 92,
+   "tempo": "8:16",
+   "trecho": "E a Akatsuki inteira fazia barulho demais, enquanto um homem sozinho não fazia barulho nenhum.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena92_3956_1000631541.jpg"
+   ],
+   "ok": true,
+   "falta": "Não achei imagem certa. Buscar: Akatsuki, Tobi",
+   "prompt": "",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena92_3956_1000631541.jpg"
+  },
+  {
+   "n": 93,
+   "cena": 93,
+   "tempo": "8:20",
+   "trecho": "Então, a resposta. A Akatsuki conseguiria capturar o Naruto antes de Konoha reagir?",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_b.jpg"
+   ],
+   "ok": false,
+   "status": "🤖 quarto do Grok: confira",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/quarto_b.jpg",
+   "faltaOk": true
+  },
+  {
+   "n": 94,
+   "cena": 94,
+   "tempo": "8:24",
+   "trecho": "Eu acho que sim. Muito provavelmente sim. Se o Obito fosse sozinho, com o Kamui, de madrugada, Konoha só ia perceber depois que o menino já estivesse em outra dimensão.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w276.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w276.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 95,
+   "cena": 95,
+   "tempo": "8:33",
+   "trecho": "Mas o que protegeu o Naruto aos oito anos não foi o Hokage, nem a ANBU, nem a barreira. Foi a agenda da Akatsuki.",
+   "tipo": "imagem",
+   "imgs": [],
+   "ok": false,
+   "textoEdicao": "Agenda/pergaminho com 9 marcações, Nove-Caudas por último + texto A AGENDA (stinger)",
+   "status": "🔵 gráfico feito por Claude na edição"
+  },
+  {
+   "n": 96,
+   "cena": 96,
+   "tempo": "8:40",
+   "trecho": "Pegar a Nove-Caudas tão cedo era como roubar a sobremesa antes do almoço e ficar quatro anos segurando ela no colo, com a vila inteira te procurando. Eles podiam. Só não valia a pena.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w279.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w279.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 97,
+   "cena": 97,
+   "tempo": "8:49",
+   "trecho": "E o mais irônico? O menino mais fácil de sequestrar do mundo ninja era também o pior de guardar.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena97_38798_1000631542.jpg"
+   ],
+   "ok": true,
+   "falta": "Naruto criança (8 anos) sorrindo sozinho: manda uma imagem ou gere com o prompt",
+   "prompt": "a small 8-year-old boy with loose spiky blond hair, round baby face, three thin whisker marks per cheek, NO forehead protector, oversized white t-shirt with a red-orange swirl, smiling alone, soft warm evening light, like the young Naruto from the beginning of the anime, NOT a teenager, Naruto anime style, cel-shaded, bright clear colors, orange and cyan accents, no red tones, no text, 16:9",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena97_38798_1000631542.jpg"
+  },
+  {
+   "n": 98,
+   "cena": 98,
+   "tempo": "8:54",
+   "trecho": "Agora me conta: quem você acha que ia perceber primeiro? O Hiruzen na bola de cristal, o Kakashi, ou o Ichiraku sentindo falta do melhor cliente? Comenta aí.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w288.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w288.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  },
+  {
+   "n": 99,
+   "cena": 99,
+   "tempo": "9:04",
+   "trecho": "E se você acha que a Akatsuki inteira não daria conta de uma criança... imagina ela inteira atacando Konoha de surpresa, na época do Pain, sem o Jiraiya pra ajudar. Esse é o próximo vídeo. Se inscreve pra não perder.",
+   "tipo": "imagem",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w521.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w522.jpg"
+   ],
+   "ok": false,
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w521.jpg",
+   "faltaOk": true,
+   "status": "imagens achadas por Claude: confira"
+  }
+ ],
+ "aguardando": "Confirme a prévia",
+ "criado": "2026-12-20",
+ "estilo": "padrão v8 (mistura tela cheia + quadrinho 2 imagens)",
+ "marcacoes": {
+  "quadro": [
+   11,
+   22,
+   24,
+   35,
+   47,
+   54,
+   62,
+   67,
+   79,
+   86,
+   99
+  ],
+  "humor": [
+   7,
+   15,
+   16,
+   19,
+   21,
+   26,
+   31,
+   33,
+   36,
+   53,
+   56,
+   58,
+   66,
+   71,
+   80,
+   81,
+   84,
+   88
+  ],
+  "revelacao": {
+   "45": "O Obito",
+   "89": "As três coisas",
+   "95": "A agenda"
+  },
+  "atos": [
+   13,
+   29,
+   45,
+   60,
+   74,
+   89
+  ],
+  "texto": {
+   "5": "HIPÓTESE",
+   "57": "HIPÓTESE",
+   "77": "INTERPRETAÇÃO"
+  },
+  "nomes": {
+   "5": [
+    [
+     "pain",
+     "PAIN"
+    ],
+    [
+     "itachi",
+     "ITACHI"
+    ],
+    [
+     "kisame",
+     "KISAME"
+    ],
+    [
+     "konan",
+     "KONAN"
+    ],
+    [
+     "homem",
+     "OBITO"
+    ]
+   ],
+   "6": [
+    [
+     "hokage",
+     "HIRUZEN"
+    ],
+    [
+     "jiraiya",
+     "JIRAIYA"
+    ],
+    [
+     "danz",
+     "DANZŌ"
+    ],
+    [
+     "kakashi",
+     "KAKASHI"
+    ],
+    [
+     "guy",
+     "GUY"
+    ]
+   ]
+  },
+  "frases": {
+   "3": [
+    [
+     "sem",
+     "SEM MODO SÁBIO"
+    ],
+    [
+     "sem",
+     "SEM CONTROLE DA RAPOSA"
+    ],
+    [
+     "sem",
+     "SEM SABER NEM QUE ELA EXISTE"
+    ]
+   ],
+   "12": [
+    [
+     "irônica",
+     "BEM MAIS IRÔNICA"
+    ]
+   ],
+   "1": [
+    [
+     "cinco",
+     "5 SEGUNDOS"
+    ]
+   ],
+   "8": [
+    [
+     "três",
+     "3 COISAS ESTRANHAS"
+    ]
+   ]
+  },
+  "rapido": {
+   "12": 1.6
+  },
+  "bandeja": {
+   "8": [
+    [],
+    0
+   ],
+   "44": [
+    [
+     2
+    ],
+    0
+   ],
+   "61": [
+    [
+     0,
+     2
+    ],
+    0
+   ],
+   "89": [
+    [
+     0,
+     1,
+     2
+    ],
+    1
+   ]
+  }
+ },
+ "prontoParaVideo": true,
+ "prontoEm": "2026-12-20T22:11:52.131Z",
+ "liberado": false,
+ "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/10_akatsuki-pegaria-o-naruto-crianca/preview.mp4"
 }

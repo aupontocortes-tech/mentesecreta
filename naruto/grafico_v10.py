@@ -94,3 +94,12 @@ def fazer(n,out):
        89:lambda:icones((0,1,2),True),64:calendario,95:agenda,59:fim}
     if n not in g: return None
     g[n]().save(out,quality=94);return out
+
+def bandeja(acesos,fio,out):
+    im=Image.new('RGB',(1560,440),(10,14,26));xs=(260,780,1300);ty=('menino','capa','grupo')
+    if fio:
+        def fi(d,c): d.line([(xs[0]+200,220),(xs[1]-200,220)],fill=c,width=12);d.line([(xs[1]+200,220),(xs[2]-200,220)],fill=c,width=12)
+        glow(im,fi,CY,12)
+    for i in range(3): icone(im,xs[i],220,ty[i],i in acesos)
+    im=im.resize((680,192),Image.LANCZOS);m=Image.new('L',im.size,0);ImageDraw.Draw(m).rounded_rectangle([0,0,im.width-1,im.height-1],radius=26,fill=215)
+    o=im.convert('RGBA');o.putalpha(m);o.save(out)

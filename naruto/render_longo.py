@@ -93,6 +93,17 @@ for n,s in enumerate(sb):
             clip(imgs[q],max(int(round((b-a)*25)),8),(0.5,0.3),(q%2)==0,out,0.0008,1.12);clips.append(out);i+=1
             NOMES_EV.append((ts_[q],b,rot))
         continue
+    if str(num) in MARC.get('bandeja',{}):   # ícones no canto sobre imagens (em vez de tela de infográfico parada)
+        import grafico_v10 as G
+        ac,fio=MARC['bandeja'][str(num)];G.bandeja(ac,fio,f'/tmp/r/tray{num}.png')
+        bg=[local(u) for u in (sb[n-1].get('imgs') or [])[::-1]+(sb[n+1].get('imgs') or []) if os.path.exists(local(u))] if n+1<len(sb) else [local(u) for u in (sb[n-1].get('imgs') or []) if os.path.exists(local(u))]
+        nseg=max(2,math.ceil(dur/2.5));per=dur/nseg
+        for j in range(nseg):
+            o0=f'/tmp/r/{i:04d}a.mp4';out=f'/tmp/r/{i:04d}.mp4'
+            clip(bg[j%len(bg)],max(int(round(per*25)),8),FOC[(i+j)%len(FOC)],(j%2)==0,o0,0.0012,1.25)
+            subprocess.run(['ffmpeg','-loglevel','error','-y','-i',o0,'-i',f'/tmp/r/tray{num}.png','-filter_complex','overlay=1200:36,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','24',out],check=True)
+            clips.append(out);i+=1
+        continue
     if not imgs and num==59:   # FIM falso: cena anterior quase toda, tela FIM só no final (0,6 s)
         import grafico_v10 as G
         G.fazer(59,'/tmp/r/g59.jpg');prev=[local(u) for u in (sb[n-1].get('imgs') or []) if os.path.exists(local(u))]
@@ -119,7 +130,7 @@ for n,s in enumerate(sb):
             clips.append(out);i+=1
         continue
     if num not in QUADRO or len(imgs)<2:
-        nseg=max(len(imgs),math.ceil(dur/3.0));per=dur/nseg;um=len(imgs)==1
+        nseg=max(len(imgs),math.ceil(dur/MARC.get('rapido',{}).get(str(num),3.0)));per=dur/nseg;um=len(imgs)==1
         for j in range(nseg):
             out=f'/tmp/r/{i:04d}.mp4'
             clip(imgs[j%len(imgs)],max(int(round(per*25)),8),FOC[(i+j)%len(FOC)],(j%2)==0,out,0.0016 if um else 0.0008,1.38 if um else 1.22)
