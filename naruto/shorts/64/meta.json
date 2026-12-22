@@ -11,8 +11,10 @@
   "analise shinobi"
  ],
  "publicarEm": "",
- "estado": "manual",
+ "estado": "publicado",
  "sintetico": true,
  "comentarioFixado": "Qual freio foi o mais importante? Vídeo completo: https://youtu.be/czuIqq0igGM",
- "ordem": 13
+ "ordem": 13,
+ "video_id": "CMZeIOCs6v0",
+ "link": "https://youtube.com/shorts/CMZeIOCs6v0"
 }
