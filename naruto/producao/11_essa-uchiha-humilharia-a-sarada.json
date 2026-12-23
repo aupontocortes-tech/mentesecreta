@@ -80,18 +80,19 @@
    "tipo": "imagem",
    "midia": "Silhueta desviando de um soco",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n04_1798061241.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena04_79788_1000633431.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena04_video0.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n04_1798061241.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena04_79788_1000633431.jpg",
    "titulo_cena": "CENA 4 · ANTECIPA OS GOLPES",
    "cortes": [
     3
    ],
-   "status": "imagem nova (1ª) e a antiga (2ª): confira",
+   "status": "imagem sua recebida",
    "prompt": "Silhouette of a mysterious teenage kunoichi, daughter of two ninja clans, shown ONLY as a dark silhouette with long flowing hair and glowing violet eyes, face not visible dodging a punch, motion blur, blue speed lines, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
    "falta": "Silhueta desviando de um soco",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 5,
@@ -446,6 +447,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "18:35"
+  },
+  {
+   "txt": "Imagem da cena 4 recebida",
+   "ok": true,
+   "hora": "18:36"
   }
  ]
 }
