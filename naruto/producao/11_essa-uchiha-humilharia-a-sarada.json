@@ -332,17 +332,19 @@
    "trecho": "tudo em uma única ninja.",
    "tipo": "imagem",
    "midia": "Ela com todos os poderes",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena17_16492_1000633444.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena17_16492_1000633444.jpg",
    "titulo_cena": "CENA 17 · TUDO EM UMA ÚNICA NINJA",
    "cortes": [
     19
    ],
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "prompt": "a filha do Sasuke com a Karin (anexe a foto dela como referência): cabelo preto muito longo com pontas vermelho-escuras, olhos vermelhos com Sharingan, blusa preta sem mangas de gola alta com zíper prateado, mangas pretas soltas nos braços, pose poderosa, correntes douradas de chakra, Susanoo e clones atrás dela. Estilo anime Naruto Shippuden, clima sombrio, luz dramática, fundo escuro azul e roxo, ela ocupando a maior parte da tela, rosto visível.",
    "falta": "Ela com todos os poderes",
-   "faltaOk": false,
-   "ok": null
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 18,
@@ -465,6 +467,11 @@
    "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "18:48"
   }
  ]
 }
