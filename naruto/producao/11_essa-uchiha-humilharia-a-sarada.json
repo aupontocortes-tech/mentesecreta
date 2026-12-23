@@ -40,18 +40,19 @@
    "tipo": "imagem",
    "midia": "Silhueta saltando para a câmera com correntes douradas",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n02_1798061239.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena02_25330_1000633430.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena02_video0.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n02_1798061239.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena02_25330_1000633430.jpg",
    "titulo_cena": "CENA 2 · NINJA ABSURDA",
    "cortes": [
     1
    ],
-   "status": "imagem nova (1ª) e a antiga (2ª): confira",
+   "status": "imagem sua recebida",
    "prompt": "Full body of a mysterious teenage kunoichi, daughter of two ninja clans, shown ONLY as a dark silhouette with long flowing hair and glowing violet eyes, face not visible, leaping toward the camera with glowing golden chakra chains around, blue and golden sky, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
    "falta": "Silhueta saltando para a câmera com correntes douradas",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 3,
@@ -440,6 +441,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "18:34"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "18:35"
   }
  ]
 }
