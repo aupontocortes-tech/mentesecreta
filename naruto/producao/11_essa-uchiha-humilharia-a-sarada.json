@@ -120,18 +120,19 @@
    "tipo": "imagem",
    "midia": "Karin curando o Sasuke com chakra",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n06_1798061244.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena06_20323_1000633433.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena06_video0.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n06_1798061244.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena06_20323_1000633433.jpg",
    "titulo_cena": "CENA 6 · VITALIDADE UZUMAKI",
    "cortes": [
     5
    ],
-   "status": "imagem nova (1ª) e a antiga (2ª): confira",
+   "status": "imagem sua recebida",
    "prompt": "Karin Uzumaki, long red hair and glasses, healing an injured young man with black hair, soft green healing chakra glowing from her hands, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
    "falta": "Karin curando o Sasuke com chakra",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 7,
@@ -452,6 +453,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "18:36"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "18:38"
   }
  ]
 }
