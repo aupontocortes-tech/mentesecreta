@@ -196,17 +196,19 @@
    "trecho": "criaria um exército, todos com Sharingan, atacando ao mesmo tempo.",
    "tipo": "imagem",
    "midia": "Exército de clones dela",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena10_29332_1000633442.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena10_29332_1000633442.jpg",
    "titulo_cena": "CENA 10 · EXÉRCITO COM SHARINGAN",
    "cortes": [
     9
    ],
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "prompt": "Dezenas de clones idênticos de a filha do Sasuke com a Karin (anexe a foto dela como referência): cabelo preto muito longo com pontas vermelho-escuras, olhos vermelhos com Sharingan, blusa preta sem mangas de gola alta com zíper prateado, mangas pretas soltas nos braços, em fileiras na névoa azul, todos com os olhos vermelhos acesos. Estilo anime Naruto Shippuden, clima sombrio, luz dramática, fundo escuro azul e roxo, ela ocupando a maior parte da tela, rosto visível.",
    "falta": "Exército de clones dela",
-   "faltaOk": false,
-   "ok": null
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 11,
@@ -449,6 +451,11 @@
   },
   {
    "txt": "Tirei minhas imagens dela; suas imagens ficaram; prompts prontos",
+   "ok": true,
+   "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "18:47"
   }
