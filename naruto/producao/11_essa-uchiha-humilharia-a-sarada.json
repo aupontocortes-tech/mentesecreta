@@ -67,8 +67,9 @@
    "cortes": [
     2
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Close-up of adult Sasuke Uchiha, black hair, one glowing Sharingan eye, dark cloak, blue background, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Close-up of adult Sasuke Uchiha, black hair, one glowing Sharingan eye, dark cloak, blue background, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 4,
@@ -106,8 +107,9 @@
    "cortes": [
     4
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Karin Uzumaki, long red hair, black glasses, adjusting her glasses with a confident smile, warm golden background, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Karin Uzumaki, long red hair, black glasses, adjusting her glasses with a confident smile, warm golden background, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 6,
@@ -166,10 +168,11 @@
    "cortes": [
     7
    ],
-   "status": "foto dela que você mandou",
+   "status": "aprovada por você",
    "prompt": "Close no rosto de a filha do Sasuke com a Karin (anexe a foto dela como referência): cabelo preto muito longo com pontas vermelho-escuras, olhos vermelhos com Sharingan, blusa preta sem mangas de gola alta com zíper prateado, mangas pretas soltas nos braços, sorriso confiante, brilho dourado no contorno do cabelo. Estilo anime Naruto Shippuden, clima sombrio, luz dramática, fundo escuro azul e roxo, ela ocupando a maior parte da tela, rosto visível.",
    "falta": "Close da filha",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 9,
@@ -186,8 +189,9 @@
    "cortes": [
     8
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Young Naruto Uzumaki making the shadow clone hand seal, smoke puffs, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Young Naruto Uzumaki making the shadow clone hand seal, smoke puffs, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 10,
@@ -225,8 +229,9 @@
    "cortes": [
     10
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Silhouette of a mysterious teenage kunoichi, daughter of two ninja clans, shown ONLY as a dark silhouette with long flowing hair and glowing violet eyes, face not visible shooting many glowing golden chakra chains from her back, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Silhouette of a mysterious teenage kunoichi, daughter of two ninja clans, shown ONLY as a dark silhouette with long flowing hair and glowing violet eyes, face not visible shooting many glowing golden chakra chains from her back, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 12,
@@ -243,8 +248,9 @@
    "cortes": [
     11
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "The giant nine-tailed fox restrained by glowing golden chains, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "The giant nine-tailed fox restrained by glowing golden chains, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 13,
@@ -261,8 +267,9 @@
    "cortes": [
     12
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Extreme close-up of a Mangekyo Sharingan eye with a six-pointed star pattern, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Extreme close-up of a Mangekyo Sharingan eye with a six-pointed star pattern, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 14,
@@ -279,8 +286,9 @@
    "cortes": [
     13
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Sasuke Uchiha with both Mangekyo Sharingan eyes, tears of blood, dark background, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Sasuke Uchiha with both Mangekyo Sharingan eyes, tears of blood, dark background, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 15,
@@ -322,8 +330,9 @@
     17,
     18
    ],
-   "status": "cortes rápidos",
-   "textoEdicao": "Eu monto os cortes com as imagens das outras cenas"
+   "status": "aprovada por você",
+   "textoEdicao": "Eu monto os cortes com as imagens das outras cenas",
+   "ok": true
   },
   {
    "n": 17,
@@ -382,8 +391,9 @@
    "cortes": [
     21
    ],
-   "status": "imagem usada no vídeo: confira",
-   "prompt": "Sarada Uchiha, short black hair, red glasses, surprised face, village rooftops behind, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark"
+   "status": "aprovada por você",
+   "prompt": "Sarada Uchiha, short black hair, red glasses, surprised face, village rooftops behind, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
+   "ok": true
   },
   {
    "n": 20,
@@ -477,6 +487,11 @@
   },
   {
    "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "18:49"
+  },
+  {
+   "txt": "Você aprovou 10 imagens · restam 1 cenas para enviar ou trocar",
    "ok": true,
    "hora": "18:49"
   }
