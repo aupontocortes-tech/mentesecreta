@@ -7,7 +7,7 @@
  "descricao": "E se o Sasuke tivesse uma filha com a Karin? Sharingan do pai, chakra Uzumaki da mãe, correntes, clones e até o Susanoo. Teoria de fã: essa personagem não existe na obra.\n\n#naruto #boruto #sasuke #karin #sarada",
  "roteiro": "E se Sásske tivesse uma filha com Kárin, do clã Uzumáki?\n\nEssa garota poderia ser uma das ninjas mais absurdas de Naruto!\n\nDo pai, ela herdaria o Charingan, capaz de antecipar os movimentos dos adversários.\n\nMas é da mãe que viria sua maior vantagem: a enorme vitalidade e as reservas gigantescas de tchákra dos Uzumáki.\n\nAgora imagina o que ela poderia fazer com isso! Se aprendesse os clones das sombras, criaria um exército, todos com Charingan, atacando ao mesmo tempo.\n\nE ainda poderia usar as correntes de tchákra Uzumáki, do tipo que já prendeu a Nove-Caudas.\n\nMas o verdadeiro terror começaria se ela despertasse o Manguequiô Charingan. Com os dois olhos, poderia manifestar o Sussanô!\n\nCharingan, Sussanô, um exército de clones e correntes Uzumáki, tudo em uma única ninja.\n\nCom o mesmo treino, ela venceria a Saráda. Ou você acha que não?\n",
  "aprovado": true,
- "etapa": "mídias",
+ "etapa": "pronto",
  "pendencias": [],
  "storyboard": [
   {
@@ -419,9 +419,9 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/preview.mp4",
+ "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/preview.mp4?v=2",
  "capa": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/capa.jpg",
- "aguardando": "",
+ "aguardando": "Thiago assistir o Short novo (aba Vídeo)",
  "prontoParaVideo": true,
  "criado": "2026-12-23T21:25:09.751181Z",
  "comentarioFixado": "Sharingan com chakra Uzumaki ou a Sarada de hoje: quem vence, e por quê?",
@@ -499,7 +499,13 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "18:49"
+  },
+  {
+   "txt": "Short refeito com as imagens aprovadas (não publicado)",
+   "ok": true,
+   "hora": "18:55"
   }
  ],
- "prontoEm": "2026-12-23T21:49:36.996Z"
+ "prontoEm": "2026-12-23T21:49:36.996Z",
+ "videoFeito": true
 }
