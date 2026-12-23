@@ -353,17 +353,19 @@
    "trecho": "Com o mesmo treino, ela",
    "tipo": "imagem",
    "midia": "Ela em posição de luta",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena18_51457_1000633445.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena18_51457_1000633445.jpg",
    "titulo_cena": "CENA 18 · COM O MESMO TREINO",
    "cortes": [
     20
    ],
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "prompt": "a filha do Sasuke com a Karin (anexe a foto dela como referência): cabelo preto muito longo com pontas vermelho-escuras, olhos vermelhos com Sharingan, blusa preta sem mangas de gola alta com zíper prateado, mangas pretas soltas nos braços, em posição de luta num campo de treino ao anoitecer. Estilo anime Naruto Shippuden, clima sombrio, luz dramática, fundo escuro azul e roxo, ela ocupando a maior parte da tela, rosto visível.",
    "falta": "Ela em posição de luta",
-   "faltaOk": false,
-   "ok": null
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 19,
@@ -472,6 +474,11 @@
    "txt": "Imagem da cena 17 recebida",
    "ok": true,
    "hora": "18:48"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "18:49"
   }
  ]
 }
