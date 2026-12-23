@@ -419,7 +419,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/preview.mp4?v=2",
+ "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/preview.mp4?v=3",
  "capa": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/capa.jpg",
  "aguardando": "Thiago assistir o Short novo (aba Vídeo)",
  "prontoParaVideo": true,
@@ -504,6 +504,11 @@
    "txt": "Short refeito com as imagens aprovadas (não publicado)",
    "ok": true,
    "hora": "18:55"
+  },
+  {
+   "txt": "Borda fina, título em cima da imagem e loop ajustado",
+   "ok": true,
+   "hora": "19:00"
   }
  ],
  "prontoEm": "2026-12-23T21:49:36.996Z",
