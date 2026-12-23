@@ -289,17 +289,19 @@
    "trecho": "Com os dois olhos, poderia manifestar o Susanoo!",
    "tipo": "imagem",
    "midia": "Ela dentro do Susanoo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena15_72923_1000633443.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena15_72923_1000633443.jpg",
    "titulo_cena": "CENA 15 · SUSANOO",
    "cortes": [
     14
    ],
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "prompt": "a filha do Sasuke com a Karin (anexe a foto dela como referência): cabelo preto muito longo com pontas vermelho-escuras, olhos vermelhos com Sharingan, blusa preta sem mangas de gola alta com zíper prateado, mangas pretas soltas nos braços, em pé dentro de um Susanoo gigante de armadura, azul e roxo. Estilo anime Naruto Shippuden, clima sombrio, luz dramática, fundo escuro azul e roxo, ela ocupando a maior parte da tela, rosto visível.",
    "falta": "Ela dentro do Susanoo",
-   "faltaOk": false,
-   "ok": null
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 16,
@@ -456,6 +458,11 @@
   },
   {
    "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "18:47"
   }
