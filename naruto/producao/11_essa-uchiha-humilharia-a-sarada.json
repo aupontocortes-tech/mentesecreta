@@ -142,18 +142,19 @@
    "tipo": "imagem",
    "midia": "Silhueta cercada de muito chakra",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n07_1798061247.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena07_64832_1000633435.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena07_video0.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n07_1798061247.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena07_64832_1000633435.jpg",
    "titulo_cena": "CENA 7 · RESERVAS DE CHAKRA",
    "cortes": [
     6
    ],
-   "status": "imagem nova (1ª) e a antiga (2ª): confira",
+   "status": "imagem sua recebida",
    "prompt": "Silhouette of a mysterious teenage kunoichi, daughter of two ninja clans, shown ONLY as a dark silhouette with long flowing hair and glowing violet eyes, face not visible surrounded by a gigantic pillar of blue chakra erupting from the ground, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
    "falta": "Silhueta cercada de muito chakra",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 8,
@@ -458,6 +459,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "18:38"
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "18:39"
   }
  ]
 }
