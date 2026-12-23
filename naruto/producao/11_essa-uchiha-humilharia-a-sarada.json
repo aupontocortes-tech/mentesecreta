@@ -421,7 +421,7 @@
  "link": "",
  "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/preview.mp4?v=3",
  "capa": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/11_essa-uchiha-humilharia-a-sarada/capa.jpg",
- "aguardando": "Thiago assistir o Short novo (aba Vídeo)",
+ "aguardando": "",
  "prontoParaVideo": true,
  "criado": "2026-12-23T21:25:09.751181Z",
  "comentarioFixado": "Sharingan com chakra Uzumaki ou a Sarada de hoje: quem vence, e por quê?",
@@ -507,6 +507,11 @@
   },
   {
    "txt": "Borda fina, título em cima da imagem e loop ajustado",
+   "ok": true,
+   "hora": "19:00"
+  },
+  {
+   "txt": "Short na fila \"Para você publicar\" (Nº 21)",
    "ok": true,
    "hora": "19:00"
   }
