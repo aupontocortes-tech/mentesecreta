@@ -19,17 +19,18 @@
    "midia": "Silhueta da menina entre Sasuke e Karin, olhos brilhando",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena01_video0.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/flux_n01_1798061236.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena01_68750_1000633428.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena01_video0.jpg",
    "titulo_cena": "CENA 1 · GANCHO: A FILHA ENTRE SASUKE E KARIN",
    "cortes": [
     0
    ],
-   "status": "2 opções: a 1ª entra, exclua a que não quiser",
+   "status": "imagem sua recebida",
    "prompt": "Silhouette of a mysterious teenage kunoichi, daughter of two ninja clans, shown ONLY as a dark silhouette with long flowing hair and glowing violet eyes, face not visible standing in front, between a young man with spiky black hair and a red-haired woman with glasses behind her, golden and blue light, anime style, Naruto Shippuden look, cel shading, dramatic lighting, vertical 9:16, NO red color, no text, no watermark",
    "falta": "Silhueta da menina entre Sasuke e Karin, olhos brilhando",
-   "faltaOk": true
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 2,
@@ -434,6 +435,11 @@
    "txt": "10 imagens novas em pé: a 1ª de cada cena é a que entra",
    "ok": true,
    "hora": "18:40"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "18:34"
   }
  ]
 }
