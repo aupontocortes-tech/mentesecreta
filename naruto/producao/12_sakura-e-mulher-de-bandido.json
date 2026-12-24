@@ -18,12 +18,12 @@
    "tipo": "imagem",
    "midia": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_097.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_108.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_097.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_108.jpg",
    "titulo_cena": "CENA 1 · ESSA ESPADA",
    "prompt": "Sasuke jovem atacando com uma espada envolta em eletricidade azul (Chidori) na direção da Sakura de cabelo rosa curto, e o ninja Yamato entrando na frente para protegê-la. Espada em movimento, linhas de velocidade. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "imagem que já temos: confira ou troque",
+   "status": "troquei a imagem: confira",
    "falta": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
    "faltaOk": true
   },
@@ -86,14 +86,15 @@
    "tempo": "",
    "trecho": "E, pra acertar o Danzō, ele atravessou o peito dela!",
    "tipo": "imagem",
-   "midia": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
+   "midia": "1º o Danzō, 2º o Sasuke atravessando a Karin (sem sangue)",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena05_golpe_sem_sangue.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg",
    "titulo_cena": "CENA 5 · ATRAVESSOU O PEITO",
    "prompt": "O velho Danzō, de curativo em um olho, segurando a Karin como escudo, e o Sasuke avançando com um clarão elétrico branco. Momento antes do impacto. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "imagem que já temos: confira ou troque",
+   "status": "troquei a imagem: confira",
    "falta": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
    "faltaOk": true
   },
@@ -380,7 +381,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "aguardando": "Thiago conferir as imagens no app",
+ "aguardando": "Thiago conferir as cenas 1 e 5",
  "prontoParaVideo": true,
  "criado": "2026-12-24T08:56:45.518498Z",
  "comentarioFixado": "Você perdoaria o Sasuke no lugar da Sakura? E no lugar da Karin?",
