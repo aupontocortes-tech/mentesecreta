@@ -323,17 +323,20 @@
    "trecho": "Ela ficou em silêncio.",
    "tipo": "imagem",
    "midia": "Close da Karin calada",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena18_14408_1000633850.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena18_14408_1000633850.jpg",
    "titulo_cena": "CENA 18 · SILÊNCIO",
    "prompt": "Close extremo no rosto da Karin adulta, calada, olhar distante atrás dos óculos. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Close da Karin calada",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
    ],
-   "prompt_flux": "extreme close-up of adult Karin Uzumaki, long bright red hair, black glasses, red eyes, silent, distant thoughtful gaze, mouth closed, soft shadows, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "extreme close-up of adult Karin Uzumaki, long bright red hair, black glasses, red eyes, silent, distant thoughtful gaze, mouth closed, soft shadows, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 19,
@@ -425,6 +428,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "09:55"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "09:56"
   }
  ]
 }
