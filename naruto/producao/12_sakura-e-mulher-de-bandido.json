@@ -17,13 +17,16 @@
    "trecho": "Se o Yamato não entra na frente, essa espada atravessa a Sakura.",
    "tipo": "imagem",
    "midia": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena01_91313_1000633932.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena01_91313_1000633932.jpg",
    "titulo_cena": "CENA 1 · ESSA ESPADA",
    "prompt": "Cena de anime no estilo Naruto Shippuden: Sasuke Uchiha jovem avança com a espada envolta em eletricidade azul contra Sakura Haruno, e Yamato (colete verde de jounin, protetor de rosto da Folha) entra na frente e segura o golpe. Sakura assustada atrás do Yamato. Sem sangue.",
-   "status": "falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
-   "faltaOk": false
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 2,
@@ -434,6 +437,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "09:59"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "11:54"
   }
  ],
  "prontoEm": "2026-12-24T12:59:07.333Z"
