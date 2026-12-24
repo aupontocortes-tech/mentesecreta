@@ -17,13 +17,15 @@
    "trecho": "Se o Yamato não entra na frente, essa espada atravessa a Sakura.",
    "tipo": "imagem",
    "midia": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_097.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_097.jpg",
    "titulo_cena": "CENA 1 · ESSA ESPADA",
    "prompt": "Sasuke jovem atacando com uma espada envolta em eletricidade azul (Chidori) na direção da Sakura de cabelo rosa curto, e o ninja Yamato entrando na frente para protegê-la. Espada em movimento, linhas de velocidade. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem que já temos: confira ou troque",
    "falta": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 2,
@@ -53,7 +55,12 @@
    "prompt": "Karin de cabelo vermelho longo e óculos olhando para o Sasuke, que está de costas, clima tenso. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Karin olhando para o Sasuke",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena03_video0.jpg"
+   ],
+   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes in the foreground looking sadly at young Sasuke Uchiha, spiky black hair, who stands with his back turned to her, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 4,
@@ -77,13 +84,15 @@
    "trecho": "E, pra acertar o Danzō, ele atravessou o peito dela!",
    "tipo": "imagem",
    "midia": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena52_55130_1000631011.jpg",
    "titulo_cena": "CENA 5 · ATRAVESSOU O PEITO",
    "prompt": "O velho Danzō, de curativo em um olho, segurando a Karin como escudo, e o Sasuke avançando com um clarão elétrico branco. Momento antes do impacto. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem que já temos: confira ou troque",
    "falta": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 6,
@@ -98,7 +107,11 @@
    "prompt": "Karin caída no chão, óculos tortos, olhando para cima com tristeza, luz fria. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Karin caída, olhando para cima",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
+   ],
+   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes lying on the ground, wounded and weak, glasses slightly crooked, looking up, cold light, high angle close shot, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 7,
@@ -143,7 +156,12 @@
    "prompt": "Sakura de cabelo rosa curto ajoelhada curando a Karin deitada, com chakra verde nas mãos e lágrimas no rosto. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Sakura curando a Karin, chorando",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
+   ],
+   "prompt_flux": "Sakura Haruno, short pink hair, green eyes, kneeling and crying, healing Karin Uzumaki, long bright red hair, black glasses, red eyes who lies on the ground, green healing chakra from her hands, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 10,
@@ -158,7 +176,12 @@
    "prompt": "Karin deitada, muito fraca, sorrindo de leve e olhando para cima, onde caem lágrimas. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Karin caída, fraca",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg"
+   ],
+   "prompt_flux": "close-up of Karin Uzumaki, long bright red hair, black glasses, red eyes lying down, very weak, gentle faint smile, looking up at Sakura Haruno, short pink hair, green eyes who cries above her, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 11,
@@ -182,13 +205,15 @@
    "trecho": "E as duas perdoaram!",
    "tipo": "imagem",
    "midia": "Tela dividida: Sakura em cima, Karin embaixo, Sasuke de costas no meio",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/montagem_cena12.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/montagem_cena12.jpg",
    "titulo_cena": "CENA 12 · AS DUAS PERDOARAM",
    "prompt": "Tela dividida: Sakura em cima, Karin embaixo, e o Sasuke de costas no meio. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "montagem que eu fiz: confira ou troque",
    "falta": "Tela dividida: Sakura em cima, Karin embaixo, Sasuke de costas no meio",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 13,
@@ -203,7 +228,11 @@
    "prompt": "Foto de fichado cômica: Sasuke jovem, franja sobre um olho, cara de tédio, segurando uma placa vazia, parede azul clara com marcas de altura, flash de câmera. Sem vermelho. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Piada: Sasuke em foto de fichado",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena03_video0.jpg"
+   ],
+   "prompt_flux": "comedic police mugshot of young Sasuke Uchiha, spiky black hair with a fringe over one eye, bored face, holding a blank placard with both hands, height lines on a light blue wall, camera flash, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 14,
@@ -248,7 +277,11 @@
    "prompt": "Mulher adulta de cabelo vermelho-magenta longo e óculos de armação marrom segurando com carinho um bebê recém-nascido em manta branca, olhos marejados, sorriso agridoce, luz dourada da janela. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Karin com o bebê no colo",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
+   ],
+   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes, adult woman, gently holding a newborn baby in a white blanket, teary eyes, bittersweet smile, warm golden window light, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 17,
@@ -278,7 +311,11 @@
    "prompt": "Close extremo no rosto da Karin adulta, calada, olhar distante atrás dos óculos. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
    "status": "🟨 falta a sua imagem",
    "falta": "Close da Karin calada",
-   "faltaOk": false
+   "faltaOk": false,
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
+   ],
+   "prompt_flux": "extreme close-up of adult Karin Uzumaki, long bright red hair, black glasses, red eyes, silent, distant thoughtful gaze, mouth closed, soft shadows, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
   },
   {
    "n": 19,
@@ -287,13 +324,15 @@
    "trecho": "E você... perdoaria?",
    "tipo": "imagem",
    "midia": "Olhos do Sasuke e a mão indo na espada",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena03_video0.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena03_video0.jpg",
    "titulo_cena": "CENA 19 · VOCÊ PERDOARIA?",
    "prompt": "Close nos olhos do Sasuke jovem e a mão segurando o cabo da espada, eletricidade azul começando a surgir. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem que já temos: confira ou troque",
    "falta": "Olhos do Sasuke e a mão indo na espada",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 20,

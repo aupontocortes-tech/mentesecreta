@@ -25,8 +25,11 @@ for n in NS:
     refs=([('cenario',c['cenario'])] if c.get('cenario') else [])+([('m1',REFM[0]),('m2',REFM[1])] if 'Madara' in a else [])+([('b1',REFB[0]),('b2',REFB[1])] if 'Boruto' in a else [])
     refs=refs[:4]
     guia=('Image 1 is the exact background location to use.'+(' The other images show how the characters must look (same face, hair, clothes, eyes); do not copy their poses or backgrounds.' if len(refs)>1 else '')) if refs else ''
+    if c.get('refs'):
+        refs=[(f'r{n}_{i}',u) for i,u in enumerate(c['refs'][:4])]
+        guia='The reference images show how the characters must look (same face, hair color, eyes, glasses). Do not copy their poses or backgrounds.'
     W_,H_=('720','1280') if d.get('formato')=='short' else ('1280','720')
-    cmd=['curl','-s','--max-time','170',URL,'-H',f'Authorization: Bearer {tok}','-F','prompt='+guia+' '+c['prompt'][:2500],'-F',f'width={W_}','-F',f'height={H_}']
+    cmd=['curl','-s','--max-time','170',URL,'-H',f'Authorization: Bearer {tok}','-F','prompt='+guia+' '+(c.get('prompt_flux') or c['prompt'])[:2500],'-F',f'width={W_}','-F',f'height={H_}']
     for i,(k,src) in enumerate(refs): cmd+=['-F',f'input_image_{i}=@{mini(src,k if k!="cenario" else "cen"+str(n))}']
     out=subprocess.run(cmd,capture_output=True,text=True).stdout
     try: j=json.loads(out);img=j['result']['image']
