@@ -381,7 +381,7 @@
  "publicar7h": false,
  "link": "",
  "aguardando": "Thiago conferir as imagens no app",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-24T08:56:45.518498Z",
  "comentarioFixado": "Você perdoaria o Sasuke no lugar da Sakura? E no lugar da Karin?",
  "log": [
@@ -433,6 +433,12 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "09:56"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "09:59"
   }
- ]
+ ],
+ "prontoEm": "2026-12-24T12:59:07.333Z"
 }
