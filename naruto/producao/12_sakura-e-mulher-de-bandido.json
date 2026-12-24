@@ -7,7 +7,7 @@
  "descricao": "O Sasuke quase matou a Sakura e atravessou o peito da Karin. As duas perdoaram. E o final dessa história é da Karin. Amor ou dependência emocional?\n\n#naruto #sasuke #sakura #karin #boruto",
  "roteiro": "Se o Iamáto não entra na frente, essa espada atravessa a Sákura. E quem segura a espada é o Sásske... [PAUSA] o homem que ela ama.\n\nCom a Kárin foi pior. Ela curava as feridas dele. E, pra acertar o Danzô, ele atravessou o peito dela! Guarda esse nome: o final é dela.\n\nLogo depois, o Tchidôri vai na Sákura! O Kakáchi segura no último segundo.\n\nE aí vem a cena que mais dói: a Sákura cura a Kárin chorando. E a Kárin, quase morta, pede pra ela não chorar. Será que a Sákura pensou: \"podia ter sido eu\"?\n\nE as duas perdoaram! Rapaz... é o famoso \"mulher de bandido\", né? Na vida real, isso tem nome: dependência emocional.\n\nA Sákura casou com ele. E quando a Saráda nasceu... quem ajudou no parto foi a Kárin! Anos depois, perguntaram se ela tinha esquecido o Sásske. Ela ficou em silêncio. [PAUSA]\n\nE você... perdoaria?\n",
  "aprovado": true,
- "etapa": "mídias",
+ "etapa": "pronto",
  "pendencias": [],
  "storyboard": [
   {
@@ -364,12 +364,14 @@
    "trecho": "CAPA do Short (não entra no vídeo)",
    "tipo": "imagem",
    "midia": "Capa: AMOR OU / CILADA?",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/12_sakura-e-mulher-de-bandido/capa.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/12_sakura-e-mulher-de-bandido/capa.jpg",
    "titulo_cena": "CAPA DO SHORT",
    "falta": "A capa (não entra no vídeo)",
-   "faltaOk": false,
-   "status": "🟨 falta a capa",
+   "faltaOk": true,
+   "status": "capa feita: confira",
    "letra": "AMOR OU CILADA?",
    "cor": "\"AMOR OU\" em branco na 1ª linha e \"CILADA?\" em amarelo com laranja na 2ª, no topo, sem tapar os rostos, contorno preto grosso",
    "prompt": "Capa de Short, tela dividida por um corte diagonal com linha ciano neon, faixas laranja finas no topo e na base. Painel de cima: close de uma jovem adulta de cabelo rosa curto e olhos verdes, sorriso apaixonado, coraçõezinhos dourados, fundo violeta e azul. Painel de baixo: close de um jovem adulto de cabelo preto espetado, franja sobre um olho, capa escura de gola alta, olhar frio para o outro lado, eletricidade azul na mão erguida. Ilustração anime vibrante, personagens originais, nada de vermelho."
@@ -382,7 +384,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "aguardando": "Thiago colocar as imagens das cenas 1 e 5",
+ "aguardando": "",
  "prontoParaVideo": true,
  "criado": "2026-12-24T08:56:45.518498Z",
  "comentarioFixado": "Você perdoaria o Sasuke no lugar da Sakura? E no lugar da Karin?",
@@ -452,5 +454,8 @@
    "hora": "11:56"
   }
  ],
- "prontoEm": "2026-12-24T12:59:07.333Z"
+ "prontoEm": "2026-12-24T15:50:54.857Z",
+ "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/12_sakura-e-mulher-de-bandido/preview.mp4",
+ "capa": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/12_sakura-e-mulher-de-bandido/capa.jpg",
+ "videoFeito": true
 }
