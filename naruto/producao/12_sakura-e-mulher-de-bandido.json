@@ -373,6 +373,10 @@
    "txt": "Título trocado; cenas 6 e 10 sem a imagem errada",
    "ok": true,
    "hora": "07:06"
+  },
+  {
+   "txt": "FLUX.2: 0 imagens geradas; falharam [3]",
+   "ok": false
   }
  ]
 }
