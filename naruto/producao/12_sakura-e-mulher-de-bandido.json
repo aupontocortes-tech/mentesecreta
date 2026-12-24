@@ -179,18 +179,21 @@
    "trecho": "E a Karin, quase morta, pede pra ela não chorar.",
    "tipo": "imagem",
    "midia": "Karin caída, fraca",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena10_23443_1000633839.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena10_23443_1000633839.jpg",
    "titulo_cena": "CENA 10 · NÃO CHORA",
    "prompt": "Karin deitada, muito fraca, sorrindo de leve e olhando para cima, onde caem lágrimas. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Karin caída, fraca",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg"
    ],
-   "prompt_flux": "close-up of Karin Uzumaki, long bright red hair, black glasses, red eyes lying down, very weak, gentle faint smile, looking up at Sakura Haruno, short pink hair, green eyes who cries above her, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "close-up of Karin Uzumaki, long bright red hair, black glasses, red eyes lying down, very weak, gentle faint smile, looking up at Sakura Haruno, short pink hair, green eyes who cries above her, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 11,
@@ -401,6 +404,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "08:55"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "09:50"
   }
  ]
 }
