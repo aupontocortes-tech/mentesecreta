@@ -156,18 +156,21 @@
    "trecho": "E aí vem a cena que mais dói: a Sakura cura a Karin chorando.",
    "tipo": "imagem",
    "midia": "Sakura curando a Karin, chorando",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena09_24685_1000633792.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena09_24685_1000633792.jpg",
    "titulo_cena": "CENA 9 · CURANDO E CHORANDO",
    "prompt": "Sakura de cabelo rosa curto ajoelhada curando a Karin deitada, com chakra verde nas mãos e lágrimas no rosto. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Sakura curando a Karin, chorando",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
    ],
-   "prompt_flux": "Sakura Haruno, short pink hair, green eyes, kneeling and crying, healing Karin Uzumaki, long bright red hair, black glasses, red eyes who lies on the ground, green healing chakra from her hands, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "Sakura Haruno, short pink hair, green eyes, kneeling and crying, healing Karin Uzumaki, long bright red hair, black glasses, red eyes who lies on the ground, green healing chakra from her hands, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 10,
@@ -393,6 +396,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "07:18"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "08:55"
   }
  ]
 }
