@@ -234,17 +234,20 @@
    "trecho": "Rapaz... é o famoso \"mulher de bandido\", né?",
    "tipo": "imagem",
    "midia": "Piada: Sasuke em foto de fichado",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena13_86525_1000633845.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena13_86525_1000633845.jpg",
    "titulo_cena": "CENA 13 · MULHER DE BANDIDO",
    "prompt": "Foto de fichado cômica: Sasuke jovem, franja sobre um olho, cara de tédio, segurando uma placa vazia, parede azul clara com marcas de altura, flash de câmera. Sem vermelho. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Piada: Sasuke em foto de fichado",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena03_video0.jpg"
    ],
-   "prompt_flux": "comedic police mugshot of young Sasuke Uchiha, spiky black hair with a fringe over one eye, bored face, holding a blank placard with both hands, height lines on a light blue wall, camera flash, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "comedic police mugshot of young Sasuke Uchiha, spiky black hair with a fringe over one eye, bored face, holding a blank placard with both hands, height lines on a light blue wall, camera flash, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 14,
@@ -409,6 +412,11 @@
    "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "09:50"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "09:53"
   }
  ]
 }
