@@ -88,13 +88,16 @@
    "trecho": "E, pra acertar o Danzō, ele atravessou o peito dela!",
    "tipo": "imagem",
    "midia": "Sasuke atravessa a Karin com o Chidori para acertar o Danzō",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena05_13700_1000633933.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena05_13700_1000633933.jpg",
    "titulo_cena": "CENA 5 · ATRAVESSOU O PEITO",
    "prompt": "Cena de anime no estilo Naruto Shippuden: Danzō (faixa cobrindo um olho) segura Karin Uzumaki (cabelo vermelho, óculos) como refém na frente dele, e Sasuke Uchiha avança com um raio azul na mão em direção aos dois. Momento do impacto escondido pelo clarão do raio. Sem sangue e sem ferimento aparente.",
-   "status": "falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
-   "faltaOk": false
+   "faltaOk": true,
+   "ok": true
   },
   {
    "n": 6,
@@ -442,6 +445,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "11:54"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "11:56"
   }
  ],
  "prontoEm": "2026-12-24T12:59:07.333Z"
