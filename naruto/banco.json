@@ -1,5 +1,5 @@
 {
-"total": 1122,
+"total": 1137,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -3101,19 +3101,6 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
-"tipo": "enviada por você",
-"tags": [],
-"desc": "Karin ajeitando os óculos",
-"usos": [
-{
-"video": "11_essa-uchiha-humilharia-a-sarada",
-"titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
-"cena": 5
-}
-]
-},
-{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena07_64832_1000633435.jpg",
 "tipo": "enviada por você",
 "tags": [],
@@ -3240,6 +3227,45 @@
 "video": "11_essa-uchiha-humilharia-a-sarada",
 "titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
 "cena": 8
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena06_36637_1000633702.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Karin caída, olhando para cima",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 6
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena10_23443_1000633839.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Karin caída, fraca",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena18_14408_1000633850.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Close da Karin calada",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 18
 }
 ]
 },
@@ -9802,6 +9828,21 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_122.jpg",
+"tipo": "outra",
+"tags": [
+"Kakashi"
+],
+"desc": "Kakashi segurando o golpe",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 8
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_106.jpg",
 "tipo": "outra",
 "tags": [
@@ -10731,6 +10772,11 @@
 "video": "09_por-que-a-akatsuki-nao-pegou-o-naruto-antes",
 "titulo": "Por que a Akatsuki NÃO pegou o Naruto antes?",
 "cena": 52
+},
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 5
 }
 ]
 },
@@ -16665,6 +16711,130 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena104_28562_1000628514.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Sakura",
+"Sasuke"
+],
+"desc": "Sasuke frio de frente para a Sakura",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg",
+"tipo": "outra",
+"tags": [
+"Sakura"
+],
+"desc": "Sakura chorando",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 11
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_097.jpg",
+"tipo": "outra",
+"tags": [
+"Sakura",
+"Sasuke"
+],
+"desc": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_107.jpg",
+"tipo": "outra",
+"tags": [
+"Sakura"
+],
+"desc": "Chidori indo na Sakura",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_152.jpg",
+"tipo": "outra",
+"tags": [
+"Sakura"
+],
+"desc": "Sakura de cabeça baixa, imagem fria",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_165.jpg",
+"tipo": "outra",
+"tags": [
+"Sakura",
+"Sasuke"
+],
+"desc": "Sakura e Sasuke adultos juntos",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 15
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena09_24685_1000633792.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Sakura"
+],
+"desc": "Sakura curando a Karin, chorando",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/montagem_cena12.jpg",
+"tipo": "outra",
+"tags": [
+"Sakura",
+"Sasuke"
+],
+"desc": "Tela dividida: Sakura em cima, Karin embaixo, Sasuke de costas no meio",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 12
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p09_q3.jpg",
 "tipo": "mangá",
 "tags": [
@@ -16872,6 +17042,21 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena16_43862_1000633848.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Sarada"
+],
+"desc": "Karin com o bebê no colo",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 16
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/06_3_05_02.jpg",
 "tipo": "outra",
 "tags": [
@@ -16958,6 +17143,31 @@
 "video": "11_essa-uchiha-humilharia-a-sarada",
 "titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
 "cena": 3
+},
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 19
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Sasuke"
+],
+"desc": "Karin ajeitando os óculos",
+"usos": [
+{
+"video": "11_essa-uchiha-humilharia-a-sarada",
+"titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
+"cena": 5
+},
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 17
 }
 ]
 },
@@ -16973,6 +17183,11 @@
 "video": "11_essa-uchiha-humilharia-a-sarada",
 "titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
 "cena": 6
+},
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 4
 }
 ]
 },
@@ -17003,6 +17218,36 @@
 "video": "11_essa-uchiha-humilharia-a-sarada",
 "titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
 "cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena03_66070_1000633701.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Sasuke"
+],
+"desc": "Karin olhando para o Sasuke",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena13_86525_1000633845.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Sasuke"
+],
+"desc": "Piada: Sasuke em foto de fichado",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 13
 }
 ]
 },
