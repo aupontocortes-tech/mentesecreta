@@ -104,17 +104,20 @@
    "trecho": "Guarda esse nome: o final é dela.",
    "tipo": "imagem",
    "midia": "Karin caída, olhando para cima",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena06_36637_1000633702.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena06_36637_1000633702.jpg",
    "titulo_cena": "CENA 6 · O FINAL É DELA",
    "prompt": "Karin caída no chão, óculos tortos, olhando para cima com tristeza, luz fria. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Karin caída, olhando para cima",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
    ],
-   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes lying on the ground, wounded and weak, glasses slightly crooked, looking up, cold light, high angle close shot, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes lying on the ground, wounded and weak, glasses slightly crooked, looking up, cold light, high angle close shot, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 7,
@@ -385,6 +388,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "07:17"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "07:18"
   }
  ]
 }
