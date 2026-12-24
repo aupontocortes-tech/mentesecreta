@@ -1,5 +1,5 @@
 {
-"total": 1138,
+"total": 1139,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -24,6 +24,19 @@
 "video": "03_o-naruto-foi-um-pai-ausente",
 "titulo": "O Naruto foi um péssimo pai? A cena que muda tudo",
 "cena": 36
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/12_sakura-e-mulher-de-bandido/capa.jpg",
+"tipo": "outra",
+"tags": [],
+"desc": "A capa (não entra no vídeo)",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 20
 }
 ]
 },
