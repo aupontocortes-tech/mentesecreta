@@ -286,17 +286,20 @@
    "trecho": "E quando a Sarada nasceu... quem ajudou no parto foi a Karin!",
    "tipo": "imagem",
    "midia": "Karin com o bebê no colo",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena16_43862_1000633848.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena16_43862_1000633848.jpg",
    "titulo_cena": "CENA 16 · KARIN NO PARTO",
    "prompt": "Mulher adulta de cabelo vermelho-magenta longo e óculos de armação marrom segurando com carinho um bebê recém-nascido em manta branca, olhos marejados, sorriso agridoce, luz dourada da janela. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Karin com o bebê no colo",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
    ],
-   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes, adult woman, gently holding a newborn baby in a white blanket, teary eyes, bittersweet smile, warm golden window light, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes, adult woman, gently holding a newborn baby in a white blanket, teary eyes, bittersweet smile, warm golden window light, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 17,
@@ -417,6 +420,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "09:53"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "09:55"
   }
  ]
 }
