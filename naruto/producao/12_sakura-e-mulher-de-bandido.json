@@ -1,0 +1,334 @@
+{
+ "id": "12_sakura-e-mulher-de-bandido",
+ "num": 12,
+ "formato": "short",
+ "titulo": "[SHORT] Sakura é mulher de bandido?",
+ "capaTexto": "AMOR OU CILADA?",
+ "descricao": "O Sasuke quase matou a Sakura e atravessou o peito da Karin. As duas perdoaram. E o final dessa história é da Karin. Amor ou dependência emocional?\n\n#naruto #sasuke #sakura #karin #boruto",
+ "roteiro": "Se o Iamáto não entra na frente, essa espada atravessa a Sákura. E quem segura a espada é o Sásske... [PAUSA] o homem que ela ama.\n\nCom a Kárin foi pior. Ela curava as feridas dele. E, pra acertar o Danzô, ele atravessou o peito dela! Guarda esse nome: o final é dela.\n\nLogo depois, o Tchidôri vai na Sákura! O Kakáchi segura no último segundo.\n\nE aí vem a cena que mais dói: a Sákura cura a Kárin chorando. E a Kárin, quase morta, pede pra ela não chorar. Será que a Sákura pensou: \"podia ter sido eu\"?\n\nE as duas perdoaram! Rapaz... é o famoso \"mulher de bandido\", né? Na vida real, isso tem nome: dependência emocional.\n\nA Sákura casou com ele. E quando a Saráda nasceu... quem ajudou no parto foi a Kárin! Anos depois, perguntaram se ela tinha esquecido o Sásske. Ela ficou em silêncio. [PAUSA]\n\nE você... perdoaria?\n",
+ "aprovado": true,
+ "etapa": "mídias",
+ "pendencias": [],
+ "storyboard": [
+  {
+   "n": 1,
+   "cena": 1,
+   "tempo": "",
+   "trecho": "Se o Yamato não entra na frente, essa espada atravessa a Sakura.",
+   "tipo": "imagem",
+   "midia": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 1 · ESSA ESPADA",
+   "prompt": "Sasuke jovem atacando com uma espada envolta em eletricidade azul (Chidori) na direção da Sakura de cabelo rosa curto, e o ninja Yamato entrando na frente para protegê-la. Espada em movimento, linhas de velocidade. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Sasuke ataca a Sakura com a espada elétrica e o Yamato entra na frente",
+   "faltaOk": false
+  },
+  {
+   "n": 2,
+   "cena": 2,
+   "tempo": "",
+   "trecho": "E quem segura a espada é o Sasuke... o homem que ela ama.",
+   "tipo": "imagem",
+   "midia": "Sasuke frio de frente para a Sakura",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena104_28562_1000628514.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena104_28562_1000628514.jpg",
+   "titulo_cena": "CENA 2 · O HOMEM QUE ELA AMA",
+   "prompt": "Close do Sasuke jovem com olhar frio em cima e o rosto triste da Sakura embaixo. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 3,
+   "cena": 3,
+   "tempo": "",
+   "trecho": "Com a Karin foi pior.",
+   "tipo": "imagem",
+   "midia": "Karin olhando para o Sasuke",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 3 · COM A KARIN FOI PIOR",
+   "prompt": "Karin de cabelo vermelho longo e óculos olhando para o Sasuke, que está de costas, clima tenso. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Karin olhando para o Sasuke",
+   "faltaOk": false
+  },
+  {
+   "n": 4,
+   "cena": 4,
+   "tempo": "",
+   "trecho": "Ela curava as feridas dele.",
+   "tipo": "imagem",
+   "midia": "Karin curando o Sasuke",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena06_20323_1000633433.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena06_20323_1000633433.jpg",
+   "titulo_cena": "CENA 4 · CURAVA AS FERIDAS",
+   "prompt": "Karin de óculos curando o Sasuke ferido com chakra verde. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 5,
+   "cena": 5,
+   "tempo": "",
+   "trecho": "E, pra acertar o Danzō, ele atravessou o peito dela!",
+   "tipo": "imagem",
+   "midia": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 5 · ATRAVESSOU O PEITO",
+   "prompt": "O velho Danzō, de curativo em um olho, segurando a Karin como escudo, e o Sasuke avançando com um clarão elétrico branco. Momento antes do impacto. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Sasuke ataca com a Karin de refém do Danzō (sem sangue)",
+   "faltaOk": false
+  },
+  {
+   "n": 6,
+   "cena": 6,
+   "tempo": "",
+   "trecho": "Guarda esse nome: o final é dela.",
+   "tipo": "imagem",
+   "midia": "Karin caída, olhando para cima",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg",
+   "titulo_cena": "CENA 6 · O FINAL É DELA",
+   "prompt": "Karin caída no chão, óculos tortos, olhando para cima com tristeza, luz fria. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 7,
+   "cena": 7,
+   "tempo": "",
+   "trecho": "Logo depois, o Chidori vai na Sakura!",
+   "tipo": "imagem",
+   "midia": "Chidori indo na Sakura",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_107.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_107.jpg",
+   "titulo_cena": "CENA 7 · AGORA A SAKURA",
+   "prompt": "Sasuke com o Chidori na mão avançando contra a Sakura de costas para ele. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 8,
+   "cena": 8,
+   "tempo": "",
+   "trecho": "O Kakashi segura no último segundo.",
+   "tipo": "imagem",
+   "midia": "Kakashi segurando o golpe",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_122.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_122.jpg",
+   "titulo_cena": "CENA 8 · NO ÚLTIMO SEGUNDO",
+   "prompt": "Kakashi de cabelo prateado segurando o pulso do Sasuke com o Chidori, a Sakura atrás. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 9,
+   "cena": 9,
+   "tempo": "",
+   "trecho": "E aí vem a cena que mais dói: a Sakura cura a Karin chorando.",
+   "tipo": "imagem",
+   "midia": "Sakura curando a Karin, chorando",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 9 · CURANDO E CHORANDO",
+   "prompt": "Sakura de cabelo rosa curto ajoelhada curando a Karin deitada, com chakra verde nas mãos e lágrimas no rosto. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Sakura curando a Karin, chorando",
+   "faltaOk": false
+  },
+  {
+   "n": 10,
+   "cena": 10,
+   "tempo": "",
+   "trecho": "E a Karin, quase morta, pede pra ela não chorar.",
+   "tipo": "imagem",
+   "midia": "Karin caída, fraca",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg",
+   "titulo_cena": "CENA 10 · NÃO CHORA",
+   "prompt": "Karin deitada, muito fraca, sorrindo de leve e olhando para cima, onde caem lágrimas. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 11,
+   "cena": 11,
+   "tempo": "",
+   "trecho": "Será que a Sakura pensou: \"podia ter sido eu\"?",
+   "tipo": "imagem",
+   "midia": "Sakura chorando",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_068.jpg",
+   "titulo_cena": "CENA 11 · PODIA TER SIDO EU",
+   "prompt": "Close da Sakura chorando, com o reflexo azul do Chidori nos olhos. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 12,
+   "cena": 12,
+   "tempo": "",
+   "trecho": "E as duas perdoaram!",
+   "tipo": "imagem",
+   "midia": "Tela dividida: Sakura em cima, Karin embaixo, Sasuke de costas no meio",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 12 · AS DUAS PERDOARAM",
+   "prompt": "Tela dividida: Sakura em cima, Karin embaixo, e o Sasuke de costas no meio. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Tela dividida: Sakura em cima, Karin embaixo, Sasuke de costas no meio",
+   "faltaOk": false
+  },
+  {
+   "n": 13,
+   "cena": 13,
+   "tempo": "",
+   "trecho": "Rapaz... é o famoso \"mulher de bandido\", né?",
+   "tipo": "imagem",
+   "midia": "Piada: Sasuke em foto de fichado",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 13 · MULHER DE BANDIDO",
+   "prompt": "Foto de fichado cômica: Sasuke jovem, franja sobre um olho, cara de tédio, segurando uma placa vazia, parede azul clara com marcas de altura, flash de câmera. Sem vermelho. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Piada: Sasuke em foto de fichado",
+   "faltaOk": false
+  },
+  {
+   "n": 14,
+   "cena": 14,
+   "tempo": "",
+   "trecho": "Na vida real, isso tem nome: dependência emocional.",
+   "tipo": "imagem",
+   "midia": "Sakura de cabeça baixa, imagem fria",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_152.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_152.jpg",
+   "titulo_cena": "CENA 14 · DEPENDÊNCIA EMOCIONAL",
+   "prompt": "Sakura de cabeça baixa, sozinha, tons frios de azul. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 15,
+   "cena": 15,
+   "tempo": "",
+   "trecho": "A Sakura casou com ele.",
+   "tipo": "imagem",
+   "midia": "Sakura e Sasuke adultos juntos",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_165.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_165.jpg",
+   "titulo_cena": "CENA 15 · ELA CASOU COM ELE",
+   "prompt": "Sakura e Sasuke adultos, juntos, fim de tarde. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 16,
+   "cena": 16,
+   "tempo": "",
+   "trecho": "E quando a Sarada nasceu... quem ajudou no parto foi a Karin!",
+   "tipo": "imagem",
+   "midia": "Karin com o bebê no colo",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 16 · KARIN NO PARTO",
+   "prompt": "Mulher adulta de cabelo vermelho-magenta longo e óculos de armação marrom segurando com carinho um bebê recém-nascido em manta branca, olhos marejados, sorriso agridoce, luz dourada da janela. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Karin com o bebê no colo",
+   "faltaOk": false
+  },
+  {
+   "n": 17,
+   "cena": 17,
+   "tempo": "",
+   "trecho": "Anos depois, perguntaram se ela tinha esquecido o Sasuke.",
+   "tipo": "imagem",
+   "midia": "Karin adulta no laboratório",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
+   "titulo_cena": "CENA 17 · ESQUECEU O SASUKE?",
+   "prompt": "Karin adulta de óculos em um laboratório escuro, expressão pensativa. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "imagem que já temos: confira ou troque"
+  },
+  {
+   "n": 18,
+   "cena": 18,
+   "tempo": "",
+   "trecho": "Ela ficou em silêncio.",
+   "tipo": "imagem",
+   "midia": "Close da Karin calada",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 18 · SILÊNCIO",
+   "prompt": "Close extremo no rosto da Karin adulta, calada, olhar distante atrás dos óculos. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Close da Karin calada",
+   "faltaOk": false
+  },
+  {
+   "n": 19,
+   "cena": 19,
+   "tempo": "",
+   "trecho": "E você... perdoaria?",
+   "tipo": "imagem",
+   "midia": "Olhos do Sasuke e a mão indo na espada",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CENA 19 · VOCÊ PERDOARIA?",
+   "prompt": "Close nos olhos do Sasuke jovem e a mão segurando o cabo da espada, eletricidade azul começando a surgir. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
+   "status": "🟨 falta a sua imagem",
+   "falta": "Olhos do Sasuke e a mão indo na espada",
+   "faltaOk": false
+  },
+  {
+   "n": 20,
+   "cena": 20,
+   "tempo": "capa",
+   "trecho": "CAPA do Short (não entra no vídeo)",
+   "tipo": "imagem",
+   "midia": "Capa: AMOR OU / CILADA?",
+   "imgs": [],
+   "img": "",
+   "titulo_cena": "CAPA DO SHORT",
+   "falta": "A capa (não entra no vídeo)",
+   "faltaOk": false,
+   "status": "🟨 falta a capa",
+   "letra": "AMOR OU CILADA?",
+   "cor": "\"AMOR OU\" em branco na 1ª linha e \"CILADA?\" em amarelo com laranja na 2ª, no topo, sem tapar os rostos, contorno preto grosso",
+   "prompt": "Capa de Short, tela dividida por um corte diagonal com linha ciano neon, faixas laranja finas no topo e na base. Painel de cima: close de uma jovem adulta de cabelo rosa curto e olhos verdes, sorriso apaixonado, coraçõezinhos dourados, fundo violeta e azul. Painel de baixo: close de um jovem adulto de cabelo preto espetado, franja sobre um olho, capa escura de gola alta, olhar frio para o outro lado, eletricidade azul na mão erguida. Ilustração anime vibrante, personagens originais, nada de vermelho."
+  }
+ ],
+ "frames": [],
+ "feedback": [],
+ "liberado": false,
+ "aprovadoFinal": false,
+ "pedirPublicar": false,
+ "publicar7h": false,
+ "link": "",
+ "aguardando": "Thiago conferir as imagens no app",
+ "prontoParaVideo": false,
+ "criado": "2026-12-24T08:56:45.518498Z",
+ "comentarioFixado": "Você perdoaria o Sasuke no lugar da Sakura? E no lugar da Karin?",
+ "log": [
+  {
+   "txt": "Cenas montadas; a voz só depois que você aprovar as imagens",
+   "ok": true,
+   "hora": "06:00"
+  }
+ ]
+}
