@@ -49,18 +49,21 @@
    "trecho": "Com a Karin foi pior.",
    "tipo": "imagem",
    "midia": "Karin olhando para o Sasuke",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena03_66070_1000633701.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena03_66070_1000633701.jpg",
    "titulo_cena": "CENA 3 · COM A KARIN FOI PIOR",
    "prompt": "Karin de cabelo vermelho longo e óculos olhando para o Sasuke, que está de costas, clima tenso. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "🟨 falta a sua imagem",
+   "status": "imagem sua recebida",
    "falta": "Karin olhando para o Sasuke",
-   "faltaOk": false,
+   "faltaOk": true,
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena05_video0.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/11_essa-uchiha-humilharia-a-sarada/cena03_video0.jpg"
    ],
-   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes in the foreground looking sadly at young Sasuke Uchiha, spiky black hair, who stands with his back turned to her, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark"
+   "prompt_flux": "Karin Uzumaki, long bright red hair, black glasses, red eyes in the foreground looking sadly at young Sasuke Uchiha, spiky black hair, who stands with his back turned to her, anime style, Naruto Shippuden, cel shading, vertical 9:16, face in the upper half, dramatic lighting, no blood, no text, no watermark",
+   "ok": true
   },
   {
    "n": 4,
@@ -377,6 +380,11 @@
   {
    "txt": "FLUX.2: 0 imagens geradas; falharam [3]",
    "ok": false
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "07:17"
   }
  ]
 }
