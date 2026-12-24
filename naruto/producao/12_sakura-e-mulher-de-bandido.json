@@ -2,7 +2,7 @@
  "id": "12_sakura-e-mulher-de-bandido",
  "num": 12,
  "formato": "short",
- "titulo": "[SHORT] Sakura é mulher de bandido?",
+ "titulo": "[SHORT] Erro de Sakura e Karin",
  "capaTexto": "AMOR OU CILADA?",
  "descricao": "O Sasuke quase matou a Sakura e atravessou o peito da Karin. As duas perdoaram. E o final dessa história é da Karin. Amor ou dependência emocional?\n\n#naruto #sasuke #sakura #karin #boruto",
  "roteiro": "Se o Iamáto não entra na frente, essa espada atravessa a Sákura. E quem segura a espada é o Sásske... [PAUSA] o homem que ela ama.\n\nCom a Kárin foi pior. Ela curava as feridas dele. E, pra acertar o Danzô, ele atravessou o peito dela! Guarda esse nome: o final é dela.\n\nLogo depois, o Tchidôri vai na Sákura! O Kakáchi segura no último segundo.\n\nE aí vem a cena que mais dói: a Sákura cura a Kárin chorando. E a Kárin, quase morta, pede pra ela não chorar. Será que a Sákura pensou: \"podia ter sido eu\"?\n\nE as duas perdoaram! Rapaz... é o famoso \"mulher de bandido\", né? Na vida real, isso tem nome: dependência emocional.\n\nA Sákura casou com ele. E quando a Saráda nasceu... quem ajudou no parto foi a Kárin! Anos depois, perguntaram se ela tinha esquecido o Sásske. Ela ficou em silêncio. [PAUSA]\n\nE você... perdoaria?\n",
@@ -92,13 +92,13 @@
    "trecho": "Guarda esse nome: o final é dela.",
    "tipo": "imagem",
    "midia": "Karin caída, olhando para cima",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg",
+   "imgs": [],
+   "img": "",
    "titulo_cena": "CENA 6 · O FINAL É DELA",
    "prompt": "Karin caída no chão, óculos tortos, olhando para cima com tristeza, luz fria. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "imagem que já temos: confira ou troque"
+   "status": "🟨 falta a sua imagem",
+   "falta": "Karin caída, olhando para cima",
+   "faltaOk": false
   },
   {
    "n": 7,
@@ -152,13 +152,13 @@
    "trecho": "E a Karin, quase morta, pede pra ela não chorar.",
    "tipo": "imagem",
    "midia": "Karin caída, fraca",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/wiki_105.jpg",
+   "imgs": [],
+   "img": "",
    "titulo_cena": "CENA 10 · NÃO CHORA",
    "prompt": "Karin deitada, muito fraca, sorrindo de leve e olhando para cima, onde caem lágrimas. Estilo anime Naruto Shippuden, vertical 9:16, cores vivas, luz dramática, sem sangue, rosto na metade de cima da tela.",
-   "status": "imagem que já temos: confira ou troque"
+   "status": "🟨 falta a sua imagem",
+   "falta": "Karin caída, fraca",
+   "faltaOk": false
   },
   {
    "n": 11,
@@ -329,6 +329,11 @@
    "txt": "Cenas montadas; a voz só depois que você aprovar as imagens",
    "ok": true,
    "hora": "06:00"
+  },
+  {
+   "txt": "Título trocado; cenas 6 e 10 sem a imagem errada",
+   "ok": true,
+   "hora": "07:06"
   }
  ]
 }
