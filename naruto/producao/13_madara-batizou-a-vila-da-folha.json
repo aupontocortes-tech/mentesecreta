@@ -116,18 +116,21 @@
    "tipo": "video",
    "midia": "Ep. 369: Hashirama murcho, de cabeça baixa",
    "falta": "Ep. 369: Hashirama murcho, de cabeça baixa",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena05_3658_1000634909.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena05_3658_1000634909.jpg",
    "titulo_cena": "CENA 5 · SIMPLES DEMAIS!",
    "prompt": "ÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Hashirama Senju jovem adulto: cabelo castanho escuro muito longo e liso, pele morena clara, roupa simples da época dos clãs, comicamente deprimido, cabeça baixa, ombros caídos, riscos azuis de desânimo acima da cabeça. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face, comically depressed, head hanging low, slumped shoulders, small blue gloom lines above his head, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: SIMPLES DEMAIS!. PIADA: a música murcha junto com ele"
+   "efeitos": "Destaque: SIMPLES DEMAIS!. PIADA: a música murcha junto com ele",
+   "ok": true
   },
   {
    "n": 6,
@@ -486,6 +489,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "16:55"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "17:05"
   }
  ]
 }
