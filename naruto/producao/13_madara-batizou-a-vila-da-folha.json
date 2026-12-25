@@ -201,13 +201,16 @@
    "tipo": "video",
    "midia": "Ep. 367: Hashirama criança atrás dele, sorrindo",
    "falta": "Ep. 367: Hashirama criança atrás dele, sorrindo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena09_92777_1000634945.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena09_92777_1000634945.jpg",
    "titulo_cena": "CENA 9 · ADIVINHA ONDE?",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são Madara e Hashirama CRIANÇAS em Naruto Shippuden episódio 367 (flashback do rio). Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nÉPOCA: infância dos dois, era das guerras entre clãs, muito antes de existir a Vila da Folha. São MENINOS de uns 12 anos, não adultos.\nCENA: enquadramento só do peito para cima: Hashirama aparece logo atrás do ombro de Madara, sorrindo de um jeito brincalhão; Madara com cara de susto e irritação. Cena de comédia entre amigos.\nHashirama criança: cabelo castanho escuro liso em formato de tigela. Madara criança: cabelo preto espetado. Roupas simples da época. Rio, pedras e floresta.\nPASSO 3: confira se a idade e a roupa batem. Sem texto, sem marca d'água.",
-   "status": "falta a sua imagem ou trecho",
-   "efeitos": "Destaque: ADIVINHA ONDE?. PIADA: 0,4 s de silêncio depois da pergunta. Nota grave em \"Guarda isso\""
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: ADIVINHA ONDE?. PIADA: 0,4 s de silêncio depois da pergunta. Nota grave em \"Guarda isso\"",
+   "ok": true
   },
   {
    "n": 10,
@@ -530,6 +533,11 @@
    "txt": "Imagem excluída da cena 2",
    "ok": true,
    "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "19:08"
   }
  ]
 }
