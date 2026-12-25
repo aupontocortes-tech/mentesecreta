@@ -258,12 +258,14 @@
    "tipo": "video",
    "midia": "Ep. 369, fim: Madara indo embora de costas. Se der, terminar nele com a Kyuubi",
    "falta": "Ep. 369, fim: Madara indo embora de costas. Se der, terminar nele com a Kyuubi",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/flux_n13_1798215419.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/flux_n13_1798215419.jpg",
    "titulo_cena": "CENA 13 · VOLTOU PRA DESTRUIR",
    "prompt": "Ep. 369, fim: Madara indo embora de costas. Se der, terminar nele com a Kyuubi",
-   "status": "🟨 falta vídeo",
+   "status": "🤖 gerada (FLUX.2): confira",
    "textoEdicao": "Destaque: VOLTOU PRA DESTRUIR. Whoosh, a música cresce",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
@@ -445,6 +447,10 @@
    "txt": "Cenas montadas; a voz só depois dos trechos conferidos",
    "ok": true,
    "hora": "13:15"
+  },
+  {
+   "txt": "FLUX.2: 1 imagens geradas; falharam [1, 2, 4, 5, 6, 11, 12, 14, 15, 16, 18]",
+   "ok": false
   }
  ]
 }
