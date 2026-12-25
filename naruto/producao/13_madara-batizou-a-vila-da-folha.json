@@ -67,15 +67,14 @@
    "tipo": "video",
    "midia": "Ep. 369: A vila vista pelo buraco da folha",
    "falta": "Ep. 369: A vila vista pelo buraco da folha",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
    "titulo_cena": "CENA 3 · PELO BURACO",
    "prompt": "Ep. 369: A vila vista pelo buraco da folha",
-   "status": "imagem que já temos: confira ou troque pelo trecho",
-   "textoEdicao": "Destaque: PELO BURACO. Zoom lento entrando pelo buraco. Trilha leve começa"
+   "status": "🟨 falta vídeo",
+   "textoEdicao": "Destaque: PELO BURACO. Zoom lento entrando pelo buraco. Trilha leve começa",
+   "ok": null
   },
   {
    "n": 4,
@@ -451,6 +450,11 @@
   {
    "txt": "FLUX.2: 1 imagens geradas; falharam [1, 2, 4, 5, 6, 11, 12, 14, 15, 16, 18]",
    "ok": false
+  },
+  {
+   "txt": "Imagem excluída da cena 3",
+   "ok": true,
+   "hora": "15:55"
   }
  ]
 }
