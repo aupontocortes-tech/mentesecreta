@@ -292,18 +292,21 @@
    "tipo": "video",
    "midia": "Ep. 369, fim: Madara indo embora de costas. Se der, terminar nele com a Kyuubi",
    "falta": "Ep. 369, fim: Madara indo embora de costas. Se der, terminar nele com a Kyuubi",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena13_22358_1000634955.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena13_22358_1000634955.jpg",
    "titulo_cena": "CENA 13 · VOLTOU PRA DESTRUIR",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 369 / mangá capítulo 625 (fundação da Vila da Folha, Madara e Hashirama no penhasco). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback do passado (fim do episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Madara Uchiha jovem adulto (uns 25 a 30 anos, NÃO velho, NÃO a versão de cabelo branco nem com Rinnegan): cabelo preto muito longo e espetado cobrindo um olho, olhos pretos normais (sem Sharingan aceso, a não ser que a cena original mostre), roupa escura de gola alta do clã Uchiha, visto de costas, indo embora da vila ao anoitecer. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: Madara sozinho, de costas, saindo pelo portão ou caminho de terra da vila. A vila tem SÓ casas japonesas simples de madeira, pequena, no meio da floresta. NÃO desenhe casas europeias, prédios altos, cidade grande nem rostos na montanha.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, seen from behind, walking away from the village at dusk, long hair in the wind, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: VOLTOU PRA DESTRUIR. Whoosh, a música cresce"
+   "efeitos": "Destaque: VOLTOU PRA DESTRUIR. Whoosh, a música cresce",
+   "ok": true
   },
   {
    "n": 14,
@@ -559,6 +562,11 @@
    "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "19:31"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "19:32"
   }
  ]
 }
