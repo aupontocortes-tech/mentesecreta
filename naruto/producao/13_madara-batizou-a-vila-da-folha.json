@@ -262,18 +262,21 @@
    "tipo": "video",
    "midia": "Ep. 369: Hashirama com a folha furada na mão",
    "falta": "Ep. 369: Hashirama com a folha furada na mão",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena12_57387_1000634953.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena12_57387_1000634953.jpg",
    "titulo_cena": "CENA 12 · A FOLHA FURADA",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 369 / mangá capítulo 625 (fundação da Vila da Folha, Madara e Hashirama no penhasco). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Hashirama Senju jovem adulto: cabelo castanho escuro muito longo e liso, pele morena clara, roupa simples da época dos clãs, olhando triste para uma folha verde furada na própria mão. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face, looking sadly at a single green leaf with a round hole held in his hand, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: A FOLHA FURADA. Som de folha. Zoom lento"
+   "efeitos": "Destaque: A FOLHA FURADA. Som de folha. Zoom lento",
+   "ok": true
   },
   {
    "n": 13,
@@ -544,6 +547,11 @@
   },
   {
    "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "19:20"
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "19:20"
   }
