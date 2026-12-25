@@ -220,18 +220,21 @@
    "tipo": "video",
    "midia": "Ep. 369: Os dois adultos no penhasco, com a vila embaixo",
    "falta": "Ep. 369: Os dois adultos no penhasco, com a vila embaixo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena10_71968_1000634954.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena10_71968_1000634954.jpg",
    "titulo_cena": "CENA 10 · MADARA HOKAGE?",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 369 / mangá capítulo 625 (fundação da Vila da Folha, Madara e Hashirama no penhasco). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: os dois lado a lado no alto de um penhasco, olhando a vila nova lá embaixo, fim de tarde.\nHASHIRAMA: jovem adulto, cabelo castanho escuro muito longo e liso, pele morena clara, roupa simples da época.\nMADARA: jovem adulto (25 a 30 anos, não velho, sem cabelo branco, sem Rinnegan), cabelo preto muito longo e espetado cobrindo um olho, olhos pretos, roupa escura de gola alta do clã Uchiha.\n ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: De dia ou fim de tarde, em cima de um PENHASCO DE PEDRA, com a vila aparecendo lá embaixo. NÃO use céu estrelado, galáxia nem gramado à noite. A vila tem SÓ casas japonesas simples de madeira, pequena, no meio da floresta. NÃO desenhe casas europeias, prédios altos, cidade grande nem rostos na montanha.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "efeitos": "Destaque: MADARA HOKAGE?. Corte seco, trilha muda pra tensão",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena05_3658_1000634909.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena01_75152_1000634903.jpg"
    ],
-   "prompt_flux": "Vertical anime illustration in Naruto Shippuden style. Two young adult ninja friends stand side by side on a rocky cliff at late afternoon, smiling calmly, looking over a small newly founded village of simple Japanese wooden houses surrounded by forest. One has very long straight dark brown hair and tan skin (first reference). The other has very long spiky black hair covering one eye and a dark high-collar robe (second reference). No carved faces on the mountain, no text, no night sky."
+   "prompt_flux": "Vertical anime illustration in Naruto Shippuden style. Two young adult ninja friends stand side by side on a rocky cliff at late afternoon, smiling calmly, looking over a small newly founded village of simple Japanese wooden houses surrounded by forest. One has very long straight dark brown hair and tan skin (first reference). The other has very long spiky black hair covering one eye and a dark high-collar robe (second reference). No carved faces on the mountain, no text, no night sky.",
+   "ok": true
   },
   {
    "n": 11,
@@ -551,6 +554,11 @@
    "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "19:20"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "19:31"
   }
  ]
 }
