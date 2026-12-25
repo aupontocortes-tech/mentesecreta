@@ -430,13 +430,16 @@
    "tipo": "video",
    "midia": "Ep. 370, começo: Rosto triste do Hashirama",
    "falta": "Ep. 370, começo: Rosto triste do Hashirama",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena19_75250_1000634965.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena19_75250_1000634965.jpg",
    "titulo_cena": "CENA 19 · MELHOR AMIGO",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden, flashback da última luta de Madara contra Hashirama no Vale do Fim (mangá e episódios 369-370). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback (fim no episódio 370), o ÚLTIMO DUELO entre Madara e Hashirama no Vale do Fim, anos depois da fundação da vila: noite de tempestade, chuva forte, rochas, rio e cachoeira; as estátuas do vale ainda não existem. CENA: Close do rosto triste de Hashirama Senju jovem adulto: cabelo castanho escuro muito longo e liso, pele morena clara, armadura antiga de placas do clã Senju e protetor de testa da Folha, molhado de chuva. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: SÓ o rosto do Hashirama, vestido, triste. Nenhuma outra pessoa, ninguém sem camisa, nenhum rosto no peito.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
-   "efeitos": "Destaque: MELHOR AMIGO. Piano baixo"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: MELHOR AMIGO. Piano baixo",
+   "ok": true
   },
   {
    "n": 20,
@@ -609,6 +612,11 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "19:46"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "19:47"
   }
  ]
 }
