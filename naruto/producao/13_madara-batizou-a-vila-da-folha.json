@@ -31,7 +31,12 @@
    "titulo_cena": "CENA 1 · DESTRUIR A FOLHA",
    "prompt": "Ep. 369: Madara adulto em close, olhando a vila do alto",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: DESTRUIR A FOLHA. Já começa em movimento. Batida grave e zoom lento no olho"
+   "textoEdicao": "Destaque: DESTRUIR A FOLHA. Já começa em movimento. Batida grave e zoom lento no olho",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "close-up of Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, standing on a high cliff looking down at a small ninja village, cold serious eyes, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 2,
@@ -47,7 +52,12 @@
    "titulo_cena": "CENA 2 · DEU O NOME!",
    "prompt": "Ep. 369: Madara segurando a folha furada",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: DEU O NOME!. Corte seco"
+   "textoEdicao": "Destaque: DEU O NOME!. Corte seco",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, proud smug smile, holding up a green leaf with a small round hole beside his face, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 3,
@@ -57,12 +67,14 @@
    "tipo": "video",
    "midia": "Ep. 369: A vila vista pelo buraco da folha",
    "falta": "Ep. 369: A vila vista pelo buraco da folha",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
    "titulo_cena": "CENA 3 · PELO BURACO",
    "prompt": "Ep. 369: A vila vista pelo buraco da folha",
-   "status": "🟨 falta vídeo",
+   "status": "imagem que já temos: confira ou troque pelo trecho",
    "textoEdicao": "Destaque: PELO BURACO. Zoom lento entrando pelo buraco. Trilha leve começa"
   },
   {
@@ -79,7 +91,12 @@
    "titulo_cena": "CENA 4 · VILA DA FOLHA",
    "prompt": "Ep. 369: Rosto do Madara falando",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: VILA DA FOLHA. Corte seco"
+   "textoEdicao": "Destaque: VILA DA FOLHA. Corte seco",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "close-up of Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, speaking calmly while holding a leaf, soft daylight, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 5,
@@ -95,7 +112,12 @@
    "titulo_cena": "CENA 5 · SIMPLES DEMAIS!",
    "prompt": "Ep. 369: Hashirama murcho, de cabeça baixa",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: SIMPLES DEMAIS!. PIADA: a música murcha junto com ele"
+   "textoEdicao": "Destaque: SIMPLES DEMAIS!. PIADA: a música murcha junto com ele",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face, comically depressed, head hanging low, slumped shoulders, small blue gloom lines above his head, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 6,
@@ -111,7 +133,12 @@
    "titulo_cena": "CENA 6 · HOKAGE É MELHOR?",
    "prompt": "Ep. 369: Madara irritado respondendo",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: HOKAGE É MELHOR?. Corte seco, a música volta"
+   "textoEdicao": "Destaque: HOKAGE É MELHOR?. Corte seco, a música volta",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "close-up of Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, irritated, frowning, talking back, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 7,
@@ -121,12 +148,14 @@
    "tipo": "video",
    "midia": "Ep. 367: Os dois meninos no rio, jogando pedra",
    "falta": "Ep. 367: Os dois meninos no rio, jogando pedra",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg",
    "titulo_cena": "CENA 7 · DESDE CRIANÇA",
    "prompt": "Ep. 367: Os dois meninos no rio, jogando pedra",
-   "status": "🟨 falta vídeo",
+   "status": "imagem que já temos: confira ou troque pelo trecho",
    "textoEdicao": "Destaque: DESDE CRIANÇA. Whoosh e transição do canal"
   },
   {
@@ -169,12 +198,14 @@
    "tipo": "video",
    "midia": "Ep. 369: Os dois adultos no penhasco, com a vila embaixo",
    "falta": "Ep. 369: Os dois adultos no penhasco, com a vila embaixo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg",
    "titulo_cena": "CENA 10 · MADARA HOKAGE?",
    "prompt": "Ep. 369: Os dois adultos no penhasco, com a vila embaixo",
-   "status": "🟨 falta vídeo",
+   "status": "imagem que já temos: confira ou troque pelo trecho",
    "textoEdicao": "Destaque: MADARA HOKAGE?. Corte seco, trilha muda pra tensão"
   },
   {
@@ -191,7 +222,12 @@
    "titulo_cena": "CENA 11 · ALGUÉM OUVIU",
    "prompt": "Ep. 369: Tobirama sério, conversando com o irmão",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: ALGUÉM OUVIU. A música some nas reticências"
+   "textoEdicao": "Destaque: ALGUÉM OUVIU. A música some nas reticências",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Tobirama Senju, short spiky white hair, blue armor with fur collar, stern serious face, talking to Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face, indoor room, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 12,
@@ -207,7 +243,12 @@
    "titulo_cena": "CENA 12 · A FOLHA FURADA",
    "prompt": "Ep. 369: Hashirama com a folha furada na mão",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: A FOLHA FURADA. Som de folha. Zoom lento"
+   "textoEdicao": "Destaque: A FOLHA FURADA. Som de folha. Zoom lento",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face, looking sadly at a single green leaf with a round hole held in his hand, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 13,
@@ -223,7 +264,12 @@
    "titulo_cena": "CENA 13 · VOLTOU PRA DESTRUIR",
    "prompt": "Ep. 369, fim: Madara indo embora de costas. Se der, terminar nele com a Kyuubi",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: VOLTOU PRA DESTRUIR. Whoosh, a música cresce"
+   "textoEdicao": "Destaque: VOLTOU PRA DESTRUIR. Whoosh, a música cresce",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, seen from behind, walking away from the village at dusk, long hair in the wind, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 14,
@@ -239,7 +285,12 @@
    "titulo_cena": "CENA 14 · TINHA VENCIDO?",
    "prompt": "Ep. 370, começo: Madara de pé, Hashirama no chão",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: TINHA VENCIDO?. A música some nas reticências"
+   "textoEdicao": "Destaque: TINHA VENCIDO?. A música some nas reticências",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes standing victorious, Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face lying on the ground behind him, rocky battlefield, no blood, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 15,
@@ -255,7 +306,12 @@
    "titulo_cena": "CENA 15 · ERA UM CLONE!",
    "prompt": "Ep. 370, começo: O Hashirama caído vira madeira",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: ERA UM CLONE!. Batida forte no corte"
+   "textoEdicao": "Destaque: ERA UM CLONE!. Batida forte no corte",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "a ninja with long brown hair lying on rocks turning into a wooden statue clone, cracks of wood texture, Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes looking surprised, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 16,
@@ -271,7 +327,12 @@
    "titulo_cena": "CENA 16 · ATRÁS DELE",
    "prompt": "Ep. 370, começo: Hashirama aparecendo atrás do Madara",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: ATRÁS DELE. Cortar antes de a espada entrar"
+   "textoEdicao": "Destaque: ATRÁS DELE. Cortar antes de a espada entrar",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face appearing silently behind Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, dramatic backlight, rain, no weapons visible, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 17,
@@ -281,12 +342,14 @@
    "tipo": "video",
    "midia": "Ep. 367: De novo o Madara criança no rio",
    "falta": "Ep. 367: De novo o Madara criança no rio",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg",
    "titulo_cena": "CENA 17 · NINGUÉM NAS COSTAS",
    "prompt": "Ep. 367: De novo o Madara criança no rio",
-   "status": "🟨 falta vídeo",
+   "status": "imagem que já temos: confira ou troque pelo trecho",
    "textoEdicao": "Destaque: NINGUÉM NAS COSTAS. Imagem mais fria, música quase muda"
   },
   {
@@ -303,7 +366,12 @@
    "titulo_cena": "CENA 18 · CAIU PELAS COSTAS",
    "prompt": "Ep. 370, começo: Rosto do Madara adulto, surpreso",
    "status": "🟨 falta vídeo",
-   "textoEdicao": "Destaque: CAIU PELAS COSTAS. Meio segundo de silêncio"
+   "textoEdicao": "Destaque: CAIU PELAS COSTAS. Meio segundo de silêncio",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
+   ],
+   "prompt_flux": "extreme close-up of Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, eyes wide in surprise, no blood, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark"
   },
   {
    "n": 19,
@@ -313,12 +381,14 @@
    "tipo": "video",
    "midia": "Ep. 370, começo: Rosto triste do Hashirama",
    "falta": "Ep. 370, começo: Rosto triste do Hashirama",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
    "titulo_cena": "CENA 19 · MELHOR AMIGO",
    "prompt": "Ep. 370, começo: Rosto triste do Hashirama",
-   "status": "🟨 falta vídeo",
+   "status": "imagem que já temos: confira ou troque pelo trecho",
    "textoEdicao": "Destaque: MELHOR AMIGO. Piano baixo"
   },
   {
@@ -329,12 +399,14 @@
    "tipo": "video",
    "midia": "Ep. 369: De novo a vila vista pelo buraco da folha",
    "falta": "Ep. 369: De novo a vila vista pelo buraco da folha",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w115.jpg",
    "titulo_cena": "CENA 20 · ELE BATIZOU",
    "prompt": "Ep. 369: De novo a vila vista pelo buraco da folha",
-   "status": "🟨 falta vídeo",
+   "status": "imagem que já temos: confira ou troque pelo trecho",
    "textoEdicao": "Destaque: ELE BATIZOU. Corte seco de volta pra cena 1, sem fade (loop)"
   },
   {
