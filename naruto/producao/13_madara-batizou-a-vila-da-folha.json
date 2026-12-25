@@ -73,13 +73,15 @@
    "tipo": "video",
    "midia": "Ep. 369: A vila vista pelo buraco da folha",
    "falta": "Ep. 369: A vila vista pelo buraco da folha",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena03_26567_1000634904.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena03_26567_1000634904.jpg",
    "titulo_cena": "CENA 3 · PELO BURACO",
    "prompt": "ÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: A vila recém-fundada vista através do furo redondo de uma folha verde segurada na mão. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.",
-   "status": "falta a sua imagem ou trecho",
-   "ok": null,
+   "status": "imagem sua recebida",
+   "ok": true,
    "efeitos": "Destaque: PELO BURACO. Zoom lento entrando pelo buraco. Trilha leve começa"
   },
   {
@@ -471,6 +473,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "16:40"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "16:55"
   }
  ]
 }
