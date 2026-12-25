@@ -238,18 +238,21 @@
    "tipo": "video",
    "midia": "Ep. 369: Tobirama sério, conversando com o irmão",
    "falta": "Ep. 369: Tobirama sério, conversando com o irmão",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena11_1206_1000634952.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena11_1206_1000634952.jpg",
    "titulo_cena": "CENA 11 · ALGUÉM OUVIU",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 369 / mangá capítulo 625 (fundação da Vila da Folha, Madara e Hashirama no penhasco). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Tobirama Senju jovem: cabelo branco curto e espetado, armadura azul com gola de pele, rosto sério, conversando com Hashirama Senju jovem adulto: cabelo castanho escuro muito longo e liso, pele morena clara, roupa simples da época dos clãs dentro de uma sala de madeira simples. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "Tobirama Senju, short spiky white hair, blue armor with fur collar, stern serious face, talking to Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face, indoor room, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: ALGUÉM OUVIU. A música some nas reticências"
+   "efeitos": "Destaque: ALGUÉM OUVIU. A música some nas reticências",
+   "ok": true
   },
   {
    "n": 12,
@@ -538,6 +541,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "19:08"
+  },
+  {
+   "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "19:20"
   }
  ]
 }
