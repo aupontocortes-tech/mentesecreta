@@ -340,21 +340,19 @@
    "tipo": "video",
    "midia": "Ep. 370, começo: O Hashirama caído vira madeira",
    "falta": "Ep. 370, começo: O Hashirama caído vira madeira",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena15_89314_1000634961.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena15_89314_1000634961.jpg",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
    "titulo_cena": "CENA 15 · ERA UM CLONE!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden, flashback da última luta de Madara contra Hashirama no Vale do Fim (mangá e episódios 369-370). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback (fim no episódio 370), o ÚLTIMO DUELO entre Madara e Hashirama no Vale do Fim, anos depois da fundação da vila: noite de tempestade, chuva forte, rochas, rio e cachoeira; as estátuas do vale ainda não existem. CENA: no chão, o corpo caído de \"Hashirama\" está se transformando em MADEIRA (rosto e corpo com rachaduras e textura de tronco, sem sangue). Atrás, Madara de pé olha surpreso.\nCORPO NO CHÃO (clone de madeira): formato do Hashirama, cabelo castanho muito longo e liso, armadura vermelha antiga, protetor de testa da Folha.\nMADARA: jovem adulto (não velho, sem cabelo branco, sem Rinnegan), cabelo preto muito longo e espetado, olhos arregalados, armadura vermelha antiga.\n ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: Cenário: rochas, rio e chuva. O corpo no chão é claramente de MADEIRA.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "trocar imagem",
+   "status": "🟨 falta vídeo",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "a ninja with long brown hair lying on rocks turning into a wooden statue clone, cracks of wood texture, Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes looking surprised, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
    "efeitos": "Destaque: ERA UM CLONE!. Batida forte no corte",
-   "ok": false
+   "ok": null
   },
   {
    "n": 16,
@@ -583,6 +581,11 @@
    "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "19:41"
+  },
+  {
+   "txt": "Imagem excluída da cena 15",
+   "ok": true,
+   "hora": "19:42"
   }
  ]
 }
