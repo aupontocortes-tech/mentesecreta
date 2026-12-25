@@ -25,18 +25,21 @@
    "tipo": "video",
    "midia": "Ep. 369: Madara adulto em close, olhando a vila do alto",
    "falta": "Ep. 369: Madara adulto em close, olhando a vila do alto",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena01_75152_1000634903.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena01_75152_1000634903.jpg",
    "titulo_cena": "CENA 1 · DESTRUIR A FOLHA",
    "prompt": "ÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Madara Uchiha jovem adulto (uns 25 a 30 anos, NÃO velho, NÃO a versão de cabelo branco nem com Rinnegan): cabelo preto muito longo e espetado cobrindo um olho, olhos escuros, roupa escura de gola alta do clã Uchiha, em close, no alto do penhasco olhando a vila recém-fundada lá embaixo, olhar frio. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "close-up of Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, standing on a high cliff looking down at a small ninja village, cold serious eyes, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: DESTRUIR A FOLHA. Já começa em movimento. Batida grave e zoom lento no olho"
+   "efeitos": "Destaque: DESTRUIR A FOLHA. Já começa em movimento. Batida grave e zoom lento no olho",
+   "ok": true
   },
   {
    "n": 2,
@@ -455,6 +458,11 @@
    "txt": "Imagem excluída da cena 3",
    "ok": true,
    "hora": "15:55"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "16:37"
   }
  ]
 }
