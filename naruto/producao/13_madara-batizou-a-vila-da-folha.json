@@ -449,13 +449,16 @@
    "tipo": "video",
    "midia": "Ep. 369: De novo a vila vista pelo buraco da folha",
    "falta": "Ep. 369: De novo a vila vista pelo buraco da folha",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena20_24745_1000634966.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena20_24745_1000634966.jpg",
    "titulo_cena": "CENA 20 · ELE BATIZOU",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 369 / mangá capítulo 625 (fundação da Vila da Folha, Madara e Hashirama no penhasco). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: A vila recém-fundada vista através do furo de uma folha verde roída por inseto segurada na mão. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: A vila tem SÓ casas japonesas simples de madeira, pequena, no meio da floresta. NÃO desenhe casas europeias, prédios altos, cidade grande nem rostos na montanha. Mesma composição da cena 3: a mão segurando a folha e a vila vista pelo furo.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
-   "efeitos": "Destaque: ELE BATIZOU. Corte seco de volta pra cena 1, sem fade (loop)"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: ELE BATIZOU. Corte seco de volta pra cena 1, sem fade (loop)",
+   "ok": true
   },
   {
    "n": 21,
@@ -617,6 +620,11 @@
    "txt": "Imagem da cena 19 recebida",
    "ok": true,
    "hora": "19:47"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "19:48"
   }
  ]
 }
