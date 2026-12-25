@@ -406,18 +406,21 @@
    "tipo": "video",
    "midia": "Ep. 370, começo: Rosto do Madara adulto, surpreso",
    "falta": "Ep. 370, começo: Rosto do Madara adulto, surpreso",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena18_61650_1000634964.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena18_61650_1000634964.jpg",
    "titulo_cena": "CENA 18 · CAIU PELAS COSTAS",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden, flashback da última luta de Madara contra Hashirama no Vale do Fim (mangá e episódios 369-370). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback (fim no episódio 370), o ÚLTIMO DUELO entre Madara e Hashirama no Vale do Fim, anos depois da fundação da vila: noite de tempestade, chuva forte, rochas, rio e cachoeira; as estátuas do vale ainda não existem. CENA: Close extremo de Madara Uchiha jovem adulto (uns 25 a 30 anos, NÃO velho, NÃO a versão de cabelo branco nem com Rinnegan): cabelo preto muito longo e espetado cobrindo um olho, olhos pretos normais (sem Sharingan aceso, a não ser que a cena original mostre), armadura antiga de placas sobre roupa escura, molhado de chuva, olhos arregalados de surpresa. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: Só o rosto do Madara, sem outra pessoa.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "extreme close-up of Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, eyes wide in surprise, no blood, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: CAIU PELAS COSTAS. Meio segundo de silêncio"
+   "efeitos": "Destaque: CAIU PELAS COSTAS. Meio segundo de silêncio",
+   "ok": true
   },
   {
    "n": 19,
@@ -601,6 +604,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "19:45"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "19:46"
   }
  ]
 }
