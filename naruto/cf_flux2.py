@@ -10,7 +10,7 @@ conta=re.search(r'[0-9a-f]{32}',os.environ['CF_ACCOUNT_ID']).group(0)
 URL=f'https://api.cloudflare.com/client/v4/accounts/{conta}/ai/run/{MOD}'
 d=json.load(open(P,encoding='utf-8'));SB=d['storyboard']
 NS=[int(x) for x in sys.argv[2].split(',')] if len(sys.argv)>2 and sys.argv[2] else [c['n'] for c in SB if c['tipo']=='imagem' and not c.get('imgs') and c['cena']>0]
-os.makedirs('/tmp/ref',exist_ok=True)
+os.makedirs('/tmp/ref',exist_ok=True);os.makedirs(D,exist_ok=True)
 def mini(src,nome):   # a Cloudflare pede referências menores que 512x512
     f=f'/tmp/ref/{nome}.png'
     if not os.path.exists(f):
