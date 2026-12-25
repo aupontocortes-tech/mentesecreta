@@ -316,18 +316,21 @@
    "tipo": "video",
    "midia": "Ep. 370, começo: Madara de pé, Hashirama no chão",
    "falta": "Ep. 370, começo: Madara de pé, Hashirama no chão",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena14_20973_1000634956.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena14_20973_1000634956.jpg",
    "titulo_cena": "CENA 14 · TINHA VENCIDO?",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden, flashback da última luta de Madara contra Hashirama no Vale do Fim (mangá e episódios 369-370). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback (fim no episódio 370), o ÚLTIMO DUELO entre Madara e Hashirama no Vale do Fim, anos depois da fundação da vila: noite de tempestade, chuva forte, rochas, rio e cachoeira; as estátuas do vale ainda não existem. CENA: Madara de pé, vitorioso, e Hashirama caído no chão à frente dele, sem sangue.\nHASHIRAMA: jovem adulto, cabelo castanho escuro muito longo e liso, pele morena clara, armadura vermelha antiga de placas, protetor de testa da Folha.\nMADARA: jovem adulto (25 a 30 anos, não velho, sem cabelo branco, sem Rinnegan), cabelo preto muito longo e espetado cobrindo um olho, olhos pretos, armadura vermelha antiga de placas.\n ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nATENÇÃO: Os dois vestidos, com armadura. Cenário: rochas, rio, cachoeira e chuva.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem ou trecho",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes standing victorious, Hashirama Senju adult, long straight dark brown hair, forehead protector, friendly face lying on the ground behind him, rocky battlefield, no blood, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
-   "efeitos": "Destaque: TINHA VENCIDO?. A música some nas reticências"
+   "efeitos": "Destaque: TINHA VENCIDO?. A música some nas reticências",
+   "ok": true
   },
   {
    "n": 15,
@@ -567,6 +570,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "19:32"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "19:33"
   }
  ]
 }
