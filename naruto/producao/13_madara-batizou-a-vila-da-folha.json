@@ -49,19 +49,21 @@
    "tipo": "video",
    "midia": "Ep. 369: Madara segurando a folha furada",
    "falta": "Ep. 369: Madara segurando a folha furada",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena02_9133_1000634906.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena02_9133_1000634906.jpg",
    "titulo_cena": "CENA 2 · DEU O NOME!",
    "prompt": "ÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Madara Uchiha jovem adulto (uns 25 a 30 anos, NÃO velho, NÃO a versão de cabelo branco nem com Rinnegan): cabelo preto muito longo e espetado cobrindo um olho, olhos escuros, roupa escura de gola alta do clã Uchiha, sorriso orgulhoso, segurando ao lado do rosto uma folha verde com um furo redondo. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.",
-   "status": "🟨 falta vídeo",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena78_51715_1000627896.jpg"
    ],
    "prompt_flux": "Madara Uchiha adult, very long spiky black hair covering one eye, dark blue high collar clothes, proud smug smile, holding up a green leaf with a small round hole beside his face, anime style, Naruto Shippuden, cel shading, vertical 9:16, faces in the middle of the frame, cinematic light, no blood, no text, no watermark",
    "efeitos": "Destaque: DEU O NOME!. Corte seco",
-   "ok": null
+   "ok": true
   },
   {
    "n": 3,
@@ -497,6 +499,11 @@
    "txt": "Imagem excluída da cena 2",
    "ok": true,
    "hora": "18:40"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "18:41"
   }
  ]
 }
