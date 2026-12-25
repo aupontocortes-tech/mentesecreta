@@ -51,10 +51,9 @@
    "falta": "Ep. 369: Madara segurando a folha furada",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena02_9133_1000634906.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena02_25946_1000634906.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena02_9133_1000634906.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena02_25946_1000634906.jpg",
    "titulo_cena": "CENA 2 · DEU O NOME!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 369 / mangá capítulo 625 (fundação da Vila da Folha, Madara e Hashirama no penhasco). Confira a idade, o cabelo, a roupa e o cenário dos personagens nessa época. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16.\nÉPOCA: anime Naruto Shippuden, flashback do passado (episódio 369), FUNDAÇÃO DA VILA DA FOLHA, logo depois do fim da era das guerras entre clãs, muitas décadas antes do Naruto nascer. A vila é nova e pequena, casas de madeira, muita floresta; a montanha dos Hokages AINDA NÃO tem nenhum rosto esculpido; sem prédios modernos, fios ou postes. CENA: Madara Uchiha jovem adulto (uns 25 a 30 anos, NÃO velho, NÃO a versão de cabelo branco nem com Rinnegan): cabelo preto muito longo e espetado cobrindo um olho, olhos pretos normais (sem Sharingan aceso, a não ser que a cena original mostre), roupa escura de gola alta do clã Uchiha, sorriso orgulhoso, segurando ao lado do rosto uma folha verde roída por inseto, com um furo no meio. ESTILO: desenho do anime Naruto Shippuden, formato vertical, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
    "status": "imagem sua recebida",
@@ -526,6 +525,11 @@
    "txt": "Imagem da cena 8 recebida",
    "ok": true,
    "hora": "18:44"
+  },
+  {
+   "txt": "Imagem excluída da cena 2",
+   "ok": true,
+   "hora": "18:47"
   }
  ]
 }
