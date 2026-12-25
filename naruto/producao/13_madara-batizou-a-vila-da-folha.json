@@ -183,13 +183,16 @@
    "tipo": "video",
    "midia": "Ep. 367: Rosto do Madara criança, sem graça",
    "falta": "Ep. 367: Rosto do Madara criança, sem graça",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena08_87503_1000634941.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/13_madara-batizou-a-vila-da-folha/cena08_87503_1000634941.jpg",
    "titulo_cena": "CENA 8 · NINGUÉM ATRÁS!",
    "prompt": "Ep. 367: Rosto do Madara criança, sem graça",
-   "status": "falta a sua imagem ou trecho",
-   "efeitos": "Destaque: NINGUÉM ATRÁS!. Corte seco. Só o rosto"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: NINGUÉM ATRÁS!. Corte seco. Só o rosto",
+   "ok": true
   },
   {
    "n": 9,
@@ -518,6 +521,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "18:42"
+  },
+  {
+   "txt": "Imagem da cena 8 recebida",
+   "ok": true,
+   "hora": "18:44"
   }
  ]
 }
