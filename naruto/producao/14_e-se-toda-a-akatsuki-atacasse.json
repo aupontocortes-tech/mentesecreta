@@ -45,6 +45,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "09:01"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "09:10"
   }
  ],
  "previewVideo": "",
@@ -95,9 +100,9 @@
    "falta": "",
    "faltaOk": false,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena03_74353_1000635237.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena03_19180_1000635238.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena03_74353_1000635237.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena03_19180_1000635238.jpg",
    "titulo_cena": "OS DEZ?",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio arte própria (reserva: reunião do ep. 17). Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Os dez membros da Akatsuki lado a lado em silhueta, capas com nuvens roxas, céu roxo atrás: Pain, Konan, Obito (máscara laranja), Itachi, Kisame, Deidara, Sasori, Kakuzu, Hidan e Zetsu.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
    "status": "imagem sua recebida",
