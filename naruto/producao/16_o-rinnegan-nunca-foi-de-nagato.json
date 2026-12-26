@@ -202,9 +202,9 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_15745_1000635599.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_78343_1000635627.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_15745_1000635599.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_78343_1000635627.jpg",
    "prompt": "PASSO 1: pesquise na internet a cena original em Naruto Shippuden episódios 344 a 346 e siga o visual original.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara MUITO VELHO, fim da vida, numa caverna subterrânea: cabelo branco longo, pele enrugada, roupa escura simples (NÃO a armadura vermelha, NÃO a forma dos Seis Caminhos).\nCENA: visto totalmente DE LADO (perfil), Madara sentado curvado na ESQUERDA do quadro; cabos grossos saem das costas dele e sobem até a mão da enorme estátua Gedo na DIREITA. Luz verde fraca vindo de baixo.\nIMPORTANTE: esta imagem tem que ser bem DIFERENTE das outras do Madara: NÃO faça ele sentado de frente no centro com a estátua atrás.",
    "status": "imagem sua recebida",
    "ok": true
@@ -810,6 +810,11 @@
    "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "19:27"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "19:32"
   }
  ]
 }
