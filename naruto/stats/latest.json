@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-26T18:36:23.748086Z",
+ "quando": "2026-12-26T20:13:35.744124Z",
  "canal": "Análise Shinobi",
  "stats": {
   "viewCount": "71887",
-  "subscriberCount": "167",
+  "subscriberCount": "172",
   "hiddenSubscriberCount": false,
   "videoCount": "73"
  },
@@ -15,9 +15,9 @@
    "duracao": "PT1M12S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 12,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 812,
+   "likeCount": 47,
+   "commentCount": 1
   },
   {
    "id": "E8dCuest590",
@@ -26,8 +26,8 @@
    "duracao": "PT51S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1321,
-   "likeCount": 102,
+   "viewCount": 1363,
+   "likeCount": 105,
    "commentCount": 0
   },
   {
@@ -37,7 +37,7 @@
    "duracao": "PT56S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1062,
+   "viewCount": 1066,
    "likeCount": 29,
    "commentCount": 2
   },
@@ -48,7 +48,7 @@
    "duracao": "PT40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1277,
+   "viewCount": 1287,
    "likeCount": 42,
    "commentCount": 0
   },
@@ -59,7 +59,7 @@
    "duracao": "PT53S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1409,
+   "viewCount": 1413,
    "likeCount": 31,
    "commentCount": 0
   },
@@ -70,7 +70,7 @@
    "duracao": "PT48S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 2079,
+   "viewCount": 2084,
    "likeCount": 82,
    "commentCount": 2
   },
@@ -103,7 +103,7 @@
    "duracao": "PT42S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1492,
+   "viewCount": 1493,
    "likeCount": 50,
    "commentCount": 0
   },
@@ -114,7 +114,7 @@
    "duracao": "PT9M35S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 215,
+   "viewCount": 216,
    "likeCount": 4,
    "commentCount": 0
   },
@@ -268,7 +268,7 @@
    "duracao": "PT9M40S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 368,
+   "viewCount": 371,
    "likeCount": 15,
    "commentCount": 2
   },
@@ -334,7 +334,7 @@
    "duracao": "PT4M52S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 49,
+   "viewCount": 51,
    "likeCount": 0,
    "commentCount": 0
   },
@@ -499,7 +499,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1082,
+   "viewCount": 1083,
    "likeCount": 70,
    "commentCount": 1
   },
@@ -664,7 +664,7 @@
    "duracao": "PT1M2S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1415,
+   "viewCount": 1416,
    "likeCount": 61,
    "commentCount": 2
   },
@@ -825,25 +825,34 @@
   "linhas": [
    [
     "zkFZU3UGugY",
-    1928,
-    559,
+    1987,
+    576,
     29,
-    55.779999999999994,
+    55.89999999999999,
     2,
-    71
+    72
+   ],
+   [
+    "EktZvzwL77s",
+    1832,
+    571,
+    30,
+    63.07000000000001,
+    6,
+    67
    ],
    [
     "cVoyuAq_PWs",
-    1610,
-    385,
+    1649,
+    395,
     28,
-    69.77,
+    69.8,
     0,
     40
    ],
    [
     "o0MbggK42v4",
-    1610,
+    1611,
     501,
     29,
     71.18,
@@ -852,12 +861,21 @@
    ],
    [
     "mBA8KANcrB8",
-    1526,
+    1527,
     364,
     24,
-    48.8,
+    48.75,
     6,
     45
+   ],
+   [
+    "CMZeIOCs6v0",
+    1449,
+    386,
+    26,
+    63.580000000000005,
+    4,
+    49
    ],
    [
     "rt6pjyS2q_4",
@@ -878,17 +896,8 @@
     61
    ],
    [
-    "CMZeIOCs6v0",
-    1377,
-    365,
-    26,
-    63.24000000000001,
-    4,
-    48
-   ],
-   [
     "5OFmy80dTgc",
-    1355,
+    1356,
     413,
     28,
     62.25999999999999,
@@ -942,8 +951,8 @@
    ],
    [
     "u_md8fkPMek",
-    1289,
-    371,
+    1290,
+    372,
     31,
     96.16,
     2,
@@ -956,6 +965,15 @@
     25,
     40.44,
     0,
+    28
+   ],
+   [
+    "oSH08vs-GZk",
+    1273,
+    380,
+    27,
+    52.790000000000006,
+    1,
     28
    ],
    [
@@ -993,15 +1011,6 @@
     39.88,
     2,
     46
-   ],
-   [
-    "EktZvzwL77s",
-    1251,
-    349,
-    27,
-    57.18,
-    4,
-    44
    ],
    [
     "FzO_bAD_RK0",
@@ -1068,10 +1077,10 @@
    ],
    [
     "aWPB0SP2O1o",
-    1166,
-    394,
+    1169,
+    395,
     32,
-    46.58,
+    46.48,
     4,
     47
    ],
@@ -1086,12 +1095,21 @@
    ],
    [
     "Pg1rvGu1pNU",
-    1156,
+    1157,
     467,
     44,
     65.74,
     4,
     45
+   ],
+   [
+    "p-fl-ZE7XUM",
+    1149,
+    214,
+    21,
+    77.5,
+    0,
+    40
    ],
    [
     "iYHHG-Wdqbw",
@@ -1101,15 +1119,6 @@
     49.77,
     2,
     43
-   ],
-   [
-    "p-fl-ZE7XUM",
-    1145,
-    214,
-    21,
-    77.5,
-    0,
-    40
    ],
    [
     "_J6sfk24Zt8",
@@ -1139,6 +1148,15 @@
     40
    ],
    [
+    "-D0sqqVXthE",
+    1084,
+    660,
+    51,
+    115.53999999999999,
+    2,
+    45
+   ],
+   [
     "iVnPKgm3hqI",
     1080,
     304,
@@ -1148,18 +1166,9 @@
     69
    ],
    [
-    "-D0sqqVXthE",
-    1071,
-    657,
-    52,
-    116.35,
-    2,
-    45
-   ],
-   [
     "7QKhUjrJlnM",
-    1067,
-    215,
+    1070,
+    216,
     23,
     81.32,
     6,
@@ -1202,6 +1211,24 @@
     53
    ],
    [
+    "Bvn8JsfHIXU",
+    1040,
+    337,
+    36,
+    78.72,
+    0,
+    39
+   ],
+   [
+    "Zbdbyn9bPng",
+    1036,
+    305,
+    33,
+    74.14,
+    4,
+    43
+   ],
+   [
     "dkeWPMhbB28",
     1033,
     189,
@@ -1211,30 +1238,12 @@
     30
    ],
    [
-    "Zbdbyn9bPng",
-    1026,
-    302,
-    33,
-    74.17,
-    4,
-    41
-   ],
-   [
     "gR9Qc9Ol9dM",
     1023,
     192,
     16,
     59.89,
     4,
-    39
-   ],
-   [
-    "Bvn8JsfHIXU",
-    1022,
-    333,
-    37,
-    79.46,
-    0,
     39
    ],
    [
@@ -1248,10 +1257,10 @@
    ],
    [
     "o0KIV2oyW8o",
-    1009,
-    295,
+    1010,
+    296,
     28,
-    66.45,
+    66.5,
     2,
     56
    ],
@@ -1263,42 +1272,33 @@
     49.57,
     3,
     29
-   ],
-   [
-    "RGBDl5j1BHs",
-    970,
-    162,
-    19,
-    31.47,
-    5,
-    30
    ]
   ]
  },
  "trafego": [
   [
    "SHORTS",
-   61860
+   64635
   ],
   [
    "YT_SEARCH",
-   3477
+   3614
   ],
   [
    "SUBSCRIBER",
-   1639
+   1749
   ],
   [
    "RELATED_VIDEO",
-   983
+   1023
   ],
   [
    "YT_CHANNEL",
-   911
+   953
   ],
   [
    "YT_OTHER_PAGE",
-   301
+   320
   ],
   [
    "SHORTS_CONTENT_LINKS",
@@ -1310,23 +1310,24 @@
   ],
   [
    "NO_LINK_OTHER",
-   17
+   18
+  ],
+  [
+   "EXT_URL",
+   14
   ],
   [
    "HASHTAGS",
    14
   ],
   [
-   "EXT_URL",
-   13
-  ],
-  [
    "PLAYLIST",
-   12
+   13
   ],
   [
    "SOUND_PAGE",
    1
   ]
- ]
+ ],
+ "comentarios_erro": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet%2Creplies&allThreadsRelatedToChannelId=UCyR9GXiWtZCoHhvhrJZoUzQ&maxResults=50&order=time&textFormat=plainText&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message"
 }
