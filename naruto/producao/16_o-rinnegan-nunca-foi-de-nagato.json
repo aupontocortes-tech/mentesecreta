@@ -47,13 +47,15 @@
    "midia": "Pain no alto e a explosão engolindo a vila",
    "titulo_cena": "CENA 2 · DESTRUIU KONOHA",
    "efeitos": "Destaque: DESTRUIU KONOHA",
-   "falta": "Pain no alto e a explosão engolindo a vila",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 162. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Ataque do Pain a Konoha.\nCENA: Pain (Deva, cabelo laranja, capa da Akatsuki) flutuando alto no céu, braços abertos, e uma explosão gigante em forma de cúpula engolindo a vila lá embaixo.\nNÃO DESENHE: Naruto, a vila intacta\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 3,
@@ -64,13 +66,15 @@
    "midia": "Olho do Rinnegan bem perto",
    "titulo_cena": "CENA 3 · NEM ERAM DELE!",
    "efeitos": "Destaque: NEM ERAM DELE!",
-   "falta": "Olho do Rinnegan bem perto",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 169. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADULTO, depois de anos preso à estátua: muito magro, pele pálida, cabelo vermelho, Rinnegan, hastes pretas nas costas, preso a uma máquina de metal numa torre de Amegakure.\nCENA: Close extremo em UM olho de Nagato, roxo claro com anéis, mecha de cabelo vermelho na borda.\nNÃO DESENHE: o rosto inteiro, olho vermelho\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 4,
@@ -117,13 +121,15 @@
    "midia": "Madara idoso saindo da sombra",
    "titulo_cena": "CENA 6 · MADARA!",
    "efeitos": "Destaque: MADARA!",
-   "falta": "Madara idoso saindo da sombra",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena06_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena06_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 344. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Rosto de Madara velho saindo da escuridão, um olhar frio.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 7,
@@ -134,13 +140,15 @@
    "midia": "Madara idoso sentado, olhar parado",
    "titulo_cena": "CENA 7 · NÃO DÁ PRESENTE",
    "efeitos": "Destaque: NÃO DÁ PRESENTE",
-   "falta": "Madara idoso sentado, olhar parado",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena07_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena07_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 345. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Madara velho sentado num trono de pedra, olhando fixo para a frente, foice encostada ao lado.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 8,
@@ -151,13 +159,15 @@
    "midia": "Mão de Madara cobrando",
    "titulo_cena": "CENA 8 · EMPRÉSTIMO!",
    "efeitos": "Destaque: EMPRÉSTIMO!",
-   "falta": "Mão de Madara cobrando",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 345. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Madara velho estendendo a mão ossuda aberta para a frente, como quem cobra de volta, meio sorriso.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos, carimbo escrito\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 9,
@@ -168,13 +178,15 @@
    "midia": "Madara ligado à estátua",
    "titulo_cena": "CENA 9 · NO FIM DA VIDA",
    "efeitos": "Destaque: NO FIM DA VIDA",
-   "falta": "Madara ligado à estátua",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena09_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena09_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 344 a 346. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Corpo inteiro de Madara velho sentado, cabos saindo das costas até a enorme estátua Gedo atrás dele.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 10,
@@ -221,13 +233,15 @@
    "midia": "Obito jovem na caverna diante de Madara",
    "titulo_cena": "CENA 12 · OBITO!",
    "efeitos": "Destaque: OBITO!",
-   "falta": "Obito jovem na caverna diante de Madara",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 344 a 346. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Caverna de Madara, logo depois da Terceira Guerra Ninja.\nCENA: Obito JOVEM (uns 14 anos), cabelo preto curto espetado, metade direita do rosto com cicatrizes e pele branca, de pé diante do trono vazio e da estátua Gedo.\nNÃO DESENHE: Obito adulto, máscara laranja\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 13,
@@ -368,13 +382,15 @@
    "midia": "Nagato jovem cercado na emboscada",
    "titulo_cena": "CENA 20 · TEM PREÇO",
    "efeitos": "Destaque: TEM PREÇO",
-   "falta": "Nagato jovem cercado na emboscada",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: Emboscada de Hanzo: Nagato e Yahiko cercados por ninjas mascarados num vale rochoso, chuva.\nNÃO DESENHE: golpes, sangue\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 21,
@@ -402,13 +418,15 @@
    "midia": "Estátua Gedo surgindo",
    "titulo_cena": "CENA 22 · ESTÁTUA GIGANTE",
    "efeitos": "Destaque: ESTÁTUA GIGANTE",
-   "falta": "Estátua Gedo surgindo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena22_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena22_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: A enorme estátua Gedo, com vários olhos fechados e mãos acorrentadas, saindo do chão atrás de Nagato.\nNÃO DESENHE: besta de dez caudas\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 23,
@@ -419,13 +437,15 @@
    "midia": "Madara idoso ligado à mesma estátua",
    "titulo_cena": "CENA 23 · A MESMA ESTÁTUA!",
    "efeitos": "Destaque: A MESMA ESTÁTUA!",
-   "falta": "Madara idoso ligado à mesma estátua",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena23_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena23_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 346. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Visto de baixo: a estátua Gedo gigante e, pequeno na frente dela, Madara velho ligado por cabos.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 24,
@@ -493,13 +513,15 @@
    "midia": "Naruto com raiva, punho fechado",
    "titulo_cena": "CENA 27 · NÃO SE VINGA",
    "efeitos": "Destaque: NÃO SE VINGA",
-   "falta": "Naruto com raiva, punho fechado",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena27_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena27_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 174. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Naruto ADOLESCENTE (16 anos), depois de vencer Pain, dentro da árvore de papel de Konan.\nCENA: Close em Naruto com raiva contida, punho fechado tremendo, roupa laranja e preta, sem a capa do Modo Sábio aberta.\nNÃO DESENHE: Naruto adulto ou criança\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 28,
@@ -510,13 +532,15 @@
    "midia": "Naruto com o livro de Jiraiya",
    "titulo_cena": "CENA 28 · BUSCAR A PAZ",
    "efeitos": "Destaque: BUSCAR A PAZ",
-   "falta": "Naruto com o livro de Jiraiya",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena28_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena28_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 174. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Naruto adolescente (16 anos) diante de Nagato.\nCENA: Naruto segurando o livro de Jiraiya contra o peito, olhar firme e calmo.\nNÃO DESENHE: Jiraiya vivo\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 29,
@@ -546,13 +570,15 @@
    "midia": "Nagato junta as mãos, Konan tenta impedir",
    "titulo_cena": "CENA 30 · A TÉCNICA",
    "efeitos": "Destaque: A TÉCNICA",
-   "falta": "Nagato junta as mãos, Konan tenta impedir",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena30_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena30_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 174. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADULTO, depois de anos preso à estátua: muito magro, pele pálida, cabelo vermelho, Rinnegan, hastes pretas nas costas, preso a uma máquina de metal numa torre de Amegakure.\nCENA: Nagato juntando as mãos num selo, Konan adulta (capa da Akatsuki) com a mão estendida tentando impedir.\nNÃO DESENHE: Yahiko vivo\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 31,
@@ -563,13 +589,15 @@
    "midia": "Cabeça gigante saindo do chão com luz verde",
    "titulo_cena": "CENA 31 · MATA QUEM USA",
    "efeitos": "Destaque: MATA QUEM USA",
-   "falta": "Cabeça gigante saindo do chão com luz verde",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena31_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena31_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 175. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Técnica Rinne Tensei em Konoha destruída.\nCENA: A enorme cabeça do Rei do Inferno saindo do chão da cratera, boca aberta, luz verde saindo.\nNÃO DESENHE: Nagato gigante\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 32,
@@ -597,13 +625,15 @@
    "midia": "Luzes caindo e pessoas abrindo os olhos",
    "titulo_cena": "CENA 33 · KONOHA VIVE!",
    "efeitos": "Destaque: KONOHA VIVE!",
-   "falta": "Luzes caindo e pessoas abrindo os olhos",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena33_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena33_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 175. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Konoha destruída, logo após a técnica.\nCENA: Luzes verdes caindo do céu sobre a cratera e ninjas de Konoha abrindo os olhos, Kakashi entre eles.\nNÃO DESENHE: Jiraiya, corpos com ferimentos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 34,
@@ -633,13 +663,15 @@
    "midia": "Obito forçado a fazer a técnica",
    "titulo_cena": "CENA 35 · USOU OBITO",
    "efeitos": "Destaque: USOU OBITO",
-   "falta": "Obito forçado a fazer a técnica",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena35_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena35_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 424. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Quarta Guerra Ninja.\nCENA: Obito ADULTO (cicatrizes no lado direito), metade do corpo coberta pelo Zetsu preto, mãos juntas forçadas num selo, rosto de sofrimento.\nNÃO DESENHE: Obito criança, máscara\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 36,
@@ -650,13 +682,15 @@
    "midia": "Nagato de cabelo branco",
    "titulo_cena": "CENA 36 · NAGATO MORREU",
    "efeitos": "Destaque: NAGATO MORREU",
-   "falta": "Nagato de cabelo branco",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena36_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena36_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 175. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADULTO, depois de anos preso à estátua: muito magro, pele pálida, cabelo vermelho, Rinnegan, hastes pretas nas costas, preso a uma máquina de metal numa torre de Amegakure. Agora o cabelo ficou BRANCO.\nCENA: Nagato de cabeça caída e olhos fechados, cabelo branco, Konan ao lado.\nNÃO DESENHE: cabelo vermelho\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 37,
@@ -667,13 +701,15 @@
    "midia": "Moradores se abraçando na cratera",
    "titulo_cena": "CENA 37 · DEVOLVEU A VIDA",
    "efeitos": "Destaque: DEVOLVEU A VIDA",
-   "falta": "Moradores se abraçando na cratera",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena37_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena37_wiki.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 175. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Konoha depois do ataque.\nCENA: Moradores e ninjas se abraçando dentro da cratera, luz quente do sol.\nNÃO DESENHE: prédios inteiros\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem achada na wiki, confira",
+   "ok": true
   },
   {
    "n": 38,
