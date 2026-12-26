@@ -412,11 +412,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena21_89344_1000635632.mp4"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena21_89344_1000635632.mp4",
    "prompt": "Estilo anime Naruto Shippuden, episódio 348. Nagato adolescente (uns 15 anos): cabelo vermelho cobrindo parte do rosto, olhos Rinnegan roxos com anéis, corpo magro mas saudável, roupa ninja escura simples (SEM capa da Akatsuki). Ao lado dele, de costas um para o outro, Yahiko adolescente (cabelo laranja espetado). Os dois cercados por vários ninjas mascarados em pedras altas, num vale rochoso de Amegakure, chuva forte, céu cinza. Expressão tensa. Nagato grande em primeiro plano, rosto no meio do quadro. Sem golpes, sem sangue, sem texto.",
-   "status": "imagem achada na wiki, confira",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -834,6 +834,11 @@
    "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "19:36"
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "19:43"
   }
  ]
 }
