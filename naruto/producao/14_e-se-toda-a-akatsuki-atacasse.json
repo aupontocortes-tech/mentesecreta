@@ -90,6 +90,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "10:10"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "10:25"
   }
  ],
  "previewVideo": "",
@@ -105,9 +110,9 @@
    "falta": "Pain flutuando sobre a vila, câmera descendo. Konan aparece num corte rápido",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_40002_1000635312.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_40002_1000635312.jpg",
    "titulo_cena": "SÓ DOIS!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são Pain (Caminho Deva) e Konan no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169; Konan aparece no 157). Se algo abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16 (1080x1920), ilustração no estilo do anime Naruto Shippuden, traço limpo, cores vivas, qualidade de cena de filme.\n\nÉPOCA: invasão do Pain. Naruto tem 16 anos. A Vila da Folha AINDA ESTÁ DE PÉ, antes da destruição.\n\nPERSONAGENS (só estes dois, adultos, GRANDES e do mesmo tamanho, do peito para cima, lado a lado, olhando para baixo, para a vila):\n- PAIN, à esquerda: cabelo laranja curto e espetado; protetor de testa da Vila da Chuva com um risco; olhos roxos com anéis (Rinnegan); piercings pretos no nariz e nas orelhas; expressão fria e calma; capa preta de gola alta da Akatsuki com nuvens vermelhas de borda branca.\n- KONAN, à direita: cabelo azul curto, preso em um coque com uma flor de papel; olhos âmbar; sombra nos olhos; piercing abaixo do lábio; expressão séria; a mesma capa da Akatsuki; algumas folhas de papel voando ao redor dela.\n\nCENÁRIO: os dois flutuando no céu; lá embaixo a Vila da Folha inteira, casas coloridas, torre do Hokage e a montanha com os rostos dos Hokages até a Tsunade. Céu azul com nuvens pesadas chegando, luz dramática de fim de tarde.\n\nCOMPOSIÇÃO: os dois rostos no meio do quadro, inteiros e sem um cobrir o outro. Deixe o topo (céu) livre para o título e o terço de baixo (vila) livre para os nomes e a legenda.\n\nNÃO COLOCAR: texto, letras, marca d'água, sangue, outros personagens, outros corpos do Pain, cratera ou prédios destruídos, mãos deformadas.\n\nPASSO 3: confira se os dois estão iguais ao original nessa época. Se não estiverem, refaça.",
    "status": "imagem sua recebida",
