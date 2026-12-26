@@ -202,11 +202,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena09_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_15745_1000635599.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena09_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_15745_1000635599.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 344 a 346. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Corpo inteiro de Madara velho sentado, cabos saindo das costas até a enorme estátua Gedo atrás dele.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem achada na wiki, confira",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -798,6 +798,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "19:24"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "19:26"
   }
  ]
 }
