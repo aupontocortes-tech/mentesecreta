@@ -1,5 +1,5 @@
 {
-"total": 1166,
+"total": 1167,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -11383,6 +11383,21 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena28_capa.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Konoha"
+],
+"desc": "CAPA DO SHORT",
+"usos": [
+{
+"video": "14_e-se-toda-a-akatsuki-atacasse",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse?",
+"cena": 28
 }
 ]
 },
