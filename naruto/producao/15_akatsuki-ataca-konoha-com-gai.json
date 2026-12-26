@@ -34,6 +34,11 @@
   {
    "txt": "Versão 2 criada: envie as 5 imagens novas (cenas 13 a 17)",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "14:08"
   }
  ],
  "previewVideo": "",
@@ -263,11 +268,13 @@
    "titulo_cena": "KAKUZU",
    "efeitos": "Nome na tela: KAKUZU · 5 CORAÇÕES. Batida de coração",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são o personagem, a roupa e o poder em Naruto Shippuden. Referência: luta contra Kakashi e Naruto, episódios 84 a 88. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho no estilo do anime Naruto Shippuden.\nCENA: Kakuzu adulto, capa da Akatsuki, costas abertas soltando os fios negros e as criaturas com máscaras que guardam os corações. Ao fundo, a vila de Konoha sendo atacada, com o monte dos rostos dos Hokages.\nSem texto, sem sangue, sem marca d'água. Rosto no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade, a roupa e o poder batem com o original. Se não baterem, refaça.",
-   "status": "🟨 falta imagem",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "faltaOk": false,
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena13_18206_1000635449.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena13_18206_1000635449.jpg",
+   "ok": true,
+   "faltaOk": true,
    "n": 13,
    "cena": 13
   },
