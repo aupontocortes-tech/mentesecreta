@@ -80,6 +80,11 @@
    "txt": "Imagem da cena 4 recebida",
    "ok": true,
    "hora": "09:35"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "09:37"
   }
  ],
  "previewVideo": "",
@@ -187,13 +192,16 @@
    "tipo": "imagem",
    "midia": "Naruto parado, treinando o Modo Sábio com Fukasaku",
    "falta": "Naruto parado, treinando o Modo Sábio com Fukasaku",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena06_33258_1000635286.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena06_33258_1000635286.jpg",
    "titulo_cena": "NARUTO LONGE",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 155 ou 156. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Naruto no Monte Myoboku treinando o Modo Sábio: sentado em posição de meditação, pálpebras laranjas, com o sapo ancião Fukasaku ao lado.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: NARUTO LONGE. [WHOOSH] com a transição do canal"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: NARUTO LONGE. [WHOOSH] com a transição do canal",
+   "ok": true
   },
   {
    "n": 7,
