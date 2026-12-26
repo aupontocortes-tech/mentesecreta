@@ -238,12 +238,14 @@
    "titulo_cena": "CENA 12 · DE VOLTA À VIDA",
    "efeitos": "Destaque: DE VOLTA À VIDA",
    "falta": "Madara fecha os olhos e morre",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_62496_1000635600.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_62496_1000635600.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 346. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Madara velho de olhos fechados, cabeça caindo para a frente, os cabos soltos das costas, caverna quase escura.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 13,
@@ -803,6 +805,11 @@
    "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "19:26"
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
+   "ok": true,
+   "hora": "19:27"
   }
  ]
 }
