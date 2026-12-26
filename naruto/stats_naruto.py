@@ -28,12 +28,6 @@ try:
     out['trafego'] = t.get('rows', [])
 except Exception as e:
     out['analytics_erro'] = str(e)[:300]
-try:
-    cm = yt.commentThreads().list(part='snippet,replies', allThreadsRelatedToChannelId=ch['id'], maxResults=50, order='time', textFormat='plainText').execute()
-    out['comentarios'] = [{'video': i['snippet'].get('videoId'), 'autor': (s := i['snippet']['topLevelComment']['snippet'])['authorDisplayName'], 'texto': s['textDisplay'], 'quando': s['publishedAt'],
-                           'respostas': [r['snippet']['textDisplay'] for r in i.get('replies', {}).get('comments', [])]} for i in cm.get('items', [])]
-except Exception as e:
-    out['comentarios_erro'] = str(e)[:300]
 os.makedirs('naruto/stats', exist_ok=True)
 json.dump(out, open('naruto/stats/latest.json', 'w'), ensure_ascii=False, indent=1)
 print('ok', len(vids))
