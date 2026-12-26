@@ -145,6 +145,11 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "11:27"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "11:29"
   }
  ],
  "previewVideo": "",
@@ -515,13 +520,16 @@
    "tipo": "imagem",
    "midia": "A borda da cratera com dez silhuetas de capa",
    "falta": "A borda da cratera com dez silhuetas de capa",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena20_39596_1000635381.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena20_39596_1000635381.jpg",
    "titulo_cena": "DEZ CAPAS",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio arte própria sobre o fundo do 162. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: A borda da cratera com dez silhuetas de capa da Akatsuki paradas olhando para baixo, vento e poeira.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: DEZ CAPAS. Vento, música quase muda"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: DEZ CAPAS. Vento, música quase muda",
+   "ok": true
   },
   {
    "n": 21,
