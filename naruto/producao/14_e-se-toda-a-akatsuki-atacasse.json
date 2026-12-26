@@ -170,6 +170,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "11:38"
+  },
+  {
+   "txt": "Imagem da cena 24 recebida",
+   "ok": true,
+   "hora": "12:02"
   }
  ],
  "previewVideo": "",
@@ -615,13 +620,16 @@
    "tipo": "imagem",
    "midia": "As nove silhuetas avançando juntas, Pain na frente",
    "falta": "As nove silhuetas avançando juntas, Pain na frente",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena24_50623_1000635391.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena24_50623_1000635391.mp4",
    "titulo_cena": "NÃO VENCEM",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio arte própria. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Nove silhuetas com capas da Akatsuki avançando juntas, Pain na frente.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: NÃO VENCEM. Corte seco, batida grave"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: NÃO VENCEM. Corte seco, batida grave",
+   "ok": true
   },
   {
    "n": 25,
