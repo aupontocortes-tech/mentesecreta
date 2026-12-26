@@ -17,7 +17,7 @@
   "naruto shippuden"
  ],
  "roteiro": "Só dois membros da Akatsuki atacaram Konoha... e a vila virou um buraco! E se viessem os dez?\n\nImagina todos vivos, atacando de surpresa. Jiraiya já morreu. Naruto está longe, treinando com os sapos. Konoha só precisa aguentar até ele voltar.\n\nDeidara explode tudo do céu. Kisame inunda as ruas. Sasori solta cem marionetes. E Kakashi, que já caiu contra Pain... agora tem que pegar fila!\n\nMas o pior golpe vem de dentro da vila. Tsunade manda um sapo buscar Naruto. Só que alguém mata o sapo antes... Foi Danzo! E isso aconteceu no anime!\n\nO aviso atrasa, e Konoha não aguenta. Quando Naruto chega, só resta o buraco... e dez capas esperando por ele.\n\nMas uma delas é de Itachi. E ele entrou na Akatsuki pra proteger a Folha.\n\nEntão são nove... contra dois! Os dois não vencem os nove. Mas nem precisam: basta Itachi tirar Naruto dali. Konoha perde a vila... e a Akatsuki perde o que veio buscar.",
- "etapa": "mídias",
+ "etapa": "pronto",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -199,6 +199,10 @@
    "txt": "Imagem da cena 24 recebida",
    "ok": true,
    "hora": "13:04"
+  },
+  {
+   "txt": "Short pronto com capa; publicando",
+   "ok": true
   }
  ],
  "previewVideo": "",
@@ -725,14 +729,17 @@
    "tipo": "imagem",
    "midia": "CAPA DO SHORT",
    "falta": "CAPA DO SHORT",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena28_capa.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena28_capa.jpg",
    "titulo_cena": "CAPA DO SHORT",
    "letra": "10 CONTRA | KONOHA?",
    "cor": "10 CONTRA branco; KONOHA? amarelo/laranja",
    "prompt": "Vertical YouTube Shorts cover, 9:16, 1080x1920, bright vibrant anime-style illustration, high contrast, clean, original characters, NOT a copy of official artwork.\nLAYOUT: the frame is split into two panels by a bold DIAGONAL cut, marked by a thin glowing CYAN neon line. Thin ORANGE border strips along the very top and bottom edges. The top quarter is kept simple for the text.\nUPPER PANEL: large close-up of a menacing adult ninja leader with short spiky orange hair, calm cold expression, purple ringed eyes, black high-collar cloak with VIOLET cloud patterns. His face sits on the right vertical third, eyes on the upper-third line. Behind him, a row of nine simple dark cloaked silhouettes with bright violet and cyan rim light. Background: luminous violet and electric blue sky with a strong golden glow behind the group.\nLOWER PANEL: large close-up of a determined teenage ninja boy with spiky blond hair, bright orange eyelids and golden eyes, blue forehead band, orange and black jacket, clenched teeth, seen on the left vertical third. Behind him, a sunlit ninja village in a valley with a huge round crater in the middle, pale dust, bright blue sky.\nTEXT (top, never covering the faces): two huge lines in a heavy italic condensed font, Anton/Impact style, thick black outline, soft orange outer glow. Line 1 \"10 CONTRA\" in white. Line 2 \"KONOHA?\" in a yellow-to-orange gradient.\nCOLOR PALETTE: electric blue, violet, cyan, golden yellow, orange. Bright, saturated, cinematic light behind the characters.\nNEGATIVE PROMPT: red, red clouds, red cloak, red eyes, red lettering, blood, arrows, dark muddy image, low contrast, extra text, misspelled text, watermark, logo, signature, deformed hands, extra fingers, cluttered background, more than two detailed faces.",
-   "status": "falta a capa"
+   "status": "capa pronta",
+   "ok": true
   }
  ],
  "prontoEm": "2026-12-26T15:47:38.051Z"
