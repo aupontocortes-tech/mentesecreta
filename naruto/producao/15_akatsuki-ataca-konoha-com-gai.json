@@ -39,6 +39,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "14:08"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "14:11"
   }
  ],
  "previewVideo": "",
@@ -286,11 +291,13 @@
    "titulo_cena": "HIDAN",
    "efeitos": "Nome na tela: HIDAN · NÃO MORRE. Lâmina",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são o personagem, a roupa e o poder em Naruto Shippuden. Referência: luta contra o time do Asuma, episódios 74 a 80. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho no estilo do anime Naruto Shippuden.\nCENA: Hidan, cabelo prateado penteado para trás, capa da Akatsuki aberta, rindo, segurando a foice de três lâminas. Ao fundo, a vila de Konoha sendo atacada, com o monte dos rostos dos Hokages.\nSem texto, sem sangue, sem marca d'água. Rosto no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade, a roupa e o poder batem com o original. Se não baterem, refaça.",
-   "status": "🟨 falta imagem",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "faltaOk": false,
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena14_2699_1000635450.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena14_2699_1000635450.jpg",
+   "ok": true,
+   "faltaOk": true,
    "n": 14,
    "cena": 14
   },
