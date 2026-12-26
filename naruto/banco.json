@@ -1,5 +1,5 @@
 {
-"total": 1167,
+"total": 1172,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -3292,6 +3292,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 2
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 2
 }
 ]
 },
@@ -3304,6 +3309,11 @@
 {
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
+"cena": 3
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
 "cena": 3
 }
 ]
@@ -3318,6 +3328,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 4
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 4
 }
 ]
 },
@@ -3330,6 +3345,11 @@
 {
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
+"cena": 8
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
 "cena": 8
 }
 ]
@@ -3344,6 +3364,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 9
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 9
 }
 ]
 },
@@ -3356,6 +3381,11 @@
 {
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
+"cena": 10
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
 "cena": 10
 }
 ]
@@ -3370,6 +3400,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 13
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 18
 }
 ]
 },
@@ -3383,6 +3418,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 15
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 20
 }
 ]
 },
@@ -3396,6 +3436,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 16
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 21
 }
 ]
 },
@@ -3409,6 +3454,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 17
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 22
 }
 ]
 },
@@ -3422,6 +3472,50 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 20
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 25
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena13_18206_1000635449.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Kakuzu adulto, capa da Akatsuki, costas abertas soltando os fios negros e as criaturas com máscaras que guardam os corações.",
+"usos": [
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena14_2699_1000635450.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Hidan, cabelo prateado penteado para trás, capa da Akatsuki aberta, rindo, segurando a foice de três lâminas.",
+"usos": [
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 14
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena16_20388_1000635452.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Might Gai adulto com o Oitavo Portão aberto: corpo coberto pela aura e vapor vermelhos, veias saltadas, olhos brancos, roupa verde, avançand",
+"usos": [
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 16
 }
 ]
 },
@@ -7987,6 +8081,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 21
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 26
 }
 ]
 },
@@ -8002,6 +8101,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 22
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 27
 }
 ]
 },
@@ -8018,6 +8122,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 23
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 28
 }
 ]
 },
@@ -8034,6 +8143,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 25
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 30
 }
 ]
 },
@@ -9657,6 +9771,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 5
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 5
 }
 ]
 },
@@ -10314,6 +10433,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 11
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 11
 }
 ]
 },
@@ -10328,6 +10452,11 @@
 {
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
+"cena": 12
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
 "cena": 12
 }
 ]
@@ -11338,6 +11467,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 1
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 1
 }
 ]
 },
@@ -11352,6 +11486,11 @@
 {
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
+"cena": 7
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
 "cena": 7
 }
 ]
@@ -11368,6 +11507,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 18
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 23
 }
 ]
 },
@@ -11383,6 +11527,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 26
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 31
 }
 ]
 },
@@ -11398,6 +11547,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 28
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 33
 }
 ]
 },
@@ -16439,6 +16593,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 6
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 6
 }
 ]
 },
@@ -16455,6 +16614,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 14
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 19
 }
 ]
 },
@@ -16470,6 +16634,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 19
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 24
 }
 ]
 },
@@ -16663,6 +16832,21 @@
 "video": "10_akatsuki-pegaria-o-naruto-crianca",
 "titulo": "E se capturassem o Naruto criança?",
 "cena": 73
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena15_57620_1000635451.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Obito"
+],
+"desc": "Obito como Tobi: máscara laranja em espiral com um buraco para um olho, cabelo preto curto, capa da Akatsuki, calmo, enquanto kunais atraves",
+"usos": [
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 15
 }
 ]
 },
@@ -17103,6 +17287,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 24
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 29
 }
 ]
 },
@@ -17118,6 +17307,11 @@
 "video": "14_e-se-toda-a-akatsuki-atacasse",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse?",
 "cena": 27
+},
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 32
 }
 ]
 },
@@ -17869,6 +18063,21 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 114
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena17_97156_1000635453.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Tsunade"
+],
+"desc": "Tsunade, marca de losango na testa, ajoelhada com as mãos no chão, a lesma gigante Katsuyu atrás dela e muitos moradores feridos em volta.",
+"usos": [
+{
+"video": "15_akatsuki-ataca-konoha-com-gai",
+"titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+"cena": 17
 }
 ]
 },
