@@ -44,6 +44,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "14:11"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "14:12"
   }
  ],
  "previewVideo": "",
@@ -309,11 +314,13 @@
    "titulo_cena": "OBITO (TOBI)",
    "efeitos": "Nome na tela: OBITO · INTOCÁVEL. Vento passando",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são o personagem, a roupa e o poder em Naruto Shippuden. Referência: época em que ele se chamava Tobi, antes da guerra. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho no estilo do anime Naruto Shippuden.\nCENA: Obito como Tobi: máscara laranja em espiral com um buraco para um olho, cabelo preto curto, capa da Akatsuki, calmo, enquanto kunais atravessam o corpo dele como se fosse fantasma. Ao fundo, a vila de Konoha sendo atacada, com o monte dos rostos dos Hokages.\nSem texto, sem sangue, sem marca d'água. Rosto no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade, a roupa e o poder batem com o original. Se não baterem, refaça.",
-   "status": "🟨 falta imagem",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "faltaOk": false,
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena15_57620_1000635451.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena15_57620_1000635451.jpg",
+   "ok": true,
+   "faltaOk": true,
    "n": 15,
    "cena": 15
   },
