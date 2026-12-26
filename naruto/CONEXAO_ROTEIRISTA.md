@@ -21,3 +21,14 @@ O Thiago não copia e cola mais os arquivos. O roteirista entrega tudo em `narut
 Só depois que o Thiago disser que está tudo pronto: `python3 naruto/roteirista/enviar.py --help`.
 
 As regras de edição continuam em LEIA_ANTES_DE_RENDERIZAR.md, REGRAS_EDICAO.md e REGRAS_SHORT_CORTE.md. A narração é o conteúdo principal; clipes do anime curtos (copyright). Ver FORMATO_LONGO.md.
+
+## Bloco de ideias (standby)
+
+Ideias de próximos vídeos vão para o Bloco de ideias do app, **só quando o Thiago pedir**:
+
+`python3 naruto/roteirista/ideia.py --canal ms --titulo "E se ...?" --texto "resumo, ordem das cenas, capa, requisitos"`
+
+- `--listar` mostra o que já está lá (para não repetir).
+- O script só acrescenta. Não editar o ramo `dados-ideias` na mão.
+- Ideia no bloco NÃO é roteiro aprovado: não entregar em `naruto/roteirista/`, não produzir e não publicar.
+- Precisa de acesso ao repositório `aupontocortes-tech/vicecitydiario` (se a sessão não tiver, adicionar).
