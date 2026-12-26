@@ -107,9 +107,9 @@
    "falta": "Silhueta de um velho com a mão sobre os olhos de um menino dormindo",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena05_33457_1000635593.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena05_16332_1000635595.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena05_33457_1000635593.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena05_16332_1000635595.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 172. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato bebê/criança muito pequena, casa simples, noite.\nCENA: Silhueta escura de um velho de cabelo longo com a mão a poucos centímetros dos olhos de um menino de cabelo vermelho dormindo. Luz azul.\nNÃO DESENHE: cirurgia, sangue, olho arrancado, rosto do velho visível\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
    "status": "imagem sua recebida",
    "ok": true
@@ -783,6 +783,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "19:20"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "19:21"
   }
  ]
 }
