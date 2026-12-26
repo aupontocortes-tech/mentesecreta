@@ -1,13 +1,486 @@
 {
- "quando": "2026-12-08T19:07:43.237246Z",
+ "quando": "2026-12-26T18:36:23.748086Z",
  "canal": "Análise Shinobi",
  "stats": {
-  "viewCount": "24107",
-  "subscriberCount": "64",
+  "viewCount": "71887",
+  "subscriberCount": "167",
   "hiddenSubscriberCount": false,
-  "videoCount": "30"
+  "videoCount": "73"
  },
  "videos": [
+  {
+   "id": "yDJWpCggFZI",
+   "titulo": "E se toda a Akatsuki atacasse a Aldeia da Folha?",
+   "publicado": "2026-12-26T17:46:21Z",
+   "duracao": "PT1M12S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 12,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "id": "E8dCuest590",
+   "titulo": "Madara batizou a Vila da Folha",
+   "publicado": "2026-12-26T00:17:27Z",
+   "duracao": "PT51S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1321,
+   "likeCount": 102,
+   "commentCount": 0
+  },
+  {
+   "id": "zL71X74lA2s",
+   "titulo": "Akatsuki inteira atrás do Naruto: dava certo?",
+   "publicado": "2026-12-25T12:17:54Z",
+   "duracao": "PT56S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1062,
+   "likeCount": 29,
+   "commentCount": 2
+  },
+  {
+   "id": "PjAhYiXjs1c",
+   "titulo": "Itachi: um caçador que não queria a presa?",
+   "publicado": "2026-12-24T23:28:21Z",
+   "duracao": "PT40S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1277,
+   "likeCount": 42,
+   "commentCount": 0
+  },
+  {
+   "id": "oSH08vs-GZk",
+   "titulo": "Erro de Sakura e Karin",
+   "publicado": "2026-12-24T15:55:06Z",
+   "duracao": "PT53S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1409,
+   "likeCount": 31,
+   "commentCount": 0
+  },
+  {
+   "id": "EktZvzwL77s",
+   "titulo": "Essa Uchiha humilharia a Sarada?",
+   "publicado": "2026-12-24T00:09:08Z",
+   "duracao": "PT48S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 2079,
+   "likeCount": 82,
+   "commentCount": 2
+  },
+  {
+   "id": "_61D3k8aPjs",
+   "titulo": "Naruto some às 3 da manhã: quem ia perceber?",
+   "publicado": "2026-12-23T17:55:00Z",
+   "duracao": "PT59S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 22,
+   "likeCount": 2,
+   "commentCount": 0
+  },
+  {
+   "id": "7kilwcU8cNg",
+   "titulo": "Pegar o Naruto era fácil. E guardar ele?",
+   "publicado": "2026-12-23T11:32:02Z",
+   "duracao": "PT52S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 548,
+   "likeCount": 17,
+   "commentCount": 2
+  },
+  {
+   "id": "CMZeIOCs6v0",
+   "titulo": "Quem segurou a Akatsuki todo esse tempo?",
+   "publicado": "2026-12-22T20:08:57Z",
+   "duracao": "PT42S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1492,
+   "likeCount": 50,
+   "commentCount": 0
+  },
+  {
+   "id": "1YAZKkqMZyY",
+   "titulo": "E se capturassem o Naruto criança?",
+   "publicado": "2026-12-22T13:00:04Z",
+   "duracao": "PT9M35S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 215,
+   "likeCount": 4,
+   "commentCount": 0
+  },
+  {
+   "id": "Bvn8JsfHIXU",
+   "titulo": "Por que Konoha virou cratera em segundos",
+   "publicado": "2026-12-22T11:45:36Z",
+   "duracao": "PT47S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1053,
+   "likeCount": 40,
+   "commentCount": 0
+  },
+  {
+   "id": "-D0sqqVXthE",
+   "titulo": "Por que o Itachi enfiou um corvo no Naruto",
+   "publicado": "2026-12-21T16:50:28Z",
+   "duracao": "PT45S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1090,
+   "likeCount": 45,
+   "commentCount": 0
+  },
+  {
+   "id": "zkFZU3UGugY",
+   "titulo": "O acordo secreto do Itachi com o Obito",
+   "publicado": "2026-12-21T11:25:41Z",
+   "duracao": "PT52S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1991,
+   "likeCount": 72,
+   "commentCount": 0
+  },
+  {
+   "id": "Zbdbyn9bPng",
+   "titulo": "O Jiraiya era o motivo da Akatsuki não atacar?",
+   "publicado": "2026-12-21T01:07:40Z",
+   "duracao": "PT45S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1037,
+   "likeCount": 43,
+   "commentCount": 0
+  },
+  {
+   "id": "cVoyuAq_PWs",
+   "titulo": "Por que o Itachi deixou o Kakashi vivo",
+   "publicado": "2026-12-20T19:56:05Z",
+   "duracao": "PT41S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1650,
+   "likeCount": 40,
+   "commentCount": 0
+  },
+  {
+   "id": "iYHHG-Wdqbw",
+   "titulo": "Por que a Akatsuki demorou anos pra pegar o Naruto",
+   "publicado": "2026-12-20T14:12:28Z",
+   "duracao": "PT57S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1149,
+   "likeCount": 44,
+   "commentCount": 0
+  },
+  {
+   "id": "czuIqq0igGM",
+   "titulo": "A Akatsuki teve o Naruto na mão… e foi embora",
+   "publicado": "2026-12-20T13:00:36Z",
+   "duracao": "PT10M3S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 388,
+   "likeCount": 3,
+   "commentCount": 2
+  },
+  {
+   "id": "MbO8itXs67k",
+   "titulo": "O investimento emocional que prendeu a Sakura",
+   "publicado": "2026-12-20T00:20:33Z",
+   "duracao": "PT43S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1051,
+   "likeCount": 20,
+   "commentCount": 1
+  },
+  {
+   "id": "5OFmy80dTgc",
+   "titulo": "Trauma explica o Sasuke, mas não desculpa",
+   "publicado": "2026-12-19T19:12:16Z",
+   "duracao": "PT46S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1356,
+   "likeCount": 48,
+   "commentCount": 0
+  },
+  {
+   "id": "BDf-3ZvHDDM",
+   "titulo": "Onde a história da Sakura vira",
+   "publicado": "2026-12-19T10:34:30Z",
+   "duracao": "PT42S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1130,
+   "likeCount": 36,
+   "commentCount": 2
+  },
+  {
+   "id": "p-fl-ZE7XUM",
+   "titulo": "Por que o Madara RIU apanhando?",
+   "publicado": "2026-12-18T16:37:59Z",
+   "duracao": "PT28S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1150,
+   "likeCount": 40,
+   "commentCount": 0
+  },
+  {
+   "id": "o36IUqjlqwc",
+   "titulo": "O obrigado que prendeu a Sakura por 10 anos",
+   "publicado": "2026-12-18T10:07:21Z",
+   "duracao": "PT33S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 253,
+   "likeCount": 7,
+   "commentCount": 0
+  },
+  {
+   "id": "o0MbggK42v4",
+   "titulo": "A rejeição que ensinou a Sakura a se esforçar por amor",
+   "publicado": "2026-12-17T17:47:30Z",
+   "duracao": "PT42S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1619,
+   "likeCount": 65,
+   "commentCount": 2
+  },
+  {
+   "id": "nljLjKk7Jg0",
+   "titulo": "Sakura amava o Sasuke?",
+   "publicado": "2026-12-17T13:00:13Z",
+   "duracao": "PT9M40S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 368,
+   "likeCount": 15,
+   "commentCount": 2
+  },
+  {
+   "id": "u_md8fkPMek",
+   "titulo": "Mais um Uzumaki com pressa de morrer?",
+   "publicado": "2026-12-17T10:50:21Z",
+   "duracao": "PT33S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1292,
+   "likeCount": 38,
+   "commentCount": 0
+  },
+  {
+   "id": "9dGotRUdeJA",
+   "titulo": "Por que \"irritante\" marcou tanto a Sakura",
+   "publicado": "2026-12-16T22:30:09Z",
+   "duracao": "PT46S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1292,
+   "likeCount": 49,
+   "commentCount": 3
+  },
+  {
+   "id": "FzO_bAD_RK0",
+   "titulo": "Hashirama, você ia gostar desse garoto",
+   "publicado": "2026-12-16T17:14:50Z",
+   "duracao": "PT22S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1245,
+   "likeCount": 24,
+   "commentCount": 0
+  },
+  {
+   "id": "uLlBcwjLUUk",
+   "titulo": "Ninguém vê o Limbo… menos o Boruto",
+   "publicado": "2026-12-16T11:09:15Z",
+   "duracao": "PT37S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1054,
+   "likeCount": 29,
+   "commentCount": 0
+  },
+  {
+   "id": "7QKhUjrJlnM",
+   "titulo": "O Rasengan que usa a ROTAÇÃO DO PLANETA",
+   "publicado": "2026-12-15T17:56:54Z",
+   "duracao": "PT29S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1070,
+   "likeCount": 45,
+   "commentCount": 0
+  },
+  {
+   "id": "qZaWtA1PzNY",
+   "titulo": "MADARA VS BORUTO! 🔥",
+   "publicado": "2026-12-15T13:00:31Z",
+   "duracao": "PT4M52S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 49,
+   "likeCount": 0,
+   "commentCount": 0
+  },
+  {
+   "id": "s2jp8Warvrg",
+   "titulo": "O Madara sorriu quando apanhou do Boruto",
+   "publicado": "2026-12-15T12:12:51Z",
+   "duracao": "PT37S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1238,
+   "likeCount": 40,
+   "commentCount": 0
+  },
+  {
+   "id": "gR9Qc9Ol9dM",
+   "titulo": "Por que o Minato não usou OUTRO bebê? 🤔",
+   "publicado": "2026-12-15T01:27:51Z",
+   "duracao": "PT28S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1023,
+   "likeCount": 38,
+   "commentCount": 1
+  },
+  {
+   "id": "dkeWPMhbB28",
+   "titulo": "A Kushina pediu pra MORRER com a raposa",
+   "publicado": "2026-12-14T13:18:26Z",
+   "duracao": "PT44S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1033,
+   "likeCount": 30,
+   "commentCount": 0
+  },
+  {
+   "id": "qdCtAX2s8PY",
+   "titulo": "O que os pais do Naruto deixaram DENTRO do selo",
+   "publicado": "2026-12-13T16:39:17Z",
+   "duracao": "PT1M",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1100,
+   "likeCount": 39,
+   "commentCount": 0
+  },
+  {
+   "id": "pAq--jSr_a8",
+   "titulo": "O plano do Momoshiki pro Boruto 😳",
+   "publicado": "2026-12-13T16:16:20Z",
+   "duracao": "PT1M4S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 910,
+   "likeCount": 30,
+   "commentCount": 2
+  },
+  {
+   "id": "NvF3W2zXquw",
+   "titulo": "O Pain trouxe Konoha de volta à VIDA",
+   "publicado": "2026-12-12T13:42:44Z",
+   "duracao": "PT42S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1051,
+   "likeCount": 53,
+   "commentCount": 0
+  },
+  {
+   "id": "XsWUkZOhTdE",
+   "titulo": "O Kawaki tinha RAZÃO? 🤔",
+   "publicado": "2026-12-11T20:08:04Z",
+   "duracao": "PT53S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1013,
+   "likeCount": 31,
+   "commentCount": 0
+  },
+  {
+   "id": "_J6sfk24Zt8",
+   "titulo": "O Pain lutou contra o herói que ele mesmo INSPIROU",
+   "publicado": "2026-12-11T17:21:51Z",
+   "duracao": "PT54S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1134,
+   "likeCount": 55,
+   "commentCount": 0
+  },
+  {
+   "id": "ZDVZDHbLfHE",
+   "titulo": "A Hinata entrou na frente do Pain pra salvar o Naruto",
+   "publicado": "2026-12-11T09:02:17Z",
+   "duracao": "PT51S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1241,
+   "likeCount": 53,
+   "commentCount": 0
+  },
+  {
+   "id": "o0KIV2oyW8o",
+   "titulo": "Como o Kakashi MORREU contra o Pain",
+   "publicado": "2026-12-10T15:45:04Z",
+   "duracao": "PT43S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1010,
+   "likeCount": 56,
+   "commentCount": 0
+  },
+  {
+   "id": "wlZ3nXTc9JU",
+   "titulo": "O Jiraiya nunca dominou o Modo Sábio. O Naruto SIM",
+   "publicado": "2026-12-10T11:13:55Z",
+   "duracao": "PT50S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1312,
+   "likeCount": 81,
+   "commentCount": 0
+  },
+  {
+   "id": "_o3viDDZn4c",
+   "titulo": "De onde veio o NOME do Naruto?",
+   "publicado": "2026-12-09T19:01:35Z",
+   "duracao": "PT36S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 1064,
+   "likeCount": 41,
+   "commentCount": 0
+  },
+  {
+   "id": "uVXnukdfbAI",
+   "titulo": "O código que o Jiraiya deixou antes de morrer",
+   "publicado": "2026-12-09T10:20:12Z",
+   "duracao": "PT43S",
+   "status": "public",
+   "publishAt": "",
+   "viewCount": 638,
+   "likeCount": 44,
+   "commentCount": 0
+  },
   {
    "id": "qIjXDKXrE5I",
    "titulo": "Os últimos segundos do Jiraiya no fundo do lago",
@@ -15,8 +488,8 @@
    "duracao": "PT41S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 100,
-   "likeCount": 11,
+   "viewCount": 1265,
+   "likeCount": 95,
    "commentCount": 0
   },
   {
@@ -26,19 +499,19 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 231,
-   "likeCount": 21,
-   "commentCount": 0
+   "viewCount": 1082,
+   "likeCount": 70,
+   "commentCount": 1
   },
   {
    "id": "P3YZnUu_mKg",
-   "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
+   "titulo": "Jiraiya perdeu, mas venceu o Pain",
    "publicado": "2026-12-08T08:27:29Z",
    "duracao": "PT14M6S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 17,
-   "likeCount": 0,
+   "viewCount": 382,
+   "likeCount": 3,
    "commentCount": 0
   },
   {
@@ -48,8 +521,8 @@
    "duracao": "PT58S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 157,
-   "likeCount": 3,
+   "viewCount": 341,
+   "likeCount": 11,
    "commentCount": 0
   },
   {
@@ -59,8 +532,8 @@
    "duracao": "PT41S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 246,
-   "likeCount": 14,
+   "viewCount": 418,
+   "likeCount": 24,
    "commentCount": 0
   },
   {
@@ -70,8 +543,8 @@
    "duracao": "PT1M10S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1048,
-   "likeCount": 36,
+   "viewCount": 1173,
+   "likeCount": 47,
    "commentCount": 0
   },
   {
@@ -81,8 +554,8 @@
    "duracao": "PT59S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 942,
-   "likeCount": 27,
+   "viewCount": 986,
+   "likeCount": 29,
    "commentCount": 0
   },
   {
@@ -92,9 +565,9 @@
    "duracao": "PT6M27S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 49,
-   "likeCount": 0,
-   "commentCount": 0
+   "viewCount": 246,
+   "likeCount": 5,
+   "commentCount": 2
   },
   {
    "id": "BKoB7csquzc",
@@ -103,8 +576,8 @@
    "duracao": "PT47S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1244,
-   "likeCount": 5,
+   "viewCount": 1264,
+   "likeCount": 6,
    "commentCount": 0
   },
   {
@@ -114,8 +587,8 @@
    "duracao": "PT1M7S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1260,
-   "likeCount": 40,
+   "viewCount": 1308,
+   "likeCount": 42,
    "commentCount": 0
   },
   {
@@ -125,8 +598,8 @@
    "duracao": "PT50S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1210,
-   "likeCount": 30,
+   "viewCount": 1215,
+   "likeCount": 31,
    "commentCount": 0
   },
   {
@@ -136,8 +609,8 @@
    "duracao": "PT1M4S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1248,
-   "likeCount": 23,
+   "viewCount": 1288,
+   "likeCount": 28,
    "commentCount": 1
   },
   {
@@ -147,7 +620,7 @@
    "duracao": "PT46S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1435,
+   "viewCount": 1448,
    "likeCount": 53,
    "commentCount": 0
   },
@@ -158,7 +631,7 @@
    "duracao": "PT38S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1288,
+   "viewCount": 1297,
    "likeCount": 43,
    "commentCount": 0
   },
@@ -169,8 +642,8 @@
    "duracao": "PT50S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1251,
-   "likeCount": 45,
+   "viewCount": 1258,
+   "likeCount": 46,
    "commentCount": 0
   },
   {
@@ -180,8 +653,8 @@
    "duracao": "PT47S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1246,
-   "likeCount": 43,
+   "viewCount": 1258,
+   "likeCount": 44,
    "commentCount": 0
   },
   {
@@ -191,8 +664,8 @@
    "duracao": "PT1M2S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1369,
-   "likeCount": 57,
+   "viewCount": 1415,
+   "likeCount": 61,
    "commentCount": 2
   },
   {
@@ -202,8 +675,8 @@
    "duracao": "PT7M42S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 256,
-   "likeCount": 5,
+   "viewCount": 559,
+   "likeCount": 12,
    "commentCount": 0
   },
   {
@@ -213,7 +686,7 @@
    "duracao": "PT58S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1290,
+   "viewCount": 1293,
    "likeCount": 50,
    "commentCount": 0
   },
@@ -224,8 +697,8 @@
    "duracao": "PT50S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1497,
-   "likeCount": 44,
+   "viewCount": 1527,
+   "likeCount": 45,
    "commentCount": 1
   },
   {
@@ -235,7 +708,7 @@
    "duracao": "PT55S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1206,
+   "viewCount": 1214,
    "likeCount": 37,
    "commentCount": 0
   },
@@ -246,7 +719,7 @@
    "duracao": "PT55S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1162,
+   "viewCount": 1164,
    "likeCount": 46,
    "commentCount": 0
   },
@@ -257,7 +730,7 @@
    "duracao": "PT1M1S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 969,
+   "viewCount": 970,
    "likeCount": 30,
    "commentCount": 0
   },
@@ -268,8 +741,8 @@
    "duracao": "PT7M18S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 218,
-   "likeCount": 5,
+   "viewCount": 285,
+   "likeCount": 8,
    "commentCount": 0
   },
   {
@@ -279,7 +752,7 @@
    "duracao": "PT1M7S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1138,
+   "viewCount": 1158,
    "likeCount": 46,
    "commentCount": 1
   },
@@ -290,7 +763,7 @@
    "duracao": "PT48S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 130,
+   "viewCount": 131,
    "likeCount": 2,
    "commentCount": 0
   },
@@ -301,7 +774,7 @@
    "duracao": "PT55S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 336,
+   "viewCount": 338,
    "likeCount": 8,
    "commentCount": 0
   },
@@ -312,7 +785,7 @@
    "duracao": "PT58S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1226,
+   "viewCount": 1227,
    "likeCount": 36,
    "commentCount": 2
   },
@@ -323,8 +796,8 @@
    "duracao": "PT54S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 1177,
-   "likeCount": 38,
+   "viewCount": 1187,
+   "likeCount": 39,
    "commentCount": 0
   },
   {
@@ -334,10 +807,526 @@
    "duracao": "PT6M36S",
    "status": "public",
    "publishAt": "",
-   "viewCount": 118,
+   "viewCount": 131,
    "likeCount": 0,
    "commentCount": 0
   }
  ],
- "analytics_erro": "<HttpError 403 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-08&metrics=views%2CestimatedMinutesWatched%2CaverageViewDuration%2CaverageViewPercentage%2CsubscribersGained%2Clikes&dimensions=video&sort=-views&maxResults=50"
+ "analytics": {
+  "colunas": [
+   "video",
+   "views",
+   "estimatedMinutesWatched",
+   "averageViewDuration",
+   "averageViewPercentage",
+   "subscribersGained",
+   "likes"
+  ],
+  "linhas": [
+   [
+    "zkFZU3UGugY",
+    1928,
+    559,
+    29,
+    55.779999999999994,
+    2,
+    71
+   ],
+   [
+    "cVoyuAq_PWs",
+    1610,
+    385,
+    28,
+    69.77,
+    0,
+    40
+   ],
+   [
+    "o0MbggK42v4",
+    1610,
+    501,
+    29,
+    71.18,
+    7,
+    65
+   ],
+   [
+    "mBA8KANcrB8",
+    1526,
+    364,
+    24,
+    48.8,
+    6,
+    45
+   ],
+   [
+    "rt6pjyS2q_4",
+    1448,
+    304,
+    22,
+    48.66,
+    3,
+    53
+   ],
+   [
+    "WwsBhGx94YE",
+    1415,
+    476,
+    32,
+    52.96999999999999,
+    1,
+    61
+   ],
+   [
+    "CMZeIOCs6v0",
+    1377,
+    365,
+    26,
+    63.24000000000001,
+    4,
+    48
+   ],
+   [
+    "5OFmy80dTgc",
+    1355,
+    413,
+    28,
+    62.25999999999999,
+    1,
+    48
+   ],
+   [
+    "wlZ3nXTc9JU",
+    1312,
+    550,
+    39,
+    78.41,
+    6,
+    81
+   ],
+   [
+    "Q7wZf5KNyY8",
+    1308,
+    295,
+    24,
+    36.01,
+    10,
+    42
+   ],
+   [
+    "irw13lh10bA",
+    1297,
+    217,
+    20,
+    53.18000000000001,
+    4,
+    43
+   ],
+   [
+    "hKnXCRURxl0",
+    1293,
+    365,
+    31,
+    53.56999999999999,
+    4,
+    50
+   ],
+   [
+    "9dGotRUdeJA",
+    1291,
+    358,
+    25,
+    54.620000000000005,
+    2,
+    49
+   ],
+   [
+    "u_md8fkPMek",
+    1289,
+    371,
+    31,
+    96.16,
+    2,
+    38
+   ],
+   [
+    "OsvnRzisnBw",
+    1288,
+    338,
+    25,
+    40.44,
+    0,
+    28
+   ],
+   [
+    "BKoB7csquzc",
+    1264,
+    119,
+    14,
+    30.659999999999997,
+    0,
+    6
+   ],
+   [
+    "qIjXDKXrE5I",
+    1263,
+    427,
+    31,
+    76.19,
+    4,
+    95
+   ],
+   [
+    "1hJhoVoMq8I",
+    1258,
+    292,
+    28,
+    61.14000000000001,
+    3,
+    44
+   ],
+   [
+    "zc1wgq_vcQg",
+    1258,
+    195,
+    19,
+    39.88,
+    2,
+    46
+   ],
+   [
+    "EktZvzwL77s",
+    1251,
+    349,
+    27,
+    57.18,
+    4,
+    44
+   ],
+   [
+    "FzO_bAD_RK0",
+    1245,
+    199,
+    19,
+    88.81,
+    1,
+    24
+   ],
+   [
+    "ZDVZDHbLfHE",
+    1241,
+    297,
+    22,
+    44.8,
+    7,
+    53
+   ],
+   [
+    "s2jp8Warvrg",
+    1238,
+    306,
+    24,
+    66.42,
+    1,
+    40
+   ],
+   [
+    "TqCeK0do908",
+    1227,
+    285,
+    24,
+    42.44,
+    3,
+    36
+   ],
+   [
+    "YwkJ41hOE3w",
+    1215,
+    302,
+    28,
+    57.84,
+    2,
+    31
+   ],
+   [
+    "upE-YGLzkk4",
+    1214,
+    266,
+    23,
+    42.73,
+    3,
+    37
+   ],
+   [
+    "WXYi9EI2Qfk",
+    1186,
+    333,
+    29,
+    55.3,
+    0,
+    39
+   ],
+   [
+    "aWPB0SP2O1o",
+    1166,
+    394,
+    32,
+    46.58,
+    4,
+    47
+   ],
+   [
+    "6T1OENkIAFk",
+    1164,
+    368,
+    38,
+    70.91,
+    3,
+    46
+   ],
+   [
+    "Pg1rvGu1pNU",
+    1156,
+    467,
+    44,
+    65.74,
+    4,
+    45
+   ],
+   [
+    "iYHHG-Wdqbw",
+    1148,
+    332,
+    28,
+    49.77,
+    2,
+    43
+   ],
+   [
+    "p-fl-ZE7XUM",
+    1145,
+    214,
+    21,
+    77.5,
+    0,
+    40
+   ],
+   [
+    "_J6sfk24Zt8",
+    1134,
+    327,
+    27,
+    50.36000000000001,
+    11,
+    55
+   ],
+   [
+    "BDf-3ZvHDDM",
+    1130,
+    313,
+    24,
+    58.879999999999995,
+    1,
+    36
+   ],
+   [
+    "qdCtAX2s8PY",
+    1100,
+    251,
+    23,
+    38.66,
+    6,
+    40
+   ],
+   [
+    "iVnPKgm3hqI",
+    1080,
+    304,
+    24,
+    64.05,
+    3,
+    69
+   ],
+   [
+    "-D0sqqVXthE",
+    1071,
+    657,
+    52,
+    116.35,
+    2,
+    45
+   ],
+   [
+    "7QKhUjrJlnM",
+    1067,
+    215,
+    23,
+    81.32,
+    6,
+    45
+   ],
+   [
+    "_o3viDDZn4c",
+    1064,
+    221,
+    23,
+    64.97,
+    0,
+    41
+   ],
+   [
+    "uLlBcwjLUUk",
+    1052,
+    165,
+    19,
+    53.290000000000006,
+    3,
+    29
+   ],
+   [
+    "MbO8itXs67k",
+    1051,
+    242,
+    21,
+    50.34,
+    0,
+    20
+   ],
+   [
+    "NvF3W2zXquw",
+    1051,
+    269,
+    25,
+    60.78,
+    4,
+    53
+   ],
+   [
+    "dkeWPMhbB28",
+    1033,
+    189,
+    17,
+    39.69,
+    3,
+    30
+   ],
+   [
+    "Zbdbyn9bPng",
+    1026,
+    302,
+    33,
+    74.17,
+    4,
+    41
+   ],
+   [
+    "gR9Qc9Ol9dM",
+    1023,
+    192,
+    16,
+    59.89,
+    4,
+    39
+   ],
+   [
+    "Bvn8JsfHIXU",
+    1022,
+    333,
+    37,
+    79.46,
+    0,
+    39
+   ],
+   [
+    "XsWUkZOhTdE",
+    1013,
+    198,
+    23,
+    44.16,
+    1,
+    31
+   ],
+   [
+    "o0KIV2oyW8o",
+    1009,
+    295,
+    28,
+    66.45,
+    2,
+    56
+   ],
+   [
+    "4qfkWZBOX-4",
+    986,
+    212,
+    29,
+    49.57,
+    3,
+    29
+   ],
+   [
+    "RGBDl5j1BHs",
+    970,
+    162,
+    19,
+    31.47,
+    5,
+    30
+   ]
+  ]
+ },
+ "trafego": [
+  [
+   "SHORTS",
+   61860
+  ],
+  [
+   "YT_SEARCH",
+   3477
+  ],
+  [
+   "SUBSCRIBER",
+   1639
+  ],
+  [
+   "RELATED_VIDEO",
+   983
+  ],
+  [
+   "YT_CHANNEL",
+   911
+  ],
+  [
+   "YT_OTHER_PAGE",
+   301
+  ],
+  [
+   "SHORTS_CONTENT_LINKS",
+   36
+  ],
+  [
+   "NOTIFICATION",
+   20
+  ],
+  [
+   "NO_LINK_OTHER",
+   17
+  ],
+  [
+   "HASHTAGS",
+   14
+  ],
+  [
+   "EXT_URL",
+   13
+  ],
+  [
+   "PLAYLIST",
+   12
+  ],
+  [
+   "SOUND_PAGE",
+   1
+  ]
+ ]
 }
