@@ -66,15 +66,13 @@
    "midia": "O mesmo olho, bem mais perto",
    "titulo_cena": "CENA 3 · NEM ERAM DELE",
    "efeitos": "Zoom mais fechado, brilho roxo forte",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_wiki.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_wiki.jpg",
-   "prompt": "",
-   "status": "imagem achada na wiki, confira",
-   "ok": true
+   "falta": "O mesmo olho, bem mais perto",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Close extremo de UM olho Rinnegan roxo num rosto MUITO VELHO, com rugas fundas e uma mecha de cabelo BRANCO caindo na frente, no escuro de uma caverna (é o Madara idoso, o verdadeiro dono dos olhos). Sem cabelo vermelho, sem boca.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 4,
@@ -161,15 +159,13 @@
    "midia": "Madara idoso sentado, olhar parado",
    "titulo_cena": "CENA 8 · NÃO DÁ PRESENTE",
    "efeitos": "Destaque: NÃO DÁ PRESENTE",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_98031_1000635597.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_98031_1000635597.jpg",
-   "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 345. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Madara Uchiha MUITO VELHO, fim da vida, escondido numa caverna escura: cabelo BRANCO longo, rosto enrugado, magro, ligado pelas costas à estátua Gedo por cabos. Muitas décadas antes do ataque a Konoha.\nCENA: Madara velho sentado num trono de pedra, olhando fixo para a frente, foice encostada ao lado.\nNÃO DESENHE: Madara jovem, cabelo preto, armadura vermelha, nem a forma dos Seis Caminhos\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem sua recebida",
-   "ok": true
+   "falta": "Madara idoso sentado, olhar parado",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Madara muito velho visto de COSTAS, sentado num trono de pedra, só o cabelo branco longo e o ombro, a mão segurando uma foice ao lado. Caverna escura, uma luz verde à frente dele. NÃO mostre o rosto.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 9,
@@ -218,15 +214,13 @@
    "midia": "Nagato jovem com o Rinnegan à mostra",
    "titulo_cena": "CENA 11 · UM DIA...",
    "efeitos": "Destaque: UM DIA...",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_258.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_258.jpg",
-   "prompt": "",
-   "status": "imagem já no app (vídeo antigo)",
-   "ok": true
+   "falta": "Nagato jovem com o Rinnegan à mostra",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Reflexo numa poça de água em Amegakure: o rosto de Nagato adolescente aparece espelhado e ondulado, com um olho Rinnegan, gotas de chuva fazendo círculos na água. Visto de cima. Só o reflexo, sem a pessoa.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 12,
@@ -294,15 +288,13 @@
    "midia": "Nagato e o símbolo Uzumaki",
    "titulo_cena": "CENA 15 · É UZUMAKI!",
    "efeitos": "Destaque: É UZUMAKI!",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_267.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_267.jpg",
-   "prompt": "",
-   "status": "imagem já no app (vídeo antigo)",
-   "ok": true
+   "falta": "Nagato e o símbolo Uzumaki",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Ruínas da Vila Oculta do Redemoinho (clã Uzumaki): portão quebrado com o grande símbolo do redemoinho, mar ao fundo, céu do entardecer. Um menino de cabelo vermelho bem pequeno, visto de COSTAS, olhando. Plano aberto.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 16,
@@ -332,15 +324,13 @@
    "midia": "Close no cabelo vermelho",
    "titulo_cena": "CENA 17 · CABELO VERMELHO",
    "efeitos": "Destaque: CABELO VERMELHO",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_256.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_256.jpg",
-   "prompt": "",
-   "status": "imagem já no app (vídeo antigo)",
-   "ok": true
+   "falta": "Close no cabelo vermelho",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Close só dos fios de cabelo VERMELHO vivo de Nagato balançando ao vento e cobrindo o quadro, gotas de chuva nos fios. NÃO mostre olhos, boca nem rosto.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 18,
@@ -372,14 +362,12 @@
    "titulo_cena": "CENA 19 · CHAKRA E VITALIDADE",
    "efeitos": "Destaque: CHAKRA E VITALIDADE",
    "falta": "Aura de chakra em volta de Nagato",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_36136_1000635629.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_36136_1000635629.jpg",
-   "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: Aura de chakra azul e roxa subindo em espiral em volta de Nagato.\nNÃO DESENHE: Nagato adulto magro\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.\nVARIAÇÃO: esta imagem tem que ser diferente das anteriores; NÃO repita o rosto de frente olhando para a tela com cara de preocupado. Se o texto acima pedir outro enquadramento, vale este:\nÂNGULO: corpo INTEIRO visto de baixo para cima. Nagato de olhos FECHADOS, cabeça erguida, braços abertos. NÃO faça close do rosto.\n\nVÍDEO (opcional, 3 segundos, vertical 9:16, sem som): use a imagem criada acima como primeiro quadro. Movimento: A aura de chakra azul e roxa sobe em espiral em volta do Nagato, cabelo balançando. Câmera se aproxima devagar.",
-   "status": "imagem sua recebida",
-   "ok": true
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Close SÓ das duas mãos abertas de um adolescente (mangas escuras), com chakra azul e roxo girando em espiral entre as palmas. Fundo escuro. NÃO mostre rosto.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 20,
@@ -391,14 +379,12 @@
    "titulo_cena": "CENA 20 · O CORPO CERTO",
    "efeitos": "Destaque: O CORPO CERTO",
    "falta": "Olhos de Nagato acendendo",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_78900_1000635630.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_78900_1000635630.jpg",
-   "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: Close no rosto, o cabelo abrindo e os dois olhos Rinnegan brilhando.\nNÃO DESENHE: olho vermelho\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.\nVARIAÇÃO: esta imagem tem que ser diferente das anteriores; NÃO repita o rosto de frente olhando para a tela com cara de preocupado. Se o texto acima pedir outro enquadramento, vale este:\nÂNGULO: close extremo SÓ dos dois olhos, de frente, sem boca e sem pescoço. Expressão de susto, olhos arregalados.\n\nVÍDEO (opcional, 3 segundos, vertical 9:16, sem som): use a imagem criada acima como primeiro quadro. Movimento: O cabelo se abre com o vento e os dois olhos Rinnegan acendem em roxo. Zoom lento no rosto.",
-   "status": "imagem sua recebida",
-   "ok": true
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Tarja horizontal fechada SÓ nos dois olhos Rinnegan roxos, arregalados e brilhando, preenchendo o meio do quadro, com preto em cima e embaixo. Sem cabelo na frente, sem boca, sem pescoço, sem roupa.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 21,
@@ -597,15 +583,13 @@
    "midia": "Nagato junta as mãos, Konan tenta impedir",
    "titulo_cena": "CENA 31 · A TÉCNICA",
    "efeitos": "Destaque: A TÉCNICA",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena30_wiki.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena30_wiki.jpg",
-   "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 174. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADULTO, depois de anos preso à estátua: muito magro, pele pálida, cabelo vermelho, Rinnegan, hastes pretas nas costas, preso a uma máquina de metal numa torre de Amegakure.\nCENA: Nagato juntando as mãos num selo, Konan adulta (capa da Akatsuki) com a mão estendida tentando impedir.\nNÃO DESENHE: Yahiko vivo\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.\nVARIAÇÃO: esta imagem tem que ser diferente das anteriores; NÃO repita o rosto de frente olhando para a tela com cara de preocupado. Se o texto acima pedir outro enquadramento, vale este:\nÂNGULO: Nagato totalmente de LADO (perfil), olhos semicerrados, expressão serena, leve sorriso, mãos juntas. Ninguém olha para a câmera.",
-   "status": "imagem achada na wiki, confira",
-   "ok": true
+   "falta": "Nagato junta as mãos, Konan tenta impedir",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "Estilo do anime Naruto Shippuden. Close SÓ das mãos magras de Nagato adulto formando um selo ninja, e a mão de uma mulher (Konan, manga preta com nuvem) segurando o pulso dele para impedir. Sala escura da torre. NÃO mostre rostos.",
+   "status": "falta sua imagem",
+   "ok": false
   },
   {
    "n": 32,
