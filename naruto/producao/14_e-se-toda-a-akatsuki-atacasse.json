@@ -115,6 +115,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "11:17"
+  },
+  {
+   "txt": "Imagem da cena 10 recebida",
+   "ok": true,
+   "hora": "11:19"
   }
  ],
  "previewVideo": "",
@@ -299,13 +304,16 @@
    "tipo": "imagem",
    "midia": "As cem marionetes de capa vermelha no ar (puxar o vermelho pro roxo)",
    "falta": "As cem marionetes de capa vermelha no ar (puxar o vermelho pro roxo)",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena10_64507_1000635366.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena10_64507_1000635366.jpg",
    "titulo_cena": "CEM MARIONETES",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 26. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Sasori (cabelo vermelho curto, rosto jovem) controlando cerca de cem marionetes no ar, com capas em tom ROXO, sobre a Vila da Folha.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: CEM MARIONETES. Corte seco"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: CEM MARIONETES. Corte seco",
+   "ok": true
   },
   {
    "n": 11,
