@@ -54,6 +54,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "14:13"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "14:14"
   }
  ],
  "previewVideo": "",
@@ -355,11 +360,13 @@
    "titulo_cena": "TSUNADE CURANDO",
    "efeitos": "Destaque: CURA QUEM PODE. Piano baixo",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são o personagem, a roupa e o poder em Naruto Shippuden. Referência: invasão do Pain, episódios 157 a 162. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho no estilo do anime Naruto Shippuden.\nCENA: Tsunade, marca de losango na testa, ajoelhada com as mãos no chão, a lesma gigante Katsuyu atrás dela e muitos moradores feridos em volta. Ao fundo, a vila de Konoha sendo atacada, com o monte dos rostos dos Hokages.\nSem texto, sem sangue, sem marca d'água. Rosto no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade, a roupa e o poder batem com o original. Se não baterem, refaça.",
-   "status": "🟨 falta imagem",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "faltaOk": false,
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena17_97156_1000635453.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena17_97156_1000635453.jpg",
+   "ok": true,
+   "faltaOk": true,
    "n": 17,
    "cena": 17
   },
