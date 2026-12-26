@@ -32,3 +32,7 @@ Ideias de próximos vídeos vão para o Bloco de ideias do app, **só quando o T
 - O script só acrescenta. Não editar o ramo `dados-ideias` na mão.
 - Ideia no bloco NÃO é roteiro aprovado: não entregar em `naruto/roteirista/`, não produzir e não publicar.
 - Precisa de acesso ao repositório `aupontocortes-tech/vicecitydiario` (se a sessão não tiver, adicionar).
+
+## REGRA: procurar furos ANTES de produzir (pedido do Thiago, 26/12/2026)
+
+Todo roteiro (dele ou do roteirista), antes de gerar imagem, voz ou vídeo: conferir contra a história do anime e a lógica da própria narração, e mostrar os furos ao Thiago. Ver em especial: quem está vivo ou morto na época; quem está em Konoha e quem ficou de fora (e por quê); poderes e fraquezas; quem venceu quem de verdade; personagem forte ignorado; final que contradiz o começo. Só produzir depois da resposta dele.
