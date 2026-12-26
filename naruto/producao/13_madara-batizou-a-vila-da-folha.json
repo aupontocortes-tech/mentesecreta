@@ -523,8 +523,8 @@
    "status": "opcional"
   }
  ],
- "etapa": "mídias",
- "aguardando": "Thiago colocar os trechos dos episódios no app",
+ "etapa": "pronto",
+ "aguardando": false,
  "aprovado": false,
  "pendencias": [],
  "frames": [],
