@@ -165,6 +165,11 @@
    "txt": "Imagem da cena 25 recebida",
    "ok": true,
    "hora": "11:37"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "11:38"
   }
  ],
  "previewVideo": "",
@@ -647,13 +652,14 @@
    "falta": "",
    "faltaOk": false,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena26.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena26_33472_1000635389.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena26.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena26_33472_1000635389.jpg",
    "titulo_cena": "PERDE A VILA",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 162. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: A cratera vazia da Vila da Folha, só poeira, ninguém.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: PERDE A VILA. A trilha some nas reticências"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: PERDE A VILA. A trilha some nas reticências",
+   "ok": true
   },
   {
    "n": 27,
