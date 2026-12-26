@@ -391,12 +391,14 @@
    "titulo_cena": "CENA 20 · O CORPO CERTO",
    "efeitos": "Destaque: O CORPO CERTO",
    "falta": "Olhos de Nagato acendendo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_78900_1000635630.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_78900_1000635630.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: Close no rosto, o cabelo abrindo e os dois olhos Rinnegan brilhando.\nNÃO DESENHE: olho vermelho\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.\n\nVÍDEO (opcional, 3 segundos, vertical 9:16, sem som): use a imagem criada acima como primeiro quadro. Movimento: O cabelo se abre com o vento e os dois olhos Rinnegan acendem em roxo. Zoom lento no rosto.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 21,
@@ -827,6 +829,11 @@
    "txt": "Imagem da cena 19 recebida",
    "ok": true,
    "hora": "19:35"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "19:36"
   }
  ]
 }
