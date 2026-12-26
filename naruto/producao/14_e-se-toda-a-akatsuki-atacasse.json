@@ -160,6 +160,11 @@
    "txt": "Imagem da cena 23 recebida",
    "ok": true,
    "hora": "11:31"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "11:37"
   }
  ],
  "previewVideo": "",
@@ -621,13 +626,16 @@
    "tipo": "imagem",
    "midia": "Bando de corvos de Itachi cobre a tela. Quando abre, os dois sumiram",
    "falta": "Bando de corvos de Itachi cobre a tela. Quando abre, os dois sumiram",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena25_46250_1000635388.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena25_46250_1000635388.jpg",
    "titulo_cena": "TIRAR NARUTO DALI",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 136 ou 137 (corvos) + arte própria. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Um bando de corvos pretos do Itachi cobrindo a tela inteira, com as silhuetas de Itachi e Naruto sumindo no meio deles.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: TIRAR NARUTO DALI. [WHOOSH] junto com os corvos"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: TIRAR NARUTO DALI. [WHOOSH] junto com os corvos",
+   "ok": true
   },
   {
    "n": 26,
