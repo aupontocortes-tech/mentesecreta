@@ -180,6 +180,11 @@
    "txt": "Imagem excluída da cena 25",
    "ok": true,
    "hora": "12:34"
+  },
+  {
+   "txt": "Você aprovou 6 imagens · restam 2 cenas para enviar ou trocar",
+   "ok": true,
+   "hora": "12:35"
   }
  ],
  "previewVideo": "",
@@ -390,8 +395,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena11.jpg",
    "titulo_cena": "KAKASHI CAIU",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 159. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Kakashi (cabelo prateado, máscara, colete verde, Sharingan no olho esquerdo), ferido e exausto, diante do Pain entre os escombros. Sem sangue.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: KAKASHI CAIU. A trilha some nas reticências"
+   "status": "aprovada por você",
+   "efeitos": "Destaque: KAKASHI CAIU. A trilha some nas reticências",
+   "ok": true
   },
   {
    "n": 12,
@@ -446,8 +452,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena14.jpg",
    "titulo_cena": "O SAPO MENSAGEIRO",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 158. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Tsunade (Quinta Hokage, loira, losango roxo na testa) dando uma ordem, com um pequeno sapo mensageiro (Kosuke) na frente dela.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: O SAPO MENSAGEIRO. Corte seco, o [RISER] continua"
+   "status": "aprovada por você",
+   "efeitos": "Destaque: O SAPO MENSAGEIRO. Corte seco, o [RISER] continua",
+   "ok": true
   },
   {
    "n": 15,
@@ -483,8 +490,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena16.jpg",
    "titulo_cena": "FOI DANZO!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 158. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Close no rosto de Danzo (homem velho, bandagens na cabeça cobrindo o olho direito, cicatriz em X no queixo).\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: FOI DANZO!. Batida grave. **Fecha o loop 2**"
+   "status": "aprovada por você",
+   "efeitos": "Destaque: FOI DANZO!. Batida grave. **Fecha o loop 2**",
+   "ok": true
   },
   {
    "n": 17,
@@ -539,8 +547,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg",
    "titulo_cena": "SÓ O BURACO",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio fim do 162 ou começo do 163. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Naruto em Modo Sábio, com a capa longa em tom LARANJA, em cima de um sapo gigante, no meio da cratera.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: SÓ O BURACO. [ZOOM] lento abrindo"
+   "status": "aprovada por você",
+   "efeitos": "Destaque: SÓ O BURACO. [ZOOM] lento abrindo",
+   "ok": true
   },
   {
    "n": 20,
@@ -576,8 +585,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena21.jpg",
    "titulo_cena": "ITACHI!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio arte própria + 136 ou 137. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Close do rosto de Itachi (cabelo preto preso, linhas no rosto, protetor da Folha riscado, capa preta da Akatsuki com nuvens), sério, iluminado por uma luz no meio de silhuetas escuras.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: ITACHI!. Uma nota só de piano. **Vira a conta**"
+   "status": "aprovada por você",
+   "efeitos": "Destaque: ITACHI!. Uma nota só de piano. **Vira a conta**",
+   "ok": true
   },
   {
    "n": 22,
@@ -687,8 +697,9 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena27.jpg",
    "titulo_cena": "PERDE NARUTO",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 162 ou 163. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Close extremo no olho do Pain (roxo com anéis, Rinnegan), parado diante da cratera vazia.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "imagem do nosso acervo (confira)",
-   "efeitos": "Destaque: PERDE NARUTO. Batida seca. Corte seco pra cena 1, sem fade (loop)"
+   "status": "aprovada por você",
+   "efeitos": "Destaque: PERDE NARUTO. Batida seca. Corte seco pra cena 1, sem fade (loop)",
+   "ok": true
   },
   {
    "n": 28,
