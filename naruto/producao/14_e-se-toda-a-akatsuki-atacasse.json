@@ -110,6 +110,11 @@
    "txt": "Imagem da cena 8 recebida",
    "ok": true,
    "hora": "11:10"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "11:17"
   }
  ],
  "previewVideo": "",
@@ -275,13 +280,16 @@
    "tipo": "imagem",
    "midia": "Kisame soltando a onda gigante contra o Time Guy",
    "falta": "Kisame soltando a onda gigante contra o Time Guy",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena09_34717_1000635365.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena09_34717_1000635365.jpg",
    "titulo_cena": "KISAME INUNDA",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 13. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: Kisame (pele azulada, guelras no rosto, espada Samehada, capa preta da Akatsuki com nuvens) soltando uma onda gigante de água pelas ruas da Vila da Folha.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: KISAME INUNDA. Corte seco"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: KISAME INUNDA. Corte seco",
+   "ok": true
   },
   {
    "n": 10,
