@@ -88,11 +88,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena04_nitida.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena04_76790_1000635592.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena04_nitida.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena04_76790_1000635592.jpg",
    "prompt": "",
-   "status": "imagem já no app (vídeo antigo)",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -771,6 +771,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "19:13"
+  },
+  {
+   "txt": "Imagem da cena 4 recebida",
+   "ok": true,
+   "hora": "19:17"
   }
  ]
 }
