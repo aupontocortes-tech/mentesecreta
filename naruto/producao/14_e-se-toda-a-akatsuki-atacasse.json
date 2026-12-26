@@ -28,7 +28,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-26T10:17:39.397417Z",
  "log": [
   {
@@ -189,6 +189,11 @@
   {
    "txt": "Vídeo da cena 25 recebido",
    "ok": true
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "12:47"
   }
  ],
  "previewVideo": "",
@@ -724,5 +729,6 @@
    "prompt": "Vertical YouTube Shorts cover, 9:16, 1080x1920, bright vibrant anime-style illustration, high contrast, clean, original characters, NOT a copy of official artwork.\nLAYOUT: the frame is split into two panels by a bold DIAGONAL cut, marked by a thin glowing CYAN neon line. Thin ORANGE border strips along the very top and bottom edges. The top quarter is kept simple for the text.\nUPPER PANEL: large close-up of a menacing adult ninja leader with short spiky orange hair, calm cold expression, purple ringed eyes, black high-collar cloak with VIOLET cloud patterns. His face sits on the right vertical third, eyes on the upper-third line. Behind him, a row of nine simple dark cloaked silhouettes with bright violet and cyan rim light. Background: luminous violet and electric blue sky with a strong golden glow behind the group.\nLOWER PANEL: large close-up of a determined teenage ninja boy with spiky blond hair, bright orange eyelids and golden eyes, blue forehead band, orange and black jacket, clenched teeth, seen on the left vertical third. Behind him, a sunlit ninja village in a valley with a huge round crater in the middle, pale dust, bright blue sky.\nTEXT (top, never covering the faces): two huge lines in a heavy italic condensed font, Anton/Impact style, thick black outline, soft orange outer glow. Line 1 \"10 CONTRA\" in white. Line 2 \"KONOHA?\" in a yellow-to-orange gradient.\nCOLOR PALETTE: electric blue, violet, cyan, golden yellow, orange. Bright, saturated, cinematic light behind the characters.\nNEGATIVE PROMPT: red, red clouds, red cloak, red eyes, red lettering, blood, arrows, dark muddy image, low contrast, extra text, misspelled text, watermark, logo, signature, deformed hands, extra fingers, cluttered background, more than two detailed faces.",
    "status": "falta a capa"
   }
- ]
+ ],
+ "prontoEm": "2026-12-26T15:47:38.051Z"
 }
