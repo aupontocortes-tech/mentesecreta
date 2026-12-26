@@ -372,12 +372,14 @@
    "titulo_cena": "CENA 19 · CHAKRA E VITALIDADE",
    "efeitos": "Destaque: CHAKRA E VITALIDADE",
    "falta": "Aura de chakra em volta de Nagato",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_36136_1000635629.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_36136_1000635629.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: Aura de chakra azul e roxa subindo em espiral em volta de Nagato.\nNÃO DESENHE: Nagato adulto magro\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.\n\nVÍDEO (opcional, 3 segundos, vertical 9:16, sem som): use a imagem criada acima como primeiro quadro. Movimento: A aura de chakra azul e roxa sobe em espiral em volta do Nagato, cabelo balançando. Câmera se aproxima devagar.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 20,
@@ -820,6 +822,11 @@
    "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "19:34"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "19:35"
   }
  ]
 }
