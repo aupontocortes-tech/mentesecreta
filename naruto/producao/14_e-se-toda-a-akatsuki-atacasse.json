@@ -120,6 +120,11 @@
    "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "11:19"
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
+   "ok": true,
+   "hora": "11:21"
   }
  ],
  "previewVideo": "",
@@ -341,13 +346,16 @@
    "tipo": "imagem",
    "midia": "Kakashi em close. Atrás, uma fila de silhuetas da Akatsuki, com senhas de 1 a 9",
    "falta": "Kakashi em close. Atrás, uma fila de silhuetas da Akatsuki, com senhas de 1 a 9",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena12_85723_1000635367.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena12_85723_1000635367.jpg",
    "titulo_cena": "PEGA A SENHA!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 159 + arte própria. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: PIADA: Kakashi em close com cara de cansado; atrás dele, uma fila de silhuetas com capas da Akatsuki, cada uma segurando uma senha de fila em branco (sem números).\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: PEGA A SENHA!. PIADA: som de campainha de senha, meio segundo só"
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: PEGA A SENHA!. PIADA: som de campainha de senha, meio segundo só",
+   "ok": true
   },
   {
    "n": 13,
