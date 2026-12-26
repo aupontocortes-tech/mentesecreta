@@ -2,9 +2,9 @@
  "id": "15_akatsuki-ataca-konoha-com-gai",
  "num": 15,
  "formato": "short",
- "titulo": "[SHORT] E se toda a Akatsuki atacasse? (com Gai)",
+ "titulo": "[SHORT] E se toda a Akatsuki atacasse a Aldeia da Folha?",
  "capaTexto": "10 CONTRA KONOHA?",
- "descricao": "E se toda a Akatsuki atacasse Konoha de surpresa, com Naruto longe da vila? Uma hipótese do canal, montada com o que cada um já mostrou em Naruto Shippuden. E a parte do sapo mensageiro aconteceu mesmo, no episódio 158.\n\n#naruto #akatsuki #konoha #itachi #narutoshippuden\n\nImagens e voz feitas com IA. Música: \"Mechanolith\" by Kevin MacLeod (incompetech.com), CC BY 4.0.",
+ "descricao": "E se toda a Akatsuki atacasse a Aldeia da Folha de surpresa, com Naruto longe da vila? Desta vez com Gai no oitavo portão e Tsunade na defesa. Uma hipótese do canal, montada com o que cada um já mostrou em Naruto Shippuden. E a parte do sapo mensageiro aconteceu mesmo, no episódio 158.\n\n#naruto #akatsuki #konoha #itachi #narutoshippuden\n\nImagens e voz feitas com IA. Música: \"Mechanolith\" by Kevin MacLeod (incompetech.com), CC BY 4.0.",
  "comentarioFixado": "Itachi fez certo em salvar Naruto e deixar a vila cair?",
  "tags": [
   "akatsuki",
@@ -14,10 +14,13 @@
   "naruto modo sábio",
   "danzo",
   "análise shinobi",
-  "naruto shippuden"
+  "naruto shippuden",
+  "might gai oitavo portão",
+  "aldeia da folha",
+  "obito"
  ],
  "roteiro": "E se toda a Akatsuki atacasse Konoha? Só o Pain e a Konan foram lá... e a vila virou um buraco!\n\nImagina todos vivos, atacando de surpresa. Jiraiya já morreu. Naruto está longe, treinando com os sapos. Konoha só precisa aguentar até ele voltar.\n\nDeidara explode tudo do céu. Kisame inunda as ruas. Sasori solta cem marionetes. E o Kakashi caiu só contra o Pain... imagina contra os dez!\n\nKakuzu tem cinco corações, e Hidan não morre. Já o Obito... nem dá pra encostar!\n\nO Gai abre o oitavo portão e segura vários... mas não por muito tempo.\n\nE Tsunade cura quem pode, só que são feridos demais.\n\nMas o pior golpe vem de dentro da vila. Tsunade manda um sapo buscar Naruto. Só que alguém mata o sapo antes... Foi Danzo! E isso aconteceu no anime!\n\nO aviso atrasa, e Konoha não aguenta. Quando Naruto chega, só resta o buraco... e dez capas esperando por ele.\n\nMas uma delas é de Itachi. E ele entrou na Akatsuki pra proteger a Folha.\n\nEntão são nove... contra dois! Os dois não vencem os nove. Mas nem precisam: basta Itachi tirar Naruto dali. Konoha perde a vila... e a Akatsuki perde o que veio buscar.",
- "etapa": "mídias",
+ "etapa": "pronto",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -64,6 +67,10 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "14:15"
+  },
+  {
+   "txt": "Short aprovado: publicando",
+   "ok": true
   }
  ],
  "previewVideo": "",
@@ -655,9 +662,9 @@
    "falta": "CAPA DO SHORT",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena28_capa.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/shorts/76/capa.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena28_capa.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/shorts/76/capa.jpg",
    "titulo_cena": "CAPA DO SHORT",
    "letra": "10 CONTRA | KONOHA?",
    "cor": "10 CONTRA branco; KONOHA? amarelo/laranja",
