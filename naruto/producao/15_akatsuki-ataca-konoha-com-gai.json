@@ -28,7 +28,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-26T17:05:00Z",
  "log": [
   {
@@ -59,6 +59,11 @@
    "txt": "Imagem da cena 17 recebida",
    "ok": true,
    "hora": "14:14"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "14:15"
   }
  ],
  "previewVideo": "",
@@ -661,5 +666,5 @@
    "ok": true
   }
  ],
- "prontoEm": ""
+ "prontoEm": "2026-12-26T17:15:19.418Z"
 }
