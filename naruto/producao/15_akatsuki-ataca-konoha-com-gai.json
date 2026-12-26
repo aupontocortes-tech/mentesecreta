@@ -49,6 +49,11 @@
    "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "14:12"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "14:13"
   }
  ],
  "previewVideo": "",
@@ -332,11 +337,13 @@
    "titulo_cena": "GAI · 8º PORTÃO",
    "efeitos": "Nome na tela: GAI · 8º PORTÃO. Explosão e fogo",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são o personagem, a roupa e o poder em Naruto Shippuden. Referência: Gai contra Madara, episódios 418 e 419. Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho no estilo do anime Naruto Shippuden.\nCENA: Might Gai adulto com o Oitavo Portão aberto: corpo coberto pela aura e vapor vermelhos, veias saltadas, olhos brancos, roupa verde, avançando num chute contra silhuetas de capas da Akatsuki. Ao fundo, a vila de Konoha sendo atacada, com o monte dos rostos dos Hokages.\nSem texto, sem sangue, sem marca d'água. Rosto no meio do quadro (topo e terço de baixo ficam para o título e a legenda).\nPASSO 3: confira se a idade, a roupa e o poder batem com o original. Se não baterem, refaça.",
-   "status": "🟨 falta imagem",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "faltaOk": false,
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena16_20388_1000635452.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/15_akatsuki-ataca-konoha-com-gai/cena16_20388_1000635452.jpg",
+   "ok": true,
+   "faltaOk": true,
    "n": 16,
    "cena": 16
   },
