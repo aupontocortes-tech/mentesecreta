@@ -31,11 +31,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena01_81348_1000635580.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena01_81348_1000635580.jpg",
    "prompt": "",
-   "status": "imagem já no app (vídeo antigo)",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -761,5 +761,11 @@
  "link": "",
  "prontoParaVideo": false,
  "criado": "2026-12-26T21:37:36.154692Z",
- "log": []
+ "log": [
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "19:13"
+  }
+ ]
 }
