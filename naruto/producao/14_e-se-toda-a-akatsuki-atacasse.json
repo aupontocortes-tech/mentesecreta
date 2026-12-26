@@ -50,6 +50,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "09:10"
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "09:33"
   }
  ],
  "previewVideo": "",
@@ -63,13 +68,16 @@
    "tipo": "imagem",
    "midia": "Pain flutuando sobre a vila, câmera descendo. Konan aparece num corte rápido",
    "falta": "Pain flutuando sobre a vila, câmera descendo. Konan aparece num corte rápido",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg",
    "titulo_cena": "SÓ DOIS!",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet como são os personagens e o cenário no arco da INVASÃO DO PAIN em Konoha (Naruto Shippuden, episódios 157 a 169). Naruto tem 16 anos. Referência desta cena: episódio 162 (Konan: 157). Se o que escrevi abaixo for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, desenho do anime Naruto Shippuden.\nCENA: PAIN e KONAN lado a lado, os dois GRANDES e do mesmo tamanho, do peito para cima, no céu acima da Vila da Folha ainda de pé. Só os dois, ninguém mais.\nPAIN (Caminho Deva): cabelo laranja curto e espetado, olhos roxos com anéis, piercings no rosto, capa preta da Akatsuki com nuvens.\nKONAN: cabelo azul preso com uma flor de papel, piercing abaixo do lábio, olhos claros, capa preta da Akatsuki com nuvens.\nSem texto, sem sangue, sem marca d'água. Rostos no meio do quadro (topo e terço de baixo ficam para o título, os nomes e a legenda).\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.",
-   "status": "falta a sua imagem",
-   "efeitos": "Destaque: SÓ DOIS!. Nomes PAIN e KONAN na tela, postos na edição."
+   "status": "imagem sua recebida",
+   "efeitos": "Destaque: SÓ DOIS!. Nomes PAIN e KONAN na tela, postos na edição.",
+   "ok": true
   },
   {
    "n": 2,
