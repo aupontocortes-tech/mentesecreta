@@ -50,11 +50,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_12425_1000635278.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_12425_1000635278.jpg",
    "prompt": "",
-   "status": "imagem achada na wiki, confira",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -764,6 +764,11 @@
  "log": [
   {
    "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "19:13"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "19:13"
   }
