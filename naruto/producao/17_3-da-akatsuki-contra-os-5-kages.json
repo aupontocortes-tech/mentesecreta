@@ -489,12 +489,14 @@
    "titulo_cena": "CENA 25 · UM JÁ FOI!",
    "efeitos": "Destaque: UM JÁ FOI!. Batida seca. O placar muda para 2 x 5. Fonte: GERAR",
    "falta": "Imagem da cena 25",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena25_62613_1000636277.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena25_62613_1000636277.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: uma bandana ninja de metal com o símbolo da folha riscado, caída na poeira clara, penas pretas pousando em volta. PERSONAGENS: nenhum, só o objeto. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close no chão, objeto no centro, sem personagens; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, corpo, rosto.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 26,
@@ -925,6 +927,11 @@
    "txt": "Imagem da cena 23 recebida",
    "ok": true,
    "hora": "18:34"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "18:36"
   }
  ],
  "prontoEm": ""
