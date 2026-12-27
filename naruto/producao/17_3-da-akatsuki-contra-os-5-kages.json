@@ -49,13 +49,15 @@
    "midia": "Os cinco Kages em posição de luta",
    "titulo_cena": "CENA 2 · 5 KAGES",
    "efeitos": "Destaque: 5 KAGES. [STINGER] + clarão ciano. Fonte: ANIME 323 (ou GERAR)",
-   "falta": "Imagem da cena 2",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena02_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena02_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: os cinco Kages juntos em posição de combate, prontos pra atacar. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, braceletes dourados, cinto dourado; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, câmera baixa, Raikage na frente, todos do lado direito olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Madara, Naruto, chapéus de Kage.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 3,
@@ -83,13 +85,15 @@
    "midia": "Três closes rápidos: Rinnegan, máscara, Mangekyō",
    "titulo_cena": "CENA 4 · PAIN! OBITO! ITACHI!",
    "efeitos": "Destaque: PAIN! OBITO! ITACHI!. Três batidas, uma para cada rosto. Fonte: ANIME 162 + 252 + 138",
-   "falta": "Imagem da cena 4",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena04_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena04_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: três closes empilhados em faixas diagonais: os olhos de Pain em cima, a máscara de Obito no meio, os olhos de Itachi embaixo. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas; Obito mascarado: máscara laranja em espiral com UM só buraco, no olho direito, cabelo preto curto, manto preto da Akatsuki com nuvens vermelhas, luvas pretas; Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: closes extremos em três faixas, todos olhando pra direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, corpo inteiro.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 5,
@@ -100,13 +104,15 @@
    "midia": "Os seis corpos avançam juntos",
    "titulo_cena": "CENA 5 · 6 CORPOS",
    "efeitos": "Destaque: 6 CORPOS. [WHOOSH] com a transição do canal. Fonte: ANIME 157 (ou GERAR)",
-   "falta": "Imagem da cena 5",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena05_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena05_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: seis corpos de Pain, exatamente seis, correm em formação de ataque. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas; os outros corpos de Pain: todos de cabelo laranja, piercings pretos, olhos Rinnegan roxos e manto da Akatsuki, cada um com rosto e porte diferentes. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, da esquerda pra direita, Pain na ponta; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, mais ou menos de seis corpos, Konan.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 6,
@@ -117,13 +123,15 @@
    "midia": "Nagato magro na máquina, no escuro",
    "titulo_cena": "CENA 6 · NAGATO",
    "efeitos": "Destaque: NAGATO. Batida grave. [ZOOM] lento no olho. Fonte: ANIME 169",
-   "falta": "Imagem da cena 6",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena06_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena06_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Nagato no escuro, controlando os corpos à distância, os olhos brilhando. PERSONAGENS: Nagato: homem magérrimo, pele e osso, cabelo vermelho comprido caindo no rosto, Rinnegan roxo, hastes pretas nas costas, preso a uma máquina. CENÁRIO: interior escuro de uma torre de metal, luz roxa fraca. COMPOSIÇÃO: close médio, rosto no terço esquerdo, olhando pra direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, campo de batalha, Nagato jovem e saudável.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 7,
@@ -134,13 +142,15 @@
    "midia": "Seis pares de Rinnegan acendem ligados por uma linha",
    "titulo_cena": "CENA 7 · VISÃO DIVIDIDA",
    "efeitos": "Destaque: VISÃO DIVIDIDA. Seis cliques, um por par de olhos. Fonte: ANIME 132 + edição",
-   "falta": "Imagem da cena 7",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena07_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena07_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: seis pares de olhos Rinnegan em seis faixas horizontais, ligados por uma linha fina de luz roxa. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas; os outros corpos de Pain: todos de cabelo laranja, piercings pretos, olhos Rinnegan roxos e manto da Akatsuki, cada um com rosto e porte diferentes. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: closes extremos só dos olhos; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, bocas, corpos inteiros.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 8,
@@ -168,13 +178,15 @@
    "midia": "Tsunade em Konoha encarando Pain",
    "titulo_cena": "CENA 9 · TSUNADE SABE!",
    "efeitos": "Destaque: TSUNADE SABE!. A trilha aperta. [ZOOM] lento no rosto. Fonte: ANIME 162",
-   "falta": "Imagem da cena 9",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena09_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena09_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade em cima de um telhado de Konoha, durante o ataque de Pain, olhar furioso e atento, fumaça ao fundo. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas. CENÁRIO: telhados de Konoha durante o ataque de Pain, fumaça, céu claro. COMPOSIÇÃO: close médio, terço direito, olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Naruto, rosto ferido.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 10,
@@ -185,13 +197,15 @@
    "midia": "O Naraka escondido atrás dos outros, marcado com círculo ciano",
    "titulo_cena": "CENA 10 · NARAKA",
    "efeitos": "Destaque: NARAKA. Clique seco no círculo. Fonte: ANIME 161 + edição",
-   "falta": "Imagem da cena 10",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena10_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena10_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o Caminho Naraka parado lá atrás, meio escondido pelas costas de dois outros corpos desfocados em primeiro plano. PERSONAGENS: Caminho Naraka: corpo de Pain de cabelo laranja, piercings pretos, Rinnegan e manto da Akatsuki (copiar o rosto do episódio 161); os outros corpos de Pain: todos de cabelo laranja, piercings pretos, olhos Rinnegan roxos e manto da Akatsuki, cada um com rosto e porte diferentes. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, foco no Naraka no terço esquerdo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, círculos ou setas desenhados.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 11,
@@ -202,13 +216,15 @@
    "midia": "O Rei do Inferno sai do chão e devolve um corpo inteiro",
    "titulo_cena": "CENA 11 · CONSERTA TODOS",
    "efeitos": "Destaque: CONSERTA TODOS. Som grave e metálico. Fonte: ANIME 158 ou 161",
-   "falta": "Imagem da cena 11",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena11_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena11_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: a cabeça gigante do Rei do Inferno, com o kanji 王 na testa e chamas roxas em volta, sai do chão atrás do Caminho Naraka. PERSONAGENS: Caminho Naraka: corpo de Pain de cabelo laranja, piercings pretos, Rinnegan e manto da Akatsuki (copiar o rosto do episódio 161). CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, câmera baixa, cabeça gigante ocupando 60% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Tsunade, alma sendo arrancada.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 12,
@@ -236,13 +252,15 @@
    "midia": "Itachi surge entre corvos",
    "titulo_cena": "CENA 13 · ITACHI ENTRA",
    "efeitos": "Destaque: ITACHI ENTRA. Corvos + a música cai no grave. Fonte: ANIME 135 ou 136 (ou GERAR)",
-   "falta": "Imagem da cena 13",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena13_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena13_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Itachi aparece andando calmo no meio de um bando de corvos que se abre. PERSONAGENS: Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, terço esquerdo, olhando pra direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Sasuke, lua vermelha.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 14,
@@ -253,13 +271,15 @@
    "midia": "Olho de Itachi e as chamas negras nascendo",
    "titulo_cena": "CENA 14 · FOGO SEM FIM",
    "efeitos": "Destaque: FOGO SEM FIM. Fogo grave crescendo. Fonte: ANIME 137",
-   "falta": "Imagem da cena 14",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena14_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena14_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: close no olho direito de Itachi com o Mangekyō Sharingan, chamas PRETAS com borda roxa surgindo na frente. PERSONAGENS: Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close extremo, olho no terço superior esquerdo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, fogo laranja, lágrima de sangue.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 15,
@@ -270,13 +290,15 @@
    "midia": "As chamas negras no braço esquerdo do Raikage",
    "titulo_cena": "CENA 15 · NO BRAÇO!",
    "efeitos": "Destaque: NO BRAÇO!. Batida seca + tremor leve. Fonte: ANIME 203",
-   "falta": "Imagem da cena 15",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena15_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena15_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: chamas PRETAS com borda roxa grudadas no antebraço ESQUERDO do Raikage, coberto de raios azuis, rosto de susto e dor. PERSONAGENS: Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, braceletes dourados, cinto dourado. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, Raikage à direita, braço em chamas no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Sasuke, fogo laranja, chamas no corpo todo.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 16,
@@ -287,13 +309,15 @@
    "midia": "Mão com raios desce; clarão branco cobre o corte; Raikage de pé, enfaixado",
    "titulo_cena": "CENA 16 · CORTOU O BRAÇO!",
    "efeitos": "Destaque: CORTOU O BRAÇO!. [RISER] curto, clarão branco e [STINGER]. Fonte: ANIME 203 ou 204 (sem mostrar o corte)",
-   "falta": "Imagem da cena 16",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena16_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena16_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: logo depois do corte: o Raikage de pé, dentes cerrados, olhar feroz, raios azuis em volta, o braço esquerdo já enfaixado e terminando no cotovelo. PERSONAGENS: Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, SEM o antebraço esquerdo, com o braço enfaixado, bracelete dourado só no direito. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, câmera baixa, Raikage à direita olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, braço caído, o momento do corte.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 17,
@@ -304,13 +328,15 @@
    "midia": "Ōnoki parado no ar, olhos vazios, mundo distorcido",
    "titulo_cena": "CENA 17 · GENJUTSU!",
    "efeitos": "Destaque: GENJUTSU!. Som abafado, imagem ondulando. Fonte: GERAR",
-   "falta": "Imagem da cena 17",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena17_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena17_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Ōnoki paralisado no ar, olhar vazio, cercado de corvos e penas pretas, o cenário roxo torcido em espiral. PERSONAGENS: Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close médio, rosto no terço direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Itachi em primeiro plano.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 18,
@@ -321,13 +347,15 @@
    "midia": "A areia fecha um escudo em volta de Ōnoki",
    "titulo_cena": "CENA 18 · AREIA DE GAARA",
    "efeitos": "Destaque: AREIA DE GAARA. Som de areia + [WHOOSH]. Fonte: GERAR (referência ANIME 323)",
-   "falta": "Imagem da cena 18",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena18_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena18_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Gaara com a mão estendida, a areia dourada formando um escudo redondo em volta de Ōnoki, chamas pretas batendo do lado de fora. PERSONAGENS: Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, Gaara à direita, Ōnoki protegido no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Shukaku.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 19,
@@ -355,13 +383,15 @@
    "midia": "Mei sopra a névoa clara",
    "titulo_cena": "CENA 20 · VAPOR ÁCIDO",
    "efeitos": "Destaque: VAPOR ÁCIDO. Sopro longo com chiado baixo. Fonte: ANIME 204",
-   "falta": "Imagem da cena 20",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena20_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena20_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Mei sopra da boca uma névoa ácida branca e densa, que avança pelo campo. PERSONAGENS: Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close médio, perfil, terço direito, soprando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Sasuke, lava, fogo.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 21,
@@ -423,13 +453,15 @@
    "midia": "Cubo branco de luz fecha; Itachi vira partículas",
    "titulo_cena": "CENA 24 · VIROU PÓ!",
    "efeitos": "Destaque: VIROU PÓ!. O [RISER] corta, clarão branco e [STINGER] grave. Fonte: GERAR (ANIME 204 mostra o Jinton)",
-   "falta": "Imagem da cena 24",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena24_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena24_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Itachi dentro de um cubo gigante transparente de luz branca com uma esfera brilhante no centro, a silhueta dele se desfazendo em partículas claras; Ōnoki pequeno no alto, com as mãos juntas. PERSONAGENS: Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, cubo no terço esquerdo, Ōnoki no canto superior direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, ossos, corpo cortado.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 25,
@@ -474,13 +506,15 @@
    "midia": "O soco do Raikage atravessa o corpo de Obito",
    "titulo_cena": "CENA 27 · PASSA DIRETO!",
    "efeitos": "Destaque: PASSA DIRETO!. Som oco, sem impacto. Fonte: GERAR (referência ANIME 252)",
-   "falta": "Imagem da cena 27",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena27_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena27_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o punho DIREITO do Raikage, com raios azuis, passa pelo peito de Obito como se ele fosse um fantasma; o corpo dele fica transparente e ondulado no ponto do soco. PERSONAGENS: Obito mascarado: máscara laranja em espiral com UM só buraco, no olho direito, cabelo preto curto, manto preto da Akatsuki com nuvens vermelhas, luvas pretas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, SEM o antebraço esquerdo, com o braço enfaixado, bracelete dourado só no direito. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, perfil, Obito à esquerda, Raikage à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, buraco no peito, portal em espiral.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 28,
@@ -491,13 +525,15 @@
    "midia": "Cronômetro 05:00 começa a descer sobre a máscara",
    "titulo_cena": "CENA 28 · SÓ 5 MINUTOS",
    "efeitos": "Destaque: SÓ 5 MINUTOS. Tique-taque. A música some, fica o grave. Fonte: ANIME 252 + edição",
-   "falta": "Imagem da cena 28",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena28_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena28_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: close na máscara de Obito, o único olho visível no buraco, luz ciano fria de lado, espaço escuro livre embaixo. PERSONAGENS: Obito mascarado: máscara laranja em espiral com UM só buraco, no olho direito, cabelo preto curto, manto preto da Akatsuki com nuvens vermelhas, luvas pretas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close extremo, máscara no terço superior; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, relógio desenhado, dois olhos.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 29,
@@ -508,13 +544,15 @@
    "midia": "Rostos dos Kages, confusos",
    "titulo_cena": "CENA 29 · ELES NÃO SABEM!",
    "efeitos": "Destaque: ELES NÃO SABEM!. Tique-taque continua. Fonte: GERAR",
-   "falta": "Imagem da cena 29",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena29_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena29_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Gaara e Mei ofegantes e confusos, olhando pra algo fora do quadro. PERSONAGENS: Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close duplo, os dois à direita olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Obito, sorriso.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 30,
@@ -559,13 +597,15 @@
    "midia": "Onda de choque engole tudo",
    "titulo_cena": "CENA 32 · SHINRA TENSEI!",
    "efeitos": "Destaque: SHINRA TENSEI!. Meio segundo só de grave, depois [STINGER] máximo, tremor e [ZOOM] pra fora. Fonte: ANIME 162 (trocar por plano sem a vila)",
-   "falta": "Imagem da cena 32",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena32_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena32_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Pain no centro de uma cúpula gigante de força branca e azul que se expande e arranca o chão em pedaços. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano muito aberto, cúpula ocupando 80% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, vila, casas, Naruto.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 33,
@@ -627,13 +667,15 @@
    "midia": "O losango se abre em marcas pretas pelo rosto",
    "titulo_cena": "CENA 36 · O SELO!",
    "efeitos": "Destaque: O SELO!. Som de energia subindo + brilho no losango. Fonte: ANIME 333 a 340",
-   "falta": "Imagem da cena 36",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena36_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena36_wiki.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o losango roxo da testa de Tsunade se abre em linhas pretas que descem pelo rosto e pelos braços; os arranhões somem. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close no rosto, olhos no terço superior; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, cicatriz, rosto velho.",
-   "status": "",
-   "ok": false
+   "status": "imagem do anime (confira)",
+   "ok": true
   },
   {
    "n": 37,
@@ -805,6 +847,10 @@
  "log": [
   {
    "txt": "Roteiro recebido do roteirista: 44 cenas + capa. Antes de gerar imagens, veja os 2 furos que o Claude apontou",
+   "ok": true
+  },
+  {
+   "txt": "Coloquei 21 imagens do anime. Faltam as outras cenas",
    "ok": true
   }
  ],
