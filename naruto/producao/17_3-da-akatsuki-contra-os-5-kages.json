@@ -508,12 +508,14 @@
    "titulo_cena": "CENA 46 · OUTROS CORPOS",
    "efeitos": "Destaque: OUTROS CORPOS. Som de dois golpes em sequência. Fonte: GERAR",
    "falta": "Imagem da cena 46",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena46_83276_1000636337.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena46_83276_1000636337.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Ōnoki e Gaara derrubam dois corpos de Pain ao mesmo tempo. Todos os corpos de Pain: cabelo laranja, bandana escura com o símbolo riscado, piercings pretos no rosto, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. PERSONAGENS: Caminho Asura: CARECA, com pinos de metal no topo da cabeça, seis braços mecânicos, preso dentro de um cubo branco transparente de energia; Caminho Animal: MULHER, cabelo laranja com um coque no alto e um rabo de cavalo lateral, presa e esmagada por uma onda de areia; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo, flutuando com as mãos abertas apontadas pro cubo; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô, colete cinza e cabaça de areia. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: ação dinâmica vista de baixo pra cima; em cima Ōnoki contra o Asura, embaixo Gaara contra o Animal. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, corpo despedaçado, outros personagens, o Pain principal de cabelo espetado.",
-   "status": "",
-   "ok": null
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 47,
@@ -1131,6 +1133,11 @@
   {
    "txt": "3 cenas novas (46, 47, 48) sobre os outros corpos de Pain. Faltam as imagens",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 46 recebida",
+   "ok": true,
+   "hora": "19:29"
   }
  ],
  "prontoEm": "2026-12-27T22:11:32.002938Z"
