@@ -600,12 +600,14 @@
    "titulo_cena": "CENA 31 · A TÉCNICA",
    "efeitos": "Destaque: A TÉCNICA",
    "falta": "Nagato junta as mãos, Konan tenta impedir",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena31_27441_1000635842.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena31_27441_1000635842.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Cena ampla, vista DE LADO, dentro de uma sala escura e alta de uma torre. No centro, Nagato adulto, muito magro, cabelo vermelho, sem camisa, sentado em uma máquina de madeira, visto de perfil da cabeça à cintura, com as duas palmas juntas na frente do peito, olhos fechados e expressão calma. Ao lado dele, Konan (cabelo azul com flor de papel, capa preta com nuvens vermelhas), de pé, da cabeça aos joelhos, estendendo um braço na direção dele, preocupada. Os dois aparecem inteiros dentro do quadro, sem cortar cabeça nem mãos. Luz fraca vindo de uma janela. Ninguém olha para a câmera. Sem sangue.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 32,
@@ -883,6 +885,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "06:03"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "06:07"
   }
  ]
 }
