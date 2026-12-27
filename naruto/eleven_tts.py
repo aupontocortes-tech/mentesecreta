@@ -13,11 +13,12 @@ for pi,p in enumerate(paras):
         t=t.strip()
         if t: chunks.append({'t':t,'pausa':0.9 if q>0 else (0 if pi==0 else 0.5)})
 os.makedirs(f'{D}/c',exist_ok=True)
+VEL=float(open(f'{D}/velocidade.txt').read()) if os.path.exists(f'{D}/velocidade.txt') else 1.0  # 0.7 a 1.2
 for i,c in enumerate(chunks):
     out=f'{D}/c/{i:03d}.json'
     if os.path.exists(out): continue
     body={'text':pron(c['t']),'model_id':'eleven_multilingual_v2','language_code':'pt',
-      'voice_settings':{'stability':0.45,'similarity_boost':0.8,'style':0.25,'use_speaker_boost':True},
+      'voice_settings':{'stability':0.45,'similarity_boost':0.8,'style':0.25,'use_speaker_boost':True,'speed':VEL},
       'previous_text':pron(chunks[i-1]['t']) if i else None,'next_text':pron(chunks[i+1]['t']) if i+1<len(chunks) else None}
     for k in range(5):
         try:
