@@ -21,7 +21,7 @@
   "naruto shippuden",
   "análise shinobi"
  ],
- "roteiro": "Três da Akatsuki contra os cinco Kages. Parece derrota garantida... mas são Pain, Obito e Itachi!\n\nPain ataca com seis corpos, controlados por Nagato. O que um vê, todos veem. Ninguém pega ele de surpresa!\n\nSó que Tsunade conhece o truque desde Konoha. Ela acha o Naraka, o corpo que conserta os outros, e destrói ele num soco!\n\nAí Itachi entra. O Amaterasu, um fogo que não apaga, pega no braço do Raikage. E ele corta o próprio braço pra sobreviver! Ōnoki cai num genjutsu, mas a areia de Gaara protege ele, e Tsunade o acorda.\n\nMei solta um vapor ácido que corrói o Susanoo, a armadura de Itachi. O corpo doente falha, a areia agarra as pernas dele, e o Jinton de Ōnoki transforma ele em pó. Um já foi!\n\nAgora os Kages cercam Obito, mas os golpes passam direto por ele. Ele só aguenta cinco minutos assim... e os Kages não sabem. Mesmo assim, não param de atacar.\n\nEra isso que Pain queria: todos juntos! Shinra Tensei! A areia de Gaara é esmagada, e os Kages caem.\n\nSó Tsunade se levanta, graças ao selo que regenera o corpo. E ela começa a curar os outros!\n\nPain gastou tudo nesse golpe e precisa de tempo pra usar de novo. Os cinco minutos de Obito estão acabando...\n\nSó que ele já está atrás dela, com a mão quase no ombro.\n\nTsunade salva os Kages... ou a Akatsuki acaba com tudo ali?",
+ "roteiro": "Três da Akatsuki contra os cinco Kages. Parece derrota garantida... mas são Pain, Obito e Itachi!\n\nPain ataca com seis corpos, controlados por Nagato. O que um vê, todos veem. Ninguém pega ele de surpresa!\n\nSó que Tsunade conhece o truque desde Konoha. Ela acha o Naraka, o corpo que conserta os outros, e destrói ele num soco!\n\nAí Itachi entra. O Amaterasu, um fogo que não apaga, pega no braço do Raikage. E ele corta o próprio braço pra sobreviver! Ōnoki cai num genjutsu, mas a areia de Gaara protege ele, e Tsunade o acorda.\n\nMei solta um vapor ácido que corrói o Susanoo, a armadura de Itachi. O corpo doente falha, a areia agarra as pernas dele, e o Jinton de Ōnoki transforma ele em pó. Um já foi!\n\nAgora os Kages cercam Obito, mas os golpes passam direto por ele. Ele só aguenta cinco minutos assim... e os Kages não sabem. Mesmo assim, não param de atacar.\n\nEra isso que Pain queria: todos juntos! Shinra Tensei! A areia de Gaara é esmagada, e os Kages caem.\n\nSó Tsunade se levanta, graças ao selo que regenera o corpo. E ela começa a curar os outros!\n\nPain gastou tudo nesse golpe e precisa de tempo pra usar de novo. O tempo do Obito está acabando. Só mais alguns segundos, e ele pode ser atingido.\n\nSó que ele já está atrás dela, com a mão quase nas costas dela.\n\nTsunade salva os Kages... ou a Akatsuki acaba com tudo ali?",
  "storyboard": [
   {
    "n": 1,
@@ -768,7 +768,7 @@
    "n": 40,
    "cena": 40,
    "tempo": "80,1 a 83,4",
-   "trecho": "Os cinco minutos de Obito estão acabando...",
+   "trecho": "O tempo do Obito está acabando. Só mais alguns segundos, e ele pode ser atingido.",
    "tipo": "imagem",
    "midia": "Cronômetro 00:12 descendo sobre Obito andando na poeira",
    "titulo_cena": "CENA 40 · 00:12",
@@ -806,7 +806,7 @@
    "n": 42,
    "cena": 42,
    "tempo": "85,4 a 87,4",
-   "trecho": "com a mão quase no ombro.",
+   "trecho": "com a mão quase nas costas dela.",
    "tipo": "imagem",
    "midia": "A mão de luva preta a centímetros do ombro",
    "titulo_cena": "CENA 42 · QUASE...",
