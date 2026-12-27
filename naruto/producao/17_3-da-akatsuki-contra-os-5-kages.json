@@ -21,7 +21,7 @@
   "naruto shippuden",
   "análise shinobi"
  ],
- "roteiro": "Três da Akatsuki contra os cinco Kages. Parece derrota garantida... mas são Pain, Obito e Itachi!\n\nPain ataca com seis corpos, controlados por Nagato. O que um vê, todos veem. Ninguém pega ele de surpresa!\n\nSó que Tsunade conhece o truque desde Konoha. Ela acha o Naraka, o corpo que conserta os outros, e destrói ele num soco!\n\nAí Itachi entra. O Amaterasu, um fogo que não apaga, pega no braço do Raikage. E ele corta o próprio braço pra sobreviver! Ōnoki cai num genjutsu, mas a areia de Gaara protege ele, e Tsunade o acorda.\n\nMei solta um vapor ácido que corrói o Susanoo, a armadura de Itachi. O corpo doente falha, a areia agarra as pernas dele, e o Jinton de Ōnoki transforma ele em pó. Um já foi!\n\nAgora os Kages cercam Obito, mas os golpes passam direto por ele. Ele só aguenta cinco minutos assim... e os Kages não sabem. Mesmo assim, não param de atacar.\n\nEra isso que Pain queria: todos juntos! Shinra Tensei! A areia de Gaara é esmagada, e os Kages caem.\n\nSó Tsunade se levanta, graças ao selo que regenera o corpo. E ela começa a curar os outros!\n\nPain gastou tudo nesse golpe e precisa de tempo pra usar de novo. O tempo do Obito está acabando. Só mais alguns segundos, e ele pode ser atingido.\n\nSó que ele já está atrás dela, com a mão quase nas costas dela.\n\nTsunade salva os Kages... ou a Akatsuki acaba com tudo ali?",
+ "roteiro": "Três da Akatsuki contra os cinco Kages. Parece derrota garantida... mas são Pain, Obito e Itachi!\n\nPain ataca com seis corpos, controlados por Nagato. O que um vê, todos veem. Ninguém pega ele de surpresa!\n\nSó que Tsunade conhece o truque desde Konoha. Ela acha o Naraka, o corpo que conserta os outros, e destrói ele num soco!\n\nAí Itachi entra. O Amaterasu, um fogo que não apaga, pega no braço do Raikage. E ele corta o próprio braço pra sobreviver! Ōnoki cai num genjutsu, mas a areia de Gaara protege ele, e Tsunade o acorda.\n\nMei solta um vapor ácido que corrói o Susanoo, a armadura de Itachi. O corpo doente falha, a areia agarra as pernas dele, e o Jinton de Ōnoki transforma ele em pó. Um já foi! Sem o Naraka pra consertar, os Kages derrubam os outros corpos, um por um. Só sobra o Deva.\n\nAgora os Kages cercam Obito, mas os golpes passam direto por ele. Ele só aguenta cinco minutos assim... e os Kages não sabem. Mesmo assim, não param de atacar.\n\nEra isso que Pain queria: todos juntos! Shinra Tensei! A areia de Gaara é esmagada, e os Kages caem.\n\nSó Tsunade se levanta, graças ao selo que regenera o corpo. E ela começa a curar os outros!\n\nPain gastou tudo nesse golpe e precisa de tempo pra usar de novo. O tempo do Obito está acabando. Só mais alguns segundos, e ele pode ser atingido.\n\nSó que ele já está atrás dela, com a mão quase nas costas dela.\n\nTsunade salva os Kages... ou a Akatsuki acaba com tudo ali?",
  "storyboard": [
   {
    "n": 1,
@@ -499,6 +499,57 @@
    "ok": true
   },
   {
+   "n": 46,
+   "cena": "Sem o Naraka pra consertar, os Kages derrubam os outros corpos,",
+   "tempo": "nova",
+   "trecho": "Sem o Naraka pra consertar, os Kages derrubam os outros corpos,",
+   "tipo": "imagem",
+   "midia": "Cinco Kages em círculo, Obito no meio",
+   "titulo_cena": "OUTROS CORPOS",
+   "efeitos": "Destaque: OUTROS CORPOS. Som de dois golpes em sequência. Fonte: GERAR",
+   "falta": "Imagem da cena 46",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Ōnoki e Gaara derrubam dois corpos de Pain ao mesmo tempo. Todos os corpos de Pain: cabelo laranja, bandana escura com o símbolo riscado, piercings pretos no rosto, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. PERSONAGENS: Caminho Asura: CARECA, com pinos de metal no topo da cabeça, seis braços mecânicos, preso dentro de um cubo branco transparente de energia; Caminho Animal: MULHER, cabelo laranja com um coque no alto e um rabo de cavalo lateral, presa e esmagada por uma onda de areia; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo, flutuando com as mãos abertas apontadas pro cubo; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô, colete cinza e cabaça de areia. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: ação dinâmica vista de baixo pra cima; em cima Ōnoki contra o Asura, embaixo Gaara contra o Animal. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, corpo despedaçado, outros personagens, o Pain principal de cabelo espetado.",
+   "status": "",
+   "ok": null
+  },
+  {
+   "n": 47,
+   "cena": "um por um.",
+   "tempo": "nova",
+   "trecho": "um por um.",
+   "tipo": "imagem",
+   "midia": "Cinco Kages em círculo, Obito no meio",
+   "titulo_cena": "UM POR UM",
+   "efeitos": "Destaque: UM POR UM. Duas batidas secas. Fonte: GERAR",
+   "falta": "Imagem da cena 47",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade e Mei derrubam os dois últimos corpos auxiliares de Pain. Todos os corpos de Pain: cabelo laranja, bandana escura com o símbolo riscado, piercings pretos no rosto, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. PERSONAGENS: Caminho Preta: homem robusto, rosto largo, cabelo laranja bem curto e liso, piercings redondos no nariz e bochechas, lançado pra trás pelo soco; Caminho Human: cabelo laranja MUITO longo e liso, caindo de joelhos envolto em vapor ácido; Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde sobre blusa cinza, dando o soco; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, mecha cobrindo o olho direito, olho verde, vestido azul comprido, soprando o vapor. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: tela dividida na diagonal por uma linha ciano; em cima Tsunade contra o Preta, embaixo Mei contra o Human; ângulo de lado, diferente da cena anterior. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, corpo despedaçado, outros personagens, Naraka, Asura.",
+   "status": "",
+   "ok": null
+  },
+  {
+   "n": 48,
+   "cena": "Só sobra o Deva.",
+   "tempo": "nova",
+   "trecho": "Só sobra o Deva.",
+   "tipo": "imagem",
+   "midia": "Cinco Kages em círculo, Obito no meio",
+   "titulo_cena": "SÓ O DEVA",
+   "efeitos": "Destaque: SÓ O DEVA. A trilha para meio segundo. Batida grave. Fonte: GERAR",
+   "falta": "Imagem da cena 48",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o Caminho Deva sozinho de pé, sério, com os outros corpos de Pain caídos e desfocados no chão atrás dele. PERSONAGENS: Caminho Deva (Pain principal): homem jovem, cabelo laranja espetado, bandana escura riscada, piercings pretos em barra no nariz, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas, o vento balançando o manto. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close da cintura pra cima, visto de baixo, rosto de três quartos olhando pro lado (não pra câmera). NÃO PODE APARECER: texto, letras, sangue, ferida aberta, corpo despedaçado, outros personagens de pé, Itachi, Obito, Konan.",
+   "status": "",
+   "ok": null
+  },
+  {
    "n": 26,
    "cena": 26,
    "tempo": "49,9 a 51,8",
@@ -879,7 +930,7 @@
    "ok": true
   }
  ],
- "etapa": "pronto",
+ "etapa": "imagens",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -890,7 +941,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": true,
+ "prontoParaVideo": false,
  "criado": "2026-12-27T20:33:40.861Z",
  "log": [
   {
@@ -1075,6 +1126,10 @@
   },
   {
    "txt": "Final novo no vídeo (1min29). Está em 'Para você publicar'",
+   "ok": true
+  },
+  {
+   "txt": "3 cenas novas (46, 47, 48) sobre os outros corpos de Pain. Faltam as imagens",
    "ok": true
   }
  ],
