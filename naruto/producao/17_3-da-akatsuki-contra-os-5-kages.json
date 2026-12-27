@@ -546,12 +546,14 @@
    "titulo_cena": "CENA 48 · SÓ O DEVA",
    "efeitos": "Destaque: SÓ O DEVA. A trilha para meio segundo. Batida grave. Fonte: GERAR",
    "falta": "Imagem da cena 48",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena48_74737_1000636341.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena48_74737_1000636341.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o Caminho Deva sozinho de pé, sério, com os outros corpos de Pain caídos e desfocados no chão atrás dele. PERSONAGENS: Caminho Deva (Pain principal): homem jovem, cabelo laranja espetado, bandana escura riscada, piercings pretos em barra no nariz, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas, o vento balançando o manto. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close da cintura pra cima, visto de baixo, rosto de três quartos olhando pro lado (não pra câmera). NÃO PODE APARECER: texto, letras, sangue, ferida aberta, corpo despedaçado, outros personagens de pé, Itachi, Obito, Konan.",
-   "status": "",
-   "ok": null
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 26,
@@ -1150,6 +1152,11 @@
    "txt": "Imagem da cena 47 recebida",
    "ok": true,
    "hora": "19:32"
+  },
+  {
+   "txt": "Imagem da cena 48 recebida",
+   "ok": true,
+   "hora": "19:37"
   }
  ],
  "prontoEm": "2026-12-27T22:11:32.002938Z"
