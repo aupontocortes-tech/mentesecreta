@@ -760,7 +760,7 @@
    "ok": false
   }
  ],
- "etapa": "imagens",
+ "etapa": "pronto",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -902,7 +902,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "06:12"
+  },
+  {
+   "txt": "Vídeo e capa prontos (1min14). Está em 'Para você publicar'",
+   "ok": true
   }
  ],
- "prontoEm": "2026-12-27T09:12:12.013Z"
+ "prontoEm": "2026-12-27T09:19:02.835Z"
 }
