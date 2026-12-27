@@ -675,12 +675,14 @@
    "titulo_cena": "CENA 35 · ELA SE LEVANTA!",
    "efeitos": "Destaque: ELA SE LEVANTA!. Uma nota emocionante. O placar muda para 2 x 1. Fonte: GERAR",
    "falta": "Imagem da cena 35",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena35_20813_1000636283.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena35_20813_1000636283.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade se apoia no joelho e se levanta sozinha na poeira, cansada, olhar firme, luz dourada atrás. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, câmera baixa, terço direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Madara.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 36,
@@ -963,6 +965,11 @@
   },
   {
    "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "18:43"
+  },
+  {
+   "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "18:43"
   }
