@@ -242,12 +242,14 @@
    "titulo_cena": "CENA 12 · NUM SOCO!",
    "efeitos": "Destaque: NUM SOCO!. [STINGER] forte + tremor + [ZOOM] pra fora. Fonte: GERAR",
    "falta": "Imagem da cena 12",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena12_8160_1000636269.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena12_8160_1000636269.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade acerta um soco no Caminho Naraka, que é lançado pra longe; o chão racha em cratera, as hastes pretas se quebram e voam. PERSONAGENS: Caminho Naraka (é ELE quem leva o soco, e NÃO o Pain principal): homem adulto de rosto largo e quadrado, queixo forte, pescoço grosso, cabelo laranja CURTO e espetado, bandana escura da Vila da Chuva com o símbolo riscado, um piercing preto entre os olhos, três piercings em cada bochecha em linha diagonal ligados por um risco fino, hastes pretas atravessando as orelhas, olhos Rinnegan roxos, manto preto da Akatsuki com nuvens vermelhas; Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio dinâmico, Tsunade à direita socando pra esquerda, impacto no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: o Pain principal de cabelo espetado alto, o corpo Asura (careca, com vários braços), texto, letras, sangue, ferida aberta, outros personagens, corpo despedaçado.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 13,
@@ -873,6 +875,11 @@
   {
    "txt": "Vídeo da cena 8 recebido",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
+   "ok": true,
+   "hora": "18:21"
   }
  ],
  "prontoEm": ""
