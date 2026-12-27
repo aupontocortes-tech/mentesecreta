@@ -375,12 +375,14 @@
    "titulo_cena": "CENA 19 · ACORDA!",
    "efeitos": "Destaque: ACORDA!. Nota clara e curta. Fonte: GERAR",
    "falta": "Imagem da cena 19",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena19_39871_1000636273.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena19_39871_1000636273.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade encosta a mão com luz verde nas costas de Ōnoki, que arregala os olhos e volta a si. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close médio, os dois à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Tsunade com marcas pretas no rosto.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 20,
@@ -897,6 +899,11 @@
    "txt": "Imagem da cena 17 recebida",
    "ok": true,
    "hora": "18:24"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "18:27"
   }
  ],
  "prontoEm": ""
