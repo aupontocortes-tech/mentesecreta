@@ -770,12 +770,14 @@
    "titulo_cena": "CENA 40 · 00:12",
    "efeitos": "Destaque: 00:12. Tique-taque mais rápido + coração. [RISER] baixo começa. Fonte: GERAR + edição",
    "falta": "Imagem da cena 40",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena40_68343_1000636287.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena40_68343_1000636287.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: silhueta de Obito andando dentro da poeira, só a máscara laranja e um olho aparecendo. PERSONAGENS: Obito mascarado: máscara laranja em espiral com UM só buraco, no olho direito, com o Sharingan VERMELHO aparecendo (nunca roxo), cabelo preto curto, manto preto da Akatsuki com nuvens vermelhas, luvas pretas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, à esquerda, espaço livre no alto; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, relógio desenhado, Tsunade.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 41,
@@ -991,6 +993,11 @@
   },
   {
    "txt": "Imagem da cena 39 recebida",
+   "ok": true,
+   "hora": "18:47"
+  },
+  {
+   "txt": "Imagem da cena 40 recebida",
    "ok": true,
    "hora": "18:47"
   }
