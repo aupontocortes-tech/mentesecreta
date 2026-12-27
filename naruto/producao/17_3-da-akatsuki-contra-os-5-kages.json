@@ -54,11 +54,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena02_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena02_47944_1000636255.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena02_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena02_47944_1000636255.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: os cinco Kages juntos em posição de combate, prontos pra atacar. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, braceletes dourados, cinto dourado; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, câmera baixa, Raikage na frente, todos do lado direito olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Madara, Naruto, chapéus de Kage.",
-   "status": "imagem do anime (confira)",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -855,6 +855,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "17:54"
+  },
+  {
+   "txt": "Imagem da cena 2 recebida",
+   "ok": true,
+   "hora": "17:59"
   }
  ],
  "prontoEm": ""
