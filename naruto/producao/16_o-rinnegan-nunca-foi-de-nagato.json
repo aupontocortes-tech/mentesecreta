@@ -219,12 +219,14 @@
    "titulo_cena": "CENA 11 · UM DIA...",
    "efeitos": "Destaque: UM DIA...",
    "falta": "Nagato jovem com o Rinnegan à mostra",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena11_20826_1000635834.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena11_20826_1000635834.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Reflexo numa poça de água em Amegakure: o rosto de Nagato adolescente aparece espelhado e ondulado, com um olho Rinnegan, gotas de chuva fazendo círculos na água. Visto de cima. Só o reflexo, sem a pessoa.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 12,
@@ -837,6 +839,11 @@
    "txt": "Imagem da cena 8 recebida",
    "ok": true,
    "hora": "05:44"
+  },
+  {
+   "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "05:48"
   }
  ]
 }
