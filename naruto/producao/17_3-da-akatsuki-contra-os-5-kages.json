@@ -584,12 +584,14 @@
    "titulo_cena": "CENA 30 · NÃO PARAM!",
    "efeitos": "Destaque: NÃO PARAM!. Três golpes seguidos + [RISER] começa. Fonte: GERAR",
    "falta": "Imagem da cena 30",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena30_25031_1000636280.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena30_25031_1000636280.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: ataques ao mesmo tempo contra Obito: areia dourada, raios azuis e lava laranja atravessam o corpo transparente dele. PERSONAGENS: Obito mascarado: máscara laranja em espiral com UM só buraco, no olho direito, com o Sharingan VERMELHO aparecendo (nunca roxo), cabelo preto curto, manto preto da Akatsuki com nuvens vermelhas, luvas pretas; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, SEM o antebraço esquerdo, com o braço enfaixado, bracelete dourado só no direito; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto e dinâmico, Obito à esquerda do centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Obito ferido.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 31,
@@ -944,6 +946,11 @@
    "txt": "Imagem da cena 27 recebida",
    "ok": true,
    "hora": "18:39"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "18:40"
   }
  ],
  "prontoEm": ""
