@@ -732,12 +732,14 @@
    "titulo_cena": "CENA 38 · GASTOU TUDO",
    "efeitos": "Destaque: GASTOU TUDO. A trilha volta tensa. Fonte: GERAR",
    "falta": "Imagem da cena 38",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena38_99850_1000636285.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena38_99850_1000636285.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Pain com um joelho no chão, ofegante, cabeça baixa, uma mão apoiada, borda da cratera. PERSONAGENS: Pain (corpo principal, Caminho Deva, o mais famoso, NÃO os outros corpos): homem jovem, magro, rosto fino, cabelo laranja espetado alto, bandana da Vila da Chuva riscada, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, terço esquerdo, olhando pra direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Rinnegan apagado, corpo destruído.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 39,
@@ -979,6 +981,11 @@
    "txt": "Imagem da cena 37 recebida",
    "ok": true,
    "hora": "18:44"
+  },
+  {
+   "txt": "Imagem da cena 38 recebida",
+   "ok": true,
+   "hora": "18:46"
   }
  ],
  "prontoEm": ""
