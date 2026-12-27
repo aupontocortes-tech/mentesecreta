@@ -67,12 +67,14 @@
    "titulo_cena": "CENA 3 · NEM ERAM DELE",
    "efeitos": "Zoom mais fechado, brilho roxo forte",
    "falta": "O mesmo olho, bem mais perto",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_69231_1000635832.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_69231_1000635832.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Close extremo de UM olho Rinnegan roxo num rosto MUITO VELHO, com rugas fundas e uma mecha de cabelo BRANCO caindo na frente, no escuro de uma caverna (é o Madara idoso, o verdadeiro dono dos olhos). Sem cabelo vermelho, sem boca.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 4,
@@ -823,6 +825,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "19:43"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "05:42"
   }
  ]
 }
