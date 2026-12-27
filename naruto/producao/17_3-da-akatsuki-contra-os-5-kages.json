@@ -320,11 +320,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena16_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena16_67529_1000636270.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena16_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena16_67529_1000636270.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: logo depois do corte: o Raikage de pé, dentes cerrados, olhar feroz, raios azuis em volta, o braço esquerdo já enfaixado e terminando no cotovelo. PERSONAGENS: Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, SEM o antebraço esquerdo, com o braço enfaixado, bracelete dourado só no direito. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, câmera baixa, Raikage à direita olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, braço caído, o momento do corte.",
-   "status": "imagem do anime (confira)",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -880,6 +880,11 @@
    "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "18:21"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "18:22"
   }
  ],
  "prontoEm": ""
