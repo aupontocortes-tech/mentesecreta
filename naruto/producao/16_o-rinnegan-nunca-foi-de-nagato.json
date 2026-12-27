@@ -771,7 +771,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-26T21:37:36.154692Z",
  "log": [
   {
@@ -897,6 +897,12 @@
    "txt": "Imagem da cena 33 recebida",
    "ok": true,
    "hora": "06:11"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "06:12"
   }
- ]
+ ],
+ "prontoEm": "2026-12-27T09:12:12.013Z"
 }
