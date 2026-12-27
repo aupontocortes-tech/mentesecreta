@@ -808,12 +808,14 @@
    "titulo_cena": "CENA 42 · QUASE...",
    "efeitos": "Destaque: QUASE.... [ZOOM] lento na mão. O [RISER] corta antes do toque. Fonte: GERAR",
    "falta": "Imagem da cena 42",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena42_60080_1000636290.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena42_60080_1000636290.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: a mão com luva preta de Obito aberta a poucos centímetros do ombro de Tsunade, SEM encostar; ela de costas, casaco verde. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Obito mascarado: máscara laranja em espiral com UM só buraco, no olho direito, com o Sharingan VERMELHO aparecendo (nunca roxo), cabelo preto curto, manto preto da Akatsuki com nuvens vermelhas, luvas pretas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close extremo na mão e no ombro, vão de ar bem visível no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, mão encostando, portal em espiral.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 43,
@@ -1017,6 +1019,11 @@
    "txt": "Imagem excluída da cena 43",
    "ok": true,
    "hora": "18:50"
+  },
+  {
+   "txt": "Imagem da cena 42 recebida",
+   "ok": true,
+   "hora": "18:51"
   }
  ],
  "prontoEm": ""
