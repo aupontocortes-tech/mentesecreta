@@ -3,7 +3,7 @@
  "num": 17,
  "formato": "short",
  "titulo": "[SHORT] 3 da Akatsuki contra os 5 Kages",
- "capaTexto": "QUEM FICA DE PÉ?",
+ "capaTexto": "AKATSUKI x 5 KAGES",
  "descricao": "E se Pain, Obito e Itachi enfrentassem os cinco Kages? Tsunade, Gaara, Raikage, Ōnoki e Mei contra três dos nomes mais fortes da Akatsuki, numa luta hipotética com os poderes de Naruto Shippuden. Quem fica de pé?\n\nNaruto pertence a Masashi Kishimoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens feitas por IA.\n\n#naruto #akatsuki #kages #obito #narutoshippuden",
  "comentarioFixado": "Pra mim, a Akatsuki vence. Me convençam do contrário.",
  "tags": [
@@ -413,14 +413,12 @@
    "titulo_cena": "CENA 21 · SUSANOO DERRETE!",
    "efeitos": "Destaque: SUSANOO DERRETE!. Chiado de ácido. [ZOOM] lento pra dentro. Fonte: GERAR (ANIME 138 mostra o Susanoo inteiro)",
    "falta": "Imagem da cena 21",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena21_57864_1000636273.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena21_57864_1000636273.jpg",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Itachi dentro do Susanoo, um guerreiro gigante de energia laranja translúcida com escudo; a névoa branca derrete a armadura, que se desfaz em buracos. PERSONAGENS: Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, Susanoo ocupando 80%, Itachi pequeno no meio, à esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Susanoo roxo (é o do Sasuke), pele derretendo.",
-   "status": "imagem sua recebida",
-   "ok": true
+   "status": "",
+   "ok": false
   },
   {
    "n": 22,
@@ -621,13 +619,15 @@
    "midia": "Onda de choque engole tudo",
    "titulo_cena": "CENA 32 · SHINRA TENSEI!",
    "efeitos": "Destaque: SHINRA TENSEI!. Meio segundo só de grave, depois [STINGER] máximo, tremor e [ZOOM] pra fora. Fonte: ANIME 162 (trocar por plano sem a vila)",
-   "falta": "Imagem da cena 32",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena32_movida.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena32_movida.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Pain no centro de uma cúpula gigante de força branca e azul que se expande e arranca o chão em pedaços. PERSONAGENS: Pain (corpo principal, Caminho Deva, o mais famoso, NÃO os outros corpos): homem jovem, magro, rosto fino, cabelo laranja espetado alto, bandana da Vila da Chuva riscada, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano muito aberto, cúpula ocupando 80% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, vila, casas, Naruto.",
    "status": "",
-   "ok": false
+   "ok": true
   },
   {
    "n": 33,
@@ -656,14 +656,12 @@
    "titulo_cena": "CENA 34 · TODOS CAÍRAM",
    "efeitos": "Destaque: TODOS CAÍRAM. A música para, vento e grave. O placar muda para 2 x 0. Fonte: GERAR (referência ANIME 332)",
    "falta": "Imagem da cena 34",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena34_87854_1000636282.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena34_87854_1000636282.jpg",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: os cinco Kages desmaiados no fundo de uma cratera enorme, roupas empoeiradas, poeira baixando. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, SEM o antebraço esquerdo, com o braço enfaixado, bracelete dourado só no direito; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, corpos feridos, Madara.",
-   "status": "imagem sua recebida",
-   "ok": true
+   "status": "",
+   "ok": false
   },
   {
    "n": 35,
@@ -696,9 +694,9 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena36_wiki.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena36_v2.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena36_wiki.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena36_v2.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o losango roxo da testa de Tsunade se abre em linhas pretas que descem pelo rosto e pelos braços; os arranhões somem. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close no rosto, olhos no terço superior; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, cicatriz, rosto velho.",
    "status": "imagem do anime (confira)",
    "ok": true
@@ -859,18 +857,20 @@
    "n": 45,
    "cena": 45,
    "tempo": "capa",
-   "trecho": "CAPA: QUEM FICA DE PÉ?",
+   "trecho": "CAPA: AKATSUKI x 5 KAGES",
    "tipo": "imagem",
    "midia": "Capa do Short",
-   "titulo_cena": "CAPA · QUEM FICA DE PÉ?",
+   "titulo_cena": "CAPA · AKATSUKI x 5 KAGES",
    "efeitos": "",
-   "falta": "Capa do Short",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "falta": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/capa.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/capa.jpg",
    "prompt": "Vertical YouTube Shorts cover, 9:16, 1080x1920, bright vibrant anime-style illustration, high contrast, clean, original characters, NOT a copy of official artwork.\nLAYOUT: the frame is split into two panels by a bold DIAGONAL cut, marked by a thin glowing CYAN neon line. Thin ORANGE border strips along the very top and bottom edges. The top quarter is kept simple and darker for the text.\nUPPER PANEL: large close-up of a mysterious ninja wearing a smooth ORANGE spiral mask with a single eye hole, short black hair, high black collar, one glowing golden eye visible in the hole, one black-gloved hand reaching down toward the diagonal line. His face sits on the left vertical third. Background: luminous electric blue and violet storm sky with a bright cyan glow behind his head.\nLOWER PANEL: large close-up of a fierce blonde kunoichi with two low ponytails, brown eyes, a small violet diamond mark on her forehead, green coat, determined and tense expression, glancing back over her shoulder, green healing light rising from below. Her face sits on the right vertical third. Background: golden dust and bright cyan light over a shattered battlefield.\nTEXT (top, never covering the faces): two huge lines in a heavy italic condensed font, Anton/Impact style, thick black outline, soft orange outer glow. Line 1 \"QUEM FICA\" in white. Line 2 \"DE PÉ?\" in a yellow-to-orange gradient.\nCOLOR PALETTE: electric blue, violet, cyan, orange, golden yellow, green. Bright, saturated, cinematic light behind the characters.\nNEGATIVE PROMPT: red, red eyes, red clouds, red lettering, blood, wounds, hand touching her, winner pose, dark muddy image, low contrast, extra text, misspelled text, watermark, logo, signature, deformed hands, extra fingers, two eye holes, cluttered background, more than two characters.",
-   "status": "",
-   "ok": false
+   "status": "capa feita pelo Claude",
+   "ok": true
   }
  ],
  "etapa": "imagens",
@@ -1043,6 +1043,10 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "18:53"
+  },
+  {
+   "txt": "Faltam as imagens das cenas 21, 33 e 34. Capa nova pronta",
+   "ok": true
   }
  ],
  "prontoEm": "2026-12-27T21:53:38.765Z"
