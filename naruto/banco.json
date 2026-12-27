@@ -1,5 +1,5 @@
 {
-"total": 1173,
+"total": 1203,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -1415,6 +1415,11 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 225
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 25
 }
 ]
 },
@@ -1584,6 +1589,11 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 17
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 6
 }
 ]
 },
@@ -1896,6 +1906,11 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 235
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 30
 }
 ]
 },
@@ -2091,6 +2106,11 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 322
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 14
 }
 ]
 },
@@ -3516,6 +3536,188 @@
 "video": "15_akatsuki-ataca-konoha-com-gai",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse a Aldeia da Folha?",
 "cena": 16
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena01_81348_1000635580.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Só o olho no escuro, iluminação roxa acendendo",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena03_69231_1000635832.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "O mesmo olho, bem mais perto",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena05_16332_1000635595.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Silhueta de um velho com a mão sobre os olhos de um menino dormindo",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 5
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena11_20826_1000635834.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Nagato jovem com o Rinnegan à mostra",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 11
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena15_61625365_1000635836.mp4",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Nagato e o símbolo Uzumaki",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 15
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena17_43266_1000635837.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Close no cabelo vermelho",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 17
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_75660_1000635839.mp4",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Aura de chakra em volta de Nagato",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 19
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_39029_1000635840.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Olhos de Nagato acendendo",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 20
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena21_89344_1000635632.mp4",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Nagato jovem cercado na emboscada",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 21
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena22_99677_1000635841.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Konan presa por Hanzo",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 22
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena22_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Estátua Gedo surgindo",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 23
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena31_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Cabeça gigante saindo do chão com luz verde",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 32
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena36_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Nagato de cabelo branco",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 37
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena37_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Moradores se abraçando na cratera",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 38
 }
 ]
 },
@@ -9780,6 +9982,22 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena28_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Jiraiya",
+"Naruto"
+],
+"desc": "Naruto com o livro de Jiraiya",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 29
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/33_245_12_00.jpg",
 "tipo": "outra",
 "tags": [
@@ -11566,6 +11784,52 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena02_12425_1000635278.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Konoha",
+"Pain"
+],
+"desc": "Pain destruindo a vila",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 2
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena26_79336_1000635234.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Konoha"
+],
+"desc": "Cratera de Konoha",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 26
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena33_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Konoha"
+],
+"desc": "Luzes caindo e pessoas abrindo os olhos",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 34
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/01b/12_1_17_00.jpg",
 "tipo": "outra",
 "tags": [
@@ -12039,6 +12303,11 @@
 "video": "05_por-que-o-minato-selou-a-kyuubi-no-naruto",
 "titulo": "Por que o Minato selou a Kyuubi no PRÓPRIO filho?",
 "cena": 48
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 18
 }
 ]
 },
@@ -12248,6 +12517,27 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena16_43862_1000633848.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Kushina",
+"Sarada"
+],
+"desc": "Karin com o bebê no colo",
+"usos": [
+{
+"video": "12_sakura-e-mulher-de-bandido",
+"titulo": "[SHORT] Erro de Sakura e Karin",
+"cena": 16
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 18
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/anime_185.jpg",
 "tipo": "anime",
 "tags": [
@@ -12366,6 +12656,11 @@
 "video": "07_madara-vs-boruto",
 "titulo": "MADARA VS BORUTO! 🔥",
 "cena": 7
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 35
 }
 ]
 },
@@ -13056,6 +13351,142 @@
 "video": "07_madara-vs-boruto",
 "titulo": "MADARA VS BORUTO! 🔥",
 "cena": 1
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena06_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Madara idoso saindo da sombra",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 7
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_97949_1000635833.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Madara idoso sentado, olhar parado",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 8
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena09_90069_1000635598.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Mão de Madara cobrando",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 9
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena10_78343_1000635627.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Madara ligado à estátua",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 10
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_54299_1000635628.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Madara fecha os olhos e morre",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 12
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara",
+"Obito"
+],
+"desc": "Obito jovem na caverna diante de Madara",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 13
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena23_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Madara idoso ligado à mesma estátua",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 24
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena31_27441_1000635842.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Nagato junta as mãos, Konan tenta impedir",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 31
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena33_1504_1000635849.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Madara"
+],
+"desc": "Madara morto na escuridão",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 33
 }
 ]
 },
@@ -15083,6 +15514,11 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 284
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 27
 }
 ]
 },
@@ -15143,6 +15579,11 @@
 "video": "06_jiraiya-perdeu-a-luta-mas-venceu-o-pain",
 "titulo": "O Jiraiya Perdeu a Luta… Mas Venceu o Pain",
 "cena": 323
+},
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 16
 }
 ]
 },
@@ -16653,6 +17094,21 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena27_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "Naruto com raiva, punho fechado",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 28
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_114.jpg",
 "tipo": "outra",
 "tags": [
@@ -16857,6 +17313,21 @@
 "video": "15_akatsuki-ataca-konoha-com-gai",
 "titulo": "[SHORT] E se toda a Akatsuki atacasse a Aldeia da Folha?",
 "cena": 15
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena35_wiki.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Obito"
+],
+"desc": "Obito forçado a fazer a técnica",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 36
 }
 ]
 },
@@ -17326,6 +17797,21 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena04_76790_1000635592.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Pain"
+],
+"desc": "A imagem abre e revela o Nagato",
+"usos": [
+{
+"video": "16_o-rinnegan-nunca-foi-de-nagato",
+"titulo": "[SHORT] O Rinnegan nunca foi de Nagato",
+"cena": 4
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/08_sakura-casou-com-quem-tentou-mata-la/cena104_28562_1000628514.jpg",
 "tipo": "enviada por você",
 "tags": [
@@ -17653,21 +18139,6 @@
 "video": "11_essa-uchiha-humilharia-a-sarada",
 "titulo": "[SHORT] Essa Uchiha humilharia a Sarada?",
 "cena": 19
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/12_sakura-e-mulher-de-bandido/cena16_43862_1000633848.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Sarada"
-],
-"desc": "Karin com o bebê no colo",
-"usos": [
-{
-"video": "12_sakura-e-mulher-de-bandido",
-"titulo": "[SHORT] Erro de Sakura e Karin",
-"cena": 16
 }
 ]
 },
