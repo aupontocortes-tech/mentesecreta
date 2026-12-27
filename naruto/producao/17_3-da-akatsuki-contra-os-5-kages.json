@@ -527,12 +527,14 @@
    "titulo_cena": "CENA 47 · UM POR UM",
    "efeitos": "Destaque: UM POR UM. Duas batidas secas. Fonte: GERAR",
    "falta": "Imagem da cena 47",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena47_25696_1000636338.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena47_25696_1000636338.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade e Mei derrubam os dois últimos corpos auxiliares de Pain. Todos os corpos de Pain: cabelo laranja, bandana escura com o símbolo riscado, piercings pretos no rosto, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. PERSONAGENS: Caminho Preta: homem robusto, rosto largo, cabelo laranja bem curto e liso, piercings redondos no nariz e bochechas, lançado pra trás pelo soco; Caminho Human: cabelo laranja MUITO longo e liso, caindo de joelhos envolto em vapor ácido; Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde sobre blusa cinza, dando o soco; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, mecha cobrindo o olho direito, olho verde, vestido azul comprido, soprando o vapor. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: tela dividida na diagonal por uma linha ciano; em cima Tsunade contra o Preta, embaixo Mei contra o Human; ângulo de lado, diferente da cena anterior. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, corpo despedaçado, outros personagens, Naraka, Asura.",
-   "status": "",
-   "ok": null
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 48,
@@ -1138,6 +1140,11 @@
    "txt": "Imagem da cena 46 recebida",
    "ok": true,
    "hora": "19:29"
+  },
+  {
+   "txt": "Imagem da cena 47 recebida",
+   "ok": true,
+   "hora": "19:30"
   }
  ],
  "prontoEm": "2026-12-27T22:11:32.002938Z"
