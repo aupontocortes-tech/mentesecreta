@@ -372,12 +372,14 @@
    "titulo_cena": "CENA 19 · CHAKRA E VITALIDADE",
    "efeitos": "Destaque: CHAKRA E VITALIDADE",
    "falta": "Aura de chakra em volta de Nagato",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_75660_1000635839.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena19_75660_1000635839.mp4",
    "prompt": "Estilo do anime Naruto Shippuden. Close SÓ das duas mãos abertas de um adolescente (mangas escuras), com chakra azul e roxo girando em espiral entre as palmas. Fundo escuro. NÃO mostre rosto.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 20,
@@ -857,6 +859,11 @@
    "txt": "Imagem da cena 17 recebida",
    "ok": true,
    "hora": "05:55"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "05:59"
   }
  ]
 }
