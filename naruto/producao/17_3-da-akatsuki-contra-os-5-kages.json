@@ -166,12 +166,14 @@
    "titulo_cena": "CENA 8 · SEM SURPRESA!",
    "efeitos": "Destaque: SEM SURPRESA!. [WHOOSH] do soco no vazio. Fonte: GERAR",
    "falta": "Imagem da cena 8",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena08_5848352_1000636266.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena08_5848352_1000636266.mp4",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: o Raikage, coberto de raios azuis e com os DOIS braços, soca pelas costas de Pain, que desvia sem nem virar o rosto. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, braceletes dourados, cinto dourado. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, Pain à esquerda em primeiro plano, Raikage atrás à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Raikage sem braço, impacto acertando.",
-   "status": "",
-   "ok": false
+   "status": "vídeo seu recebido",
+   "ok": true
   },
   {
    "n": 9,
@@ -867,6 +869,10 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "18:10"
+  },
+  {
+   "txt": "Vídeo da cena 8 recebido",
+   "ok": true
   }
  ],
  "prontoEm": ""
