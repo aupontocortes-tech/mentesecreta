@@ -936,7 +936,7 @@
    "ok": true
   }
  ],
- "etapa": "imagens",
+ "etapa": "pronto",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -947,7 +947,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-27T20:33:40.861Z",
  "log": [
   {
@@ -1157,7 +1157,11 @@
    "txt": "Imagem da cena 48 recebida",
    "ok": true,
    "hora": "19:37"
+  },
+  {
+   "txt": "Vídeo refeito com os outros corpos de Pain (1min35). Está em 'Para você publicar'",
+   "ok": true
   }
  ],
- "prontoEm": "2026-12-27T22:11:32.002938Z"
+ "prontoEm": "2026-12-27T22:42:19.683185+00:00"
 }
