@@ -660,12 +660,14 @@
    "titulo_cena": "CENA 34 · TODOS CAÍRAM",
    "efeitos": "Destaque: TODOS CAÍRAM. A música para, vento e grave. O placar muda para 2 x 0. Fonte: GERAR (referência ANIME 332)",
    "falta": "Imagem da cena 34",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena34_7336_1000636308.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena34_7336_1000636308.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: os cinco Kages desmaiados no fundo de uma cratera enorme, roupas empoeiradas, poeira baixando. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Raikage (Ay): homem negro enorme e musculoso, cabelo loiro claro penteado pra trás, bigode e cavanhaque loiros, peito nu, SEM o antebraço esquerdo, com o braço enfaixado, bracelete dourado só no direito; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar; Mei Terumī: mulher alta, cabelo castanho-avermelhado muito longo, com uma mecha cobrindo o olho direito, olho verde, vestido azul comprido. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, corpos feridos, Madara.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 35,
@@ -1061,6 +1063,11 @@
    "txt": "Imagem da cena 33 recebida",
    "ok": true,
    "hora": "19:02"
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "19:03"
   }
  ],
  "prontoEm": "2026-12-27T21:53:38.765Z"
