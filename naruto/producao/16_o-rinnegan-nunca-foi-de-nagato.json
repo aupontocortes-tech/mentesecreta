@@ -162,12 +162,14 @@
    "titulo_cena": "CENA 8 · NÃO DÁ PRESENTE",
    "efeitos": "Destaque: NÃO DÁ PRESENTE",
    "falta": "Madara idoso sentado, olhar parado",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_97949_1000635833.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena08_97949_1000635833.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Madara muito velho visto de COSTAS, sentado num trono de pedra, só o cabelo branco longo e o ombro, a mão segurando uma foice ao lado. Caverna escura, uma luz verde à frente dele. NÃO mostre o rosto.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 9,
@@ -830,6 +832,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "05:42"
+  },
+  {
+   "txt": "Imagem da cena 8 recebida",
+   "ok": true,
+   "hora": "05:44"
   }
  ]
 }
