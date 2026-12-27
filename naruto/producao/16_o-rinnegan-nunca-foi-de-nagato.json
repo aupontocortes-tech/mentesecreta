@@ -429,12 +429,14 @@
    "titulo_cena": "CENA 22 · SALVAR KONAN",
    "efeitos": "Destaque: SALVAR KONAN",
    "falta": "Konan presa por Hanzo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena22_99677_1000635841.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena22_99677_1000635841.jpg",
    "prompt": "PASSO 1 (antes de desenhar): pesquise na internet a cena original em: Naruto Shippuden episódio 348. Confira a idade, o cabelo, a roupa e o cenário. Se o que escrevi for diferente do original, SIGA O ORIGINAL.\nPASSO 2: crie UMA imagem vertical 9:16, estilo do anime Naruto Shippuden, rostos no meio do quadro, sem sangue, sem texto, sem marca d'água.\nÉPOCA: Nagato ADOLESCENTE (uns 15 anos), época do trio com Yahiko (cabelo laranja) e Konan (cabelo azul com flor de papel), em Amegakure, chuva. Cabelo vermelho cobrindo parte do rosto, Rinnegan roxo com anéis, ainda com corpo normal.\nCENA: Hanzo (máscara respiradora, cabelo claro) segurando Konan jovem presa; em primeiro plano Nagato olhando sem poder agir.\nNÃO DESENHE: ferimentos, sangue\nPASSO 3: confira se a idade e a roupa batem com essa época. Se não baterem, refaça.\nVARIAÇÃO: esta imagem tem que ser diferente das anteriores; NÃO repita o rosto de frente olhando para a tela com cara de preocupado. Se o texto acima pedir outro enquadramento, vale este:\nÂNGULO: Nagato de COSTAS em primeiro plano (só nuca e ombros, sem mostrar o rosto). Ao fundo, em foco, Hanzo segurando Konan assustada.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 23,
@@ -871,6 +873,11 @@
    "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "06:00"
+  },
+  {
+   "txt": "Imagem da cena 22 recebida",
+   "ok": true,
+   "hora": "06:01"
   }
  ]
 }
