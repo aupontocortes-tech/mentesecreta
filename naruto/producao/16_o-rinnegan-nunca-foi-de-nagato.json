@@ -638,12 +638,14 @@
    "titulo_cena": "CENA 33 · MADARA NÃO!",
    "efeitos": "Destaque: MADARA NÃO!. Texto do topo daqui ao fim: MADARA ESPEROU",
    "falta": "Madara morto na escuridão",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena33_1504_1000635849.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena33_1504_1000635849.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Plano bem aberto, visto um pouco de cima: uma caverna grande e escura. No centro, um homem muito idoso (Madara), de cabelo branco longo e roupa escura, sentado em um trono de pedra, de olhos fechados e cabeça baixa, como se estivesse dormindo. Um único feixe de luz fraca cai sobre ele. Cabos soltos no chão ao redor do trono. Ele aparece inteiro, pequeno em relação à caverna. Sem sangue.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 34,
@@ -890,6 +892,11 @@
    "txt": "Imagem da cena 31 recebida",
    "ok": true,
    "hora": "06:07"
+  },
+  {
+   "txt": "Imagem da cena 33 recebida",
+   "ok": true,
+   "hora": "06:11"
   }
  ]
 }
