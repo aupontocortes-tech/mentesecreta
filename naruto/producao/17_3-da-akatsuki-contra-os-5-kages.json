@@ -413,12 +413,14 @@
    "titulo_cena": "CENA 21 · SUSANOO DERRETE!",
    "efeitos": "Destaque: SUSANOO DERRETE!. Chiado de ácido. [ZOOM] lento pra dentro. Fonte: GERAR (ANIME 138 mostra o Susanoo inteiro)",
    "falta": "Imagem da cena 21",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena21_93448_1000636306.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena21_93448_1000636306.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Itachi dentro do Susanoo, um guerreiro gigante de energia laranja translúcida com escudo; a névoa branca derrete a armadura, que se desfaz em buracos. PERSONAGENS: Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, Susanoo ocupando 80%, Itachi pequeno no meio, à esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Susanoo roxo (é o do Sasuke), pele derretendo.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 22,
@@ -1047,6 +1049,11 @@
   {
    "txt": "Faltam as imagens das cenas 21, 33 e 34. Capa nova pronta",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "19:01"
   }
  ],
  "prontoEm": "2026-12-27T21:53:38.765Z"
