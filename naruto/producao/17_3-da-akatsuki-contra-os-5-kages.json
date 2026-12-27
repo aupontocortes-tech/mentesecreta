@@ -641,12 +641,14 @@
    "titulo_cena": "CENA 33 · AREIA ESMAGADA",
    "efeitos": "Destaque: AREIA ESMAGADA. Areia estourando. Fonte: GERAR",
    "falta": "Imagem da cena 33",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena33_42591_1000636307.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena33_42591_1000636307.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Gaara de braços erguidos atrás de um muro gigante de areia, que racha e explode com a onda branca vindo da esquerda. PERSONAGENS: Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, Gaara à direita, muro no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Pain.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 34,
@@ -1054,6 +1056,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "19:01"
+  },
+  {
+   "txt": "Imagem da cena 33 recebida",
+   "ok": true,
+   "hora": "19:02"
   }
  ],
  "prontoEm": "2026-12-27T21:53:38.765Z"
