@@ -4,7 +4,7 @@
  "formato": "short",
  "titulo": "[SHORT] 3 da Akatsuki contra os 5 Kages",
  "capaTexto": "AKATSUKI x 5 KAGES",
- "descricao": "E se Pain, Obito e Itachi enfrentassem os cinco Kages? Tsunade, Gaara, Raikage, Ōnoki e Mei contra três dos nomes mais fortes da Akatsuki, numa luta hipotética com os poderes de Naruto Shippuden. Quem fica de pé?\n\nNaruto pertence a Masashi Kishimoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens feitas por IA.\n\n#naruto #akatsuki #kages #obito #narutoshippuden",
+ "descricao": "E se Pain, Obito e Itachi enfrentassem os cinco Kages? Tsunade, Gaara, Raikage, Ōnoki e Mei contra três dos nomes mais fortes da Akatsuki, numa luta hipotética com os poderes de Naruto Shippuden. Quem fica de pé?\n\nNaruto pertence a Masashi Kishimoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens do anime e imagens e voz feitas com IA. Música: \"Mechanolith\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#naruto #akatsuki #kages #obito #narutoshippuden",
  "comentarioFixado": "Pra mim, a Akatsuki vence. Me convençam do contrário.",
  "tags": [
   "akatsuki",
@@ -879,7 +879,7 @@
    "ok": true
   }
  ],
- "etapa": "imagens",
+ "etapa": "pronto",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -1068,7 +1068,11 @@
    "txt": "Imagem da cena 34 recebida",
    "ok": true,
    "hora": "19:03"
+  },
+  {
+   "txt": "Vídeo e capa prontos (1min27). Está em 'Para você publicar'",
+   "ok": true
   }
  ],
- "prontoEm": "2026-12-27T21:53:38.765Z"
+ "prontoEm": "2026-12-27T22:11:32.002938Z"
 }
