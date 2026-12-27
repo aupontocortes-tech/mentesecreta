@@ -713,12 +713,14 @@
    "titulo_cena": "CENA 37 · ELA CURA!",
    "efeitos": "Destaque: ELA CURA!. A música abre, esperança. Fonte: GERAR",
    "falta": "Imagem da cena 37",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena37_71961_1000636284.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena37_71961_1000636284.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Tsunade, com linhas pretas do selo no rosto, ajoelhada, as mãos com luz verde sobre o peito de Gaara deitado, que começa a abrir os olhos. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas; Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, Tsunade à direita, costas livres e fundo escuro atrás dela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Obito (ele só aparece depois), Katsuyu.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 38,
@@ -972,6 +974,11 @@
    "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "18:43"
+  },
+  {
+   "txt": "Imagem da cena 37 recebida",
+   "ok": true,
+   "hora": "18:44"
   }
  ],
  "prontoEm": ""
