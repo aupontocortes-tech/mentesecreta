@@ -333,12 +333,14 @@
    "titulo_cena": "CENA 17 · CABELO VERMELHO",
    "efeitos": "Destaque: CABELO VERMELHO",
    "falta": "Close no cabelo vermelho",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena17_43266_1000635837.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena17_43266_1000635837.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Close só dos fios de cabelo VERMELHO vivo de Nagato balançando ao vento e cobrindo o quadro, gotas de chuva nos fios. NÃO mostre olhos, boca nem rosto.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 18,
@@ -850,6 +852,11 @@
   {
    "txt": "Vídeo da cena 15 recebido",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "05:55"
   }
  ]
 }
