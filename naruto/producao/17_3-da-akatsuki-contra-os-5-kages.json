@@ -356,12 +356,14 @@
    "titulo_cena": "CENA 18 · AREIA DE GAARA",
    "efeitos": "Destaque: AREIA DE GAARA. Som de areia + [WHOOSH]. Fonte: GERAR (referência ANIME 323)",
    "falta": "Imagem da cena 18",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena18_27145_1000636271.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena18_27145_1000636271.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Gaara com a mão estendida, a areia dourada formando um escudo redondo em volta de Ōnoki, chamas pretas batendo do lado de fora. PERSONAGENS: Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas; Ōnoki: velho muito baixinho, narigudo, careca no topo, barba e bigode brancos, casaco verde e amarelo de gola alta, flutuando no ar. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, Gaara à direita, Ōnoki protegido no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, Shukaku.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 19,
@@ -885,6 +887,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "18:22"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "18:23"
   }
  ],
  "prontoEm": ""
