@@ -391,12 +391,14 @@
    "titulo_cena": "CENA 20 · O CORPO CERTO",
    "efeitos": "Destaque: O CORPO CERTO",
    "falta": "Olhos de Nagato acendendo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_39029_1000635840.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena20_39029_1000635840.jpg",
    "prompt": "Estilo do anime Naruto Shippuden. Tarja horizontal fechada SÓ nos dois olhos Rinnegan roxos, arregalados e brilhando, preenchendo o meio do quadro, com preto em cima e embaixo. Sem cabelo na frente, sem boca, sem pescoço, sem roupa.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 21,
@@ -864,6 +866,11 @@
    "txt": "Imagem da cena 19 recebida",
    "ok": true,
    "hora": "05:59"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "06:00"
   }
  ]
 }
