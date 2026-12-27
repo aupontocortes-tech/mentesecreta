@@ -597,15 +597,13 @@
    "midia": "Onda de choque engole tudo",
    "titulo_cena": "CENA 32 · SHINRA TENSEI!",
    "efeitos": "Destaque: SHINRA TENSEI!. Meio segundo só de grave, depois [STINGER] máximo, tremor e [ZOOM] pra fora. Fonte: ANIME 162 (trocar por plano sem a vila)",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena32_wiki.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena32_wiki.jpg",
+   "falta": "Imagem da cena 32",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Pain no centro de uma cúpula gigante de força branca e azul que se expande e arranca o chão em pedaços. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano muito aberto, cúpula ocupando 80% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, vila, casas, Naruto.",
-   "status": "imagem do anime (confira)",
-   "ok": true
+   "status": "",
+   "ok": false
   },
   {
    "n": 33,
@@ -850,7 +848,7 @@
    "ok": true
   },
   {
-   "txt": "Coloquei 21 imagens do anime. Faltam as outras cenas",
+   "txt": "Coloquei 20 imagens do anime. Faltam as outras cenas",
    "ok": true
   }
  ],
