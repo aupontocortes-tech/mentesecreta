@@ -884,7 +884,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-27T20:33:40.861Z",
  "log": [
   {
@@ -1038,7 +1038,12 @@
    "txt": "Imagem da cena 44 recebida",
    "ok": true,
    "hora": "18:52"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "18:53"
   }
  ],
- "prontoEm": ""
+ "prontoEm": "2026-12-27T21:53:38.765Z"
 }
