@@ -751,12 +751,14 @@
    "titulo_cena": "CENA 39 · PRECISA DE TEMPO",
    "efeitos": "Destaque: PRECISA DE TEMPO. Som de energia falhando. Fonte: GERAR",
    "falta": "Imagem da cena 39",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena39_37217_1000636286.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena39_37217_1000636286.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Pain estende a mão aberta pra frente e só uma ondulação fraca de ar se forma na palma. PERSONAGENS: Pain (corpo principal, Caminho Deva, o mais famoso, NÃO os outros corpos): homem jovem, magro, rosto fino, cabelo laranja espetado alto, bandana da Vila da Chuva riscada, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: close na mão em primeiro plano, rosto desfocado atrás; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, explosão, cúpula de força.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 40,
@@ -986,6 +988,11 @@
    "txt": "Imagem da cena 38 recebida",
    "ok": true,
    "hora": "18:46"
+  },
+  {
+   "txt": "Imagem da cena 39 recebida",
+   "ok": true,
+   "hora": "18:47"
   }
  ],
  "prontoEm": ""
