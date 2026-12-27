@@ -295,12 +295,14 @@
    "titulo_cena": "CENA 15 · É UZUMAKI!",
    "efeitos": "Destaque: É UZUMAKI!",
    "falta": "Nagato e o símbolo Uzumaki",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena15_61625365_1000635836.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena15_61625365_1000635836.mp4",
    "prompt": "Estilo do anime Naruto Shippuden. Ruínas da Vila Oculta do Redemoinho (clã Uzumaki): portão quebrado com o grande símbolo do redemoinho, mar ao fundo, céu do entardecer. Um menino de cabelo vermelho bem pequeno, visto de COSTAS, olhando. Plano aberto.",
-   "status": "falta sua imagem",
-   "ok": false
+   "status": "vídeo seu recebido",
+   "ok": true
   },
   {
    "n": 16,
@@ -844,6 +846,10 @@
    "txt": "Imagem da cena 11 recebida",
    "ok": true,
    "hora": "05:48"
+  },
+  {
+   "txt": "Vídeo da cena 15 recebido",
+   "ok": true
   }
  ]
 }
