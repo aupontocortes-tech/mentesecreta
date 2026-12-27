@@ -451,12 +451,14 @@
    "titulo_cena": "CENA 23 · PRESO!",
    "efeitos": "Destaque: PRESO!. Areia raspando + [RISER] começa. Fonte: GERAR",
    "falta": "Imagem da cena 23",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena23_63638_1000636276.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena23_63638_1000636276.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: a areia dourada sobe do chão e prende as pernas de Itachi até o joelho; ele olha pra baixo, surpreso. PERSONAGENS: Itachi Uchiha: cerca de 21 anos, cabelo preto longo preso atrás, duas linhas marcadas no rosto, Mangekyō Sharingan, bandana de Konoha riscada, manto da Akatsuki. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano médio, câmera baixa, pernas presas em primeiro plano, à esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, areia cobrindo o rosto.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 24,
@@ -918,6 +920,11 @@
    "txt": "Imagem da cena 22 recebida",
    "ok": true,
    "hora": "18:30"
+  },
+  {
+   "txt": "Imagem da cena 23 recebida",
+   "ok": true,
+   "hora": "18:34"
   }
  ],
  "prontoEm": ""
