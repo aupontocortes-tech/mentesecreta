@@ -603,12 +603,14 @@
    "titulo_cena": "CENA 31 · TODOS JUNTOS!",
    "efeitos": "Destaque: TODOS JUNTOS!. O [RISER] cresce. Fonte: GERAR (referência ANIME 162)",
    "falta": "Imagem da cena 31",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena31_63369_1000636281.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena31_63369_1000636281.jpg",
    "prompt": "ÉPOCA: cena hipotética, com os personagens como em Naruto Shippuden na época do ataque de Pain e da reunião dos Kages. CENA: Pain flutuando no alto, abrindo os braços, olhando pra baixo com frieza; lá embaixo, pequenos, os cinco Kages reunidos no mesmo ponto. PERSONAGENS: Pain (corpo principal, Caminho Deva, o mais famoso, NÃO os outros corpos): homem jovem, magro, rosto fino, cabelo laranja espetado alto, bandana da Vila da Chuva riscada, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: planície rochosa aberta e rachada, nuvens de tempestade azul-escuras e roxas, luz ciano no horizonte. COMPOSIÇÃO: plano aberto, câmera atrás e acima de Pain, ele em cima à esquerda, Kages embaixo à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, sangue, ferida aberta, outros personagens, vila, casas, Itachi.",
-   "status": "",
-   "ok": false
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 32,
@@ -951,6 +953,11 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "18:40"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "18:41"
   }
  ],
  "prontoEm": ""
