@@ -507,11 +507,11 @@
    "falta": "",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/anime_138.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena26_79336_1000635234.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/anime_138.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena26_79336_1000635234.jpg",
    "prompt": "",
-   "status": "imagem já no app (vídeo antigo)",
+   "status": "imagem sua recebida",
    "ok": true
   },
   {
@@ -878,6 +878,11 @@
    "txt": "Imagem da cena 22 recebida",
    "ok": true,
    "hora": "06:01"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "06:03"
   }
  ]
 }
