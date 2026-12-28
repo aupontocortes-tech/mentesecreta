@@ -259,12 +259,14 @@
    "titulo_cena": "CENA 13 · NÃO ACENDE!",
    "efeitos": "Destaque: NÃO ACENDE!. A música para, fica o pavio chiando + grave. [RISER] curto. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: uma vela de aniversário acesa bem perto de um passarinho de argila branca com pavio. PERSONAGENS: nenhum em destaque. CENÁRIO: mesa de madeira, luz quente. COMPOSIÇÃO: close na chama; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, pessoas.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena13_36980_1000636739.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena13_36980_1000636739.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 13",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 14,
@@ -669,6 +671,11 @@
   },
   {
    "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "15:18"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "15:18"
   }
