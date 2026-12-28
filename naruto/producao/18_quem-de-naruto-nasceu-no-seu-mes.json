@@ -126,12 +126,14 @@
    "titulo_cena": "CENA 6 · OBITO 10/02",
    "efeitos": "Destaque: OBITO 10/02. Som de página. Fonte: ANIME (flashbacks de Kakashi e Obito)",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Obito criança sorrindo com o polegar no peito, confiante. PERSONAGENS: Obito Uchiha criança: cerca de 12 anos, cabelo preto curto e espetado, óculos de proteção laranja na testa, casaco azul com detalhes laranja, bandana de Konoha. CENÁRIO: rua de Konoha de dia. COMPOSIÇÃO: close, olhando pra câmera; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, máscara laranja, Obito adulto.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena06_28187_1000636729.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena06_28187_1000636729.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 6",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 7,
@@ -643,6 +645,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "15:14"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "15:15"
   }
  ]
 }
