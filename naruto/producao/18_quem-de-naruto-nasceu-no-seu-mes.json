@@ -655,7 +655,7 @@
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": false,
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-28T17:59:06.073220+00:00",
  "log": [
   {
@@ -741,6 +741,12 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "15:27"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "15:28"
   }
- ]
+ ],
+ "prontoEm": "2026-12-28T18:28:35.459Z"
 }
