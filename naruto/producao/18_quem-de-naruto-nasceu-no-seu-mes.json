@@ -221,12 +221,14 @@
    "titulo_cena": "CENA 11 · VAI FALTAR VELA!",
    "efeitos": "Destaque: VAI FALTAR VELA!. Fósforo riscando. [ZOOM] lento pra fora. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Hidan de braços cruzados diante de um bolo gigante lotado de velas, irritado. PERSONAGENS: Hidan: homem adulto, cabelo prateado penteado pra trás, olhos violeta, colar com pingente redondo, manto preto da Akatsuki com nuvens vermelhas, foice de três lâminas nas costas. CENÁRIO: salão escuro iluminado só pelas velas. COMPOSIÇÃO: plano aberto, bolo muito maior que ele; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, ritual.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena11_95247_1000636738.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena11_95247_1000636738.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 11",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 12,
@@ -664,6 +666,11 @@
    "txt": "Imagem da cena 9 recebida",
    "ok": true,
    "hora": "15:17"
+  },
+  {
+   "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "15:18"
   }
  ]
 }
