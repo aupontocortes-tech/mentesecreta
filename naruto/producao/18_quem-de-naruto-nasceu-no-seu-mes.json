@@ -506,12 +506,14 @@
    "titulo_cena": "CENA 26 · ESQUECEU?!",
    "efeitos": "Destaque: ESQUECEU?!. Grilo cantando, bem curto. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Jiraiya emburrado de braços cruzados, com um bolinho e uma vela só, esperando alguém chegar. PERSONAGENS: Jiraiya: homem grande, cabelo branco muito longo e espetado, linhas vermelhas descendo dos olhos, bandana com chifres e o kanji de óleo, colete vermelho sobre roupa verde. CENÁRIO: mesa de taverna, luz de lanterna. COMPOSIÇÃO: plano médio, bolinho na frente; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, bebida alcoólica.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena26_64022_1000636746.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena26_64022_1000636746.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 26",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 27,
@@ -720,6 +722,11 @@
    "txt": "Imagem da cena 24 recebida",
    "ok": true,
    "hora": "15:23"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "15:24"
   }
  ]
 }
