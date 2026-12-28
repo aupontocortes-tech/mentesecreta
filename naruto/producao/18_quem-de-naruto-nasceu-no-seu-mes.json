@@ -647,7 +647,7 @@
    "faltaOk": false
   }
  ],
- "etapa": "imagens",
+ "etapa": "pronto",
  "aguardando": true,
  "aprovado": false,
  "pendencias": [],
@@ -750,5 +750,5 @@
    "hora": "15:28"
   }
  ],
- "prontoEm": "2026-12-28T18:28:35.459Z"
+ "prontoEm": "2026-12-28T18:47:39.796194+00:00"
 }
