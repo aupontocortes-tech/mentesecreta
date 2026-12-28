@@ -392,12 +392,14 @@
    "titulo_cena": "CENA 20 · VOCÊ É DE AGOSTO?",
    "efeitos": "Destaque: VOCÊ É DE AGOSTO?. Som de erro curto no \"você não é\". Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Tsunade apontando pra câmera com toda certeza, gota de suor na testa. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde aberto sobre blusa cinza sem mangas. CENÁRIO: a mesma casa de jogos. COMPOSIÇÃO: close, dedo apontado em perspectiva; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena20_9863_1000636743.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena20_9863_1000636743.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 20",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 21,
@@ -697,6 +699,11 @@
   },
   {
    "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "15:21"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "15:21"
   }
