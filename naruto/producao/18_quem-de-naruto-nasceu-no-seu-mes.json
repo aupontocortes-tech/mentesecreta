@@ -145,12 +145,14 @@
    "titulo_cena": "CENA 7 · ATRASADO!",
    "efeitos": "Destaque: ATRASADO!. Corrida, freada e língua de sogra murcha. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Obito criança entrando correndo e ofegante por uma porta, com a festa já no fim: velas apagadas e pratos vazios. PERSONAGENS: Obito Uchiha criança: cerca de 12 anos, cabelo preto curto e espetado, óculos de proteção laranja na testa, casaco azul com detalhes laranja, bandana de Konoha. CENÁRIO: sala com balões murchos e bandeirinhas. COMPOSIÇÃO: plano aberto, Obito na porta à esquerda, mesa à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, máscara laranja, Obito adulto.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena07_6594_1000636730.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena07_6594_1000636730.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 7",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 8,
@@ -650,6 +652,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "15:15"
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "15:16"
   }
  ]
 }
