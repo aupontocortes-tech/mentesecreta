@@ -183,12 +183,14 @@
    "titulo_cena": "CENA 9 · ESQUECEU? SOCO!",
    "efeitos": "Destaque: ESQUECEU? SOCO!. [STINGER] do soco + tremor leve. Fonte: ANIME (Shippuden) ou GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Sakura furiosa dando um soco no chão, que racha inteiro, com um calendário voando. PERSONAGENS: Sakura Haruno: adulta, cabelo rosa curto, olhos verdes, losango roxo na testa, blusa vermelha sem mangas. CENÁRIO: campo de treino, poeira subindo. COMPOSIÇÃO: plano médio, câmera baixa, punho no chão; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, pessoa sendo atingida.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena09_41123_1000636734.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena09_41123_1000636734.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 9",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 10,
@@ -657,6 +659,11 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "15:16"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "15:17"
   }
  ]
 }
