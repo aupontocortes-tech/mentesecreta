@@ -582,12 +582,14 @@
    "titulo_cena": "CENA 30 · AMIGO SECRETO?!",
    "efeitos": "Destaque: AMIGO SECRETO?!. A música cai de vez, sininho desafinado. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Madara sério, sentado, segurando um presentinho com laço dourado. PERSONAGENS: Madara Uchiha: homem adulto, cabelo preto muito longo e volumoso cobrindo parte do rosto, armadura de placas bordô sobre roupa azul-escura, expressão séria. CENÁRIO: sala com árvore de Natal e luzes. COMPOSIÇÃO: plano médio, presente pequeno demais pra ele; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sorriso, gorro.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena30_22313_1000636748.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena30_22313_1000636748.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 30",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 31,
@@ -734,6 +736,11 @@
    "txt": "Imagem da cena 28 recebida",
    "ok": true,
    "hora": "15:25"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "15:27"
   }
  ]
 }
