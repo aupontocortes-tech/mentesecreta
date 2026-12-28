@@ -544,12 +544,14 @@
    "titulo_cena": "CENA 28 · E O VILÃO?",
    "efeitos": "Destaque: E O VILÃO?. A música abaixa, fica o vento + [RISER] + [ZOOM]. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, Quarta Guerra Ninja. CENA: UM único guerreiro, visto de frente e de baixo, imponente, TOTALMENTE EM SILHUETA PRETA contra a luz, sem mostrar o rosto; só os olhos brilham em vermelho. PERSONAGEM: silhueta de cabelo MUITO longo, selvagem e espetado, voando para os lados no vento; armadura de samurai antiga com placas nos ombros, apenas em silhueta. CENÁRIO: céu de tempestade com nuvens escuras azuis e roxas e um clarão atrás dele, ruínas ao fundo, pedras quebradas no chão, pedaços de rocha flutuando, névoa nos pés. ESTILO: anime sombrio e cinematográfico, contraste alto, contorno de luz azulada na silhueta. NÃO PODE APARECER: rosto, pele, capuz, outros personagens. COMPOSIÇÃO: corpo inteiro, caminhando na direção da câmera sobre as pedras, câmera bem baixa.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena28_10734_1000636747.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena28_10734_1000636747.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 28",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 29,
@@ -727,6 +729,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "15:24"
+  },
+  {
+   "txt": "Imagem da cena 28 recebida",
+   "ok": true,
+   "hora": "15:25"
   }
  ]
 }
