@@ -278,12 +278,14 @@
    "titulo_cena": "CENA 14 · BOOM!",
    "efeitos": "Destaque: BOOM!. [STINGER] de explosão + tremor. Fonte: ANIME (Shippuden, luta contra Gaara)",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Deidara de costas pra um clarão laranja enorme, cabelo voando, sorrindo satisfeito. PERSONAGENS: Deidara: jovem, cabelo loiro longo com franja cobrindo o olho esquerdo e rabo de cavalo alto, olhos azuis, manto preto da Akatsuki com nuvens vermelhas. CENÁRIO: céu cheio de fumaça e luz laranja. COMPOSIÇÃO: plano médio, câmera baixa; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, pessoas feridas.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena14_75492_1000636740.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena14_75492_1000636740.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 14",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 15,
@@ -678,6 +680,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "15:18"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "15:19"
   }
  ]
 }
