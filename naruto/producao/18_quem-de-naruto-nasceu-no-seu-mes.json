@@ -107,12 +107,14 @@
    "titulo_cena": "CENA 5 · PRESENTE: AREIA!",
    "efeitos": "Destaque: PRESENTE: AREIA!. Areia caindo + nota cômica curta. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, anime colorido, traço limpo, luz de cinema. CENA: Gaara abrindo uma caixa de presente cheia de areia, com a cara séria de sempre. PERSONAGENS: Gaara: cerca de 16 anos, cabelo ruivo curto, olhos verde-água com contorno preto, kanji na testa, casaco bordô comprido, colete cinza e cabaça de areia nas costas. CENÁRIO: sala simples da Vila da Areia, luz quente. COMPOSIÇÃO: plano médio, caixa na frente, areia escorrendo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sorriso.",
-   "imgs": [],
-   "img": "",
-   "ok": null,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena05_79957_1000636725.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/cena05_79957_1000636725.jpg",
+   "ok": true,
+   "status": "imagem sua recebida",
    "falta": "Imagem da cena 5",
-   "faltaOk": false
+   "faltaOk": true
   },
   {
    "n": 6,
@@ -636,6 +638,11 @@
    "txt": "Imagem da cena 1 recebida",
    "ok": true,
    "hora": "15:13"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "15:14"
   }
  ]
 }
