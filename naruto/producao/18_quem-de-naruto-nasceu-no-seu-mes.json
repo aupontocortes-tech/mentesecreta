@@ -637,10 +637,12 @@
    "titulo_cena": "CAPA · HERÓI OU VILÃO?",
    "efeitos": "",
    "prompt": "Capa vertical de Short, 9:16, 1080x1920. Estilo anime Naruto Shippuden, sombrio e cinematográfico, contraste alto.\n\nDIVISÃO: a imagem é dividida por um corte DIAGONAL com uma linha fina neon ciano. Faixa laranja fina no topo e na base.\n\nPARTE DE CIMA (herói): Naruto Uzumaki adolescente em close, cabelo loiro espetado, olhos azuis, três riscos em cada bochecha, sorrindo confiante, punho fechado vindo na direção da câmera. Fundo com explosão de luz dourada e azul.\n\nPARTE DE BAIXO (vilão): guerreiro TOTALMENTE EM SILHUETA PRETA, sem mostrar o rosto, só os olhos brilhando em vermelho. Cabelo muito longo, selvagem e espetado, voando no vento; armadura antiga com placas nos ombros. Fundo de tempestade roxa e azul com raios e rochas flutuando. Contorno de luz azulada na silhueta.\n\nTEXTO no topo, sem cobrir os rostos, letras enormes, itálico pesado, contorno preto grosso e brilho:\nlinha 1: \"HERÓI OU\" em branco\nlinha 2: \"VILÃO?\" em gradiente amarelo e laranja\n\nNÃO PODE: rosto do vilão, texto vermelho, outro texto além do pedido, sangue, marca d'água, mais de dois personagens.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/capa.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/18_quem-de-naruto-nasceu-no-seu-mes/capa.jpg",
    "ok": null,
-   "status": "",
+   "status": "capa feita (confira)",
    "falta": "Capa do Short",
    "faltaOk": false
   }
