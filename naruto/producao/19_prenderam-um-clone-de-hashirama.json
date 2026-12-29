@@ -269,10 +269,12 @@
    "efeitos": "Destaque: AMIGO E RIVAL. 2 quadros que se encaixam. Fonte: ANIME 367",
    "prompt": "ÉPOCA: Naruto Shippuden, flashback: infância (esquerda) e Era dos Clãs/fundação de Konoha, adultos jovens (direita). Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro duplo: os dois meninos rindo na beira do rio; os dois adultos se encarando. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta; Madara Uchiha adulto: cabelo preto longo e espetado cobrindo o olho direito, armadura tradicional de placas sobre roupa escura. COMPOSIÇÃO: dois painéis na diagonal, Hashirama à esquerda e Madara à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: à esquerda, dois meninos rindo e jogando pedrinhas no rio; à direita, adultos sérios, testa franzida, um encarando o outro. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 15",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_512.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 16,
@@ -317,10 +319,12 @@
    "efeitos": "Destaque: ANOS DEPOIS. gota ecoando na caverna. Fonte: ANIME 344 a 346",
    "prompt": "ÉPOCA: décadas depois da fundação; Madara já muito idoso, escondido na caverna subterrânea. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Madara idoso sentado no escuro de uma caverna imensa. PERSONAGENS: Madara Uchiha idoso: cabelo branco longo, rosto enrugado, manto escuro e largo. COMPOSIÇÃO: plano aberto, ele pequeno no terço esquerdo; deixar sobra nas bordas. EXPRESSÃO E POSE: Madara MUITO VELHO, cabelo branco, corcunda, sentado, queixo apoiado, olhar distante. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 18",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_wiki.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/16_o-rinnegan-nunca-foi-de-nagato/cena12_wiki.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 19,
@@ -397,10 +401,12 @@
    "efeitos": "trilha leve, quase de comédia. Fonte: GERAR",
    "prompt": "ÉPOCA: décadas depois da fundação; Madara já muito idoso, escondido na caverna subterrânea. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Madara idoso sozinho num banquinho de pedra, com cara de emburrado. PERSONAGENS: Madara Uchiha idoso: cabelo branco longo, rosto enrugado, manto escuro e largo. COMPOSIÇÃO: plano médio, enquadramento cômico, ele bem no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: Madara MUITO VELHO, cabelo branco, emburrado, braços cruzados, bico, olhando de lado (tom cômico). LUZ: verde suave na caverna escura. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 23",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/anime_519.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 24,
@@ -685,10 +691,12 @@
    "efeitos": "Destaque: 1ª: CONTRA O TERCEIRO. Fonte: ANIME clássico 69 a 71 (conferir)",
    "prompt": "ÉPOCA: Naruto clássico, invasão de Konoha: Terceiro Hokage idoso. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Hashirama e Tobirama reanimados diante do Terceiro Hokage no telhado. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta; Tobirama Senju: cabelo branco curto e espetado, armadura azul, gola de pelo branca; o Terceiro Hokage, Hiruzen Sarutobi: idoso, cavanhaque branco, roupa preta de batalha. COMPOSIÇÃO: Terceiro à esquerda, os dois irmãos à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: o Terceiro, idoso, em guarda e chocado; os dois irmãos pálidos, rachaduras no rosto, expressão vazia. LUZ: luz de batalha fria. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 41",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 42,
@@ -1007,10 +1015,12 @@
    "efeitos": "Destaque: AS 5 NAÇÕES?. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Cinco bandeiras ao vento em volta de uma mesa redonda vazia. SEM personagens em destaque. COMPOSIÇÃO: plano aberto simétrico; deixar sobra nas bordas. EXPRESSÃO E POSE: mesa vazia, cinco bandeiras de cores diferentes sem letras. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 61",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w129.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w129.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 62,
@@ -1039,10 +1049,12 @@
    "efeitos": "Destaque: FORAM OS KAGES?. portão batendo = [STINGER]. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Cinco silhuetas de manto diante do portão fechado. PERSONAGENS: cinco Kages vistos só como SILHUETAS de manto comprido e chapéu largo, sem rosto. COMPOSIÇÃO: contraluz, câmera baixa, os cinco no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: os cinco imóveis, de costas, mantos balançando. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 63",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena66_73194_1000631014.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena66_73194_1000631014.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 64,
@@ -1280,10 +1292,12 @@
    "efeitos": "Destaque: CÉLULAS DE HASHIRAMA. [RISER] curto e nota emocionante. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Tsunade ajustando as faixas no braço direito novo de Naruto; um brilho verde passa por baixo das faixas. PERSONAGENS: Tsunade: cabelo loiro claro em dois rabos de cavalo baixos, olhos castanhos, losango roxo na testa, casaco verde; Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: plano médio, braço no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: Tsunade séria e cuidadosa amarrando a faixa; Naruto sentado, olhando o braço, emocionado. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 78",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_119.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_119.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 79,
@@ -1312,10 +1326,12 @@
    "efeitos": "Destaque: QUE INIMIGO?. Fonte: TRAILER 0:33, depois GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Kakashi sério, de manto branco, falando com Naruto na janela do escritório. PERSONAGENS: Kakashi como Sexto Hokage: cabelo prateado espetado, máscara azul-escura cobrindo nariz e boca, os DOIS olhos escuros normais, manto branco; Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: Kakashi à direita, Naruto à esquerda, contraluz da janela; deixar sobra nas bordas. EXPRESSÃO E POSE: Kakashi sério, mãos para trás; Naruto ouvindo, sobrancelhas franzidas. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 80",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_036.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 81,
@@ -1328,10 +1344,12 @@
    "efeitos": "Destaque: ELE MESMO. piano entra. Fonte: TRAILER 1:05 a 1:13, depois GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Naruto olhando o próprio reflexo na água de um rio. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: close no reflexo; deixar sobra nas bordas. EXPRESSÃO E POSE: agachado na beira do rio, olhando o reflexo, meio sorriso triste. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 81",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_195.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/wiki_195.jpg",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 82,
@@ -1424,10 +1442,12 @@
    "efeitos": "Destaque: O MENINO MONSTRO. Fonte: ANIME clássico 1 (conferir)",
    "prompt": "ÉPOCA: Naruto clássico, infância: Naruto com cerca de 7 anos. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Naruto criança sozinho no balanço, adultos virando o rosto. PERSONAGENS: Naruto criança: cerca de 7 anos, cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, camiseta clara simples. COMPOSIÇÃO: plano médio, balanço no terço esquerdo; deixar sobra nas bordas. EXPRESSÃO E POSE: sentado no balanço, cabeça baixa, mãos nas cordas; adultos de costas cochichando. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 87",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena294_36583_1000625366.png"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/06_jiraiya-perdeu-a-luta-mas-venceu-o-pain/cena294_36583_1000625366.png",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 88,
