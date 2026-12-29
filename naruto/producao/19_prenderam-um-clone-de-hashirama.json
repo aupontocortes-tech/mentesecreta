@@ -593,7 +593,7 @@
    "midia": "Yamato com a mão estendida, pilares de madeira em volta de Naruto coberto de energia laranja. **2 enquadramentos.** A cena existe no anime, ep. 43; esta imagem é a reserva.",
    "titulo_cena": "CENA 35",
    "efeitos": "energia grave. Fonte: ANIME 43",
-   "prompt": "ÉPOCA: Naruto Shippuden, treino do Rasenshuriken: Naruto com 16 anos (NÃO adulto). Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Yamato com a mão estendida, pilares de madeira em volta de Naruto coberto de energia laranja. PERSONAGENS: Yamato adulto: cabelo castanho curto, olhos escuros amendoados, protetor de testa que emoldura o rosto, colete verde da Folha; Naruto com 17 anos: cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta rasgada. COMPOSIÇÃO: plano aberto, Yamato à esquerda, Naruto à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: Yamato com o braço estendido e testa suada de esforço; Naruto criança-adolescente de Shippuden curvado, dentes cerrados, coberto de energia laranja. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "prompt": "ÉPOCA: Naruto Shippuden, treino do Rasenshuriken: Naruto com 16 anos (NÃO adulto). Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Yamato com a mão estendida, pilares de madeira em volta de Naruto coberto de energia laranja. PERSONAGENS: Yamato adulto: cabelo castanho curto, olhos escuros amendoados, protetor de testa que emoldura o rosto, colete verde da Folha; Naruto com 16 anos: cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta rasgada. COMPOSIÇÃO: plano aberto, Yamato à esquerda, Naruto à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: Yamato com o braço estendido e testa suada de esforço; Naruto criança-adolescente de Shippuden curvado, dentes cerrados, coberto de energia laranja. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 35",
    "faltaOk": false,
    "imgs": [],
@@ -1067,10 +1067,13 @@
    "efeitos": "Destaque: AS MESMAS CÉLULAS. 2 quadros que se encaixam. Fonte: ANIME fase da guerra (344 a 346 mostra Obito com Madara)",
    "prompt": "ÉPOCA: Quarta Guerra Ninja: Madara e Obito adultos. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro duplo: Madara e Obito, cada um com um brilho verde no lado do corpo. PERSONAGENS: Madara Uchiha adulto: cabelo preto longo e espetado cobrindo o olho direito, armadura tradicional de placas sobre roupa escura; Obito Uchiha sem máscara: cabelo preto curto, lado direito do rosto marcado por cicatrizes. COMPOSIÇÃO: dois painéis na diagonal, Madara à esquerda; deixar sobra nas bordas. EXPRESSÃO E POSE: Madara confiante de queixo erguido; Obito sério de olhar baixo. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 64",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w244.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/07_madara-vs-boruto/cena27_94488_1000627313.png",
+   "status": "imagem do seu banco, confira"
   },
   {
    "n": 65,
@@ -1538,7 +1541,7 @@
    "midia": "Iruka abraçando ou colocando a bandana em Naruto criança. **2 enquadramentos.** A cena existe no anime, ep. clássico 1 (conferir); esta imagem é a reserva.",
    "titulo_cena": "CENA 93 · O QUE FIZERAM POR ELE",
    "efeitos": "Destaque: O QUE FIZERAM POR ELE. a trilha abre. Fonte: ANIME clássico 1 (conferir)",
-   "prompt": "ÉPOCA: Naruto clássico, infância: Naruto com cerca de 7 anos. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Iruka abraçando ou colocando a bandana em Naruto criança. PERSONAGENS: Iruka: cabelo castanho preso no alto, cicatriz atravessando o nariz, colete verde da Folha; Naruto criança: cerca de 7 anos, cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, camiseta clara simples. COMPOSIÇÃO: plano médio, luz quente de fim de tarde; deixar sobra nas bordas. EXPRESSÃO E POSE: Iruka ajoelhado, sorriso acolhedor, amarrando a bandana; menino com olhos cheios de lágrimas. LUZ: luz quente alaranjada entrando na cena. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "prompt": "ÉPOCA: Naruto clássico, episódio 1: Naruto com 12 anos, na floresta à noite. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Iruka amarrando a bandana da Folha em Naruto de 12 anos. PERSONAGENS: Iruka: cabelo castanho preso no alto, cicatriz atravessando o nariz, colete verde da Folha; Naruto com 12 anos: cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, macacão laranja e azul. COMPOSIÇÃO: plano médio, luz quente na noite da floresta; deixar sobra nas bordas. EXPRESSÃO E POSE: Iruka ajoelhado, sorriso acolhedor, amarrando a bandana; menino com olhos cheios de lágrimas. LUZ: luz quente alaranjada entrando na cena. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 93",
    "faltaOk": false,
    "imgs": [],
