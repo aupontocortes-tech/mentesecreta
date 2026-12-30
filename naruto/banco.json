@@ -1,5 +1,5 @@
 {
-"total": 1368,
+"total": 1371,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -4411,6 +4411,32 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena59_trailer.mp4",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Trecho do trailer: o prédio no meio do mar (3 a 5 s)",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 59
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena60_trailer.mp4",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Trecho do trailer: os cinco símbolos em volta do pentágono (3 a 5 s)",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 60
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena62_78902_1000637921.jpg",
 "tipo": "enviada por você",
 "tags": [],
@@ -4433,6 +4459,19 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 65
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena67_trailer.mp4",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Trecho do trailer: a técnica Kage Gasshin, perto de 0:43 (3 a 5 s)",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 67
 }
 ]
 },
