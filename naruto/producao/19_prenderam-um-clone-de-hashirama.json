@@ -155,6 +155,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "22:38"
+  },
+  {
+   "txt": "Imagem da cena 27 recebida",
+   "ok": true,
+   "hora": "22:39"
   }
  ],
  "storyboard": [
@@ -662,11 +667,13 @@
    "efeitos": "Destaque: OROCHIMARU. [WHOOSH] + passagem de bloco. Fonte: ANIME clássico (flashback, episódio a conferir)",
    "prompt": "ÉPOCA: passado, cerca de 20 anos antes da Quarta Guerra: Orochimaru jovem, ainda em Konoha; Yamato é criança. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Orochimaru jovem cercado de pergaminhos abertos, com o Terceiro Hokage olhando preocupado da porta. PERSONAGENS: Orochimaru jovem, ainda ninja de Konoha: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, colete da Folha. COMPOSIÇÃO: plano médio, Orochimaru no terço direito, mestre desfocado ao fundo; deixar sobra nas bordas. EXPRESSÃO E POSE: jovem sentado no chão, lendo com fome de saber, sem notar o mestre; o Terceiro, homem de meia-idade, braços para trás, preocupado. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 27",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "trocar imagem",
-   "ok": false
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena27_76986_1000637822.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena27_76986_1000637822.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 28,
