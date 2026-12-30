@@ -42,6 +42,11 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "21:26"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "21:31"
   }
  ],
  "storyboard": [
@@ -135,11 +140,14 @@
    "efeitos": "Destaque: QUEM É ELE?. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, altíssimo contraste.\nCENA: \"O nome dele, ninguém falou.\" O preso visto DE COSTAS, de pé no fundo de uma cela de pedra muito alta e estreita, contra a luz que entra por uma janela com grades lá no alto.\nPERSONAGEM: homem adulto e alto, cabelo preto liso muito longo caindo até a cintura, túnica velha cinza e bege rasgada nas pontas, descalço, algemas grossas de ferro nos pulsos e tornozelos, com correntes pesadas presas nas duas paredes.\nMISTÉRIO: NÃO mostrar rosto, olhos nem marcas. Ele é quase só uma silhueta negra, com um contorno fino de luz azul no cabelo e nos ombros. A cabeça vira bem de leve para o lado, mas o cabelo cobre tudo.\nCÂMERA: ângulo baixo, rente ao chão, de trás dele; correntes grandes e desfocadas no primeiro plano; o preso no terço direito, pequeno diante da parede enorme.\nNO CHÃO E NA PAREDE: ao lado da cela, uma placa de ferro velha e VAZIA, com o nome raspado (só arranhões, nenhuma letra).\nLUZ: azul frio em feixes vindos de cima, poeira flutuando, um leve reflexo laranja de tocha na parede esquerda, chão de pedra molhado refletindo.\nNÃO PODE APARECER: texto, letras, logo, marca d'água, rosto visível, sangue, dedos a mais, mãos ou pés deformados.",
    "falta": "Imagem da cena 5",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "",
-   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. A dark silhouette of a barefoot man with very long straight hair standing against the light of a high barred window in a huge stone prison cell, heavy iron chains hanging from both wrists, face completely invisible, cold blue light."
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena05_75273_1000637785.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena05_75273_1000637785.jpg",
+   "status": "imagem sua recebida",
+   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. A dark silhouette of a barefoot man with very long straight hair standing against the light of a high barred window in a huge stone prison cell, heavy iron chains hanging from both wrists, face completely invisible, cold blue light.",
+   "ok": true
   },
   {
    "n": 6,
