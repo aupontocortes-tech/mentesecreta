@@ -175,6 +175,11 @@
    "txt": "Imagem da cena 34 recebida",
    "ok": true,
    "hora": "22:42"
+  },
+  {
+   "txt": "Imagem da cena 35 recebida",
+   "ok": true,
+   "hora": "22:43"
   }
  ],
  "storyboard": [
@@ -834,10 +839,13 @@
    "efeitos": "energia grave. Fonte: ANIME 43",
    "prompt": "ÉPOCA: Naruto Shippuden, treino do Rasenshuriken: Naruto com 16 anos (NÃO adulto). Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Yamato com a mão estendida, pilares de madeira em volta de Naruto coberto de energia laranja. PERSONAGENS: Yamato adulto: cabelo castanho curto, olhos escuros amendoados, protetor de testa que emoldura o rosto, colete verde da Folha; Naruto com 16 anos: cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta rasgada. COMPOSIÇÃO: plano aberto, Yamato à esquerda, Naruto à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: Yamato com o braço estendido e testa suada de esforço; Naruto criança-adolescente de Shippuden curvado, dentes cerrados, coberto de energia laranja. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 35",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena35_80726_1000637826.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena35_80726_1000637826.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 36,
