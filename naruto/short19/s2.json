@@ -1,0 +1,146 @@
+{
+ "storyboard": [
+  {
+   "n": 1,
+   "trecho": "Um homem está acorrentado no trailer de Naruto Shadow Rising. Mas quem prendeu ele?",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena02_64361_1000637781.jpg",
+     0.62,
+     0.62
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena62_78902_1000637921.jpg",
+     0.5,
+     0.5
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena58_72563_1000637908.jpg",
+     0.45,
+     0.55
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "trecho": "O trailer mostra um prédio no meio do mar. Nele aparecem cinco símbolos, em volta de um pentágono.",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena59_trailer.mp4",
+     0.4,
+     0.6
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena60_trailer.mp4",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "trecho": "Lembra muito a união das cinco grandes nações. E, no meio, parece estar o ideograma de vigiar, o mesmo usado na palavra prisão.",
+   "imgs": [
+    [
+     "naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w129.jpg",
+     0.35,
+     0.65
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena60_final.mp4",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "trecho": "Se aquele prédio for a prisão, então não foi um vilão que trancou esse homem.",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena62_78902_1000637921.jpg",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "trecho": "Foram os próprios Kages. E o Hokage dessa época é o Kakashi.",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena63_37480_1000637922.jpg",
+     0.35,
+     0.55
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena80_7860_1000638027.jpg",
+     0.72,
+     0.72
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "trecho": "Mas por que cinco nações teriam tanto medo de uma pessoa só?",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n63_1798589326.jpg",
+     0.3,
+     0.7
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_sentado.jpg",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "trecho": "Se ele tiver o corpo e a força de Hashirama, está explicado. Um Kage sozinho não seguraria.",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena12_49600_1000637796.jpg",
+     0.45,
+     0.45
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_88774_1000638136.jpg",
+     0.45,
+     0.45
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena80_43263_1000638315.jpg",
+     0.42,
+     0.42
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "trecho": "E o Naruto? Será que ele sabe o que o Kakashi está escondendo?",
+   "imgs": [
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena80_7860_1000638027.jpg",
+     0.3,
+     0.3
+    ],
+    [
+     "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena86_11109_1000638073.jpg",
+     0.3,
+     0.3
+    ]
+   ]
+  }
+ ],
+ "titulo": "QUEM PRENDEU?",
+ "capa": [
+  "QUEM",
+  "PRENDEU?",
+  "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena63_37480_1000637922.jpg",
+  0.5,
+  "naruto/uploads/19_prenderam-um-clone-de-hashirama/cena62_78902_1000637921.jpg",
+  0.5
+ ]
+}
