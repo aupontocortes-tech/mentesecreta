@@ -1,5 +1,5 @@
 {
-"total": 1369,
+"total": 1364,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -4115,20 +4115,7 @@
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
 "tipo": "enviada por você",
 "tags": [],
-"desc": "Imagem da cena 3",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 3
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_76743_1000637888.jpg",
-"tipo": "enviada por você",
-"tags": [],
-"desc": "Imagem da cena 3",
+"desc": "Olho ABERTO, castanho-escuro (o fechado já está)",
 "usos": [
 {
 "video": "19_prenderam-um-clone-de-hashirama",
@@ -4424,19 +4411,6 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_livre.jpg",
-"tipo": "enviada por você",
-"tags": [],
-"desc": "Imagem da cena 65",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 65
-}
-]
-},
-{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena66_26468_1000637923.jpg",
 "tipo": "enviada por você",
 "tags": [],
@@ -4485,19 +4459,6 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 75
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena82_marcas.jpg",
-"tipo": "enviada por você",
-"tags": [],
-"desc": "Imagem da cena 82",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 82
 }
 ]
 },
@@ -4602,19 +4563,6 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 31
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n33_1798589304.jpg",
-"tipo": "outra",
-"tags": [],
-"desc": "Imagem da cena 33",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 33
 }
 ]
 },
@@ -18980,21 +18928,6 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 94
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n95_1798589347.jpg",
-"tipo": "outra",
-"tags": [
-"Naruto"
-],
-"desc": "Imagem da cena 95",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 95
 }
 ]
 },
