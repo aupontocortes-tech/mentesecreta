@@ -56,6 +56,11 @@
   {
    "txt": "FLUX.2: 0 imagens geradas; falharam [95]",
    "ok": false
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "22:04"
   }
  ],
  "storyboard": [
@@ -188,10 +193,13 @@
    "efeitos": "Destaque: UMA CÓPIA. [RISER] curto. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um tronco gigante no escuro; aos poucos aparece um rosto adormecido na madeira. PERSONAGENS: um vulto humano adormecido dentro da madeira, NÃO reconhecível (o rosto só é revelado na cena 8). COMPOSIÇÃO: plano médio, rosto no terço esquerdo, metade na sombra; deixar sobra nas bordas. EXPRESSÃO E POSE: MISTÉRIO: o rosto ainda não pode ser reconhecido; só o contorno adormecido na madeira, coberto de sombra e raízes, apenas nariz e boca fracamente iluminados. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 7",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena07_62565_1000637792.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena07_62565_1000637792.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 8,
