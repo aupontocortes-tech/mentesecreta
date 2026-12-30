@@ -96,6 +96,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "22:11"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "22:12"
   }
  ],
  "storyboard": [
@@ -416,10 +421,13 @@
    "efeitos": "Destaque: SAIU COM ALGO. [STINGER] seco. Fonte: GERAR",
    "prompt": "ÉPOCA: flashback da fundação de Konoha; Hashirama e Madara adultos, muitas décadas antes do Naruto nascer. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A mão enluvada de Madara fechada com força, guardando algo que brilha verde entre os dedos. Sem carne e sem sangue. PERSONAGENS: Madara Uchiha adulto: cabelo preto longo e espetado cobrindo o olho direito, armadura tradicional de placas sobre roupa escura. COMPOSIÇÃO: close na mão fechada, chuva, rosto dele desfocado ao fundo; deixar sobra nas bordas. EXPRESSÃO E POSE: punho fechado com força, tremendo; atrás, meio sorriso frio desfocado. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 17",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena17_38419_1000637800.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena17_38419_1000637800.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 18,
