@@ -290,6 +290,11 @@
    "txt": "Imagem da cena 53 recebida",
    "ok": true,
    "hora": "07:02"
+  },
+  {
+   "txt": "Imagem da cena 54 recebida",
+   "ok": true,
+   "hora": "07:03"
   }
  ],
  "storyboard": [
@@ -1314,10 +1319,13 @@
    "efeitos": "Destaque: 3. JÁ TEVE UM NÃO. batida 3 mais forte. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Terceira peça: Mitsuki de costas. As três se encaixam e formam a silhueta do preso. PERSONAGENS: Mitsuki: menino de pele muito clara, cabelo azul-claro curto e ondulado, olhos dourados, roupa azul-clara de mangas largas. COMPOSIÇÃO: peça à direita, depois a câmera abre; deixar sobra nas bordas. EXPRESSÃO E POSE: peça com um menino de costas; as três peças quase encaixadas formando a silhueta de um homem. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 54",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena54_98467_1000637906.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena54_98467_1000637906.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 55,
