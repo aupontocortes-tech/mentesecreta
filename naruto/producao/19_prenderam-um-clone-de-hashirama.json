@@ -205,6 +205,11 @@
    "txt": "Imagem da cena 44 recebida",
    "ok": true,
    "hora": "22:51"
+  },
+  {
+   "txt": "Imagem da cena 45 recebida",
+   "ok": true,
+   "hora": "22:52"
   }
  ],
  "storyboard": [
@@ -1053,10 +1058,13 @@
    "efeitos": "Destaque: MAIS TARDE.... [RISER]. Fonte: GERAR",
    "prompt": "ÉPOCA: anime Boruto: Mitsuki criança (cerca de 12 anos), Orochimaru adulto. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um laboratório moderno e limpo, com um grande tubo de luz azul no centro. PERSONAGENS: Orochimaru: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, túnica clara. COMPOSIÇÃO: plano aberto, Orochimaru de costas à esquerda; deixar sobra nas bordas. EXPRESSÃO E POSE: de costas, mãos cruzadas atrás, admirando o tubo. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 45",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena45_41817_1000637840.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena45_41817_1000637840.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 46,
