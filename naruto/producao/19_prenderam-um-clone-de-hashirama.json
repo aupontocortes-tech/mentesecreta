@@ -240,6 +240,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "06:16"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "06:16"
   }
  ],
  "storyboard": [
@@ -293,7 +298,8 @@
    "falta": "Imagem da cena 3",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_76743_1000637888.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
    "status": "imagem sua recebida",
