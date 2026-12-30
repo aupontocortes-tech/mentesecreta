@@ -415,6 +415,11 @@
    "txt": "Imagem da cena 92 recebida",
    "ok": true,
    "hora": "12:18"
+  },
+  {
+   "txt": "Imagem da cena 93 recebida",
+   "ok": true,
+   "hora": "12:40"
   }
  ],
  "storyboard": [
@@ -2171,10 +2176,13 @@
    "efeitos": "Destaque: O QUE FIZERAM POR ELE. a trilha abre. Fonte: ANIME clássico 1 (conferir)",
    "prompt": "ÉPOCA: Naruto clássico, episódio 1. Naruto é uma CRIANÇA de 12 anos. Floresta de Konoha à noite, logo depois da luta contra o Mizuki. Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto clássico, traço limpo, sombreamento em cel, luz de cinema.\nCENA: Iruka coloca a própria bandana em Naruto pela primeira vez.\nNARUTO (12 anos): corpo pequeno, rosto redondo de criança, cabelo loiro curto e espetado, três marcas finas em cada bochecha, macacão laranja com ombros azuis e gola branca, rosto um pouco sujo da luta. Sentado no chão de pernas cruzadas, OLHOS FECHADOS, queixo levemente erguido, boca começando um sorriso. Sem os óculos de proteção.\nIRUKA (adulto jovem): cabelo castanho preso no alto em rabo espetado, cicatriz reta atravessando o nariz, uniforme ninja azul escuro com colete verde, cansado e machucado, roupa suja, SEM bandana na testa (ela está nas mãos dele). Ajoelhado de frente para Naruto, as duas mãos amarrando a bandana na testa do menino, sorriso emocionado, olhos marejados.\nBANDANA: faixa azul escura com placa de metal e o símbolo da Folha, bem visível na testa de Naruto.\nCÂMERA: plano médio de perfil, os dois na mesma altura, rostos grandes no quadro, mãos de Iruka em destaque; árvores desfocadas ao fundo; sobra nas bordas.\nLUZ: luar azul na floresta e um brilho quente dourado só nos dois, folhas caindo devagar.\nNÃO PODE APARECER: Naruto adulto, braço enfaixado, jaqueta preta, sangue, ferida aberta, texto, letras, logo, marca d'água, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 93",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena93_37193_1000638089.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena93_37193_1000638089.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 94,
