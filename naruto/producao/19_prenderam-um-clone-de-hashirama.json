@@ -170,6 +170,11 @@
    "txt": "Imagem da cena 32 recebida",
    "ok": true,
    "hora": "22:40"
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "22:42"
   }
  ],
  "storyboard": [
@@ -810,10 +815,13 @@
    "efeitos": "Destaque: YAMATO. 2 quadros que se encaixam. Fonte: ANIME 351 e 39",
    "prompt": "ÉPOCA: mesmo garoto em duas idades: criança (passado) e adulto de Shippuden. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro duplo: o menino assustado e Yamato adulto, na mesma posição. PERSONAGENS: Yamato criança (Tenzō): menino pequeno, cabelo castanho comprido, olhos escuros grandes, roupa simples clara; Yamato adulto: cabelo castanho curto, olhos escuros amendoados, protetor de testa que emoldura o rosto, colete verde da Folha. COMPOSIÇÃO: dois painéis na diagonal, menino à esquerda; deixar sobra nas bordas. EXPRESSÃO E POSE: esquerda: menino assustado; direita: adulto calmo de braços cruzados, olhar gentil. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 34",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena34_47419_1000637825.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena34_47419_1000637825.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 35,
