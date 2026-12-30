@@ -472,6 +472,11 @@
    "txt": "Imagem da cena 88 recebida",
    "ok": true,
    "hora": "18:08"
+  },
+  {
+   "txt": "Imagem da cena 85 recebida",
+   "ok": true,
+   "hora": "18:09"
   }
  ],
  "storyboard": [
@@ -1883,7 +1888,12 @@
    "titulo_cena": "CENA 85 · O ROSTO DO PRIMEIRO",
    "efeitos": "Destaque: O ROSTO DO PRIMEIRO. [RISER] e [STINGER] mais forte do vídeo",
    "midia": "FALTA: foto nova. Anexe no GPT a foto do preso de pé, com o rosto visível.",
-   "status": ""
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena85_86054_1000638323.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena85_86054_1000638323.jpg",
+   "ok": true
   },
   {
    "n": 86,
