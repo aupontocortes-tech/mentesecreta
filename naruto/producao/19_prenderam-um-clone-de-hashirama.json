@@ -370,6 +370,11 @@
    "txt": "Imagem da cena 81 recebida",
    "ok": true,
    "hora": "10:57"
+  },
+  {
+   "txt": "Imagem da cena 83 recebida",
+   "ok": true,
+   "hora": "10:58"
   }
  ],
  "storyboard": [
@@ -1937,11 +1942,12 @@
    "falta": "Imagem da cena 83",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n83_1798589341.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena83_8935_1000638035.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n83_1798589341.jpg",
-   "status": "🤖 gerada (FLUX.2): confira",
-   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. Anonymous adult hands locking an old scroll with five wax seals inside a heavy iron safe, faces out of frame, candle light."
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena83_8935_1000638035.jpg",
+   "status": "imagem sua recebida",
+   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. Anonymous adult hands locking an old scroll with five wax seals inside a heavy iron safe, faces out of frame, candle light.",
+   "ok": true
   },
   {
    "n": 84,
