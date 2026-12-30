@@ -1578,10 +1578,12 @@
    "efeitos": "Destaque: NO MEIO DO MAR. ondas. Fonte: TRAILER 0:39",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O prédio no mar. No máximo 3 s do trailer; plano B: fortaleza circular de pedra no meio do oceano, sob nuvens de tempestade. SEM personagens em destaque. COMPOSIÇÃO: plano muito aberto, prédio no terço direito; deixar sobra nas bordas. EXPRESSÃO E POSE: sem personagem; só o prédio e o mar. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Trecho do trailer: o prédio no meio do mar (3 a 5 s)",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta vídeo",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena59_trailer.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena59_trailer.mp4",
+   "status": "vídeo do trailer cortado",
    "ok": null
   },
   {
@@ -1595,10 +1597,12 @@
    "efeitos": "Destaque: 5 SÍMBOLOS. cinco tiques. Fonte: TRAILER 0:39 + edição",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro parado do mesmo trecho, com zoom, e um pentágono ciano desenhado por cima ligando os cinco círculos. SEM personagens em destaque. COMPOSIÇÃO: de cima, desenho no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: sem personagem. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Trecho do trailer: os cinco símbolos em volta do pentágono (3 a 5 s)",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta vídeo",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena60_trailer.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena60_trailer.mp4",
+   "status": "vídeo do trailer cortado",
    "ok": null
   },
   {
@@ -1724,10 +1728,12 @@
    "efeitos": "Destaque: TÉCNICA PROIBIDA. Fonte: TRAILER 0:43",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O nome da técnica, Kage Gasshin, no trailer. No máximo 3 s. SEM personagens em destaque. COMPOSIÇÃO: tela cheia, zoom lento; deixar sobra nas bordas. EXPRESSÃO E POSE: tela do trailer, sem personagem. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Trecho do trailer: a técnica Kage Gasshin, perto de 0:43 (3 a 5 s)",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta vídeo",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena67_trailer.mp4"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena67_trailer.mp4",
+   "status": "vídeo do trailer cortado",
    "ok": null
   },
   {
