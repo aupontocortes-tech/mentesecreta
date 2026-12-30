@@ -355,6 +355,11 @@
    "txt": "Imagem da cena 77 recebida",
    "ok": true,
    "hora": "10:52"
+  },
+  {
+   "txt": "Imagem da cena 79 recebida",
+   "ok": true,
+   "hora": "10:53"
   }
  ],
  "storyboard": [
@@ -1845,10 +1850,13 @@
    "efeitos": "Destaque: A MESMA CARNE. [STINGER]. Meio segundo só com o grave. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A mão direita enfaixada de Naruto e a mão algemada do preso, quase se tocando entre as grades. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta preta de gola alta com capuz de forro laranja, painéis laranja na frente, zíper laranja, mangas dobradas com punho cinza, espiral vermelha no ombro esquerdo, alças de mochila bege, braço DIREITO todo enfaixado de branco; o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close nas mãos, Naruto à esquerda, preso à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: só as mãos e antebraços, dedos quase se tocando. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas. ROUPA E ROSTO: usar a imagem anexada só como referência da roupa; rostos no traço normal do anime Naruto Shippuden, bem desenhados, sem deformar, sem chapéu de Hokage, sem logo.",
    "falta": "Imagem da cena 79",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena79_9830_1000638025.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena79_9830_1000638025.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 80,
