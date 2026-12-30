@@ -280,6 +280,11 @@
    "txt": "Imagem da cena 49 recebida",
    "ok": true,
    "hora": "06:51"
+  },
+  {
+   "txt": "Imagem da cena 52 recebida",
+   "ok": true,
+   "hora": "07:02"
   }
  ],
  "storyboard": [
@@ -1266,10 +1271,13 @@
    "efeitos": "Destaque: 1. JÁ TEVE CLONE. batida 1. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Primeira peça de um quebra-cabeça de pedra: o rosto do clone. PERSONAGENS: o clone de Hashirama: rosto igual ao de Hashirama Senju, pele muito clara, olhos FECHADOS, sem expressão, só o rosto e os ombros saindo do tronco. COMPOSIÇÃO: peça à esquerda, fundo escuro; deixar sobra nas bordas. EXPRESSÃO E POSE: peça com o rosto de olhos fechados gravado em pedra. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 52",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena52_31529_1000637904.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena52_31529_1000637904.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 53,
