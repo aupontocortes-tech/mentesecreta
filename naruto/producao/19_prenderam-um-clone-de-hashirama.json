@@ -71,6 +71,11 @@
    "txt": "Imagem da cena 10 recebida",
    "ok": true,
    "hora": "22:06"
+  },
+  {
+   "txt": "Imagem da cena 11 recebida",
+   "ok": true,
+   "hora": "22:07"
   }
  ],
  "storyboard": [
@@ -278,10 +283,13 @@
    "efeitos": "Destaque: GUARDA ISSO. sino grave curto. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Close nos olhos azuis de Naruto, sérios, com o reflexo de uma corrente na íris. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta preta de gola alta com capuz de forro laranja, painéis laranja na frente, zíper laranja, mangas dobradas com punho cinza, espiral vermelha no ombro esquerdo, alças de mochila bege, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: close extremo nos dois olhos; deixar sobra nas bordas. EXPRESSÃO E POSE: sobrancelhas franzidas, olhar firme e preocupado; corrente refletida nas íris. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 11",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_64667_1000637795.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_64667_1000637795.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 12,
