@@ -81,6 +81,11 @@
    "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "22:09"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "22:10"
   }
  ],
  "storyboard": [
@@ -326,10 +331,13 @@
    "efeitos": "madeira estalando. Fonte: ANIME 370",
    "prompt": "ÉPOCA: flashback da fundação de Konoha; Hashirama e Madara adultos, muitas décadas antes do Naruto nascer. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Árvores gigantes rompendo o chão e engolindo o campo de batalha, Hashirama pequeno no meio com as mãos juntas. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta. COMPOSIÇÃO: plano muito aberto do alto, câmera acompanha as raízes; deixar sobra nas bordas. EXPRESSÃO E POSE: mãos unidas em um selo, pés firmes afastados, concentração total. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 13",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena13_27602_1000637797.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena13_27602_1000637797.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 14,
