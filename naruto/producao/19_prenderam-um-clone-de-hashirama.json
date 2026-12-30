@@ -265,6 +265,11 @@
    "txt": "Imagem da cena 46 recebida",
    "ok": true,
    "hora": "06:21"
+  },
+  {
+   "txt": "Imagem da cena 47 recebida",
+   "ok": true,
+   "hora": "06:50"
   }
  ],
  "storyboard": [
@@ -1156,10 +1161,13 @@
    "efeitos": "Destaque: ELE DISSE NÃO. Fonte: ANIME Boruto 39",
    "prompt": "ÉPOCA: anime Boruto: Mitsuki criança (cerca de 12 anos), Orochimaru adulto. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Mitsuki de costas para Orochimaru, andando para longe. PERSONAGENS: Mitsuki: menino de pele muito clara, cabelo azul-claro curto e ondulado, olhos dourados, roupa azul-clara de mangas largas; Orochimaru: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, túnica clara. COMPOSIÇÃO: Mitsuki grande à esquerda, Orochimaru pequeno à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: Mitsuki andando decidido, sem olhar para trás; Orochimaru parado ao fundo, observando. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 47",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena47_1556_1000637901.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena47_1556_1000637901.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 48,
