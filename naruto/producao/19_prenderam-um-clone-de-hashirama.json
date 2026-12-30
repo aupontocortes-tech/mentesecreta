@@ -195,6 +195,11 @@
    "txt": "Imagem da cena 42 recebida",
    "ok": true,
    "hora": "22:50"
+  },
+  {
+   "txt": "Imagem da cena 43 recebida",
+   "ok": true,
+   "hora": "22:51"
   }
  ],
  "storyboard": [
@@ -1005,10 +1010,13 @@
    "efeitos": "Destaque: ALMA VERDADEIRA. sopro longo. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, Quarta Guerra Ninja. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Uma luz branca em forma de Hashirama entra num corpo cinza rachado. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta. COMPOSIÇÃO: perfil, luz à esquerda, corpo à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: corpo cinza de olhos fechados; a alma luminosa com expressão serena entrando de lado. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 43",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena43_81174_1000637832.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena43_81174_1000637832.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 44,
