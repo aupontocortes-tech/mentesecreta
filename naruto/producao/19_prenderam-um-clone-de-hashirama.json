@@ -260,6 +260,11 @@
    "txt": "Imagem da cena 11 recebida",
    "ok": true,
    "hora": "06:18"
+  },
+  {
+   "txt": "Imagem da cena 46 recebida",
+   "ok": true,
+   "hora": "06:21"
   }
  ],
  "storyboard": [
@@ -1132,10 +1137,13 @@
    "efeitos": "Destaque: MITSUKI. [STINGER] suave. Fonte: ANIME Boruto 39",
    "prompt": "ÉPOCA: anime Boruto: Mitsuki criança (cerca de 12 anos), Orochimaru adulto. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Mitsuki abre os olhos e olha para a lua cheia. PERSONAGENS: Mitsuki: menino de pele muito clara, cabelo azul-claro curto e ondulado, olhos dourados, roupa azul-clara de mangas largas. COMPOSIÇÃO: close, rosto no terço esquerdo, lua à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: olhos se abrindo, curiosidade inocente, queixo erguido para a lua. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 46",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena46_1339_1000637892.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena46_1339_1000637892.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 47,
