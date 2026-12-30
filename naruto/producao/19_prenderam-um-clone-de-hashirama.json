@@ -300,6 +300,11 @@
    "txt": "Imagem da cena 56 recebida",
    "ok": true,
    "hora": "07:04"
+  },
+  {
+   "txt": "Imagem da cena 58 recebida",
+   "ok": true,
+   "hora": "07:12"
   }
  ],
  "storyboard": [
@@ -1400,11 +1405,12 @@
    "falta": "Imagem da cena 58",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n58_1798589323.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena58_72563_1000637908.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n58_1798589323.jpg",
-   "status": "🤖 gerada (FLUX.2): confira",
-   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. A gigantic iron chain anchored to a stone wall and running along the floor into total darkness, cold blue light, no people."
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena58_72563_1000637908.jpg",
+   "status": "imagem sua recebida",
+   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. A gigantic iron chain anchored to a stone wall and running along the floor into total darkness, cold blue light, no people.",
+   "ok": true
   },
   {
    "n": 59,
