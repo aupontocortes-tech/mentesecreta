@@ -76,6 +76,11 @@
    "txt": "Imagem da cena 11 recebida",
    "ok": true,
    "hora": "22:07"
+  },
+  {
+   "txt": "Imagem da cena 12 recebida",
+   "ok": true,
+   "hora": "22:09"
   }
  ],
  "storyboard": [
@@ -302,10 +307,13 @@
    "efeitos": "Destaque: DEUS DOS SHINOBI. [WHOOSH] + passagem de bloco. Fonte: ANIME 370",
    "prompt": "ÉPOCA: flashback da fundação de Konoha; Hashirama e Madara adultos, muitas décadas antes do Naruto nascer. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Hashirama em pé no campo de batalha, cabelo ao vento, luz dourada atrás. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta. COMPOSIÇÃO: câmera baixa, herói no centro, corpo inteiro; deixar sobra nas bordas. EXPRESSÃO E POSE: peito aberto, braços relaxados, expressão confiante e calma, olhar no inimigo fora do quadro. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 12",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena12_49600_1000637796.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena12_49600_1000637796.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 13,
