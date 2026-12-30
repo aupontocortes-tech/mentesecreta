@@ -145,6 +145,11 @@
    "txt": "Imagem da cena 24 recebida",
    "ok": true,
    "hora": "22:37"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "22:38"
   }
  ],
  "storyboard": [
@@ -614,10 +619,13 @@
    "efeitos": "Destaque: UM CORPO QUE PENSA. a trilha volta tensa. Fonte: GERAR",
    "prompt": "ÉPOCA: décadas depois da fundação; Madara já muito idoso, escondido na caverna subterrânea. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A árvore apaga no escuro e, ao longe, acende a luz verde de um laboratório. PERSONAGENS: o clone de Hashirama: rosto igual ao de Hashirama Senju, pele muito clara, olhos FECHADOS, sem expressão, só o rosto e os ombros saindo do tronco. COMPOSIÇÃO: plano aberto, árvore à esquerda, luz à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: clone de olhos fechados sumindo no escuro. LUZ: verde suave na caverna escura. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 25",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena25_2389_1000637820.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena25_2389_1000637820.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 26,
