@@ -225,6 +225,11 @@
    "txt": "Imagem da cena 94 recebida",
    "ok": true,
    "hora": "22:56"
+  },
+  {
+   "txt": "Imagem da cena 8 recebida",
+   "ok": true,
+   "hora": "05:57"
   }
  ],
  "storyboard": [
@@ -371,10 +376,12 @@
    "efeitos": "corte seco, clarão curto, zoom rápido no rosto, impacto grave",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, altíssimo contraste.\nCENA: \"E se esse segredo tiver o rosto dele?\" CLOSE EXTREMO do preso, mas SÓ METADE DO ROSTO aparece.\nPERSONAGEM: homem adulto com traços de Hashirama Senju: pele morena, queixo forte, sobrancelha reta, olho castanho escuro, cabelo preto muito longo e liso. SEM marcas no rosto.\nMISTÉRIO: a metade esquerda da imagem fica coberta por uma cortina de cabelo e sombra preta, sem nenhum traço visível desse lado. Na metade direita aparece só um olho bem aberto, parte do nariz e o canto da boca. O olho encara direto a câmera.\nCÂMERA: de frente, muito perto, levemente de baixo; o olho no terço de cima à direita; um pedaço de corrente desfocada no canto de baixo.\nLUZ: um feixe estreito de luz laranja de tocha só no olho, o resto em azul frio quase preto, poeira no ar.\nNÃO PODE APARECER: rosto inteiro, os dois olhos, armadura, bandana, texto, letras, logo, marca d'água, sangue, rosto deformado.",
    "falta": "Imagem da cena 8",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_44596_1000637888.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_44596_1000637888.jpg",
+   "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_olho.jpg"
    ],
