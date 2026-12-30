@@ -435,6 +435,11 @@
    "txt": "Imagem da cena 33 recebida",
    "ok": true,
    "hora": "13:34"
+  },
+  {
+   "txt": "Imagem da cena 65 recebida",
+   "ok": true,
+   "hora": "13:34"
   }
  ],
  "storyboard": [
@@ -1663,11 +1668,13 @@
    "efeitos": "Destaque: COM RAIVA. COM MOTIVO.. tremor + madeira rompendo pedra. Fonte: GERAR; clarão branco, tremor forte e som de corrente quebrando",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: o preso se levanta com raiva e as correntes se quebram.\nPERSONAGEM: homem adulto com o rosto de Hashirama Senju: pele morena LIMPA, sem nenhuma marca ou pintura, olhos castanho-escuros normais, queixo forte, cabelo preto muito longo e liso esvoaçando; túnica velha cinza e bege rasgada, descalço, algemas de ferro com pedaços de corrente quebrada.\nPOSE: corpo inteiro, um pé à frente, um braço estendido para a câmera com a mão aberta, dentes cerrados, olhar furioso.\nCENÁRIO: cela de pedra, raízes grossas de madeira rompendo o chão e as paredes, elos de corrente voando.\nCÂMERA: bem baixa, rosto grande e legível.\nLUZ: feixes azuis vindos da janela com grades no alto, clima de tempestade.\nNÃO PODE APARECER: círculo na testa, pinturas pretas nos olhos, Modo Sábio, olhos laranja ou vermelhos, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Preso com raiva, rosto sem marcas",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem",
-   "ok": null
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_88774_1000638136.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_88774_1000638136.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 66,
