@@ -1,5 +1,5 @@
 {
-"total": 1364,
+"total": 1365,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -4113,6 +4113,19 @@
 },
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Olho ABERTO, castanho-escuro (o fechado já está)",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 3
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_83098_1000638134.jpg",
 "tipo": "enviada por você",
 "tags": [],
 "desc": "Olho ABERTO, castanho-escuro (o fechado já está)",
