@@ -325,6 +325,11 @@
    "txt": "Imagem da cena 66 recebida",
    "ok": true,
    "hora": "07:58"
+  },
+  {
+   "txt": "Imagem da cena 69 recebida",
+   "ok": true,
+   "hora": "09:12"
   }
  ],
  "storyboard": [
@@ -1626,10 +1631,13 @@
    "efeitos": "Destaque: CADÊ ELE?. grilo ou silêncio curto com grave. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um cartaz de elenco com vários espaços e um deles vazio, com um ponto de interrogação. SEM personagens em destaque. COMPOSIÇÃO: frontal; deixar sobra nas bordas. EXPRESSÃO E POSE: sem rostos; um espaço vazio com interrogação. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 69",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena69_51755_1000637977.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena69_51755_1000637977.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 70,
