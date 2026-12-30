@@ -160,6 +160,11 @@
    "txt": "Imagem da cena 27 recebida",
    "ok": true,
    "hora": "22:39"
+  },
+  {
+   "txt": "Imagem da cena 28 recebida",
+   "ok": true,
+   "hora": "22:40"
   }
  ],
  "storyboard": [
@@ -686,10 +691,13 @@
    "efeitos": "Destaque: ELE ABRIU O TÚMULO. vento + pedra arrastando. Fonte: GERAR",
    "prompt": "ÉPOCA: passado, cerca de 20 anos antes da Quarta Guerra: Orochimaru jovem, ainda em Konoha; Yamato é criança. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Orochimaru jovem à noite diante de um túmulo de pedra aberto, com uma lanterna. Não mostrar o corpo. PERSONAGENS: Orochimaru jovem, ainda ninja de Konoha: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, colete da Folha. COMPOSIÇÃO: câmera de dentro do túmulo olhando para cima, rosto dele iluminado por baixo; deixar sobra nas bordas. EXPRESSÃO E POSE: agachado, segurando a lanterna, olhos arregalados de curiosidade, olhando para dentro. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 28",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena28_5251_1000637823.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena28_5251_1000637823.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 29,
