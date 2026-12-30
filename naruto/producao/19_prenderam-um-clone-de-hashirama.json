@@ -350,6 +350,11 @@
    "txt": "Imagem da cena 76 recebida",
    "ok": true,
    "hora": "09:27"
+  },
+  {
+   "txt": "Imagem da cena 77 recebida",
+   "ok": true,
+   "hora": "10:52"
   }
  ],
  "storyboard": [
@@ -1803,10 +1808,13 @@
    "efeitos": "Destaque: O BRAÇO DIREITO. clarão branco. Fonte: ANIME 476 a 478 (conferir)",
    "prompt": "ÉPOCA: fim do Shippuden, Vale do Fim: Naruto e Sasuke com 17 anos, cabelo de adolescente (NÃO o visual adulto). Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O choque final entre Naruto e Sasuke. Cortar no clarão, sem mostrar a ferida. PERSONAGENS: Naruto com 17 anos: cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta rasgada; Sasuke com 17 anos: cabelo preto espetado, camisa cinza clara, calça escura. COMPOSIÇÃO: Naruto à esquerda, Sasuke à direita, clarão no meio; deixar sobra nas bordas. EXPRESSÃO E POSE: os dois lançando o golpe final, gritando, vistos de lado. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 77",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena77_60637_1000638024.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena77_60637_1000638024.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 78,
