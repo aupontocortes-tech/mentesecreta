@@ -165,6 +165,11 @@
    "txt": "Imagem da cena 28 recebida",
    "ok": true,
    "hora": "22:40"
+  },
+  {
+   "txt": "Imagem da cena 32 recebida",
+   "ok": true,
+   "hora": "22:40"
   }
  ],
  "storyboard": [
@@ -767,10 +772,13 @@
    "efeitos": "passos que somem. Fonte: GERAR",
    "prompt": "ÉPOCA: passado, cerca de 20 anos antes da Quarta Guerra: Orochimaru jovem, ainda em Konoha; Yamato é criança. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Orochimaru jovem indo embora pelo corredor escuro, de costas. PERSONAGENS: Orochimaru jovem, ainda ninja de Konoha: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, colete da Folha. COMPOSIÇÃO: plano aberto, ele pequeno no fundo; deixar sobra nas bordas. EXPRESSÃO E POSE: de costas, andando, ombros relaxados, sem olhar para trás. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 32",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena32_43348_1000637824.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena32_43348_1000637824.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 33,
