@@ -450,6 +450,11 @@
    "txt": "Imagem da cena 95 recebida",
    "ok": true,
    "hora": "13:37"
+  },
+  {
+   "txt": "Você liberou: pode seguir",
+   "ok": true,
+   "hora": "13:46"
   }
  ],
  "storyboard": [
@@ -2294,9 +2299,9 @@
  ],
  "frames": [],
  "previewVideo": "",
- "aguardando": true,
+ "aguardando": "",
  "feedback": [],
- "liberado": false,
+ "liberado": true,
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": false,
