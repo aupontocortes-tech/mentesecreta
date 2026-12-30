@@ -400,6 +400,11 @@
    "txt": "Imagem da cena 88 recebida",
    "ok": true,
    "hora": "12:15"
+  },
+  {
+   "txt": "Imagem da cena 89 recebida",
+   "ok": true,
+   "hora": "12:16"
   }
  ],
  "storyboard": [
@@ -2080,10 +2085,13 @@
    "efeitos": "Destaque: SER VISTO COMO GENTE. 2 quadros que se encaixam. Fonte: GERAR",
    "prompt": "ÉPOCA: à esquerda, infância do Naruto (7 anos); à direita, o preso na época atual. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro duplo: Naruto criança e o preso, os dois olhando para cima com a mesma expressão. PERSONAGENS: Naruto criança: cerca de 7 anos, cabelo loiro espetado, olhos azuis, três marcas em cada bochecha, camiseta clara simples; o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: dois painéis na diagonal, olhares na mesma altura; deixar sobra nas bordas. EXPRESSÃO E POSE: esquerda: menino olhando para cima com olhos marejados; direita: adulto com a mesma expressão. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 89",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena89_7409_1000638075.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena89_7409_1000638075.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 90,
