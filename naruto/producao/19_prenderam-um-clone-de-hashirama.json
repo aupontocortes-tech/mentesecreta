@@ -310,6 +310,11 @@
    "txt": "Imagem da cena 62 recebida",
    "ok": true,
    "hora": "07:56"
+  },
+  {
+   "txt": "Imagem da cena 63 recebida",
+   "ok": true,
+   "hora": "07:57"
   }
  ],
  "storyboard": [
@@ -1501,11 +1506,12 @@
    "falta": "Imagem da cena 63",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n63_1798589326.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena63_37480_1000637922.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n63_1798589326.jpg",
-   "status": "🤖 gerada (FLUX.2): confira",
-   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. Five figures in long ceremonial cloaks seen from behind, standing side by side in front of a huge closed iron gate, faces never visible, wind moving the cloaks."
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena63_37480_1000637922.jpg",
+   "status": "imagem sua recebida",
+   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. Five figures in long ceremonial cloaks seen from behind, standing side by side in front of a huge closed iron gate, faces never visible, wind moving the cloaks.",
+   "ok": true
   },
   {
    "n": 64,
