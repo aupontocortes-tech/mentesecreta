@@ -52,6 +52,10 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "21:48"
+  },
+  {
+   "txt": "FLUX.2: 0 imagens geradas; falharam [95]",
+   "ok": false
   }
  ],
  "storyboard": [
