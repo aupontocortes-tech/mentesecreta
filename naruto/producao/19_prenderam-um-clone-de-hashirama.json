@@ -33,6 +33,10 @@
   {
    "txt": "FLUX.2: 19 imagens geradas",
    "ok": true
+  },
+  {
+   "txt": "FLUX.2: 3 imagens geradas",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -628,10 +632,12 @@
    "efeitos": "Destaque: SOBROU UM. risco de pincel. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto Shippuden, missão da Ponte Tenchi: Yamato adulto e Orochimaru adulto. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Uma lista antiga com 60 riscos; o último fica sem riscar. SEM personagens em destaque. COMPOSIÇÃO: close na lista, a câmera desce até o último; deixar sobra nas bordas. EXPRESSÃO E POSE: somente a lista e um pincel, sem personagem. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 36",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n36_1798589507.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n36_1798589507.jpg",
+   "status": "🤖 gerada (FLUX.2): confira",
    "prompt_flux": "2D Japanese anime illustration in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, 16:9. No text, no letters, no logo, no blood. Top view of an old parchment on a wooden table filled with neat rows of short vertical tally marks, every mark crossed with a single red-brown brush slash except the very last one at the bottom right, which is untouched and glowing softly. A brush beside it, green candle light."
   },
   {
@@ -880,10 +886,12 @@
    "efeitos": "Destaque: QUEM SAIU DAQUI?. [RISER] que corta no seco. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um tubo antigo, quebrado por DENTRO, com um símbolo Senju apagado na base e pegadas molhadas saindo dele. SEM personagens em destaque. COMPOSIÇÃO: câmera baixa, segue as pegadas; deixar sobra nas bordas. EXPRESSÃO E POSE: sem personagem; vidro quebrado para FORA e pegadas descalças. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 51",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n51_1798589510.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n51_1798589510.jpg",
+   "status": "🤖 gerada (FLUX.2): confira",
    "prompt_flux": "2D Japanese anime illustration in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, 16:9. No text, no letters, no logo, no blood. A very large human-sized upright glass cylinder tank on a metal base in a dark abandoned laboratory, burst open from the inside with a huge jagged hole in the glass, shards on the floor, a trail of wet bare footprints walking away from the tank into the darkness, no people."
   },
   {
@@ -1164,10 +1172,12 @@
    "efeitos": "Destaque: 2 VIRAM 1. sopro grave. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Duas silhuetas humanas azuis se aproximam e viram uma só. SEM personagens em destaque. COMPOSIÇÃO: plano médio, uma de cada lado, encontro no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: duas silhuetas azuis de mãos estendidas uma para a outra. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 68",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n68_1798589513.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n68_1798589513.jpg",
+   "status": "🤖 gerada (FLUX.2): confira",
    "prompt_flux": "2D Japanese anime illustration in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, 16:9. No text, no letters, no logo, no blood. Two flat shadow-like silhouettes of ninjas made of swirling blue energy, without faces, drawn in hand-painted anime style, their bodies flowing and merging together into a single figure in the center, black background."
   },
   {
