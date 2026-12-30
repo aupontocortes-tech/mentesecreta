@@ -365,6 +365,11 @@
    "txt": "Imagem da cena 80 recebida",
    "ok": true,
    "hora": "10:56"
+  },
+  {
+   "txt": "Imagem da cena 81 recebida",
+   "ok": true,
+   "hora": "10:57"
   }
  ],
  "storyboard": [
@@ -1893,10 +1898,13 @@
    "efeitos": "Destaque: ELE MESMO. piano entra. Fonte: TRAILER 1:05 a 1:13, depois GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Naruto olhando o próprio reflexo na água de um rio. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta preta de gola alta com capuz de forro laranja, painéis laranja na frente, zíper laranja, mangas dobradas com punho cinza, espiral vermelha no ombro esquerdo, alças de mochila bege, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: close no reflexo; deixar sobra nas bordas. EXPRESSÃO E POSE: agachado na beira do rio, olhando o reflexo, meio sorriso triste. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas. ROUPA E ROSTO: usar a imagem anexada só como referência da roupa; rostos no traço normal do anime Naruto Shippuden, bem desenhados, sem deformar, sem chapéu de Hokage, sem logo. CLIMA: lugar frio, céu cinza fechado, vento gelado, vapor saindo da boca.",
    "falta": "Imagem da cena 81",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": ""
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena81_55744_1000638028.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena81_55744_1000638028.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 82,
