@@ -477,6 +477,11 @@
    "txt": "Imagem da cena 85 recebida",
    "ok": true,
    "hora": "18:09"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "18:10"
   }
  ],
  "storyboard": [
@@ -1960,10 +1965,10 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "link": "",
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "criado": "2026-12-29T23:24:34Z",
  "capa": "",
- "prontoEm": "2026-12-30T15:49:11.118Z",
+ "prontoEm": "2026-12-30T21:10:02.209Z",
  "marcacoes": {
   "abertura_min": 3,
   "atos": [
