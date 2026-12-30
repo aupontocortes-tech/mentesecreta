@@ -445,6 +445,11 @@
    "txt": "Imagem da cena 82 recebida",
    "ok": true,
    "hora": "13:36"
+  },
+  {
+   "txt": "Imagem da cena 95 recebida",
+   "ok": true,
+   "hora": "13:37"
   }
  ],
  "storyboard": [
@@ -2241,11 +2246,13 @@
    "efeitos": "Destaque: ABRIRIA?. tudo abaixa, fica o coração. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: Naruto quase abrindo a cela. Close só no braço direito, na chave e na fechadura.\nBRAÇO: braço DIREITO de Naruto adulto todo enfaixado com ataduras brancas até os dedos; a manga da jaqueta é PRETA, com punho CINZA dobrado. A manga não tem nenhuma parte laranja.\nOBJETOS: chave grande e antiga dourada a um centímetro da fechadura de uma porta de cela de ferro enferrujada, grades verticais, escuridão dentro.\nPOSE: mão firme segurando a chave entre o polegar e o indicador, cinco dedos.\nCÂMERA: close lateral, fechadura à esquerda, braço entrando pela direita.\nLUZ: brilho dourado saindo da fechadura, resto escuro.\nNÃO PODE APARECER: manga laranja, rosto, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Braço com manga preta e chave",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem",
-   "ok": null
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena95_44393_1000638138.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena95_44393_1000638138.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 96,
