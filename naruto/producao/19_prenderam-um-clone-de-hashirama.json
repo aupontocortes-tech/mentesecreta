@@ -440,6 +440,11 @@
    "txt": "Imagem da cena 65 recebida",
    "ok": true,
    "hora": "13:34"
+  },
+  {
+   "txt": "Imagem da cena 82 recebida",
+   "ok": true,
+   "hora": "13:36"
   }
  ],
  "storyboard": [
@@ -1989,11 +1994,13 @@
    "efeitos": "Destaque: PODE SER. a trilha segura uma nota. Fonte: GERAR; zoom lento, escurecer as bordas",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: a dúvida sobre quem é o preso.\nPERSONAGEM: homem adulto com traços de Hashirama Senju: pele morena LIMPA, sem marcas nem pintura, olho castanho-escuro normal, queixo forte, cabelo preto muito longo e liso; túnica velha cinza e bege rasgada, algemas grossas nos pulsos.\nPOSE: sentado no chão da cela, cotovelos nos joelhos, mãos com algemas à frente, cabeça levemente inclinada. Metade do rosto iluminada e calma, a outra metade escondida pelo cabelo.\nCÂMERA: plano médio de frente, levemente de baixo, rosto grande.\nLUZ: um lado azul frio, o outro laranja quente, dividindo o rosto ao meio.\nNÃO PODE APARECER: círculo na testa, pinturas pretas nos olhos, Modo Sábio, olhos laranja ou vermelhos, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Preso sentado, rosto sem marcas",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem",
-   "ok": null
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena82_87886_1000638137.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena82_87886_1000638137.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 83,
