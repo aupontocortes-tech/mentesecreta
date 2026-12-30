@@ -305,6 +305,11 @@
    "txt": "Imagem da cena 58 recebida",
    "ok": true,
    "hora": "07:12"
+  },
+  {
+   "txt": "Imagem da cena 62 recebida",
+   "ok": true,
+   "hora": "07:56"
   }
  ],
  "storyboard": [
@@ -1475,10 +1480,13 @@
    "efeitos": "Destaque: SE FOR A PRISÃO.... [RISER]. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O portão de ferro da cela fechando devagar, com o preso do outro lado. PERSONAGENS: o preso: homem adulto, cabelo preto muito longo e liso caído sobre o rosto (NÃO dá para reconhecer quem é), túnica velha e larga, cinza e bege, rasgada nas pontas, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: de fora da cela, preso pequeno no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: preso sentado no fundo, cabeça erguida vendo o portão fechar. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas, rosto reconhecível.",
    "falta": "Imagem da cena 62",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena62_78902_1000637921.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena62_78902_1000637921.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 63,
