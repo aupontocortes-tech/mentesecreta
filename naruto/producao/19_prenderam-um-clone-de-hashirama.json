@@ -513,12 +513,16 @@
    "falta": "Olho ABERTO, castanho-escuro (o fechado já está)",
    "faltaOk": true,
    "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_misterio_a.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_misterio_b.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_misterio_a.jpg",
+   "status": "imagem sua recebida",
+   "ok": true,
+   "imgsAntes": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_83098_1000638134.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
-   "status": "imagem sua recebida",
-   "ok": true
+   ]
   },
   {
    "n": 4,
@@ -610,15 +614,18 @@
    "falta": "Imagem da cena 8",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_31496_1000637890.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_misterio.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_31496_1000637890.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_misterio.jpg",
    "status": "imagem sua recebida",
    "refs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_olho.jpg"
    ],
    "prompt_flux": "2D Japanese anime illustration in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, 16:9. Extreme close-up of an adult man face filling almost the whole frame, tanned skin, strong jaw, straight eyebrows, dark brown eyes, very long straight black hair parted in the middle, the hair opening like a curtain with strands flying to both sides, chin lifting, both eyes wide open staring at the viewer, confused and hurt expression, mouth closed. No markings on the face. One half of the face lit cold blue, the other half warm orange torch light, almost black background, blurred iron chain in the lower corner. No headband, no armor, no text, no logo.",
-   "ok": true
+   "ok": true,
+   "imgsAntes": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_31496_1000637890.jpg"
+   ]
   },
   {
    "n": 9,
@@ -633,11 +640,14 @@
    "falta": "Imagem da cena 9",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_98652_1000637793.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_misterio.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_98652_1000637793.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_misterio.jpg",
    "status": "imagem sua recebida",
-   "ok": true
+   "ok": true,
+   "imgsAntes": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_98652_1000637793.jpg"
+   ]
   },
   {
    "n": 10,
@@ -652,11 +662,14 @@
    "falta": "Imagem da cena 10",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena10_93619_1000637794.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena10_braco.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena10_93619_1000637794.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena10_braco.jpg",
    "status": "imagem sua recebida",
-   "ok": true
+   "ok": true,
+   "imgsAntes": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena10_93619_1000637794.jpg"
+   ]
   },
   {
    "n": 11,
@@ -671,12 +684,16 @@
    "falta": "Imagem da cena 11",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_14477_1000637891.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_braco.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_28853_1000637795.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_14477_1000637891.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_braco.jpg",
    "status": "imagem sua recebida",
-   "ok": true
+   "ok": true,
+   "imgsAntes": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_14477_1000637891.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_28853_1000637795.jpg"
+   ]
   },
   {
    "n": 12,
