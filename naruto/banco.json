@@ -1,5 +1,5 @@
 {
-"total": 1369,
+"total": 1368,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -4424,19 +4424,6 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena63_37480_1000637922.jpg",
-"tipo": "enviada por você",
-"tags": [],
-"desc": "Imagem da cena 63",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 63
-}
-]
-},
-{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_88774_1000638136.jpg",
 "tipo": "enviada por você",
 "tags": [],
@@ -4446,19 +4433,6 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 65
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena66_26468_1000637923.jpg",
-"tipo": "enviada por você",
-"tags": [],
-"desc": "Imagem da cena 66",
-"usos": [
-{
-"video": "19_prenderam-um-clone-de-hashirama",
-"titulo": "Prenderam um clone de Hashirama?",
-"cena": 66
 }
 ]
 },
@@ -7927,6 +7901,22 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 27
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena63_37480_1000637922.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Hokage",
+"Kakashi"
+],
+"desc": "Imagem da cena 63",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 63
 }
 ]
 },
@@ -15073,7 +15063,7 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena64_79507_1000637922.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena66_26468_1000637923.jpg",
 "tipo": "enviada por você",
 "tags": [
 "Madara",
