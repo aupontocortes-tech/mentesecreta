@@ -330,6 +330,11 @@
    "txt": "Imagem da cena 69 recebida",
    "ok": true,
    "hora": "09:12"
+  },
+  {
+   "txt": "Imagem da cena 70 recebida",
+   "ok": true,
+   "hora": "09:13"
   }
  ],
  "storyboard": [
@@ -1650,10 +1655,13 @@
    "efeitos": "Destaque: SUSPEITO. [ZOOM] rápido no rosto. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Orochimaru espiando atrás de uma árvore, sorrindo. PERSONAGENS: Orochimaru: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, túnica clara. COMPOSIÇÃO: plano médio cômico, só metade do rosto; deixar sobra nas bordas. EXPRESSÃO E POSE: meio escondido no tronco, um olho só aparecendo, sorriso travesso (tom cômico). LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 70",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena70_80037_1000637978.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena70_80037_1000637978.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 71,
