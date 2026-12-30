@@ -115,6 +115,11 @@
    "txt": "Imagem da cena 8 recebida",
    "ok": true,
    "hora": "22:30"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "22:34"
   }
  ],
  "storyboard": [
@@ -470,10 +475,13 @@
    "efeitos": "[RISER]. Fonte: GERAR",
    "prompt": "ÉPOCA: décadas depois da fundação; Madara já muito idoso, escondido na caverna subterrânea. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Madara idoso de costas, olhando uma árvore gigante e pálida onde um corpo começa a se formar no tronco. PERSONAGENS: Madara Uchiha idoso: cabelo branco longo, rosto enrugado, manto escuro e largo; o clone de Hashirama: rosto igual ao de Hashirama Senju, pele muito clara, olhos FECHADOS, sem expressão, só o rosto e os ombros saindo do tronco. COMPOSIÇÃO: câmera baixa atrás de Madara, árvore enorme no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: Madara MUITO VELHO, cabelo branco, visto de costas, apoiado numa foice, cabeça erguida para a árvore. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 19",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena19_51729_1000637801.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena19_51729_1000637801.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 20,
