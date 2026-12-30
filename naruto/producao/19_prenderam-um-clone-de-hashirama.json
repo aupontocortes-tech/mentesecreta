@@ -335,6 +335,11 @@
    "txt": "Imagem da cena 70 recebida",
    "ok": true,
    "hora": "09:13"
+  },
+  {
+   "txt": "Imagem da cena 73 recebida",
+   "ok": true,
+   "hora": "09:14"
   }
  ],
  "storyboard": [
@@ -1712,10 +1717,13 @@
    "efeitos": "Destaque: ALGUÉM QUE SABE. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O preso de costas, com cicatrizes antigas de batalha nos braços, olhando a janela. PERSONAGENS: o preso: homem adulto, cabelo preto muito longo e liso caído sobre o rosto (NÃO dá para reconhecer quem é), túnica velha e larga, cinza e bege, rasgada nas pontas, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: de costas, corpo no terço esquerdo, luz à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: de pé, mão apoiada na parede, olhando a janela, nunca para a câmera. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas, rosto reconhecível.",
    "falta": "Imagem da cena 73",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena73_55818_1000637980.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena73_55818_1000637980.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 74,
