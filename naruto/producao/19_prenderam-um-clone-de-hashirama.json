@@ -91,6 +91,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "22:10"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "22:11"
   }
  ],
  "storyboard": [
@@ -392,10 +397,13 @@
    "efeitos": "Destaque: MADARA PERDEU. chuva baixa. Fonte: ANIME 370",
    "prompt": "ÉPOCA: flashback da fundação de Konoha; Hashirama e Madara adultos, muitas décadas antes do Naruto nascer. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Madara caído na chuva, Hashirama de pé atrás dele, triste. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta; Madara Uchiha adulto: cabelo preto longo e espetado cobrindo o olho direito, armadura tradicional de placas sobre roupa escura. COMPOSIÇÃO: plano médio, Hashirama à esquerda em pé, Madara à direita no chão; deixar sobra nas bordas. EXPRESSÃO E POSE: Hashirama de pé, cabeça baixa, olhos tristes; Madara caído de lado, exausto, olhando o céu. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 16",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena16_93879_1000637799.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena16_93879_1000637799.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 17,
