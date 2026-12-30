@@ -1,5 +1,5 @@
 {
-"total": 1365,
+"total": 1368,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -4294,6 +4294,19 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena33_40768_1000638135.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Menino vivo dentro do tubo",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 33
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena34_47419_1000637825.jpg",
 "tipo": "enviada por você",
 "tags": [],
@@ -4424,6 +4437,19 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_88774_1000638136.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Preso com raiva, rosto sem marcas",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 65
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena66_26468_1000637923.jpg",
 "tipo": "enviada por você",
 "tags": [],
@@ -4472,6 +4498,19 @@
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
 "cena": 75
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena82_87886_1000638137.jpg",
+"tipo": "enviada por você",
+"tags": [],
+"desc": "Preso sentado, rosto sem marcas",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 82
 }
 ]
 },
