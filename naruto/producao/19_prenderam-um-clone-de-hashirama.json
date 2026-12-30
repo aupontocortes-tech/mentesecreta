@@ -110,19 +110,15 @@
    "tempo": "0:00 a 0:02",
    "trecho": "Um homem acorrentado, descalço,",
    "tipo": "imagem",
-   "midia": "Os pés descalços e a corrente do preso, em corte rápido para as mãos algemadas. Usar o trailer por no máximo 3 s, com um leve tom ciano por cima. Você já tem essa: \"pés descalços na corrente\".",
+   "midia": "Vídeo de 3 s: a corrente estica no pé, a câmera sobe pelas mãos e para no cabelo.",
    "titulo_cena": "CENA 1",
-   "efeitos": "abertura fixa do canal + corrente arrastando. Fonte: TRAILER 1:31; corte seco dos pés para as mãos, zoom lento, som de corrente",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Os pés descalços e a corrente do preso, em corte rápido para as mãos algemadas. PERSONAGENS: o preso: homem adulto, cabelo preto muito longo e liso caído sobre o rosto (NÃO dá para reconhecer quem é), túnica velha e larga, cinza e bege, rasgada nas pontas, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close baixo nos pés e na corrente, sujeito no terço direito; deixar sobra nas bordas. EXPRESSÃO E POSE: pés sujos de poeira pisando na pedra fria, dedos tensos; a corrente pesada se arrasta. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas, rosto reconhecível.",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01b_pes.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01a_maos.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01b_pes.jpg",
-   "status": "imagem sua recebida",
-   "textoEdicao": true
+   "efeitos": "[VÍDEO 3 s] tranco da corrente no início, batida grave quando para no cabelo",
+   "prompt": "VÍDEO DE 3 SEGUNDOS, horizontal 16:9, estilo anime Naruto Shippuden, traço limpo, luz de cinema. Anexe a imagem da cena 2 como referência do personagem e da cela.\nMOVIMENTO, em um plano só, sem cortes:\n0 a 1 s: câmera rente ao chão, colada no pé descalço com a algema de ferro; a corrente estica de repente com um tranco e solta poeira.\n1 a 2 s: a câmera sobe devagar pelas mãos algemadas; os dedos se fecham com força.\n2 a 3 s: a câmera chega ao rosto totalmente coberto pelo cabelo preto muito longo; o cabelo treme de leve com um vento frio. Termina ANTES de aparecer o olho ou o rosto.\nPERSONAGEM: homem adulto, cabelo preto liso muito longo, túnica velha cinza e bege rasgada, descalço, algemas grossas nos pulsos e tornozelos.\nLUZ: azul frio vindo da janela com grades, reflexo laranja de tocha à esquerda, poeira no ar, chão molhado.\nNÃO PODE APARECER: rosto, olhos, texto, legenda, logo, marca d'água, sangue, dedos a mais, mãos ou pés deformados.",
+   "falta": "Vídeo de 3 s: a corrente estica no pé, a câmera sobe pelas mãos e para no cabelo.",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": ""
   },
   {
    "n": 2,
@@ -169,7 +165,7 @@
    "tipo": "imagem",
    "midia": "O logo oficial de Shadow Rising e um trecho curto do Time 7 no trailer. **2 enquadramentos.**",
    "titulo_cena": "CENA 4 · 2027",
-   "efeitos": "Destaque: 2027. Fonte: TRAILER, logo oficial; rascunhos em corte rápido com chiado de fita",
+   "efeitos": "cada rascunho vira a imagem colorida: olho do rascunho vira o olho da cena 3; chiado de fita",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O logo oficial de Shadow Rising e um trecho curto do Time 7 no trailer. SEM personagens em destaque. COMPOSIÇÃO: tela cheia, zoom lento; deixar sobra nas bordas. EXPRESSÃO E POSE: tela de abertura, sem personagem. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "",
    "faltaOk": true,
@@ -249,15 +245,13 @@
    "tipo": "imagem",
    "midia": "O preso levanta a cabeça, o cabelo se abre e o rosto de Hashirama aparece pela primeira vez. Você já tem essa: \"preso sentado, rosto visível\".",
    "titulo_cena": "CENA 8 · TEORIA",
-   "efeitos": "Destaque: TEORIA. [STINGER] forte. Meio segundo só com o grave. Fonte: GERAR; zoom lento no rosto, impacto grave na revelação",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O preso levanta a cabeça, o cabelo se abre e o rosto de Hashirama aparece pela primeira vez. PERSONAGENS: o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close frontal, rosto grande, luz azul de um lado e laranja do outro; deixar sobra nas bordas. EXPRESSÃO E POSE: queixo subindo devagar, olhos abrindo, expressão confusa e ferida, sem sorriso; o cabelo se abre como cortina. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "efeitos": "corte seco, clarão curto, zoom rápido no rosto, impacto grave",
+   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, altíssimo contraste.\nCENA: \"E se esse segredo tiver o rosto dele?\" A revelação: CLOSE EXTREMO do rosto do preso, ocupando quase a tela toda.\nPERSONAGEM: rosto de Hashirama Senju adulto: pele morena, queixo forte, sobrancelhas retas, olhos castanhos escuros, cabelo preto muito longo, liso e partido ao meio. SEM marcas no rosto.\nAÇÃO: o cabelo acabou de se abrir como uma cortina, com mechas voando para os dois lados; o queixo está levantando e os dois olhos, bem abertos, encaram direto a câmera. Expressão confusa e ferida, boca fechada, sem sorriso.\nCÂMERA: de frente, levemente de baixo; olhos no terço de cima; um pedaço de corrente desfocada no canto de baixo.\nLUZ: metade do rosto em azul frio, metade em laranja de tocha, fundo quase preto, brilho forte nos olhos, poeira no ar.\nNÃO PODE APARECER: armadura, bandana, texto, logo, marca d'água, sangue, rosto deformado.",
    "falta": "Imagem da cena 8",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_sentado.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena08_sentado.jpg",
-   "status": "imagem sua recebida"
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": ""
   },
   {
    "n": 9,
