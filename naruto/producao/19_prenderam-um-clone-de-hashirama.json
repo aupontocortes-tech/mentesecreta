@@ -462,6 +462,11 @@
    "txt": "Você liberou: pode seguir",
    "ok": true,
    "hora": "13:46"
+  },
+  {
+   "txt": "Imagem da cena 80 recebida",
+   "ok": true,
+   "hora": "18:04"
   }
  ],
  "storyboard": [
@@ -1793,7 +1798,12 @@
    "titulo_cena": "CENA 80 · A FORÇA DO PRIMEIRO",
    "efeitos": "Destaque: A FORÇA DO PRIMEIRO. madeira rangendo + grave crescendo",
    "midia": "FALTA: foto nova. Anexe no GPT a foto do preso de pé, com o rosto visível.",
-   "status": ""
+   "status": "imagem sua recebida",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena80_43263_1000638315.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena80_43263_1000638315.jpg",
+   "ok": true
   },
   {
    "n": 81,
@@ -1937,7 +1947,7 @@
  "capa": "",
  "prontoEm": "2026-12-30T15:49:11.118Z",
  "marcacoes": {
-  "abertura_min": 3.0,
+  "abertura_min": 3,
   "atos": [
    4,
    12,
