@@ -395,6 +395,11 @@
    "txt": "Imagem da cena 86 recebida",
    "ok": true,
    "hora": "12:11"
+  },
+  {
+   "txt": "Imagem da cena 88 recebida",
+   "ok": true,
+   "hora": "12:15"
   }
  ],
  "storyboard": [
@@ -2056,10 +2061,13 @@
    "efeitos": "Destaque: SÓ PELO ROSTO. corrente baixa. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O preso cobre o próprio rosto com as mãos algemadas. PERSONAGENS: o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: plano médio, preso no terço direito, mesma luz da cena do balanço; deixar sobra nas bordas. EXPRESSÃO E POSE: mãos algemadas cobrindo o rosto, ombros encolhidos, envergonhado. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 88",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena88_1754_1000638074.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena88_1754_1000638074.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 89,
