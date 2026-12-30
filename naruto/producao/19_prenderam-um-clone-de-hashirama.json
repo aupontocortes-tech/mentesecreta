@@ -251,7 +251,11 @@
    "faltaOk": false,
    "imgs": [],
    "img": "",
-   "status": ""
+   "status": "",
+   "refs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_olho.jpg"
+   ],
+   "prompt_flux": "2D Japanese anime illustration in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, 16:9. Extreme close-up of an adult man face filling almost the whole frame, tanned skin, strong jaw, straight eyebrows, dark brown eyes, very long straight black hair parted in the middle, the hair opening like a curtain with strands flying to both sides, chin lifting, both eyes wide open staring at the viewer, confused and hurt expression, mouth closed. No markings on the face. One half of the face lit cold blue, the other half warm orange torch light, almost black background, blurred iron chain in the lower corner. No headband, no armor, no text, no logo."
   },
   {
    "n": 9,
