@@ -61,6 +61,11 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "22:04"
+  },
+  {
+   "txt": "Imagem da cena 9 recebida",
+   "ok": true,
+   "hora": "22:05"
   }
  ],
  "storyboard": [
@@ -230,10 +235,13 @@
    "efeitos": "Destaque: FUNDADOR x CÓPIA. 2 quadros que se encaixam. Fonte: GERAR",
    "prompt": "ÉPOCA: flashback da fundação de Konoha; Hashirama e Madara adultos, muitas décadas antes do Naruto nascer (o preso, à direita, é da época atual). Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro duplo em diagonal: à esquerda, Hashirama de armadura no alto do monte olhando a vila; à direita, o preso com o mesmo rosto na cela. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta; o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: dois painéis na diagonal, mesmo tamanho de rosto, olhando um para o outro; deixar sobra nas bordas. EXPRESSÃO E POSE: à esquerda, sereno e orgulhoso olhando a vila de cima; à direita, o mesmo rosto abatido olhando para baixo através das grades. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 9",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_98652_1000637793.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_98652_1000637793.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 10,
