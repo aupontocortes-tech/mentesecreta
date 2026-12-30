@@ -34,11 +34,19 @@ async def main():
         for i,w in enumerate(bl):
             for x in falar(w).split(): P.append(x);dono.append(i)
         mp3=f'{OUT}/c/{n:02d}.mp3';B=[]
-        com=edge_tts.Communicate(' '.join(P),'pt-BR-AntonioNeural',rate='+8%',boundary='WordBoundary')
-        with open(mp3,'wb') as f:
-            async for ch in com.stream():
-                if ch['type']=='audio': f.write(ch['data'])
-                elif ch['type']=='WordBoundary': B.append((norm(ch['text']),ch['offset']/1e7))
+        for tent in range(8):   # o serviço da voz às vezes derruba a conexão
+            B=[]
+            try:
+                com=edge_tts.Communicate(' '.join(P),'pt-BR-AntonioNeural',rate='+8%',boundary='WordBoundary')
+                with open(mp3,'wb') as f:
+                    async for ch in com.stream():
+                        if ch['type']=='audio': f.write(ch['data'])
+                        elif ch['type']=='WordBoundary': B.append((norm(ch['text']),ch['offset']/1e7))
+                break
+            except Exception as e:
+                print('tentativa',tent+1,'bloco',n,type(e).__name__)
+                if tent==7: raise
+                await asyncio.sleep(5*(tent+1))
         ini=[None]*len(bl)
         sm=difflib.SequenceMatcher(None,[norm(x) for x in P],[x[0] for x in B],autojunk=False)
         for i1,j1,size in sm.get_matching_blocks():
