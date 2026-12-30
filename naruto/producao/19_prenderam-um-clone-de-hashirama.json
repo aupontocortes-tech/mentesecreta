@@ -1711,11 +1711,12 @@
    "efeitos": "Destaque: O PROBLEMA. vidro trincando. A trilha para e volta baixa. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A imagem anterior congela e racha como vidro. SEM personagens em destaque. COMPOSIÇÃO: tela inteira; deixar sobra nas bordas. EXPRESSÃO E POSE: a cena anterior rachada como vidro. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "eu faço na edição (vidro rachando)",
-   "ok": true,
-   "textoEdicao": "Eu faço na edição: a imagem da cena 65 rachando como vidro"
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena66_vidro.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena66_vidro.jpg",
+   "status": "vidro rachando (feito na edição)",
+   "ok": true
   },
   {
    "n": 67,
@@ -2318,5 +2319,39 @@
  "prontoParaVideo": true,
  "criado": "2026-12-29T23:24:34Z",
  "capa": "",
- "prontoEm": "2026-12-30T15:49:11.118Z"
+ "prontoEm": "2026-12-30T15:49:11.118Z",
+ "marcacoes": {
+  "abertura_min": 3.0,
+  "atos": [
+   4,
+   12,
+   18,
+   27,
+   40,
+   45,
+   52,
+   59,
+   66,
+   72,
+   76,
+   82,
+   86,
+   95
+  ],
+  "revelacao": {
+   "20": "É UM CLONE",
+   "63": "OS PRÓPRIOS KAGES"
+  },
+  "texto": {
+   "3": "QUEM TEVE MEDO?",
+   "33": "ELE SOBREVIVEU",
+   "57": "EU TAMBÉM ME REVOLTARIA",
+   "65": "COM RAIVA. COM MOTIVO.",
+   "95": "ABRIRIA?"
+  },
+  "quadro": [],
+  "humor": [
+   24
+  ]
+ }
 }

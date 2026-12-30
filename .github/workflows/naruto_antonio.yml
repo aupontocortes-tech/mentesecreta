@@ -1,0 +1,18 @@
+name: Naruto - narrar (Antonio, grátis)
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+      pasta: {required: true}
+permissions: {contents: write}
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q edge-tts
+      - run: python3 naruto/antonio_tts.py "${{ inputs.id }}" "${{ inputs.pasta }}"
+      - run: |
+          git config user.name bot; git config user.email bot@x
+          git add -A "${{ inputs.pasta }}" && git commit -qm "Narração Antonio ${{ inputs.id }}" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done

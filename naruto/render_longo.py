@@ -3,6 +3,7 @@
 import json,sys,os,subprocess,glob,re
 ID,AUD,OUT=sys.argv[1:4]
 d=json.load(open(f'naruto/producao/{ID}.json'));sb=d['storyboard']
+sb=[x for x in sb if not x['trecho'].startswith('CAPA')]   # capa não entra no vídeo
 _AT=d.get('marcacoes',{}).get('atos')
 if _AT:   # blocos (atos) definidos nas marcações: whoosh e cor só nas viradas
     _b=0
@@ -15,6 +16,8 @@ W=json.load(open(f'{AUD}/words.json'));words=W['words'];total=W['total']
 t=[];k=0
 for s in sb: t.append(words[k][1]);k+=len(s['trecho'].split())
 t.append(total)
+_min=d.get('marcacoes',{}).get('abertura_min',0)   # segura o clipe de abertura, invadindo a cena 2
+if _min and t[1]<_min: t[1]=min(_min,t[2]-0.8)
 os.makedirs('/tmp/r',exist_ok=True)
 def local(u):
     m=re.search(r'/main/(naruto/.+)$',u);return m.group(1) if m else u
