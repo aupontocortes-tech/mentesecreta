@@ -425,6 +425,11 @@
    "txt": "Você terminou as imagens: pode fazer o vídeo",
    "ok": true,
    "hora": "12:49"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "13:33"
   }
  ],
  "storyboard": [
@@ -476,13 +481,14 @@
    "efeitos": "Destaque: QUEM TEVE MEDO?. [STINGER] baixo no abrir do olho. Fonte: GERAR; zoom lento no olho, batida grave",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: close extremo em UM olho do preso, que acaba de abrir e encara a câmera. Se houver imagem anexada (o olho fechado), mantenha EXATAMENTE o mesmo enquadramento, cabelo, sombra, corrente, fundo e luz, mudando só o olho.\nPERSONAGEM: homem adulto com traços de Hashirama Senju: pele morena, sobrancelha reta, cabelo preto muito longo e liso.\nOLHO: bem aberto, íris CASTANHO-ESCURA lisa, pupila preta normal, um pequeno ponto de brilho branco. É um olho humano comum.\nCOMPOSIÇÃO: metade esquerda coberta por cabelo e sombra preta; só o olho, parte do nariz e o canto da boca na metade direita; corrente desfocada no canto de baixo à direita.\nLUZ: faixa laranja de tocha no olho, o resto azul quase preto.\nNÃO PODE APARECER: olho vermelho, Sharingan, Rinnegan, qualquer desenho na íris, marcas no rosto, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Olho ABERTO, castanho-escuro (o fechado já está)",
-   "faltaOk": false,
+   "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_83098_1000638134.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
-   "status": "🟨 falta imagem",
-   "ok": null
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 4,
