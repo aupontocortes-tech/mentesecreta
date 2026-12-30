@@ -47,6 +47,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "21:31"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "21:48"
   }
  ],
  "storyboard": [
@@ -160,10 +165,13 @@
    "efeitos": "Destaque: O SEGREDO DO PRIMEIRO. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O Time 7 viajando por uma estrada na floresta, parado diante da sombra de uma estátua gigante de Hashirama. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta laranja e preta, braço DIREITO todo enfaixado de branco; Sakura adulta: cabelo rosa curto, olhos verdes, roupa clara de viagem; Sasuke adulto: cabelo preto cobrindo o olho esquerdo, capa escura de viagem, manga esquerda vazia. COMPOSIÇÃO: plano aberto, os três de costas no terço de baixo, estátua enorme ao fundo; deixar sobra nas bordas. EXPRESSÃO E POSE: os três parados lado a lado, cabeças erguidas para a estátua, mochilas de viagem, vistos de costas. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 6",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena06_94265_1000637786.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena06_94265_1000637786.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 7,
