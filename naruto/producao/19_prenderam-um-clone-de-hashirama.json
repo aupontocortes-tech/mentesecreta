@@ -665,7 +665,8 @@
    "faltaOk": false,
    "imgs": [],
    "img": "",
-   "status": "🟨 falta imagem"
+   "status": "trocar imagem",
+   "ok": false
   },
   {
    "n": 28,
