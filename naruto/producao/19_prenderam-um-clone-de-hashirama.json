@@ -430,6 +430,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "13:33"
+  },
+  {
+   "txt": "Imagem da cena 33 recebida",
+   "ok": true,
+   "hora": "13:34"
   }
  ],
  "storyboard": [
@@ -1056,11 +1061,13 @@
    "efeitos": "Destaque: ELE SOBREVIVEU. uma nota clara. Respiração. Fonte: ANIME 351",
    "prompt": "ÉPOCA: passado, cerca de 20 anos antes da Quarta Guerra, laboratório secreto de Orochimaru. Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: o único menino que sobreviveu, vivo e respirando dentro de um tubo de vidro.\nPERSONAGEM: Yamato criança (Tenzo), cerca de 6 anos, CORPO INTEIRO visível: cabelo castanho liso na altura dos ombros, rosto redondo, roupa simples clara de mangas compridas.\nPOSE: flutuando no líquido verde claro, olhos entreabertos, uma mãozinha encostada no vidro por dentro, bolhas saindo do nariz mostrando que respira.\nCÂMERA: plano médio de frente, o tubo no centro, o rosto do menino grande e bem visível; ao redor, tubos apagados e escuros.\nLUZ: só o tubo do menino aceso em verde, o resto do laboratório quase preto.\nNÃO PODE APARECER: mão solta ou parte de corpo separada, nudez, adultos, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Menino vivo dentro do tubo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem",
-   "ok": null
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena33_40768_1000638135.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena33_40768_1000638135.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 34,
