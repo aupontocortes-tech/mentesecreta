@@ -474,16 +474,15 @@
    "midia": "Um olho aparece entre os fios de cabelo e encara a câmera.",
    "titulo_cena": "CENA 3 · QUEM TEVE MEDO?",
    "efeitos": "Destaque: QUEM TEVE MEDO?. [STINGER] baixo no abrir do olho. Fonte: GERAR; zoom lento no olho, batida grave",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um olho aparece entre os fios de cabelo e encara a câmera. PERSONAGENS: o preso: homem adulto, cabelo preto muito longo e liso caído sobre o rosto (NÃO dá para reconhecer quem é), túnica velha e larga, cinza e bege, rasgada nas pontas, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close extremo em UM olho, atrás do cabelo; deixar sobra nas bordas. EXPRESSÃO E POSE: um único olho bem aberto, atento e desconfiado, entre mechas de cabelo; é o único que encara a câmera. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas, rosto reconhecível.",
-   "falta": "Imagem da cena 3",
-   "faltaOk": true,
+   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: close extremo em UM olho do preso, que acaba de abrir e encara a câmera. Se houver imagem anexada (o olho fechado), mantenha EXATAMENTE o mesmo enquadramento, cabelo, sombra, corrente, fundo e luz, mudando só o olho.\nPERSONAGEM: homem adulto com traços de Hashirama Senju: pele morena, sobrancelha reta, cabelo preto muito longo e liso.\nOLHO: bem aberto, íris CASTANHO-ESCURA lisa, pupila preta normal, um pequeno ponto de brilho branco. É um olho humano comum.\nCOMPOSIÇÃO: metade esquerda coberta por cabelo e sombra preta; só o olho, parte do nariz e o canto da boca na metade direita; corrente desfocada no canto de baixo à direita.\nLUZ: faixa laranja de tocha no olho, o resto azul quase preto.\nNÃO PODE APARECER: olho vermelho, Sharingan, Rinnegan, qualquer desenho na íris, marcas no rosto, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "falta": "Olho ABERTO, castanho-escuro (o fechado já está)",
+   "faltaOk": false,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_76743_1000637888.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
-   "status": "imagem sua recebida",
-   "ok": true
+   "status": "🟨 falta imagem",
+   "ok": null
   },
   {
    "n": 4,
@@ -1046,18 +1045,16 @@
    "tempo": "2:16 a 2:18",
    "trecho": "Mas um menino continuou respirando.",
    "tipo": "imagem",
-   "midia": "Um único tubo ainda aceso; a mão de um menino encosta no vidro por dentro. A cena existe no anime, ep. 351; esta imagem é a reserva.",
+   "midia": "Menino (Yamato criança) vivo, de corpo inteiro, respirando dentro do único tubo aceso, a mão encostada no vidro. A cena existe no anime, ep. 351; esta imagem é a reserva.",
    "titulo_cena": "CENA 33 · ELE SOBREVIVEU",
    "efeitos": "Destaque: ELE SOBREVIVEU. uma nota clara. Respiração. Fonte: ANIME 351",
-   "prompt": "ÉPOCA: passado, cerca de 20 anos antes da Quarta Guerra: Orochimaru jovem, ainda em Konoha; Yamato é criança. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um único tubo ainda aceso; a mão de um menino encosta no vidro por dentro. PERSONAGENS: Yamato criança (Tenzō): menino pequeno, cabelo castanho comprido, olhos escuros grandes, roupa simples clara. COMPOSIÇÃO: close na mão e nos olhos do menino; deixar sobra nas bordas. EXPRESSÃO E POSE: mãozinha aberta contra o vidro, olhos grandes cheios de medo e esperança. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
-   "falta": "Imagem da cena 33",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n33_1798589304.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n33_1798589304.jpg",
-   "status": "🤖 gerada (FLUX.2): confira",
-   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. In a dark laboratory, one single glass tube still glowing green, a small child hand pressed against the glass from inside, everything else black."
+   "prompt": "ÉPOCA: passado, cerca de 20 anos antes da Quarta Guerra, laboratório secreto de Orochimaru. Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: o único menino que sobreviveu, vivo e respirando dentro de um tubo de vidro.\nPERSONAGEM: Yamato criança (Tenzo), cerca de 6 anos, CORPO INTEIRO visível: cabelo castanho liso na altura dos ombros, rosto redondo, roupa simples clara de mangas compridas.\nPOSE: flutuando no líquido verde claro, olhos entreabertos, uma mãozinha encostada no vidro por dentro, bolhas saindo do nariz mostrando que respira.\nCÂMERA: plano médio de frente, o tubo no centro, o rosto do menino grande e bem visível; ao redor, tubos apagados e escuros.\nLUZ: só o tubo do menino aceso em verde, o resto do laboratório quase preto.\nNÃO PODE APARECER: mão solta ou parte de corpo separada, nudez, adultos, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "falta": "Menino vivo dentro do tubo",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": "🟨 falta imagem",
+   "ok": null
   },
   {
    "n": 34,
@@ -1648,17 +1645,16 @@
    "tempo": "4:44 a 4:50",
    "trecho": "Imagina descobrir que ainda existia uma cópia viva dele, com raiva e com motivo.",
    "tipo": "imagem",
-   "midia": "O preso de pé em posição de luta, as correntes QUEBRADAS voando, raízes gigantes rompendo a cela. É a imagem do Modo Sábio que o Thiago já pediu (A8). **2 enquadramentos.**",
+   "midia": "O preso de pé em posição de luta, as correntes quebradas voando, raízes gigantes rompendo a cela. Rosto limpo, sem marcas.",
    "titulo_cena": "CENA 65 · COM RAIVA. COM MOTIVO.",
    "efeitos": "Destaque: COM RAIVA. COM MOTIVO.. tremor + madeira rompendo pedra. Fonte: GERAR; clarão branco, tremor forte e som de corrente quebrando",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O preso de pé em posição de luta, as correntes QUEBRADAS voando, raízes gigantes rompendo a cela. PERSONAGENS: o preso com o rosto de Hashirama Senju no Modo Sábio: um círculo preto grosso com um PONTO preto no meio da testa, preto grosso em volta dos olhos com uma ponta descendo em cada bochecha, íris laranja-dourada; cabelo preto muito longo, túnica velha cinza e bege, descalço, algemas de ferro. COMPOSIÇÃO: câmera baixa, corpo inteiro, rosto grande e legível; deixar sobra nas bordas. EXPRESSÃO E POSE: grito silencioso, músculos tensos, um pé à frente, olhar furioso. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
-   "falta": "Imagem da cena 65",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_livre.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena65_livre.jpg",
-   "status": "imagem sua recebida"
+   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: o preso se levanta com raiva e as correntes se quebram.\nPERSONAGEM: homem adulto com o rosto de Hashirama Senju: pele morena LIMPA, sem nenhuma marca ou pintura, olhos castanho-escuros normais, queixo forte, cabelo preto muito longo e liso esvoaçando; túnica velha cinza e bege rasgada, descalço, algemas de ferro com pedaços de corrente quebrada.\nPOSE: corpo inteiro, um pé à frente, um braço estendido para a câmera com a mão aberta, dentes cerrados, olhar furioso.\nCENÁRIO: cela de pedra, raízes grossas de madeira rompendo o chão e as paredes, elos de corrente voando.\nCÂMERA: bem baixa, rosto grande e legível.\nLUZ: feixes azuis vindos da janela com grades no alto, clima de tempestade.\nNÃO PODE APARECER: círculo na testa, pinturas pretas nos olhos, Modo Sábio, olhos laranja ou vermelhos, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "falta": "Preso com raiva, rosto sem marcas",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": "🟨 falta imagem",
+   "ok": null
   },
   {
    "n": 66,
@@ -1971,14 +1967,13 @@
    "midia": "O preso com metade do rosto iluminada como Hashirama e metade escondida pelo cabelo. **2 enquadramentos.**",
    "titulo_cena": "CENA 82 · PODE SER",
    "efeitos": "Destaque: PODE SER. a trilha segura uma nota. Fonte: GERAR; zoom lento, escurecer as bordas",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O preso com metade do rosto iluminada como Hashirama e metade escondida pelo cabelo. PERSONAGENS: o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close frontal, luz dividindo o rosto; deixar sobra nas bordas. EXPRESSÃO E POSE: metade do rosto exposta e calma, metade coberta pelo cabelo. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
-   "falta": "Imagem da cena 82",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena82_marcas.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena82_marcas.jpg",
-   "status": "imagem sua recebida"
+   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: a dúvida sobre quem é o preso.\nPERSONAGEM: homem adulto com traços de Hashirama Senju: pele morena LIMPA, sem marcas nem pintura, olho castanho-escuro normal, queixo forte, cabelo preto muito longo e liso; túnica velha cinza e bege rasgada, algemas grossas nos pulsos.\nPOSE: sentado no chão da cela, cotovelos nos joelhos, mãos com algemas à frente, cabeça levemente inclinada. Metade do rosto iluminada e calma, a outra metade escondida pelo cabelo.\nCÂMERA: plano médio de frente, levemente de baixo, rosto grande.\nLUZ: um lado azul frio, o outro laranja quente, dividindo o rosto ao meio.\nNÃO PODE APARECER: círculo na testa, pinturas pretas nos olhos, Modo Sábio, olhos laranja ou vermelhos, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "falta": "Preso sentado, rosto sem marcas",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": "🟨 falta imagem",
+   "ok": null
   },
   {
    "n": 83,
@@ -2217,15 +2212,13 @@
    "midia": "A mão direita enfaixada de Naruto com a chave a um centímetro da fechadura.",
    "titulo_cena": "CENA 95 · ABRIRIA?",
    "efeitos": "Destaque: ABRIRIA?. tudo abaixa, fica o coração. Fonte: GERAR",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A mão direita enfaixada de Naruto (manga preta com punho cinza) com a chave a um centímetro da fechadura. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta preta de gola alta com capuz de forro laranja, painéis laranja na frente, zíper laranja, mangas dobradas com punho cinza, espiral vermelha no ombro esquerdo, alças de mochila bege, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: close na chave e na fechadura; deixar sobra nas bordas. EXPRESSÃO E POSE: só a mão com a chave, tremendo de leve. LUZ: luz quente alaranjada entrando na cena. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
-   "falta": "Imagem da cena 95",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n95_1798589347.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n95_1798589347.jpg",
-   "status": "🤖 gerada (FLUX.2): confira",
-   "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. Close-up of a right hand and forearm completely wrapped in white bandages with the edge of a black jacket sleeve and a rolled grey cuff, no orange sleeve, holding a large old golden key one centimeter from the lock of an iron cell door, golden glow."
+   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, alto contraste.\nCENA: Naruto quase abrindo a cela. Close só no braço direito, na chave e na fechadura.\nBRAÇO: braço DIREITO de Naruto adulto todo enfaixado com ataduras brancas até os dedos; a manga da jaqueta é PRETA, com punho CINZA dobrado. A manga não tem nenhuma parte laranja.\nOBJETOS: chave grande e antiga dourada a um centímetro da fechadura de uma porta de cela de ferro enferrujada, grades verticais, escuridão dentro.\nPOSE: mão firme segurando a chave entre o polegar e o indicador, cinco dedos.\nCÂMERA: close lateral, fechadura à esquerda, braço entrando pela direita.\nLUZ: brilho dourado saindo da fechadura, resto escuro.\nNÃO PODE APARECER: manga laranja, rosto, texto, letras, logo, marca d'água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
+   "falta": "Braço com manga preta e chave",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": "🟨 falta imagem",
+   "ok": null
   },
   {
    "n": 96,
