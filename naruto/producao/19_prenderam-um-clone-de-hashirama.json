@@ -215,6 +215,11 @@
    "txt": "Imagem da cena 8 recebida",
    "ok": true,
    "hora": "22:53"
+  },
+  {
+   "txt": "Imagem da cena 96 recebida",
+   "ok": true,
+   "hora": "22:55"
   }
  ],
  "storyboard": [
@@ -1932,10 +1937,13 @@
    "efeitos": "Destaque: OU DEIXARIA?. corte seco na trilha, fica o grave. Segurar 1,5 s. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A mesma cena vista de dentro da cela: a sombra do preso, a chave parada e a luz pela fresta. PERSONAGENS: o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: de dentro para fora, preso em silhueta no terço direito; deixar sobra nas bordas. EXPRESSÃO E POSE: sombra imóvel do preso esperando, cabeça erguida. LUZ: luz quente alaranjada entrando na cena. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 96",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena96_22538_1000637842.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena96_22538_1000637842.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 97,
