@@ -195,9 +195,11 @@ SFX+=[('naruto/musica/riser.wav',max(T-1.3,0),0.45) for T in TRV]+[('naruto/musi
 SFX=[x for x in SFX if os.path.exists(x[0])]
 TOT=END+20
 subprocess.run(['ffmpeg','-loglevel','error','-y','-i','/tmp/r/narr.wav','-af',f'atrim=0:{END},apad,atrim=0:{TOT}','/tmp/r/n0.wav'],check=True)
+import fx as FX
+RFX=FX.intervalos(sb,t,MARC.get('fx',{}),END);SFX+=FX.sons(RFX)
 ins=['-i','/tmp/r/n0.wav'];fl=[]
-for k,(fx,T,vol) in enumerate(SFX):
-    ins+=['-i',fx];fl.append(f'[{k+1}:a]aformat=channel_layouts=mono,adelay={int(T*1000)},volume={vol}[e{k}]')
+for k,(fx_,T,vol) in enumerate(SFX):
+    ins+=['-i',fx_];fl.append(f'[{k+1}:a]aformat=channel_layouts=mono,adelay={int(T*1000)},volume={vol}[e{k}]')
 cortes='+'.join(f'between(t,{T-0.55:.2f},{T:.2f})' for T in TR+TRV) or '0'
 MUS='naruto/musica/trilha_09.mp3';mi=len(SFX)+1
 ins+=['-stream_loop','-1','-i',MUS]
@@ -223,6 +225,8 @@ ass+="\n"+"\n".join(imp+TXT+FR+NM_EV)+"\n"
 # sem legenda durante a frase de impacto
 open('/tmp/r/c.ass','w').write(ass)
 fl_t=[0.0]+TR
+base='/tmp/r/mudo.mp4'
+if MARC.get('fx'): FX.aplicar(base,'/tmp/r/fx.mp4',RFX,TOT);base='/tmp/r/fx.mp4'
 flash="drawbox=x=0:y=0:w=iw:h=ih:color=white@0.7:t=fill:enable='"+'+'.join(f'between(t,{T:.2f},{T+0.12:.2f})' for T in fl_t)+"',"
-subprocess.run(['ffmpeg','-loglevel','error','-y','-i','/tmp/r/mudo.mp4','-i','/tmp/r/narr.wav','-vf',flash+'ass=/tmp/r/c.ass','-c:v','libx264','-preset','veryfast','-crf','24','-c:a','aac','-b:a','160k','-t',str(TOT),OUT],check=True)
+subprocess.run(['ffmpeg','-loglevel','error','-y','-i',base,'-i','/tmp/r/narr.wav','-vf',flash+'ass=/tmp/r/c.ass','-c:v','libx264','-preset','veryfast','-crf','24','-c:a','aac','-b:a','160k','-t',str(TOT),OUT],check=True)
 print('ok',OUT,total)
