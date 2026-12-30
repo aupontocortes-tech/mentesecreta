@@ -185,6 +185,11 @@
    "txt": "Imagem da cena 37 recebida",
    "ok": true,
    "hora": "22:43"
+  },
+  {
+   "txt": "Imagem da cena 40 recebida",
+   "ok": true,
+   "hora": "22:48"
   }
  ],
  "storyboard": [
@@ -939,10 +944,13 @@
    "efeitos": "Destaque: 2 VEZES. madeira rangendo. Fonte: GERAR",
    "prompt": "ÉPOCA: Naruto, Edo Tensei (Hashirama reanimado, como na invasão de Konoha e na Quarta Guerra). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema, altíssimo contraste.\nCENA: \"Orochimaru ainda trouxe Hashirama de volta dos mortos duas vezes.\" A tampa de um caixão de madeira em pé acaba de cair e Hashirama está dando o primeiro passo para fora.\nPERSONAGEM: Hashirama Senju adulto com o uniforme de guerra: armadura vermelha de placas (peito, ombros e laterais da cintura) sobre roupa preta, protetor de testa de metal, cabelo preto muito longo, liso e partido ao meio, pele morena pálida e acinzentada. Marcas do Edo Tensei: rachaduras finas no rosto e a parte branca dos olhos totalmente escura.\nPOSE E EXPRESSÃO: corpo inteiro, braços soltos ao lado, cabeça levemente baixa, olhar subindo para a câmera, expressão séria e vazia.\nFUNDO: atrás, fora de foco, a sombra de Orochimaru com um sorriso fino e olhos amarelos.\nCÂMERA: ângulo baixo, o caixão no centro, Hashirama ocupando a maior parte da altura.\nLUZ: luz fria esverdeada saindo de dentro do caixão, poeira e fumaça no chão, fundo escuro.\nNÃO PODE APARECER: texto, letras, números ou símbolos escritos no caixão, logo, marca d'água, sangue, dedos a mais.",
    "falta": "Um caixão de madeira se abre e Hashirama sai com a armadura de guerra.",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena40_30882_1000637830.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena40_30882_1000637830.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 41,
