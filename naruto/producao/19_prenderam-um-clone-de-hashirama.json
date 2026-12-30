@@ -86,6 +86,11 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "22:10"
+  },
+  {
+   "txt": "Imagem da cena 14 recebida",
+   "ok": true,
+   "hora": "22:10"
   }
  ],
  "storyboard": [
@@ -350,10 +355,13 @@
    "efeitos": "Destaque: SEM NENHUM SELO. Fonte: GERAR",
    "prompt": "ÉPOCA: flashback da fundação de Konoha; Hashirama e Madara adultos, muitas décadas antes do Naruto nascer. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um arranhão no ombro de Hashirama se fecha sozinho com um brilho verde suave. Sem sangue. PERSONAGENS: Hashirama Senju: pele morena, cabelo preto liso e muito longo partido ao meio, olhos escuros, bandana da Folha, armadura tradicional de placas sobre roupa preta. COMPOSIÇÃO: close no ombro, mãos dele abertas e paradas em segundo plano; deixar sobra nas bordas. EXPRESSÃO E POSE: rosto tranquilo olhando o próprio ombro; o arranhão fecha com brilho verde. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 14",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena14_57983_1000637798.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena14_57983_1000637798.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 15,
