@@ -340,6 +340,11 @@
    "txt": "Imagem da cena 73 recebida",
    "ok": true,
    "hora": "09:14"
+  },
+  {
+   "txt": "Imagem da cena 75 recebida",
+   "ok": true,
+   "hora": "09:26"
   }
  ],
  "storyboard": [
@@ -1755,10 +1760,13 @@
    "efeitos": "Destaque: ESPAÇO PRA OUTRO. [STINGER] forte + clarão. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O clone na árvore e uma sombra humana entrando no peito dele. Os olhos se abrem. PERSONAGENS: o clone de Hashirama: rosto igual ao de Hashirama Senju, pele muito clara, olhos FECHADOS, sem expressão, só o rosto e os ombros saindo do tronco. COMPOSIÇÃO: close, rosto no centro. Só aqui os olhos do clone se abrem; deixar sobra nas bordas. EXPRESSÃO E POSE: os olhos se abrem de repente, pupilas contraídas, expressão de susto de quem acordou. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 75",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena75_86168_1000637991.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena75_86168_1000637991.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 76,
