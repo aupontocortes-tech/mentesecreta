@@ -36,3 +36,5 @@ Ideias de próximos vídeos vão para o Bloco de ideias do app, **só quando o T
 ## REGRA: procurar furos ANTES de produzir (pedido do Thiago, 26/12/2026)
 
 Todo roteiro (dele ou do roteirista), antes de gerar imagem, voz ou vídeo: conferir contra a história do anime e a lógica da própria narração, e mostrar os furos ao Thiago. Ver em especial: quem está vivo ou morto na época; quem está em Konoha e quem ficou de fora (e por quê); poderes e fraquezas; quem venceu quem de verdade; personagem forte ignorado; final que contradiz o começo. Só produzir depois da resposta dele.
+
+**Visual do Time 7 (Shadow Rising):** em toda cena da época atual com Naruto, Sasuke ou Sakura, seguir `naruto/refs/VISUAL_SHADOW_RISING.md` nos prompts.
