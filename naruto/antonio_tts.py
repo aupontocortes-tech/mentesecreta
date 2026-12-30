@@ -1,7 +1,7 @@
 # Narração grátis (pt-BR-AntonioNeural, +8%) no formato do render_longo.py. Uso: antonio_tts.py ID PASTA
 import json,sys,os,re,asyncio,difflib,edge_tts
 ID,OUT=sys.argv[1:3]
-sb=[s for s in json.load(open(f'naruto/producao/{ID}.json'))['storyboard'] if not s['trecho'].startswith('CAPA')]
+sb=[s for s in json.load(open(ID if '/' in ID else f'naruto/producao/{ID}.json'))['storyboard'] if not s['trecho'].startswith('CAPA')]
 base='naruto/roteirista/2026-12-29_clone-de-hashirama/'
 # grafia falada: aprende com o texto do roteirista (legenda x voz)
 a=open(base+'3-legenda.txt').read().split();b=open(base+'1-voz.txt').read().split();FON={}
