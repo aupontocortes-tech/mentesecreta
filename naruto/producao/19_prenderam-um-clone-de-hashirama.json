@@ -1670,10 +1670,12 @@
    "efeitos": "Destaque: ABRIRIA?. tudo abaixa, fica o coração. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A mão direita enfaixada de Naruto (manga preta com punho cinza) com a chave a um centímetro da fechadura. PERSONAGENS: Naruto Uzumaki com cerca de 23 anos: cabelo loiro CURTO e espetado, olhos azuis, três marcas em cada bochecha, jaqueta preta de gola alta com capuz de forro laranja, painéis laranja na frente, zíper laranja, mangas dobradas com punho cinza, espiral vermelha no ombro esquerdo, alças de mochila bege, braço DIREITO todo enfaixado de branco. COMPOSIÇÃO: close na chave e na fechadura; deixar sobra nas bordas. EXPRESSÃO E POSE: só a mão com a chave, tremendo de leve. LUZ: luz quente alaranjada entrando na cena. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 95",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "",
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n95_1798589347.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/flux_n95_1798589347.jpg",
+   "status": "🤖 gerada (FLUX.2): confira",
    "prompt_flux": "2D Japanese anime background art in the style of Naruto Shippuden, clean line art, cel shading, cinematic lighting, high contrast, 16:9. No text, no letters, no logo, no watermark, no blood. Close-up of a right hand and forearm completely wrapped in white bandages with the edge of a black jacket sleeve and a rolled grey cuff, no orange sleeve, holding a large old golden key one centimeter from the lock of an iron cell door, golden glow."
   },
   {
