@@ -285,6 +285,11 @@
    "txt": "Imagem da cena 52 recebida",
    "ok": true,
    "hora": "07:02"
+  },
+  {
+   "txt": "Imagem da cena 53 recebida",
+   "ok": true,
+   "hora": "07:02"
   }
  ],
  "storyboard": [
@@ -1290,10 +1295,13 @@
    "efeitos": "Destaque: 2. JÁ TEVE SEGREDO. batida 2. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Segunda peça: os olhos do menino atrás do vidro. PERSONAGENS: Yamato criança (Tenzō): menino pequeno, cabelo castanho comprido, olhos escuros grandes, roupa simples clara. COMPOSIÇÃO: peça no centro; deixar sobra nas bordas. EXPRESSÃO E POSE: peça com os olhos assustados de um menino. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 53",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena53_68756_1000637905.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena53_68756_1000637905.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 54,
