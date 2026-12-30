@@ -1,5 +1,5 @@
 {
-"total": 1372,
+"total": 1373,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -4190,7 +4190,7 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_misterio.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena09_silhueta.jpg",
 "tipo": "enviada por você",
 "tags": [],
 "desc": "Imagem da cena 9",
@@ -18844,6 +18844,21 @@
 ]
 },
 {
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_14477_1000637891.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Naruto"
+],
+"desc": "Imagem da cena 11",
+"usos": [
+{
+"video": "19_prenderam-um-clone-de-hashirama",
+"titulo": "Prenderam um clone de Hashirama?",
+"cena": 11
+}
+]
+},
+{
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena11_28853_1000637795.jpg",
 "tipo": "enviada por você",
 "tags": [
@@ -18864,12 +18879,12 @@
 "tags": [
 "Naruto"
 ],
-"desc": "Imagem da cena 11",
+"desc": "Imagem da cena 10",
 "usos": [
 {
 "video": "19_prenderam-um-clone-de-hashirama",
 "titulo": "Prenderam um clone de Hashirama?",
-"cena": 11
+"cena": 10
 }
 ]
 },
