@@ -180,6 +180,11 @@
    "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "22:43"
+  },
+  {
+   "txt": "Imagem da cena 37 recebida",
+   "ok": true,
+   "hora": "22:43"
   }
  ],
  "storyboard": [
@@ -877,10 +882,13 @@
    "efeitos": "Destaque: ELE NÃO SABIA. Fonte: ANIME 39",
    "prompt": "ÉPOCA: Naruto Shippuden, missão da Ponte Tenchi: Yamato adulto e Orochimaru adulto. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Orochimaru e Yamato frente a frente na Ponte Tenchi, Orochimaru surpreso. PERSONAGENS: Orochimaru: pele muito branca, cabelo preto liso e longo, olhos dourados com pupila fina, marcas roxas nos olhos, túnica clara; Yamato adulto: cabelo castanho curto, olhos escuros amendoados, protetor de testa que emoldura o rosto, colete verde da Folha. COMPOSIÇÃO: plano médio, Yamato à esquerda, Orochimaru à direita; deixar sobra nas bordas. EXPRESSÃO E POSE: Orochimaru de olhos arregalados, surpreso, meio passo para trás; Yamato firme, em guarda. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 37",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena37_14520_1000637828.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena37_14520_1000637828.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 38,
