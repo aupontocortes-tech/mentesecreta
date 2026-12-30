@@ -116,14 +116,14 @@
    "tipo": "imagem",
    "midia": "Vídeo de 3 s: a corrente estica no pé, a câmera sobe pelas mãos e para no cabelo.",
    "titulo_cena": "CENA 1",
-   "efeitos": "[VÍDEO 3 s] já tem som de corrente e batida grave; avança 1 s sobre a cena 2",
+   "efeitos": "[VÍDEO 3 s] som do canal (stinger, riser, whoosh); avança 1 s sobre a cena 2",
    "prompt": "VÍDEO DE 3 SEGUNDOS, horizontal 16:9, estilo anime Naruto Shippuden, traço limpo, luz de cinema. Anexe a imagem da cena 2 como referência do personagem e da cela.\nMOVIMENTO, em um plano só, sem cortes:\n0 a 1 s: câmera rente ao chão, colada no pé descalço com a algema de ferro; a corrente estica de repente com um tranco e solta poeira.\n1 a 2 s: a câmera sobe devagar pelas mãos algemadas; os dedos se fecham com força.\n2 a 3 s: a câmera chega ao rosto totalmente coberto pelo cabelo preto muito longo; o cabelo treme de leve com um vento frio. Termina ANTES de aparecer o olho ou o rosto.\nPERSONAGEM: homem adulto, cabelo preto liso muito longo, túnica velha cinza e bege rasgada, descalço, algemas grossas nos pulsos e tornozelos.\nLUZ: azul frio vindo da janela com grades, reflexo laranja de tocha à esquerda, poeira no ar, chão molhado.\nNÃO PODE APARECER: rosto, olhos, texto, legenda, logo, marca d'água, sangue, dedos a mais, mãos ou pés deformados.",
    "falta": "Vídeo de 3 s: a corrente estica no pé, a câmera sobe pelas mãos e para no cabelo.",
    "faltaOk": true,
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01_abertura.mp4"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01_abertura_v2.mp4"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01_abertura.mp4",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena01_abertura_v2.mp4",
    "status": "vídeo de 3 s aprovado"
   },
   {
