@@ -130,6 +130,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "22:35"
+  },
+  {
+   "txt": "Imagem da cena 22 recebida",
+   "ok": true,
+   "hora": "22:35"
   }
  ],
  "storyboard": [
@@ -542,10 +547,13 @@
    "efeitos": "Destaque: NINGUÉM DENTRO. coração lento que para. Fonte: GERAR",
    "prompt": "ÉPOCA: décadas depois da fundação; Madara já muito idoso, escondido na caverna subterrânea. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Dentro da silhueta do clone há só um vazio escuro, com uma luzinha apagando no lugar do coração. PERSONAGENS: o clone de Hashirama: rosto igual ao de Hashirama Senju, pele muito clara, olhos FECHADOS, sem expressão, só o rosto e os ombros saindo do tronco. COMPOSIÇÃO: plano médio frontal, zoom lento para dentro do peito; deixar sobra nas bordas. EXPRESSÃO E POSE: olhos fechados, peito transparente mostrando um vazio escuro e uma luz quase apagando. LUZ: verde e dourado. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 22",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena22_56709_1000637817.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena22_56709_1000637817.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 23,
