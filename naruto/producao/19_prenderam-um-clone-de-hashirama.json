@@ -235,6 +235,11 @@
    "txt": "Imagem excluída da cena 3",
    "ok": true,
    "hora": "06:15"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "06:16"
   }
  ],
  "storyboard": [
@@ -286,11 +291,13 @@
    "efeitos": "Destaque: QUEM TEVE MEDO?. [STINGER] baixo no abrir do olho. Fonte: GERAR; zoom lento no olho, batida grave",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Um olho aparece entre os fios de cabelo e encara a câmera. PERSONAGENS: o preso: homem adulto, cabelo preto muito longo e liso caído sobre o rosto (NÃO dá para reconhecer quem é), túnica velha e larga, cinza e bege, rasgada nas pontas, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close extremo em UM olho, atrás do cabelo; deixar sobra nas bordas. EXPRESSÃO E POSE: um único olho bem aberto, atento e desconfiado, entre mechas de cabelo; é o único que encara a câmera. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas, rosto reconhecível.",
    "falta": "Imagem da cena 3",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem",
-   "ok": null
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena03_62517_1000637889.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 4,
