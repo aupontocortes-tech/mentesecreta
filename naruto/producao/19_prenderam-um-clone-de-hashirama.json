@@ -405,6 +405,11 @@
    "txt": "Imagem da cena 89 recebida",
    "ok": true,
    "hora": "12:16"
+  },
+  {
+   "txt": "Imagem da cena 91 recebida",
+   "ok": true,
+   "hora": "12:17"
   }
  ],
  "storyboard": [
@@ -2123,10 +2128,13 @@
    "efeitos": "Destaque: É UMA PESSOA. a trilha quase some. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Os olhos do preso cheios de lágrima, sem ódio. PERSONAGENS: o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close extremo nos olhos; deixar sobra nas bordas. EXPRESSÃO E POSE: olhos marejados, uma lágrima começando a cair, sem raiva. LUZ: começa fria e vai ficando quente, laranja. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 91",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena91_77937_1000638076.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena91_77937_1000638076.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 92,
