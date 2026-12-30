@@ -169,21 +169,15 @@
    "tempo": "0:07 a 0:14",
    "trecho": "Ele aparece no trailer de Naruto Shadow Rising, o novo mangá do Kishimoto, que sai em 2027.",
    "tipo": "imagem",
-   "midia": "O logo oficial de Shadow Rising e um trecho curto do Time 7 no trailer. **2 enquadramentos.**",
+   "midia": "Time 7 de Shadow Rising caminhando num lugar frio.",
    "titulo_cena": "CENA 4 · 2027",
-   "efeitos": "cada rascunho vira a imagem colorida: olho do rascunho vira o olho da cena 3; chiado de fita",
-   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: O logo oficial de Shadow Rising e um trecho curto do Time 7 no trailer. SEM personagens em destaque. COMPOSIÇÃO: tela cheia, zoom lento; deixar sobra nas bordas. EXPRESSÃO E POSE: tela de abertura, sem personagem. LUZ: azul frio e sombras fortes, clima de mistério. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
-   "falta": "",
-   "faltaOk": true,
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena04_rascunho1.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena04_rascunho2.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena04_rascunho3.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena04_rascunho4.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena04_rascunho1.jpg",
-   "status": "imagem sua recebida",
-   "textoEdicao": true
+   "efeitos": "zoom lento; entrar com o impacto do canal",
+   "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising). Ilustração horizontal 16:9 (1920x1080) no estilo do anime Naruto Shippuden, traço limpo, sombreamento em cel, luz de cinema. Anexe a imagem do Time 7 como referência das roupas.\nCENA: \"Ele aparece no trailer de Naruto Shadow Rising.\" O Time 7 caminhando de frente para a câmera por um caminho de montanha, num lugar frio, com um portão de pedra gigante e escuro ao fundo, na névoa.\nPERSONAGENS: Naruto no meio (jaqueta preta e laranja com capuz, mochila, braço direito enfaixado, bandana da Folha); Sasuke à esquerda da imagem (blusa azul-escura, manto bege grosso, cabo de espada nas costas, cabelo cobrindo o olho esquerdo); Sakura à direita (cabelo rosa curto, túnica creme com ombreiras vermelhas, alças verdes). Rostos no traço normal do anime, bem desenhados.\nCÂMERA: plano aberto, ângulo baixo, os três ocupando a metade de baixo, céu cinza fechado em cima.\nLUZ: azul frio, vento, neve fina, vapor saindo da boca.\nNÃO PODE APARECER: texto, letras, logo, marca d'água, chapéu de Hokage, rostos deformados, dedos a mais.",
+   "falta": "Time 7 de Shadow Rising caminhando num lugar frio.",
+   "faltaOk": false,
+   "imgs": [],
+   "img": "",
+   "status": ""
   },
   {
    "n": 5,
