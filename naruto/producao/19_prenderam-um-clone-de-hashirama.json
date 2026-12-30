@@ -295,6 +295,11 @@
    "txt": "Imagem da cena 54 recebida",
    "ok": true,
    "hora": "07:03"
+  },
+  {
+   "txt": "Imagem da cena 56 recebida",
+   "ok": true,
+   "hora": "07:04"
   }
  ],
  "storyboard": [
@@ -1356,10 +1361,13 @@
    "efeitos": "Destaque: NASCEU PRA SER USADO. água + a trilha some, fica o grave. Fonte: GERAR",
    "prompt": "ÉPOCA: entre o fim do Naruto Shippuden e o começo de Boruto (novo mangá Shadow Rising): Naruto adulto jovem, ainda não é Hokage. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: A mão dele bate na poça e o reflexo se desfaz. PERSONAGENS: o preso com o rosto de Hashirama Senju: pele morena, queixo forte, olhos escuros, cabelo preto muito longo, liso e partido ao meio, bagunçado; túnica velha e larga, cinza e bege, rasgada, descalço, algemas grossas de ferro nos pulsos e tornozelos. COMPOSIÇÃO: close na mão e na água, de cima; deixar sobra nas bordas. EXPRESSÃO E POSE: mão espalmada batendo na água, rosto contorcido de dor, visto de cima. LUZ: verde de laboratório com sombras profundas. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 56",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena56_96167_1000637907.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena56_96167_1000637907.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 57,
