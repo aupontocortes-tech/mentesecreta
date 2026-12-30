@@ -467,6 +467,11 @@
    "txt": "Imagem da cena 80 recebida",
    "ok": true,
    "hora": "18:04"
+  },
+  {
+   "txt": "Imagem da cena 88 recebida",
+   "ok": true,
+   "hora": "18:08"
   }
  ],
  "storyboard": [
@@ -1927,10 +1932,13 @@
    "letra": "NÃO ABRA!",
    "cor": "\"NÃO\" em branco e \"ABRA!\" em amarelo para laranja, contorno preto grosso",
    "falta": "Capa do vídeo",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": "🟨 falta imagem"
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena88_80226_1000638322.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena88_80226_1000638322.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   }
  ],
  "frames": [],
