@@ -315,6 +315,11 @@
    "txt": "Imagem da cena 63 recebida",
    "ok": true,
    "hora": "07:57"
+  },
+  {
+   "txt": "Imagem da cena 64 recebida",
+   "ok": true,
+   "hora": "07:58"
   }
  ],
  "storyboard": [
@@ -1524,10 +1529,13 @@
    "efeitos": "Destaque: AS MESMAS CÉLULAS. 2 quadros que se encaixam. Fonte: ANIME fase da guerra (344 a 346 mostra Obito com Madara)",
    "prompt": "ÉPOCA: Quarta Guerra Ninja: Madara e Obito adultos. Ilustração horizontal 16:9 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema, alto contraste. CENA: Quadro duplo: Madara e Obito, cada um com um brilho verde no lado do corpo. PERSONAGENS: Madara Uchiha adulto: cabelo preto longo e espetado cobrindo o olho direito, armadura tradicional de placas sobre roupa escura; Obito Uchiha sem máscara: cabelo preto curto, lado direito do rosto marcado por cicatrizes. COMPOSIÇÃO: dois painéis na diagonal, Madara à esquerda; deixar sobra nas bordas. EXPRESSÃO E POSE: Madara confiante de queixo erguido; Obito sério de olhar baixo. LUZ: azul de tempestade. VARIEDADE: ângulo e expressão diferentes da cena anterior; o personagem só olha para a câmera se a cena pedir. NÃO PODE APARECER: texto, letras, logo, marca d’água, sangue, ferida aberta, dedos a mais, mãos deformadas.",
    "falta": "Imagem da cena 64",
-   "faltaOk": false,
-   "imgs": [],
-   "img": "",
-   "status": ""
+   "faltaOk": true,
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena64_79507_1000637922.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/19_prenderam-um-clone-de-hashirama/cena64_79507_1000637922.jpg",
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 65,
