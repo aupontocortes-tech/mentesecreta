@@ -184,6 +184,11 @@
    "txt": "Imagem excluída da cena 8",
    "ok": true,
    "hora": "16:51"
+  },
+  {
+   "txt": "Imagem da cena 8 recebida",
+   "ok": true,
+   "hora": "16:53"
   }
  ],
  "storyboard": [
@@ -387,12 +392,14 @@
    "titulo_cena": "CENA 8 · KARMA",
    "efeitos": "Destaque: KARMA. Chiado elétrico + [ZOOM] na palma",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: a marca em forma de losango preto na palma da mão de Boruto criança, brilhando. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta laranja antiga do Naruto com ombros azul-escuros, manga direita rasgada, camiseta branca, bandana de Konoha na testa e calça preta (só a mão direita aberta). CENÁRIO: fundo escuro com luz azul. COMPOSIÇÃO: close na palma, que ocupa 70% do quadro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena08_29121_1000638965.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena08_29121_1000638965.jpg",
    "falta": "Imagem da cena 8",
-   "faltaOk": false,
-   "status": "🟨 falta imagem",
-   "ok": null,
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true,
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_roupa.jpg"
    ],
