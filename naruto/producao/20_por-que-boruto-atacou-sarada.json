@@ -164,6 +164,11 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "16:42"
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "16:45"
   }
  ],
  "storyboard": [
@@ -302,7 +307,8 @@
    "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. CENA: Naruto e Boruto, frente a frente, juntam as mãos levantadas; em cima delas cresce um Rasengan enorme, azul por fora e dourado no centro, muito maior que os dois. PERSONAGENS: Boruto Uzumaki criança, cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, dois riscos em cada bochecha, bandana de Konoha com placa de metal na testa, JAQUETA LARANJA ANTIGA DO NARUTO aberta, com ombros azul-escuros e espiral na manga, camiseta branca, calça preta (NÃO usar a jaqueta preta e rosa); Naruto adulto, cabelo loiro curto, três riscos em cada bochecha, jaqueta laranja, mão direita enfaixada. CENÁRIO: outra dimensão, chão e paredões de rocha escura, céu vinho carregado de nuvens. COMPOSIÇÃO: plano aberto de baixo, os dois pequenos embaixo, a esfera enorme em cima. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_56853_1000638926.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_73572_1000638922.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_73572_1000638922.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_50741_1000638958.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_56853_1000638926.jpg",
    "falta": "Imagem da cena 7",
