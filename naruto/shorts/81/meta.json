@@ -11,8 +11,10 @@
   "análise shinobi"
  ],
  "publicarEm": "",
- "estado": "manual",
+ "estado": "publicado",
  "sintetico": true,
  "comentarioFixado": "Vídeo completo aqui: https://youtu.be/xq58dxwujj8",
- "ordem": 30
+ "ordem": 30,
+ "video_id": "NzyLTyI5pfo",
+ "link": "https://youtube.com/shorts/NzyLTyI5pfo"
 }
