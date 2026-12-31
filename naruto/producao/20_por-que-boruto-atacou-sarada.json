@@ -71,6 +71,11 @@
   {
    "txt": "Quadros do capítulo 40 colocados nas cenas e prompts corrigidos pelo mangá.",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "14:05"
   }
  ],
  "storyboard": [
@@ -128,14 +133,17 @@
    "titulo_cena": "CENA 3 · UMA KUNAI?",
    "efeitos": "Destaque: UMA KUNAI?. A música corta, fica um grave baixo + [STINGER]",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: durante o abraço, um braço de Boruto continua apertando as costas de Sarada com a mão aberta, enquanto a mão esquerda dele, com luva preta sem dedos, segura uma kunai preta atrás da nuca dela, parada a um palmo de distância. A mão treme. Sarada está tranquila no abraço, sem perceber. PERSONAGENS: Sarada Uchiha do Two Blue Vortex, cerca de 16 anos, cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, só um brinco, jaqueta preta larga com forro vermelho FECHADA, leque do clã Uchiha nas costas; de Boruto aparecem só os braços, o ombro, a manga preta com o punho rosa e o queixo, SEM mostrar os olhos. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, a luz dourada começando a virar roxa. COMPOSIÇÃO: plano médio visto por trás de Sarada, um pouco de lado; a mão com a kunai no centro, brilho ciano na lâmina; de Boruto só aparecem a boca e o queixo, os olhos ficam fora do quadro. NÃO PODE APARECER: sangue, ferimento, lâmina encostando nela, chifre, rosto inteiro de Boruto, texto. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena03_19364_1000638742.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena03_19364_1000638742.jpg",
    "falta": "Imagem da cena 3",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena03.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 4,
