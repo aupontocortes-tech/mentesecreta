@@ -115,6 +115,11 @@
   {
    "txt": "Cenas 7, 24, 26 e 46 viraram sequência em movimento (várias imagens cada).",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "16:03"
   }
  ],
  "storyboard": [
@@ -252,12 +257,13 @@
    "efeitos": "Destaque: ANOS ATRÁS. Impacto grave do golpe · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto criança com um Rasengan gigante avançando contra Momoshiki. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga. CENÁRIO: planeta rochoso, céu escuro. COMPOSIÇÃO: plano aberto, Boruto à esquerda, Momoshiki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_87786_1000638858.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg",
    "falta": "Imagem da cena 7",
    "faltaOk": false,
-   "status": "faltam 4 imagens da sequência",
+   "status": "imagem sua recebida",
    "ok": true,
    "sequencia": [
     {
