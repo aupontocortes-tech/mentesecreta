@@ -63,6 +63,10 @@
    "txt": "Imagem da cena 2 recebida",
    "ok": true,
    "hora": "12:58"
+  },
+  {
+   "txt": "Prompts das cenas 3 e 39 (kunai no abraço) melhorados.",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -110,10 +114,10 @@
    "tempo": "4,3 a 7,8",
    "trecho": "Segundos depois, há uma kunai nas costas dela.",
    "tipo": "imagem",
-   "midia": "A mão erguida atrás de Sarada segura uma kunai, um instante antes do golpe; ela não percebe",
+   "midia": "Durante o abraço, a mão de Boruto, por trás de Sarada, segura uma kunai perto da nuca; ela não percebe",
    "titulo_cena": "CENA 3 · UMA KUNAI?",
    "efeitos": "Destaque: UMA KUNAI?. A música corta, fica um grave baixo + [STINGER]",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: a mão erguida atrás de Sarada segura uma kunai, um instante antes do golpe; ela não percebe. PERSONAGENS: Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara (de costas); da outra pessoa só aparecem a mão e a manga preta. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada que escurece. COMPOSIÇÃO: close na mão no centro, Sarada desfocada à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, lâmina encostando nela, ferimento. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: durante o abraço, os dois de joelhos na grama, Boruto ainda aperta Sarada contra o peito com um braço, enquanto a outra mão, por trás dela, segura uma kunai apontada para a nuca, parada a um palmo de distância. A mão treme, como se ele lutasse contra o próprio corpo. Sarada está de olhos fechados, tranquila no abraço, sem perceber nada. PERSONAGENS: Sarada Uchiha do Two Blue Vortex, cerca de 16 anos, cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, só um brinco, jaqueta preta larga com forro vermelho FECHADA, leque do clã Uchiha nas costas; de Boruto aparecem só os braços, o ombro, a manga preta com o punho rosa e o queixo, SEM mostrar os olhos. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, a luz dourada começando a virar roxa. COMPOSIÇÃO: plano médio visto por trás de Sarada, um pouco de lado; a kunai e a mão no centro do quadro, com brilho ciano na lâmina; a nuca dela logo abaixo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: sangue, ferimento, lâmina encostando nela, chifre, rosto inteiro de Boruto, outros personagens, texto.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 3",
@@ -704,10 +708,10 @@
    "tempo": "113,3 a 115,6",
    "trecho": "e atacou Sarada pelas costas.",
    "tipo": "imagem",
-   "midia": "Sombra dos dois no chão: a mão com a kunai desce; corta pra preto antes de encostar",
+   "midia": "Sombras dos dois abraçados no chão: a mão com a kunai se ergue atrás da nuca, e surge a sombra de um chifre",
    "titulo_cena": "CENA 39 · PELAS COSTAS",
    "efeitos": "Destaque: PELAS COSTAS. Som seco e abafado, sem exagero",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: sombra dos dois no chão: a mão com a kunai desce; corta pra preto antes de encostar. PERSONAGENS: só as sombras de duas pessoas abraçadas e de uma mão com kunai. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada roxo, sombras compridas no chão. COMPOSIÇÃO: câmera de cima, sombras no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, lâmina encostando, ferimento, rostos.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: no chão do quintal, as sombras compridas dos dois ainda abraçados, de joelhos; a sombra da mão com a kunai se ergue atrás da nuca da sombra da menina, e a sombra da cabeça dele ganha a ponta de um chifre. O instante antes do golpe. PERSONAGENS: só as sombras; nenhum rosto. CENÁRIO: grama do quintal dos Uzumaki, luz dourada virando roxo escuro. COMPOSIÇÃO: câmera de cima, sombras no centro, ocupando quase todo o quadro. NÃO PODE APARECER: sangue, ferimento, lâmina encostando, pessoas de verdade em cena, texto.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 39",
