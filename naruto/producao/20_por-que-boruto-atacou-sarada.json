@@ -91,6 +91,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "14:37"
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "15:41"
   }
  ],
  "storyboard": [
@@ -227,11 +232,14 @@
    "titulo_cena": "CENA 7 · ANOS ATRÁS",
    "efeitos": "Destaque: ANOS ATRÁS. Impacto grave do golpe",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto criança com um Rasengan gigante avançando contra Momoshiki. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga. CENÁRIO: planeta rochoso, céu escuro. COMPOSIÇÃO: plano aberto, Boruto à esquerda, Momoshiki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg",
    "falta": "Imagem da cena 7",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 8,
