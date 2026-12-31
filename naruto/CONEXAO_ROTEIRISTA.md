@@ -38,3 +38,10 @@ Ideias de próximos vídeos vão para o Bloco de ideias do app, **só quando o T
 Todo roteiro (dele ou do roteirista), antes de gerar imagem, voz ou vídeo: conferir contra a história do anime e a lógica da própria narração, e mostrar os furos ao Thiago. Ver em especial: quem está vivo ou morto na época; quem está em Konoha e quem ficou de fora (e por quê); poderes e fraquezas; quem venceu quem de verdade; personagem forte ignorado; final que contradiz o começo. Só produzir depois da resposta dele.
 
 **Visual do Time 7 (Shadow Rising):** em toda cena da época atual com Naruto, Sasuke ou Sakura, seguir `naruto/refs/VISUAL_SHADOW_RISING.md` nos prompts.
+
+## REGRA: cena fiel à obra (pedido do Thiago, 31/12/2026)
+
+Os fãs percebem erro. Toda cena que aconteceu de verdade no anime ou no mangá tem que ser conferida NA FONTE (episódio, página ou print) antes de escrever o prompt: roupa e acessórios daquele momento, forma do vilão, golpe, quem estava junto, lugar e o que aconteceu.
+- Resenha não basta. Sem a fonte, marcar a cena como "não conferida" e pedir o print ou o trecho ao Thiago ANTES de ele gerar.
+- Nunca inventar roupa, golpe ou desfecho. Cena simbólica ou inventada: avisar que é inventada.
+- Exemplo do erro: Boruto contra Momoshiki (ep. 65) usa a jaqueta laranja antiga do Naruto, Momoshiki está transformado e o Rasengan gigante é feito com o Naruto.

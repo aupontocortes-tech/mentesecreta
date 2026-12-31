@@ -120,6 +120,10 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "16:03"
+  },
+  {
+   "txt": "Cena 7 refeita pelo episódio 65 (roupa, vilão e golpe certos).",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -252,10 +256,10 @@
    "tempo": "18,1 a 20,4",
    "trecho": "Boruto derrotou Momoshiki anos atrás.",
    "tipo": "imagem",
-   "midia": "Boruto criança com um Rasengan gigante avançando contra Momoshiki",
+   "midia": "Boruto, com a jaqueta antiga do Naruto, vence Momoshiki transformado com o Rasengan gigante feito junto com o pai (episódio 65)",
    "titulo_cena": "CENA 7 · ANOS ATRÁS",
    "efeitos": "Destaque: ANOS ATRÁS. Impacto grave do golpe · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto criança com um Rasengan gigante avançando contra Momoshiki. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga. CENÁRIO: planeta rochoso, céu escuro. COMPOSIÇÃO: plano aberto, Boruto à esquerda, Momoshiki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
+   "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. CENA: Naruto e Boruto, frente a frente, juntam as mãos levantadas; em cima delas cresce um Rasengan enorme, azul por fora e dourado no centro, muito maior que os dois. PERSONAGENS: Boruto Uzumaki criança, cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, dois riscos em cada bochecha, bandana de Konoha com placa de metal na testa, JAQUETA LARANJA ANTIGA DO NARUTO aberta, com ombros azul-escuros e espiral na manga, camiseta branca, calça preta (NÃO usar a jaqueta preta e rosa); Naruto adulto, cabelo loiro curto, três riscos em cada bochecha, jaqueta laranja, mão direita enfaixada. CENÁRIO: outra dimensão, chão e paredões de rocha escura, céu vinho carregado de nuvens. COMPOSIÇÃO: plano aberto de baixo, os dois pequenos embaixo, a esfera enorme em cima. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_87786_1000638858.jpg"
@@ -263,30 +267,52 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg",
    "falta": "Imagem da cena 7",
    "faltaOk": false,
-   "status": "imagem sua recebida",
-   "ok": true,
+   "status": "trocar: roupa e golpe errados",
+   "ok": false,
    "sequencia": [
     {
-     "pt": "Boruto corre com o Rasengan gigante (já enviada)",
-     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto criança com um Rasengan gigante avançando contra Momoshiki. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga. CENÁRIO: planeta rochoso, céu escuro. COMPOSIÇÃO: plano aberto, Boruto à esquerda, Momoshiki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens."
+     "pt": "⚠️ TROCAR a imagem que está aqui (roupa errada). Naruto e Boruto juntam as mãos no alto e formam o Rasengan gigante",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_maos.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_roupa.jpg"
+     ],
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. CENA: Naruto e Boruto, frente a frente, juntam as mãos levantadas; em cima delas cresce um Rasengan enorme, azul por fora e dourado no centro, muito maior que os dois. PERSONAGENS: Boruto Uzumaki criança, cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, dois riscos em cada bochecha, bandana de Konoha com placa de metal na testa, JAQUETA LARANJA ANTIGA DO NARUTO aberta, com ombros azul-escuros e espiral na manga, camiseta branca, calça preta (NÃO usar a jaqueta preta e rosa); Naruto adulto, cabelo loiro curto, três riscos em cada bochecha, jaqueta laranja, mão direita enfaixada. CENÁRIO: outra dimensão, chão e paredões de rocha escura, céu vinho carregado de nuvens. COMPOSIÇÃO: plano aberto de baixo, os dois pequenos embaixo, a esfera enorme em cima. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais."
     },
     {
-     "pt": "Boruto salta por cima das pedras, levando o Rasengan para a frente",
-     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto criança acabou de saltar por cima das pedras e está no ar, corpo esticado para a direita, trazendo o Rasengan gigante de trás para a frente com a mão direita. Momoshiki, à direita, arregala os olhos e levanta a mão para se defender. Pedras e poeira ficam para trás, rastro de luz azul marca o caminho. COMPOSIÇÃO: plano aberto, câmera um pouco mais perto e mais baixa que na anterior; Boruto à esquerda, mais alto no quadro, Momoshiki à direita. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+     "pt": "⚠️ TROCAR a imagem que está aqui (roupa errada). Boruto sozinho no ar, segurando o Rasengan gigante",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_salto.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_roupa.jpg"
+     ],
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. Anexe também a imagem anterior desta cena e mantenha IGUAIS rosto, roupa, cores e cenário. CENA: Boruto no ar, braço direito esticado para cima, segurando o Rasengan gigante azul e dourado acima da cabeça, bem maior que ele. PERSONAGENS: Boruto Uzumaki criança, cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, dois riscos em cada bochecha, bandana de Konoha com placa de metal na testa, JAQUETA LARANJA ANTIGA DO NARUTO aberta, com ombros azul-escuros e espiral na manga, camiseta branca, calça preta (NÃO usar a jaqueta preta e rosa). CENÁRIO: céu escuro tomado pela luz azul da esfera. COMPOSIÇÃO: visto de baixo, Boruto pequeno no centro. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais."
     },
     {
-     "pt": "O Rasengan encosta na mão de Momoshiki, faíscas",
-     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: o Rasengan gigante de Boruto se choca com a palma da mão aberta de Momoshiki, no meio dos dois; faíscas e raios azuis explodem do contato, o cabelo e a roupa de Momoshiki voam para trás, os pés dele arrastam no chão. Boruto grita com esforço. COMPOSIÇÃO: plano médio, os dois mais próximos, o Rasengan no centro do quadro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+     "pt": "Boruto grita e empurra o golpe para a frente",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_grito.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_roupa.jpg"
+     ],
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. Anexe também a imagem anterior desta cena e mantenha IGUAIS rosto, roupa, cores e cenário. CENA: close de Boruto gritando com esforço, braço direito esticado para a frente empurrando o Rasengan; a luz azul estoura no rosto e o cabelo voa para trás. PERSONAGENS: Boruto Uzumaki criança, cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, dois riscos em cada bochecha, bandana de Konoha com placa de metal na testa, JAQUETA LARANJA ANTIGA DO NARUTO aberta, com ombros azul-escuros e espiral na manga, camiseta branca, calça preta (NÃO usar a jaqueta preta e rosa). CENÁRIO: fundo azul-escuro com vento e luz. COMPOSIÇÃO: close em diagonal, rosto no centro. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais."
     },
     {
-     "pt": "A defesa quebra: o Rasengan cresce e engole Momoshiki em luz",
-     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: a defesa de Momoshiki se quebra; o Rasengan dobra de tamanho e a luz azul cobre metade do corpo dele, que é empurrado para trás com expressão de choque. Ao fundo, as torres de pedra começam a rachar. Boruto aparece de costas, em silhueta, empurrando com as duas mãos. COMPOSIÇÃO: câmera atrás do ombro de Boruto, à esquerda; Momoshiki à direita, engolido pela luz. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+     "pt": "As duas esferas se chocam: a azul de Boruto e a vermelha de Momoshiki",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_choque.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_momoshiki.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_roupa.jpg"
+     ],
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. Anexe também a imagem anterior desta cena e mantenha IGUAIS rosto, roupa, cores e cenário. CENA: o Rasengan gigante azul e dourado de Boruto se choca com a esfera vermelha gigante de Momoshiki; a azul já é maior e começa a esmagar a vermelha, a rocha se quebra em volta. A manga direita da jaqueta de Boruto se rasga com a força. PERSONAGENS: Boruto Uzumaki criança, cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, dois riscos em cada bochecha, bandana de Konoha com placa de metal na testa, JAQUETA LARANJA ANTIGA DO NARUTO aberta, com ombros azul-escuros e espiral na manga, camiseta branca, calça preta (NÃO usar a jaqueta preta e rosa); Momoshiki TRANSFORMADO: corpo musculoso com o peito e os braços pretos e desenhos claros em forma de pontas no pescoço, no rosto e nos pulsos, cabelo branco enorme e solto, dois chifres grandes virados para cima, Rinnegan dourado aberto na testa, olhos amarelados, calça branca larga, descalço (NÃO usar a túnica branca comprida). CENÁRIO: outra dimensão, chão e paredões de rocha escura, céu vinho carregado de nuvens. COMPOSIÇÃO: plano aberto; Boruto à esquerda, Momoshiki à direita, o choque das esferas no centro. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais."
     },
     {
-     "pt": "Imagem final: explosão, Momoshiki derrotado e Boruto de pé, ofegante",
-     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: depois do golpe. Uma grande coluna de luz azul se desfaz ao fundo, à direita, e a silhueta de Momoshiki some dentro dela, virando partículas claras. Na frente, à esquerda, Boruto criança de pé, cansado, de costas para nós em três quartos, braço direito ainda esticado e a mão soltando fumaça azul. Poeira baixando, pedras caindo. COMPOSIÇÃO: plano aberto, Boruto pequeno à esquerda, a luz enorme à direita. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+     "pt": "Imagem final: o Rasengan engole Momoshiki, que não acredita na derrota",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_fim.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_momoshiki.jpg"
+     ],
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Boruto (época do episódio 65, Exame Chunin), colorida, traço limpo, luz de cinema. Use as imagens anexadas só como referência de roupa, personagem e momento; crie um desenho novo, em outro ângulo. Anexe também a imagem anterior desta cena e mantenha IGUAIS rosto, roupa, cores e cenário. CENA: o Rasengan engole Momoshiki, que se desfaz na luz dourada e azul com olhar de choque, sem acreditar que perdeu. PERSONAGENS: Momoshiki TRANSFORMADO: corpo musculoso com o peito e os braços pretos e desenhos claros em forma de pontas no pescoço, no rosto e nos pulsos, cabelo branco enorme e solto, dois chifres grandes virados para cima, Rinnegan dourado aberto na testa, olhos amarelados, calça branca larga, descalço (NÃO usar a túnica branca comprida); a mão direita de Boruto, sem manga, esticada em primeiro plano à esquerda. CENÁRIO: clarão dourado e azul em redemoinho, pedaços de rocha voando. COMPOSIÇÃO: plano médio, Momoshiki no centro. NÃO PODE APARECER: texto, letras, legenda, sangue, ferida aberta, personagens a mais, dedos a mais."
     }
-   ]
+   ],
+   "contexto": "✅ Conferida no episódio 65 do anime, no vídeo que você mandou."
   },
   {
    "n": 8,
@@ -297,7 +323,7 @@
    "midia": "A marca em forma de losango preto na palma da mão de Boruto criança, brilhando",
    "titulo_cena": "CENA 8 · KARMA",
    "efeitos": "Destaque: KARMA. Chiado elétrico + [ZOOM] na palma",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: a marca em forma de losango preto na palma da mão de Boruto criança, brilhando. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta (só a mão direita aberta). CENÁRIO: fundo escuro com luz azul. COMPOSIÇÃO: close na palma, que ocupa 70% do quadro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: a marca em forma de losango preto na palma da mão de Boruto criança, brilhando. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta laranja antiga do Naruto com ombros azul-escuros, manga direita rasgada, camiseta branca, bandana de Konoha na testa e calça preta (só a mão direita aberta). CENÁRIO: fundo escuro com luz azul. COMPOSIÇÃO: close na palma, que ocupa 70% do quadro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena08_6097_1000638849.jpg"
    ],
@@ -305,7 +331,11 @@
    "falta": "Imagem da cena 8",
    "faltaOk": true,
    "status": "imagem sua recebida",
-   "ok": true
+   "ok": true,
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref7_roupa.jpg"
+   ],
+   "contexto": "⚠️ É logo depois da luta com Momoshiki: Boruto deveria estar com a jaqueta laranja do Naruto. A imagem atual está com a roupa errada; vale trocar."
   },
   {
    "n": 9,
@@ -572,10 +602,10 @@
    "tempo": "66,9 a 68,7",
    "trecho": "Ele foi mesmo assim.",
    "tipo": "imagem",
-   "midia": "Boruto salta pra dentro de um clarão sem olhar pra trás",
+   "midia": "Boruto se teletransporta para salvar Sarada",
    "titulo_cena": "CENA 24 · ELE FOI!",
    "efeitos": "Destaque: ELE FOI!. [STINGER] + meio segundo só com o grave · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de pé, de perfil, olhar decidido, a mão apertando o cabo da espada; à frente dele o clarão ciano começa a se abrir e ilumina o rosto. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite, clarão ciano. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de pé, de perfil, olhar decidido, concentrado em sentir onde Sarada está; vento leve, folhas no ar. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 24",
@@ -583,18 +613,19 @@
    "status": "faltam 3 imagens da sequência",
    "sequencia": [
     {
-     "pt": "Boruto decide: olhar firme diante do clarão",
-     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de pé, de perfil, olhar decidido, a mão apertando o cabo da espada; à frente dele o clarão ciano começa a se abrir e ilumina o rosto. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite, clarão ciano. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral."
+     "pt": "Boruto decide: olhar firme, concentrado",
+     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de pé, de perfil, olhar decidido, concentrado em sentir onde Sarada está; vento leve, folhas no ar. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral."
     },
     {
-     "pt": "Boruto corre e salta na direção da luz",
-     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto já corre e salta para a direita, na direção do clarão ciano, capa preta de forro rosa esticada pelo vento, folhas voando. COMPOSIÇÃO: plano aberto, câmera baixa, Boruto no ar no centro, a luz maior que na anterior. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+     "pt": "Ele começa a sumir num clarão rápido",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto se teletransporta: o corpo começa a sumir num clarão branco e azul rápido, a capa ainda voando. COMPOSIÇÃO: plano aberto, câmera baixa, Boruto no ar no centro, a luz maior que na anterior. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
     },
     {
-     "pt": "Imagem final: ele some dentro da luz, só a capa aparece",
-     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto visto de costas, quase todo dentro do clarão, só a silhueta, o cabelo e a ponta da capa ainda aparecem; a luz ciano toma quase o quadro inteiro e a floresta fica escura em volta. COMPOSIÇÃO: silhueta no centro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+     "pt": "Imagem final: o lugar vazio, só folhas caindo",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: o lugar onde Boruto estava agora está vazio; só um resto de luz, a marca do vento no chão e folhas caindo. COMPOSIÇÃO: plano aberto, o vazio no centro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
     }
-   ]
+   ],
+   "contexto": "⚠️ Capítulo 38: conferido só por resenha (ele se teletransporta). Antes de gerar, mande o print para eu acertar lugar e pose."
   },
   {
    "n": 25,
@@ -640,7 +671,8 @@
      "pt": "Imagem final: o golpe acerta Code em cheio",
      "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto acerta a esfera azul no peito de Code; onda de choque azul e roxa em círculo, raízes quebrando atrás, Code curvado com expressão de dor e surpresa. COMPOSIÇÃO: plano médio, câmera baixa, o impacto no centro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
     }
-   ]
+   ],
+   "contexto": "⚠️ Capítulo 39: conferido só por resenha. Antes de gerar, mande o print para eu acertar lugar, pose e golpe."
   },
   {
    "n": 27,
