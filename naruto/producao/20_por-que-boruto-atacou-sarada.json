@@ -229,6 +229,11 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "17:05"
+  },
+  {
+   "txt": "Imagem da cena 20 recebida",
+   "ok": true,
+   "hora": "17:05"
   }
  ],
  "storyboard": [
@@ -668,11 +673,14 @@
    "titulo_cena": "CENA 20 · O PREÇO: O CORPO",
    "efeitos": "Destaque: O PREÇO: O CORPO. Grave + sopro frio",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: a mão branca de Momoshiki pousando no ombro de Boruto por trás. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga (atrás, na sombra). CENÁRIO: vazio azul-escuro com nuvens. COMPOSIÇÃO: close no ombro e no rosto sério de Boruto, Momoshiki atrás à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena20_56712_1000638977.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena20_56712_1000638977.jpg",
    "falta": "Imagem da cena 20",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 21,
