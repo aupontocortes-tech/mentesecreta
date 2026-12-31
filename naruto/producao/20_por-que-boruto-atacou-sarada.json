@@ -269,6 +269,11 @@
    "txt": "Imagem da cena 25 recebida",
    "ok": true,
    "hora": "19:11"
+  },
+  {
+   "txt": "Imagem da cena 26 recebida",
+   "ok": true,
+   "hora": "19:16"
   }
  ],
  "storyboard": [
@@ -842,11 +847,13 @@
    "titulo_cena": "CENA 26 · JUNTOS!",
    "efeitos": "Destaque: JUNTOS!. [STINGER] do golpe + tremor leve · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Sarada, apoiada nas raízes, ergue o rosto com os olhos do Mangekyou acesos; uma pequena esfera negra surge no ar e começa a puxar Code, que perde o equilíbrio; Boruto, ao lado dela, prepara uma esfera azul na mão. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue, olhos com o desenho do Mangekyou; Code: jovem adulto magro, cabelo branco ondulado, faixa preta atravessando o rosto, olho esquerdo fechado com cicatriz, camisa branca bufante, colete preto, capa longa, sem a mão direita. CENÁRIO: esconderijo dentro de raízes gigantes, luz azul e roxa. COMPOSIÇÃO: plano aberto, Boruto e Sarada à esquerda, Code à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena26_11062_1000639163.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena26_11062_1000639163.jpg",
    "falta": "Imagem da cena 26",
    "faltaOk": false,
-   "status": "faltam 3 imagens da sequência",
+   "status": "imagem sua recebida",
    "sequencia": [
     {
      "pt": "Sarada acende os olhos e puxa Code com a esfera negra",
@@ -861,7 +868,8 @@
      "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto acerta a esfera azul no peito de Code; onda de choque azul e roxa em círculo, raízes quebrando atrás, Code curvado com expressão de dor e surpresa. COMPOSIÇÃO: plano médio, câmera baixa, o impacto no centro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
     }
    ],
-   "contexto": "⚠️ Capítulo 39: conferido só por resenha. Antes de gerar, mande o print para eu acertar lugar, pose e golpe."
+   "contexto": "⚠️ Capítulo 39: conferido só por resenha. Antes de gerar, mande o print para eu acertar lugar, pose e golpe.",
+   "ok": true
   },
   {
    "n": 27,
