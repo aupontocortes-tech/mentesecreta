@@ -234,6 +234,11 @@
    "txt": "Imagem da cena 20 recebida",
    "ok": true,
    "hora": "17:05"
+  },
+  {
+   "txt": "Imagem da cena 21 recebida",
+   "ok": true,
+   "hora": "17:06"
   }
  ],
  "storyboard": [
@@ -692,11 +697,14 @@
    "titulo_cena": "CENA 21 · CODE LEVOU ELA",
    "efeitos": "Destaque: CODE LEVOU ELA. [WHOOSH] + som sendo engolido",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Code segurando Sarada pelo braço e entrando numa faixa preta no chão. PERSONAGENS: Code: jovem adulto magro, cabelo branco ondulado, faixa preta atravessando o rosto, olho esquerdo fechado com cicatriz, camisa branca bufante, colete preto, capa longa, sem a mão direita; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara. CENÁRIO: floresta escura. COMPOSIÇÃO: plano médio, Code à direita, Sarada à esquerda estendendo a mão; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena21_2468_1000638978.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena21_2468_1000638978.jpg",
    "falta": "Imagem da cena 21",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 22,
