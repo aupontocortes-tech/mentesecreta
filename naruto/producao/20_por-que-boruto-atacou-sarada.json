@@ -444,12 +444,15 @@
    "midia": "Um sapo pequeno com um trevo de quatro folhas fala com Boruto, que está ajoelhado",
    "titulo_cena": "CENA 22 · O AVISO",
    "efeitos": "Destaque: O AVISO. A trilha tensa entra baixinho",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: um sapo pequeno com um trevo de quatro folhas fala com Boruto, que está ajoelhado. PERSONAGENS: sapo pequeno e sério com símbolo de trevo de quatro folhas; Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite. COMPOSIÇÃO: plano médio, sapo na frente à direita, Boruto à esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: um sapo pequeno com um trevo de quatro folhas fala com Boruto, que está ajoelhado. PERSONAGENS: sapo pequeno e sério com símbolo de trevo de quatro folhas; Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. O sapo é pequeno, preto, com o rosto claro e listras escuras em volta dos olhos. CENÁRIO: floresta à noite. COMPOSIÇÃO: plano médio, sapo na frente à direita, Boruto à esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 22",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "falta sua imagem",
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena22_0.jpg"
+   ]
   },
   {
    "n": 23,
@@ -521,15 +524,18 @@
    "tempo": "74,3 a 76,2",
    "trecho": "e voltaram para casa.",
    "tipo": "imagem",
-   "midia": "Boruto aparece no quintal com Sarada apoiada nele",
+   "midia": "Boruto acaba de aparecer no quintal com Sarada, os dois caídos sentados na grama; ele a segura por trás, apoiando o corpo dela, cansado e aliviado",
    "titulo_cena": "CENA 27 · EM CASA",
    "efeitos": "Destaque: EM CASA. A trilha acalma, grilos",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto aparece no quintal com Sarada apoiada nele. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: plano aberto, os dois no centro, casa ao fundo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto acaba de aparecer no quintal com Sarada, os dois caídos sentados na grama; ele a segura por trás, apoiando o corpo dela, cansado e aliviado. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, varanda com telhado de madeira, porta, escada encostada na parede e arbustos redondos, fim de tarde, luz dourada. COMPOSIÇÃO: plano aberto de frente, os dois pequenos no centro, a casa atrás. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 27",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "falta sua imagem",
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena27_1.jpg"
+   ]
   },
   {
    "n": 28,
@@ -537,15 +543,19 @@
    "tempo": "76,2 a 79,7",
    "trecho": "Ali, Boruto contou o que guardava há anos.",
    "tipo": "imagem",
-   "midia": "Boruto e Sarada sentados na grama, ele de cabeça baixa",
+   "midia": "Boruto sentado na grama de cabeça baixa, olhar pesado de culpa, sem encarar Sarada; ela, sentada à frente dele e ferida, olha para ele com calma",
    "titulo_cena": "CENA 28 · O SEGREDO",
    "efeitos": "Destaque: O SEGREDO. [TRILHA] piano emocionante, bem baixo",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto e Sarada sentados na grama, ele de cabeça baixa. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: plano médio de lado, Boruto à esquerda, Sarada à direita olhando pra ele; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto sentado na grama de cabeça baixa, olhar pesado de culpa, sem encarar Sarada; ela, sentada à frente dele e ferida, olha para ele com calma. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, varanda com telhado de madeira, porta, escada encostada na parede e arbustos redondos, fim de tarde, luz dourada. COMPOSIÇÃO: plano médio, Boruto grande à esquerda, Sarada menor à direita. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 28",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "falta sua imagem",
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena28_2.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena28_3.jpg"
+   ]
   },
   {
    "n": 29,
@@ -627,17 +637,18 @@
    "tempo": "94,3 a 96,2",
    "trecho": "E então ele desabou.",
    "tipo": "imagem",
-   "midia": "Boruto desaba de joelhos e se agarra a Sarada, o rosto escondido no ombro dela",
+   "midia": "Boruto desaba de joelhos e se joga nos braços de Sarada, a capa preta voando com o movimento, o rosto escondido no ombro dela",
    "titulo_cena": "CENA 33 · ELE DESABOU",
    "efeitos": "Destaque: ELE DESABOU. A trilha sobe um pouco",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto desaba de joelhos e se agarra a Sarada, o rosto escondido no ombro dela. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: fundo claro e vazio, só a sombra dos dois no chão. COMPOSIÇÃO: plano bem aberto, os dois pequenos no meio do vazio, para passar solidão. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto desaba de joelhos e se joga nos braços de Sarada, a capa preta voando com o movimento, o rosto escondido no ombro dela. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: grama do quintal, sombra comprida dos dois no chão, fim de tarde dourado. COMPOSIÇÃO: plano aberto visto de cima, os dois no centro, a capa abrindo para o lado. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 33",
    "faltaOk": false,
    "status": "falta sua imagem",
    "quadros": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena33.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena33.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena33_4.jpg"
    ]
   },
   {
@@ -696,7 +707,8 @@
    "faltaOk": false,
    "status": "falta sua imagem",
    "quadros": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena36.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena36.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena36_5.jpg"
    ]
   },
   {
@@ -764,12 +776,15 @@
    "midia": "O sapo do trevo de olhos fechados, cabeça baixa",
    "titulo_cena": "CENA 40 · O AVISO...",
    "efeitos": "Destaque: O AVISO.... Um sino grave, a trilha some",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: o sapo do trevo de olhos fechados, cabeça baixa. PERSONAGENS: sapo pequeno e sério com símbolo de trevo de quatro folhas. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada já escuro. COMPOSIÇÃO: close, sapo à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: o sapo do trevo de olhos fechados, cabeça baixa. PERSONAGENS: sapo pequeno e sério com símbolo de trevo de quatro folhas. O sapo é pequeno, preto, com o rosto claro e listras escuras em volta dos olhos. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada já escuro. COMPOSIÇÃO: close, sapo à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 40",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "falta sua imagem",
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena40_6.jpg"
+   ]
   },
   {
    "n": 41,
@@ -796,15 +811,18 @@
    "tempo": "121,4 a 124,9",
    "trecho": "O que ele não aguentou foi o alívio.",
    "tipo": "imagem",
-   "midia": "Lágrima caindo em câmera lenta e batendo na grama",
+   "midia": "Uma única lágrima se solta do rosto de Boruto, brilhando no ar",
    "titulo_cena": "CENA 42 · FOI O ALÍVIO",
    "efeitos": "Destaque: FOI O ALÍVIO. Tudo abaixa, uma gota + nota de piano",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: lágrima caindo em câmera lenta e batendo na grama. PERSONAGENS: nenhum em destaque. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: close extremo na gota; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, pessoas.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: uma única lágrima escorre do olho esquerdo de Boruto e se solta do rosto, brilhando no ar. PERSONAGENS: só parte do rosto de Boruto, cabelo loiro, olho direito fechado com cicatriz em forma de cruz. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: close extremo no olho e na gota; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 42",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "falta sua imagem",
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena42_7.jpg"
+   ]
   },
   {
    "n": 43,
@@ -896,7 +914,8 @@
    "faltaOk": false,
    "status": "falta sua imagem",
    "quadros": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena47.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena47.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena47_8.jpg"
    ]
   },
   {
