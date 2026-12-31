@@ -86,6 +86,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "14:07"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "14:37"
   }
  ],
  "storyboard": [
@@ -203,11 +208,14 @@
    "titulo_cena": "CENA 6 · POR QUE O ABRAÇO?",
    "efeitos": "Destaque: POR QUE O ABRAÇO?. Uma nota de piano",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: as mãos de Boruto apertando a jaqueta de Sarada. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa (só braços e mãos); Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara (de costas). CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: close nas mãos, câmera um pouco de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena06_25531_1000638781.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena06_25531_1000638781.jpg",
    "falta": "Imagem da cena 6",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 7,
