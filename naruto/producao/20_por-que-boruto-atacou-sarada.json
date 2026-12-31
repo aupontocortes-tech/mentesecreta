@@ -106,6 +106,11 @@
    "txt": "Imagem da cena 12 recebida",
    "ok": true,
    "hora": "15:43"
+  },
+  {
+   "txt": "Imagem da cena 13 recebida",
+   "ok": true,
+   "hora": "15:44"
   }
  ],
  "storyboard": [
@@ -353,11 +358,14 @@
    "titulo_cena": "CENA 13 · FORASTEIRO",
    "efeitos": "Destaque: FORASTEIRO. Vozes abafadas da multidão + grave",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto cercado por ninjas de Konoha que apontam armas pra ele à noite. PERSONAGENS: Boruto logo depois de perder o olho: cerca de 13 anos, cabelo loiro, faixa branca cobrindo o olho direito, jaqueta preta; ninjas de Konoha em silhueta. CENÁRIO: rua de Konoha à noite, luz de tochas. COMPOSIÇÃO: plano aberto, câmera alta, Boruto sozinho no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena13_63606_1000638852.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena13_63606_1000638852.jpg",
    "falta": "Imagem da cena 13",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 14,
