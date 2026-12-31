@@ -37,6 +37,22 @@
   {
    "txt": "Prompts com o visual do Boruto, do Momoshiki e da Sarada das suas referências.",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 38 recebida",
+   "ok": true
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -296,11 +312,13 @@
    "titulo_cena": "CENA 16 · ELE VOLTOU",
    "efeitos": "Destaque: ELE VOLTOU. Passos + katana saindo da bainha",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de capa caminhando em direção à vila, katana na cintura, capa ao vento. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz vertical, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa, katana de cabo branco na cintura. CENÁRIO: estrada de terra ao amanhecer, Konoha ao fundo. COMPOSIÇÃO: plano aberto, câmera baixa, Boruto no centro vindo pra câmera; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena16_ref.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena16_ref.jpg",
    "falta": "Imagem da cena 16",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida"
   },
   {
    "n": 17,
@@ -344,11 +362,13 @@
    "titulo_cena": "CENA 19 · O PODER",
    "efeitos": "Destaque: O PODER. Energia crescendo",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: linhas do Karma acesas em azul subindo pelo braço direito de Boruto. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz vertical, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa, linhas finas azuis brilhando no braço direito. CENÁRIO: fundo escuro com faíscas ciano. COMPOSIÇÃO: plano médio, braço na frente em perspectiva; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, chifre. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. MARCAS DO KARMA ATIVO: linhas azuis grossas que saem do olho direito e descem pelo rosto, pescoço, peito e pelo braço e mão direita.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena19_ref.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena19_ref.jpg",
    "falta": "Imagem da cena 19",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida"
   },
   {
    "n": 20,
@@ -588,11 +608,13 @@
    "titulo_cena": "CENA 34 · PAVOR DE PERDER ELA",
    "efeitos": "Destaque: PAVOR DE PERDER ELA. Cordas emocionantes + [ZOOM] lento pra dentro",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: o abraço visto de lado, Sarada surpresa com os olhos bem abertos. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz vertical, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: plano médio de perfil, Boruto à esquerda, Sarada à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. DETALHE DO CAPÍTULO: Ele a aperta contra o peito, curvado sobre ela. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_ref.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_ref.jpg",
    "falta": "Imagem da cena 34",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida"
   },
   {
    "n": 35,
@@ -652,11 +674,13 @@
    "titulo_cena": "CENA 38 · TOMOU O CORPO",
    "efeitos": "Destaque: TOMOU O CORPO. [STINGER] máximo + clarão violeta + tremor",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: o chifre cresce na testa e as linhas do Karma sobem pelo rosto, a lágrima ainda na bochecha. PERSONAGENS: Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria, uma lágrima na bochecha esquerda. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada que fica roxo. COMPOSIÇÃO: close, câmera baixa, rosto ocupa 70% do quadro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. DETALHE DO CAPÍTULO: A mão que segura a kunai treme: ele tenta resistir e não consegue. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena38_ref.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena38_ref.jpg",
    "falta": "Imagem da cena 38",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida"
   },
   {
    "n": 39,
