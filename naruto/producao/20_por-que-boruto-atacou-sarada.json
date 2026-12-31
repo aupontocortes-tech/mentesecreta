@@ -239,6 +239,11 @@
    "txt": "Imagem da cena 21 recebida",
    "ok": true,
    "hora": "17:06"
+  },
+  {
+   "txt": "Imagem da cena 22 recebida",
+   "ok": true,
+   "hora": "17:28"
   }
  ],
  "storyboard": [
@@ -716,14 +721,17 @@
    "titulo_cena": "CENA 22 · O AVISO",
    "efeitos": "Destaque: O AVISO. A trilha tensa entra baixinho",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: um sapo pequeno com um trevo de quatro folhas fala com Boruto, que está ajoelhado. PERSONAGENS: sapo pequeno e sério com símbolo de trevo de quatro folhas; Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. O sapo é pequeno, preto, com o rosto claro e listras escuras em volta dos olhos. CENÁRIO: floresta à noite. COMPOSIÇÃO: plano médio, sapo na frente à direita, Boruto à esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena22_90690_1000639041.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena22_90690_1000639041.jpg",
    "falta": "Imagem da cena 22",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena22_0.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 23,
