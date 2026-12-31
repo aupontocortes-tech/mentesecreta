@@ -219,6 +219,11 @@
    "txt": "Imagem da cena 15 recebida",
    "ok": true,
    "hora": "16:59"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "17:01"
   }
  ],
  "storyboard": [
@@ -602,11 +607,14 @@
    "titulo_cena": "CENA 17 · JURA",
    "efeitos": "Destaque: JURA. [STINGER] leve + grave",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Jura calmo, olhando de cima. PERSONAGENS: Jura: homem adulto sem cabelo e sem sobrancelhas, boina preta com tachas, olhos roxos com círculos (Rinnegan), casaco preto longo de gola alta com forro turquesa. CENÁRIO: topo de uma raiz gigante, céu roxo. COMPOSIÇÃO: plano médio, câmera bem baixa, Jura à direita olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena17_61949_1000638972.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena17_61949_1000638972.jpg",
    "falta": "Imagem da cena 17",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 18,
