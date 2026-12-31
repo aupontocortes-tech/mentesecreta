@@ -284,6 +284,11 @@
    "txt": "Imagem da cena 26 recebida",
    "ok": true,
    "hora": "19:22"
+  },
+  {
+   "txt": "Imagem da cena 27 recebida",
+   "ok": true,
+   "hora": "19:24"
   }
  ],
  "storyboard": [
@@ -893,14 +898,17 @@
    "titulo_cena": "CENA 27 · EM CASA",
    "efeitos": "Destaque: EM CASA. A trilha acalma, grilos",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto acaba de aparecer no quintal com Sarada, os dois caídos sentados na grama; ele a segura por trás, apoiando o corpo dela, cansado e aliviado. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, varanda com telhado de madeira, porta, escada encostada na parede e arbustos redondos, fim de tarde, luz dourada. COMPOSIÇÃO: plano aberto de frente, os dois pequenos no centro, a casa atrás. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena27_42488_1000639169.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena27_42488_1000639169.jpg",
    "falta": "Imagem da cena 27",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena27_1.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 28,
