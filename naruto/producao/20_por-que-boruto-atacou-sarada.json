@@ -111,6 +111,10 @@
    "txt": "Imagem da cena 13 recebida",
    "ok": true,
    "hora": "15:44"
+  },
+  {
+   "txt": "Cenas 7, 24, 26 e 46 viraram sequência em movimento (várias imagens cada).",
+   "ok": true
   }
  ],
  "storyboard": [
@@ -245,16 +249,38 @@
    "tipo": "imagem",
    "midia": "Boruto criança com um Rasengan gigante avançando contra Momoshiki",
    "titulo_cena": "CENA 7 · ANOS ATRÁS",
-   "efeitos": "Destaque: ANOS ATRÁS. Impacto grave do golpe",
+   "efeitos": "Destaque: ANOS ATRÁS. Impacto grave do golpe · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto criança com um Rasengan gigante avançando contra Momoshiki. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga. CENÁRIO: planeta rochoso, céu escuro. COMPOSIÇÃO: plano aberto, Boruto à esquerda, Momoshiki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena07_66089_1000638848.jpg",
    "falta": "Imagem da cena 7",
-   "faltaOk": true,
-   "status": "imagem sua recebida",
-   "ok": true
+   "faltaOk": false,
+   "status": "faltam 4 imagens da sequência",
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Boruto corre com o Rasengan gigante (já enviada)",
+     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto criança com um Rasengan gigante avançando contra Momoshiki. PERSONAGENS: Boruto criança: cerca de 12 anos, cabelo loiro espetado, dois olhos azuis, sem cicatriz, jaqueta preta com detalhes rosa e calça preta; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga. CENÁRIO: planeta rochoso, céu escuro. COMPOSIÇÃO: plano aberto, Boruto à esquerda, Momoshiki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens."
+    },
+    {
+     "pt": "Boruto salta por cima das pedras, levando o Rasengan para a frente",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto criança acabou de saltar por cima das pedras e está no ar, corpo esticado para a direita, trazendo o Rasengan gigante de trás para a frente com a mão direita. Momoshiki, à direita, arregala os olhos e levanta a mão para se defender. Pedras e poeira ficam para trás, rastro de luz azul marca o caminho. COMPOSIÇÃO: plano aberto, câmera um pouco mais perto e mais baixa que na anterior; Boruto à esquerda, mais alto no quadro, Momoshiki à direita. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    },
+    {
+     "pt": "O Rasengan encosta na mão de Momoshiki, faíscas",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: o Rasengan gigante de Boruto se choca com a palma da mão aberta de Momoshiki, no meio dos dois; faíscas e raios azuis explodem do contato, o cabelo e a roupa de Momoshiki voam para trás, os pés dele arrastam no chão. Boruto grita com esforço. COMPOSIÇÃO: plano médio, os dois mais próximos, o Rasengan no centro do quadro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    },
+    {
+     "pt": "A defesa quebra: o Rasengan cresce e engole Momoshiki em luz",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: a defesa de Momoshiki se quebra; o Rasengan dobra de tamanho e a luz azul cobre metade do corpo dele, que é empurrado para trás com expressão de choque. Ao fundo, as torres de pedra começam a rachar. Boruto aparece de costas, em silhueta, empurrando com as duas mãos. COMPOSIÇÃO: câmera atrás do ombro de Boruto, à esquerda; Momoshiki à direita, engolido pela luz. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    },
+    {
+     "pt": "Imagem final: explosão, Momoshiki derrotado e Boruto de pé, ofegante",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: depois do golpe. Uma grande coluna de luz azul se desfaz ao fundo, à direita, e a silhueta de Momoshiki some dentro dela, virando partículas claras. Na frente, à esquerda, Boruto criança de pé, cansado, de costas para nós em três quartos, braço direito ainda esticado e a mão soltando fumaça azul. Poeira baixando, pedras caindo. COMPOSIÇÃO: plano aberto, Boruto pequeno à esquerda, a luz enorme à direita. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    }
+   ]
   },
   {
    "n": 8,
@@ -542,13 +568,27 @@
    "tipo": "imagem",
    "midia": "Boruto salta pra dentro de um clarão sem olhar pra trás",
    "titulo_cena": "CENA 24 · ELE FOI!",
-   "efeitos": "Destaque: ELE FOI!. [STINGER] + meio segundo só com o grave",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto salta pra dentro de um clarão sem olhar pra trás. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite, clarão ciano. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
+   "efeitos": "Destaque: ELE FOI!. [STINGER] + meio segundo só com o grave · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de pé, de perfil, olhar decidido, a mão apertando o cabo da espada; à frente dele o clarão ciano começa a se abrir e ilumina o rosto. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite, clarão ciano. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 24",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "faltam 3 imagens da sequência",
+   "sequencia": [
+    {
+     "pt": "Boruto decide: olhar firme diante do clarão",
+     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto de pé, de perfil, olhar decidido, a mão apertando o cabo da espada; à frente dele o clarão ciano começa a se abrir e ilumina o rosto. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: floresta à noite, clarão ciano. COMPOSIÇÃO: plano aberto, Boruto da esquerda pra direita, em movimento; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral."
+    },
+    {
+     "pt": "Boruto corre e salta na direção da luz",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto já corre e salta para a direita, na direção do clarão ciano, capa preta de forro rosa esticada pelo vento, folhas voando. COMPOSIÇÃO: plano aberto, câmera baixa, Boruto no ar no centro, a luz maior que na anterior. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    },
+    {
+     "pt": "Imagem final: ele some dentro da luz, só a capa aparece",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto visto de costas, quase todo dentro do clarão, só a silhueta, o cabelo e a ponta da capa ainda aparecem; a luz ciano toma quase o quadro inteiro e a floresta fica escura em volta. COMPOSIÇÃO: silhueta no centro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    }
+   ]
   },
   {
    "n": 25,
@@ -574,13 +614,27 @@
    "tipo": "imagem",
    "midia": "Sarada com os olhos do Mangekyou acesos e Boruto acertando Code com uma esfera azul",
    "titulo_cena": "CENA 26 · JUNTOS!",
-   "efeitos": "Destaque: JUNTOS!. [STINGER] do golpe + tremor leve",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Sarada com os olhos do Mangekyou acesos e Boruto acertando Code com uma esfera azul. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue, olhos com o desenho do Mangekyou; Code: jovem adulto magro, cabelo branco ondulado, faixa preta atravessando o rosto, olho esquerdo fechado com cicatriz, camisa branca bufante, colete preto, capa longa, sem a mão direita. CENÁRIO: esconderijo dentro de raízes gigantes, luz azul e roxa. COMPOSIÇÃO: plano aberto, Boruto e Sarada à esquerda, Code à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
+   "efeitos": "Destaque: JUNTOS!. [STINGER] do golpe + tremor leve · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Sarada, apoiada nas raízes, ergue o rosto com os olhos do Mangekyou acesos; uma pequena esfera negra surge no ar e começa a puxar Code, que perde o equilíbrio; Boruto, ao lado dela, prepara uma esfera azul na mão. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue, olhos com o desenho do Mangekyou; Code: jovem adulto magro, cabelo branco ondulado, faixa preta atravessando o rosto, olho esquerdo fechado com cicatriz, camisa branca bufante, colete preto, capa longa, sem a mão direita. CENÁRIO: esconderijo dentro de raízes gigantes, luz azul e roxa. COMPOSIÇÃO: plano aberto, Boruto e Sarada à esquerda, Code à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 26",
    "faltaOk": false,
-   "status": "falta sua imagem"
+   "status": "faltam 3 imagens da sequência",
+   "sequencia": [
+    {
+     "pt": "Sarada acende os olhos e puxa Code com a esfera negra",
+     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Sarada, apoiada nas raízes, ergue o rosto com os olhos do Mangekyou acesos; uma pequena esfera negra surge no ar e começa a puxar Code, que perde o equilíbrio; Boruto, ao lado dela, prepara uma esfera azul na mão. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue, olhos com o desenho do Mangekyou; Code: jovem adulto magro, cabelo branco ondulado, faixa preta atravessando o rosto, olho esquerdo fechado com cicatriz, camisa branca bufante, colete preto, capa longa, sem a mão direita. CENÁRIO: esconderijo dentro de raízes gigantes, luz azul e roxa. COMPOSIÇÃO: plano aberto, Boruto e Sarada à esquerda, Code à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco."
+    },
+    {
+     "pt": "Code é arrastado e Boruto avança com a esfera azul",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Code é arrastado pelo ar para a esquerda pela esfera negra, sem conseguir parar, capa voando; Boruto avança em alta velocidade com a esfera azul girando na mão direita. Sarada continua apoiada nas raízes, olhos acesos. COMPOSIÇÃO: plano aberto em diagonal, Boruto à esquerda, Code à direita, muito perto um do outro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    },
+    {
+     "pt": "Imagem final: o golpe acerta Code em cheio",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Boruto acerta a esfera azul no peito de Code; onda de choque azul e roxa em círculo, raízes quebrando atrás, Code curvado com expressão de dor e surpresa. COMPOSIÇÃO: plano médio, câmera baixa, o impacto no centro. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    }
+   ]
   },
   {
    "n": 27,
@@ -950,16 +1004,30 @@
    "tipo": "imagem",
    "midia": "Kawaki salta do alto e crava um bastão preto comprido no chão, no meio dos dois; Boruto possuído recua para o lado, desviando, e Sarada fica caída sentada logo atrás",
    "titulo_cena": "CENA 46 · KAWAKI!",
-   "efeitos": "Destaque: KAWAKI!. [WHOOSH] da queda + [STINGER]",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Kawaki salta do alto e crava um bastão preto comprido no chão, no meio dos dois; Boruto possuído recua para o lado, desviando, e Sarada fica caída sentada logo atrás. PERSONAGENS: Kawaki do Two Blue Vortex: jovem alto, cabelo preto volumoso com as laterais raspadas e loiras, olhos cinza, número romano IX tatuado embaixo do olho esquerdo, sobretudo preto sem mangas, roupa branca; Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria. Sarada Uchiha, cerca de 16 anos, cabelo preto curto, óculos de armação fina, jaqueta preta larga FECHADA com forro vermelho, ferida, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, arbustos redondos e muro baixo com telhas ao fundo, céu escurecendo, grama e poeira voando. COMPOSIÇÃO: plano aberto, câmera baixa; Boruto à esquerda, Kawaki no ar no alto à direita, Sarada embaixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
+   "efeitos": "Destaque: KAWAKI!. [WHOOSH] da queda + [STINGER] · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
+   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: visto de cima, Kawaki cai do céu com um bastão preto nas mãos e a capa aberta; lá embaixo, pequenos no gramado, Boruto possuído e Sarada. PERSONAGENS: Kawaki do Two Blue Vortex: jovem alto, cabelo preto volumoso com as laterais raspadas e loiras, olhos cinza, número romano IX tatuado embaixo do olho esquerdo, sobretudo preto sem mangas, roupa branca; Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria. Sarada Uchiha, cerca de 16 anos, cabelo preto curto, óculos de armação fina, jaqueta preta larga FECHADA com forro vermelho, ferida, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, arbustos redondos e muro baixo com telhas ao fundo, céu escurecendo, grama e poeira voando. COMPOSIÇÃO: câmera do alto, atrás de Kawaki, que ocupa a parte de cima do quadro; os dois pequenos embaixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
    "imgs": [],
    "img": "",
    "falta": "Imagem da cena 46",
    "faltaOk": false,
-   "status": "falta sua imagem",
+   "status": "faltam 3 imagens da sequência",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena46a.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena46b.jpg"
+   ],
+   "sequencia": [
+    {
+     "pt": "Kawaki cai do céu, visto de cima",
+     "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: visto de cima, Kawaki cai do céu com um bastão preto nas mãos e a capa aberta; lá embaixo, pequenos no gramado, Boruto possuído e Sarada. PERSONAGENS: Kawaki do Two Blue Vortex: jovem alto, cabelo preto volumoso com as laterais raspadas e loiras, olhos cinza, número romano IX tatuado embaixo do olho esquerdo, sobretudo preto sem mangas, roupa branca; Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria. Sarada Uchiha, cerca de 16 anos, cabelo preto curto, óculos de armação fina, jaqueta preta larga FECHADA com forro vermelho, ferida, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, arbustos redondos e muro baixo com telhas ao fundo, céu escurecendo, grama e poeira voando. COMPOSIÇÃO: câmera do alto, atrás de Kawaki, que ocupa a parte de cima do quadro; os dois pequenos embaixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias."
+    },
+    {
+     "pt": "Kawaki crava o bastão e Boruto possuído desvia",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: Kawaki, ainda no ar, crava o bastão preto comprido no gramado, no meio dos dois; Boruto possuído salta para a esquerda, desviando, capa preta voando; Sarada caída sentada atrás do bastão. Terra e grama voam. COMPOSIÇÃO: câmera baixa, no chão; Boruto à esquerda, Kawaki no alto à direita. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    },
+    {
+     "pt": "Imagem final: Kawaki no chão, na frente de Sarada, protegendo",
+     "prompt": "ANEXE A IMAGEM ANTERIOR desta cena. Esta é a continuação dela, como o próximo quadro de um vídeo: mantenha IGUAIS os personagens, os rostos, as roupas, as cores, o traço e o cenário; mude só o que está descrito. Imagem vertical 9:16, estilo anime colorido.\nCENA: poeira baixando; Kawaki agachado na frente de Sarada, um braço aberto para protegê-la, a outra mão no bastão cravado, olhar duro para a esquerda, onde Boruto possuído se levanta devagar, desfocado. COMPOSIÇÃO: plano médio, Kawaki no centro-direita, Sarada atrás dele. Rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, personagens a mais, dedos a mais."
+    }
    ]
   },
   {
