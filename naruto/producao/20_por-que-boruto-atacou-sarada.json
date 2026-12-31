@@ -53,6 +53,11 @@
   {
    "txt": "Imagem da cena 34 recebida",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 1 recebida",
+   "ok": true,
+   "hora": "12:39"
   }
  ],
  "storyboard": [
@@ -66,11 +71,14 @@
    "titulo_cena": "CENA 1 · O ABRAÇO",
    "efeitos": "Destaque: O ABRAÇO. [TRILHA] piano triste desde o 1º quadro + [ZOOM] lento pra dentro",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto abraça Sarada com força, de joelhos na grama. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz vertical, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, só UM brinco (o outro ela arrancou), braço direito e perna esquerda feridos, sem sangue. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: plano médio, Boruto à esquerda, Sarada à direita, os dois ocupam 80% do quadro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. DETALHE DO CAPÍTULO: Boruto caído de joelhos puxa Sarada contra o peito, os dois no chão do quintal, ele desabando. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena01_77414_1000638657.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena01_77414_1000638657.jpg",
    "falta": "Imagem da cena 1",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 2,
