@@ -214,6 +214,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "16:58"
+  },
+  {
+   "txt": "Imagem da cena 15 recebida",
+   "ok": true,
+   "hora": "16:59"
   }
  ],
  "storyboard": [
@@ -560,11 +565,14 @@
    "titulo_cena": "CENA 15 · SARADA LEMBRA",
    "efeitos": "Destaque: SARADA LEMBRA. A chuva para, entra uma nota quente + [ZOOM] lento",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Sarada parada firme no meio da rua, todos passam por ela e ninguém olha. PERSONAGENS: Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara, dois brincos. CENÁRIO: rua de Konoha de dia, pessoas borradas passando. COMPOSIÇÃO: plano médio, Sarada no centro, olhar pra câmera; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena15_57211_1000638971.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena15_57211_1000638971.jpg",
    "falta": "Imagem da cena 15",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 16,
