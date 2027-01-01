@@ -314,6 +314,11 @@
    "txt": "Imagem da cena 32 recebida",
    "ok": true,
    "hora": "23:18"
+  },
+  {
+   "txt": "Imagem da cena 32 recebida",
+   "ok": true,
+   "hora": "23:18"
   }
  ],
  "storyboard": [
@@ -1032,7 +1037,8 @@
    "efeitos": "Destaque: POR ELA. Lâmina cortando o ar + [STINGER] leve",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Kawaki com o braço em lâmina; corte seco pra Boruto jogando Sarada pra fora do golpe. PERSONAGENS: Kawaki aos 16 anos com o braço direito em forma de lâmina; Boruto aos 13 anos; Sarada aos 13 anos. CENÁRIO: encosta de pedra, dia claro. COMPOSIÇÃO: plano aberto, Boruto e Sarada à esquerda, Kawaki à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, corte no rosto. Use o quadro do mangá anexado só como referência de pose; redesenhe colorido, sem balões, sem letras e sem onomatopeias, em formato vertical.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_87072_1000639252.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_87072_1000639252.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_1499_1000639252.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_87072_1000639252.jpg",
    "falta": "Imagem da cena 32",
