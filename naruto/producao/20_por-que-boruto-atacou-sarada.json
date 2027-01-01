@@ -483,6 +483,11 @@
   {
    "txt": "3 correções no roteiro aprovadas por você; cenas 28 a 35 mudaram de ordem.",
    "ok": true
+  },
+  {
+   "txt": "Imagem da cena 50 recebida",
+   "ok": true,
+   "hora": "08:05"
   }
  ],
  "storyboard": [
@@ -1642,15 +1647,18 @@
    "titulo_cena": "CENA 50 · DARIA O ABRAÇO?",
    "efeitos": "Destaque: DARIA O ABRAÇO?. A nota final emenda no primeiro quadro",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido, tela inteira. CENA: vistos DE LADO, Boruto à esquerda e Sarada à direita, um DE FRENTE para o outro, a um passo de distância. Boruto abre os dois braços NA DIREÇÃO DELA para abraçá-la, olhar emocionado; Sarada olha para ele, surpresa, começando a levantar as mãos. Boruto: loiro, bandana de Konoha, olho direito fechado com cicatriz, capa preta com forro rosa, camisa branca. Sarada: cabelo preto curto, óculos, bandana como tiara, jaqueta preta fechada com forro vermelho e o leque Uchiha. Quintal dos Uzumaki, grama, muro com telhas, fim de tarde alaranjado, igual à imagem anexada (cores, roupas e traço). Corpo dos dois da cintura para cima. Sem texto, sem bordas, sem faixas borradas, personagens e dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena50_99022_1000639477.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena50_99022_1000639477.jpg",
    "falta": "Imagem da cena 50",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena01_77414_1000638657.jpg"
    ],
-   "contexto": "📎 REFERÊNCIA: é a SUA imagem da cena 1. Anexe no GPT para ficar igual. Não envie ela de volta."
+   "contexto": "📎 REFERÊNCIA: é a SUA imagem da cena 1. Anexe no GPT para ficar igual. Não envie ela de volta.",
+   "ok": true
   }
  ],
  "frames": [],
