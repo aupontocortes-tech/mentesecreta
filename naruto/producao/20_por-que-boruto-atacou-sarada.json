@@ -339,6 +339,11 @@
    "txt": "Imagem da cena 36 recebida",
    "ok": true,
    "hora": "23:25"
+  },
+  {
+   "txt": "Imagem da cena 37 recebida",
+   "ok": true,
+   "hora": "23:37"
   }
  ],
  "storyboard": [
@@ -1168,14 +1173,17 @@
    "titulo_cena": "CENA 37 · ELE ACORDOU",
    "efeitos": "Destaque: ELE ACORDOU. [RISER] corta no olho + [STINGER]",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: o olho direito, antes fechado pela cicatriz, se abre de repente: branco, sem pupila, com as linhas do Karma atravessando a pálpebra. PERSONAGENS: Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria (só o olho direito). CENÁRIO: fundo escuro. COMPOSIÇÃO: close extremo no olho, quase o quadro inteiro. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena37_48045_1000639263.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena37_48045_1000639263.jpg",
    "falta": "Imagem da cena 37",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena37.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 38,
