@@ -1548,16 +1548,19 @@
    "titulo_cena": "CENA 47 · A PROMESSA",
    "efeitos": "Destaque: A PROMESSA. Trilha de tensão subindo",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Kawaki de cabeça um pouco inclinada, olhar duro e decidido, piercing na sobrancelha direita, marca preta grossa descendo do olho esquerdo até o pescoço, capa preta sobre os ombros. PERSONAGENS: Kawaki do Two Blue Vortex: jovem alto, cabelo preto volumoso com as laterais raspadas e loiras, olhos cinza, número romano IX tatuado embaixo do olho esquerdo, sobretudo preto sem mangas, roupa branca, bastão preto na mão. CENÁRIO: quintal à noite, luz azul. COMPOSIÇÃO: close do rosto e dos ombros, câmera um pouco de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena47_chat.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena47_chat.jpg",
    "falta": "Imagem da cena 47",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena47.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena47_8.jpg"
    ],
-   "contexto": "📎 TEM REFERÊNCIA (2): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "📎 TEM REFERÊNCIA (2): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
+   "ok": true
   },
   {
    "n": 48,
