@@ -412,7 +412,7 @@
    "tempo": "4,3 a 7,8",
    "trecho": "Segundos depois, há uma kunai nas costas dela.",
    "tipo": "imagem",
-   "midia": "durante o abraço, um braço de Boruto continua apertando as costas de Sarada com a mão aberta, enquanto a mão esquerda dele, com luva preta sem dedos, segura uma kunai preta atrás da nuca dela, parada a um palmo de distância. A mão treme. Sarada está tranquila no abraço, sem perceber",
+   "midia": "Abraço visto por trás da Sarada e, em outro quadro, a mão de Boruto segurando a kunai",
    "titulo_cena": "CENA 3 · UMA KUNAI?",
    "efeitos": "Destaque: UMA KUNAI?. A música corta, fica um grave baixo + [STINGER]",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: abraço visto por trás da Sarada. A mão direita de Boruto está aberta nas costas dela; a mão esquerda, com luva preta sem dedos, segura uma kunai atrás da nuca dela, parada a um palmo, sem encostar. De Boruto aparecem só braços, ombro, boca e queixo. Ela está tranquila e não percebe. Sarada (cerca de 16 anos): cabelo preto curto, óculos de armação fina, bandana de Konoha como tiara, um só brinco, JAQUETA PRETA larga e fechada com forro vermelho, leque do clã Uchiha nas costas. Nada de roupa vermelha. CENÁRIO: Quintal gramado da casa dos Uzumaki, fim de tarde dourado. Uma só mão com uma só kunai. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
@@ -421,11 +421,18 @@
    "falta": "Imagem da cena 3",
    "faltaOk": false,
    "status": "refazer: prompt novo",
-   "quadros": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena03.jpg"
-   ],
    "ok": null,
-   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "SEM REFERÊNCIA: são 2 imagens leves; eu junto as duas em quadros na edição.",
+   "sequencia": [
+    {
+     "pt": "O abraço visto por trás da Sarada (sem arma)",
+     "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: abraço carinhoso no quintal, visto por trás da Sarada. Boruto, loiro, capa preta com forro rosa, apoia o queixo no ombro dela, olhos fora do quadro, só boca e queixo aparecendo, e a mão direita aberta nas costas dela. Sarada, cabelo preto curto, óculos, jaqueta preta fechada com o leque Uchiha nas costas, tranquila. Quintal gramado, fim de tarde, céu dourado ficando roxo. Sem texto, sem balões, sem bordas, sem faixas borradas."
+    },
+    {
+     "pt": "Close só da mão segurando a kunai",
+     "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: close de uma mão com luva preta sem dedos, manga preta com punho rosa, segurando com firmeza uma kunai ninja, a lâmina com um brilho azulado. Só a mão e o antebraço, nenhuma outra pessoa na imagem. Fundo desfocado de um quintal ao entardecer, céu roxo, clima de suspense. Sem texto, sem balões, sem bordas, sem faixas borradas."
+    }
+   ]
   },
   {
    "n": 4,
