@@ -34,12 +34,28 @@ TOTAL=len(voz)/SR+0.5
 t=[0.0]+[x-0.08 for x in ini[1:]]+[TOTAL]
 # ---------- imagens ----------
 CACHE={}
+RISCOS=json.load(open('naruto/riscos_20.json'))
+def risco(a,x1,y1,x2,y2,w):   # risco na bandana (afinado nas pontas), desenhado 4x e reduzido
+    K=4;m=8;bx=int(min(x1,x2))-m;by=int(min(y1,y2))-m;bw=int(abs(x2-x1))+2*m;bh=int(abs(y2-y1))+2*m
+    reg=a[by:by+bh,bx:bx+bw];g=cv2.resize(reg,(reg.shape[1]*K,reg.shape[0]*K),interpolation=cv2.INTER_CUBIC)
+    p=np.array([(x1-bx)*K,(y1-by)*K]);q=np.array([(x2-bx)*K,(y2-by)*K]);u=(q-p)/np.linalg.norm(q-p);n=np.array([-u[1],u[0]]);h=w*K/2
+    def poly(off,esc):
+        P=[p,p+(q-p)*.22+n*h*esc,p+(q-p)*.65+n*h*esc*.8,q,p+(q-p)*.65-n*h*esc*.6,p+(q-p)*.22-n*h*esc]
+        return np.int32([v+n*off for v in P])
+    local=reg.reshape(-1,3).mean(0);claro=tuple(float(min(255,c*1.45+25)) for c in local)
+    cv2.fillPoly(g,[poly(h*1.1,.5)],claro,cv2.LINE_AA)
+    cv2.fillPoly(g,[poly(0,1.0)],(34,28,40),cv2.LINE_AA)
+    a[by:by+bh,bx:bx+bw]=cv2.resize(g,(reg.shape[1],reg.shape[0]),interpolation=cv2.INTER_AREA)
+    return a
 def img(path):
-    if path not in CACHE: CACHE[path]=np.array(Image.open(path).convert('RGB'))
+    if path not in CACHE:
+        a=np.array(Image.open(path).convert('RGB'))
+        for r in RISCOS.get(path,[]): a=risco(a,*r)
+        CACHE[path]=a
     return CACHE[path]
 loc=lambda u:u.split('/main/')[-1]
 IM={s['n']:[loc(u) for u in s['imgs']] for s in sb}
-FOCO={1:.2,2:.2,6:.25,12:.3,13:.4,17:.15,18:.2,21:.2,22:.4,27:.6,28:.55,48:.5,46:.35,32:1.0}
+FOCO={1:.2,2:.2,6:.25,12:.3,13:.4,17:.15,18:.2,21:.2,22:.4,27:.6,28:.55,48:.5,46:.35,32:1.0,5:.5}
 def janela(p,w,h,z,fx,fy):
     """recorte w x h (cobrindo), zoom z, foco fx,fy em 0..1; subpixel"""
     a=img(p);ih,iw=a.shape[:2];e=max(w/iw,h/ih)*z
@@ -178,7 +194,7 @@ for gi,g in enumerate(grupos):
     for q,k in enumerate(g):
         a=words[k][0];b=words[g[q+1]][0] if q+1<len(g) else min(fim,words[k][1]+.5)
         txt=' '.join((Y+legs[j].upper().rstrip('.,:')+B) if j==k else legs[j].upper().rstrip('.,:') for j in g)
-        mv=720 if t[S[32]]<=a<t[S[33]] else 0   # cena 32: rosto embaixo, legenda sobe
+        mv=720 if t[S[32]]<=a<t[S[33]] else 820 if t[S[5]]<=a<t[S[6]] else 0   # cena 32: rosto embaixo, legenda sobe
         ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},C,,0,0,{mv},,{txt}")
 head="""[Script Info]
 ScriptType: v4.00+
@@ -236,6 +252,25 @@ def grave(f,dur,dec):
 for n,q in ((4,3),(45,3)):
     for k in range(q): put(sfx,grave(55,.3,14),tt(n)+k*.9,.4);put(sfx,grave(48,.3,16),tt(n)+k*.9+.22,.28)
 put(sfx,grave(70,.5,11),tt(40)-.42,.6);put(sfx,nota(146.8,3,1),tt(40),.18)
+# sons de cena do roteiro do editor (sintetizados, sem direito autoral)
+RG=np.random.default_rng(5)
+def lav(src,af):
+    r=subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i',src,'-af',af,'-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True)
+    return np.frombuffer(r.stdout,np.float32)
+def amb(cor,d,filtro,amp,vivo=0.0):
+    a=lav(f'anoisesrc=d={d:.2f}:c={cor}:a=0.8:r={SR}:seed=7',filtro+f',afade=t=in:d=0.25,afade=t=out:st={max(d-0.35,0):.2f}:d=0.35').copy()
+    if vivo: x=np.arange(len(a))/SR;a*=(1-vivo+vivo*np.sin(2*np.pi*.7*x)**2).astype(np.float32)
+    return a*(amp/(float(np.sqrt(np.mean(a**2)))+1e-9))
+dd=lambda n:t[S[n]+1]-t[S[n]]
+put(sfx,amb('brown',dd(3),'lowpass=f=120',.05),tt(3),1)                              # grave baixo na kunai
+el=amb('white',min(dd(8),1.6),'highpass=f=2500,lowpass=f=8000',.03);el*=(RG.random(len(el)//400+1).repeat(400)[:len(el)]>.45);put(sfx,el,tt(8),1)   # chiado elétrico
+for n in (9,32,41): put(sfx,amb('pink',dd(n),'bandpass=f=420:w=500',.032 if n==41 else .022,.6),tt(n),1)   # vento
+put(sfx,amb('pink',dd(14),'highpass=f=900,lowpass=f=7000',.022),tt(14),1)             # chuva
+for k in range(3): put(sfx,amb('brown',.16,'lowpass=f=350',.09),tt(16)+.25+k*.48,1)   # passos
+put(sfx,amb('white',.5,'highpass=f=3500',.04),tt(16)+1.5,1)                           # katana
+put(sfx,amb('white',.35,'bandpass=f=2800:w=2500',.06),tt(35)+.1,1)                    # lâmina cortando o ar
+x=np.arange(int(dd(27)*SR))/SR;gr=(np.sin(2*np.pi*4300*x)*(np.sin(2*np.pi*22*x)>0)*(np.sin(2*np.pi*1.6*x)>.2)*.012).astype(np.float32);put(sfx,gr,tt(27),1)   # grilos
+x=np.arange(int(.18*SR))/SR;gota=(np.sin(2*np.pi*(600+2600*x)*x)*np.exp(-x*22)).astype(np.float32);put(sfx,gota,tt(42)+.9,.16)   # gota
 mix=voz+mus+sfx;mix=np.tanh(mix*1.25)/1.25
 with wave.open(f'{T}/a.wav','wb') as w:
     w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(mix,-1,1)*32767).astype(np.int16).tobytes())
