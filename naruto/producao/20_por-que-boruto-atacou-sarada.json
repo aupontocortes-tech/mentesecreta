@@ -19,17 +19,12 @@
   "boruto mangá",
   "análise shinobi"
  ],
- "descricao": "Boruto salvou Sarada das mãos de Code. Minutos depois, Momoshiki tomou o corpo dele e atacou justamente quem mais acreditava nele. O que aconteceu no capítulo 40 de Boruto: Two Blue Vortex, do acordo com Momoshiki até a chegada de Kawaki. ALERTA DE SPOILER DO MANGÁ.\n\nNaruto e Boruto pertencem a Masashi Kishimoto, Mikio Ikemoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens feitas por IA.\n\n#boruto #sarada #momoshiki #twobluevortex #naruto",
+ "descricao": "Boruto salvou Sarada das mãos de Code. Minutos depois, Momoshiki tomou o corpo dele e atacou justamente quem mais acreditava nele. O que aconteceu no capítulo 40 de Boruto: Two Blue Vortex, do acordo com Momoshiki até a chegada de Kawaki. ALERTA DE SPOILER DO MANGÁ.\n\nNaruto e Boruto pertencem a Masashi Kishimoto, Mikio Ikemoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens e voz feitas com IA. Música: \"Mechanolith\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#boruto #sarada #momoshiki #twobluevortex #naruto",
  "roteiro": "Boruto abraça Sarada, chorando de alívio porque ela está viva. Segundos depois, há uma kunai nas costas dela. E quem segura a kunai é ele.\n\nPara entender, você precisa saber quem mora dentro dele, e por que aquele abraço era tão importante.\n\nBoruto derrotou Momoshiki anos atrás. Mas, antes de sumir, o inimigo deixou nele uma marca chamada Karma, e continua vivo lá dentro, querendo o corpo dele.\n\nDepois, a memória do mundo foi trocada. Quase todos passaram a acreditar que Kawaki era o filho de Naruto, e que Boruto era o forasteiro que tinha matado o Hokage. Imagina perder a sua família sem ninguém ter morrido.\n\nMas Sarada não esqueceu.\n\nBoruto fugiu, treinou e voltou. Para vencer Jura, um inimigo forte demais, fez um acordo: Momoshiki emprestaria o poder e, quando Jura caísse, ficaria com o corpo dele.\n\nEntão veio o que ele já temia: Code levou Sarada. E Boruto foi avisado: salvar Sarada podia trazer Momoshiki de volta.\n\nEle foi mesmo assim.\n\nEncontrou Sarada com um braço e uma perna quebrados. Os dois derrotaram Code e voltaram para casa.\n\nAli, Boruto desabou. Chorando, abraçou Sarada e confessou que teve pavor de que ela morresse. Perder Sarada era perder a última coisa que mantinha Boruto de pé.\n\nAinda abraçado, contou o que guardava há anos. Nos piores dias, quando quase ninguém lembrava dele, ele passava o dedo na cicatriz do olho direito. Aquela marca provava que alguém ainda sabia quem ele era. Ele tinha ganhado a cicatriz protegendo Sarada.\n\nNão precisou o Jura cair: foi nesse segundo que Code, mesmo caído, despertou Momoshiki. O monstro tomou o corpo de Boruto e atacou Sarada pelas costas. O aviso se cumpriu.\n\nBoruto aguentou o exílio, a dor e o medo. O que ele não aguentou foi o alívio.\n\nO corpo que um dia foi o escudo de Sarada virou a lâmina.\n\nSarada ainda está viva, mas gravemente ferida. E quem chega é justamente Kawaki, que prometeu matar Momoshiki, mesmo que Boruto morra junto.\n\nE você? Sabendo de tudo isso, ainda daria aquele abraço?",
  "aprovado": true,
- "etapa": "storyboard",
- "aguardando": "Faltam imagens das cenas 40 a 50: envie para eu gerar a prévia",
- "pendencias": [
-  {
-   "texto": "Falta: a capa",
-   "ok": false
-  }
- ],
+ "etapa": "pronto",
+ "aguardando": "",
+ "pendencias": [],
  "log": [
   {
    "txt": "Roteiro recebido. Faltam as suas imagens (cenas amarelas).",
@@ -493,6 +488,11 @@
    "txt": "Imagem da cena 5 recebida",
    "ok": true,
    "hora": "09:03"
+  },
+  {
+   "txt": "Vídeo e capa colocados no app (não publicado)",
+   "ok": true,
+   "hora": "10:20"
   }
  ],
  "storyboard": [
@@ -1678,25 +1678,29 @@
    "titulo_cena": "CAPA · POR QUE ELE FEZ ISSO?",
    "efeitos": "",
    "prompt": "Anexe junto, como referência dos rostos, as imagens das cenas 38 e 1 deste vídeo. Crie a CAPA vertical 9:16 (1080x1920), ilustração estilo anime Boruto Two Blue Vortex, cores vivas e muito contraste. LAYOUT: faixa laranja fina bem no topo e outra na base. Imagem grande de cima (cerca de 65% da capa): close enorme do rosto do Boruto, cerca de 16 anos, olhando direto para quem vê, assustado e chorando. METADE humana: olho azul aberto com lágrima. METADE possuída pelo Momoshiki: um chifre claro na testa, olho todo branco Byakugan com a cicatriz vertical, linhas azuis do Karma descendo pelo rosto, fogo azul atrás. Bandana de Konoha RISCADA. Quadro menor na base (cerca de 35%), separado por uma linha DIAGONAL ciano brilhante: Sarada, cerca de 16 anos, cabelo preto curto, óculos, jaqueta preta fechada, sendo abraçada, olhos arregalados; atrás dela a mão do Boruto segurando uma kunai erguida, SEM encostar nela. TEXTO no topo, sem tapar os olhos, em letras enormes, pesadas e em itálico, contorno preto grosso e brilho: linha 1 em branco: POR QUE ELE — linha 2 em gradiente amarelo para laranja: FEZ ISSO? Escreva exatamente esse texto em português, sem nenhuma outra palavra. NÃO PODE: sangue, ferida, beijo, vermelho no texto, marca d'água, logo.",
-   "imgs": [],
-   "img": "",
-   "falta": "Capa do Short",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/20_por-que-boruto-atacou-sarada/capa.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/20_por-que-boruto-atacou-sarada/capa.jpg",
+   "falta": "",
    "faltaOk": false,
-   "status": "falta sua imagem",
+   "status": "pronto",
    "ok": false,
    "letra": "POR QUE ELE FEZ ISSO?",
    "cor": "\"POR QUE ELE\" em branco e \"FEZ ISSO?\" em amarelo para laranja, contorno preto grosso"
   }
  ],
  "frames": [],
- "previewVideo": "",
+ "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/20_por-que-boruto-atacou-sarada/preview.mp4",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": false,
  "prontoParaVideo": true,
- "observacao": "Estilo mangá: quadros que entram e se encaixam. Capa: ver o item CAPA no fim das cenas.",
+ "observacao": "Vídeo e capa prontos. Para publicar use o cartão do Short na aba Prontos.",
  "criado": "2026-12-31T12:31:10.110855+00:00",
- "prontoEm": "2027-01-01T10:42:04.903Z"
+ "prontoEm": "2027-01-01T10:42:04.903Z",
+ "capa": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/20_por-que-boruto-atacou-sarada/capa.jpg",
+ "shortId": "83"
 }
