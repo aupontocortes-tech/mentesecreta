@@ -334,6 +334,11 @@
    "txt": "Imagem da cena 35 recebida",
    "ok": true,
    "hora": "23:23"
+  },
+  {
+   "txt": "Imagem da cena 36 recebida",
+   "ok": true,
+   "hora": "23:25"
   }
  ],
  "storyboard": [
@@ -1140,15 +1145,18 @@
    "titulo_cena": "CENA 36 · CODE?!",
    "efeitos": "Destaque: CODE?!. A trilha corta, fica grave + [RISER] começa",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Code caído de bruços, com o rosto encostado no chão, ferido e suado, sorrindo com maldade; ao lado, o braço sem mão termina em uma ponta escura com garras e espinhos, envolta em chamas claras de chakra. PERSONAGENS: Code: jovem adulto magro, cabelo branco ondulado, faixa preta atravessando o rosto, olho esquerdo fechado com cicatriz, camisa branca bufante, colete preto, capa longa, sem a mão direita. CENÁRIO: chão de terra do esconderijo, raízes grossas ao fundo, luz fria. COMPOSIÇÃO: close baixo, rente ao chão; o braço em chamas em primeiro plano. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena36_43838_1000639262.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena36_43838_1000639262.jpg",
    "falta": "Imagem da cena 36",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena36.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena36_5.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 37,
