@@ -416,13 +416,15 @@
    "titulo_cena": "CENA 3 · UMA KUNAI?",
    "efeitos": "Destaque: UMA KUNAI?. A música corta, fica um grave baixo + [STINGER]",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: abraço carinhoso no quintal, visto por trás da Sarada. Boruto, loiro, capa preta com forro rosa, apoia o queixo no ombro dela, olhos fora do quadro, só boca e queixo aparecendo, e a mão direita aberta nas costas dela. Sarada, cabelo preto curto, óculos, jaqueta preta fechada com o leque Uchiha nas costas, tranquila. Quintal gramado, fim de tarde, céu dourado ficando roxo. Sem texto, sem balões, sem bordas, sem faixas borradas.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena03_chat.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena03_chat.jpg",
    "falta": "Imagem da cena 3",
-   "faltaOk": false,
-   "status": "refazer: prompt novo",
-   "ok": null,
-   "contexto": "Uma imagem só: envie a que você gerou com o abraço e a kunai."
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true,
+   "contexto": "Imagem que você mandou no chat."
   },
   {
    "n": 4,
