@@ -449,6 +449,11 @@
    "txt": "Imagem da cena 42 recebida",
    "ok": true,
    "hora": "06:53"
+  },
+  {
+   "txt": "Imagem da cena 43 recebida",
+   "ok": true,
+   "hora": "06:57"
   }
  ],
  "storyboard": [
@@ -1430,15 +1435,18 @@
    "titulo_cena": "CENA 43 · ESCUDO",
    "efeitos": "Destaque: ESCUDO. Nota quente + [ZOOM] lento",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Boruto ferido protegendo Sarada com o próprio corpo. PERSONAGENS: Boruto aos 13 anos inclinado na frente de Sarada; Sarada aos 13 anos de costas. Roupas escuras como no quadro anexado. CENÁRIO: encosta de pedra, dia claro. COMPOSIÇÃO: plano médio, Boruto atrás, Sarada na frente à direita. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena43_34179_1000639439.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena43_34179_1000639439.jpg",
    "falta": "Imagem da cena 43",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p30_q1.jpg"
    ],
-   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
+   "ok": true
   },
   {
    "n": 44,
