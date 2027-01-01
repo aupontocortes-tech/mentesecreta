@@ -384,6 +384,11 @@
    "txt": "Imagem excluída da cena 32",
    "ok": true,
    "hora": "06:09"
+  },
+  {
+   "txt": "Imagem da cena 32 recebida",
+   "ok": true,
+   "hora": "06:09"
   }
  ],
  "storyboard": [
@@ -1113,7 +1118,8 @@
    "efeitos": "Destaque: POR ELA. Lâmina cortando o ar + [STINGER] leve",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Boruto, 13 anos, se joga de lado ABRAÇANDO Sarada, 13 anos, com os dois braços; os dois colados, no ar, quase deitados, saindo do golpe. Atrás, à direita, Kawaki em pé com o braço direito transformado em lâmina. Kawaki: camisa branca, capa preta, calça preta. Boruto: roupa preta, os dois olhos azuis, sem cicatriz. Sarada: roupa escura como no quadro anexado. CENÁRIO: encosta de pedra, dia claro, poeira e linhas de velocidade. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_49610_1000639424.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_49610_1000639424.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_82989_1000639423.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_49610_1000639424.jpg",
    "falta": "Imagem da cena 32",
