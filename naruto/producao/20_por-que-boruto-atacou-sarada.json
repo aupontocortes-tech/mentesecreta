@@ -454,6 +454,11 @@
    "txt": "Imagem da cena 43 recebida",
    "ok": true,
    "hora": "06:57"
+  },
+  {
+   "txt": "Imagem da cena 44 recebida",
+   "ok": true,
+   "hora": "06:59"
   }
  ],
  "storyboard": [
@@ -1458,15 +1463,18 @@
    "titulo_cena": "CENA 44 · LÂMINA",
    "efeitos": "Destaque: LÂMINA. [STINGER] + clarão ciano",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Boruto possuído de pé, cabeça levemente baixa, olhar frio e parado, capa preta caindo reta; estacas pretas fincadas na grama à frente dele. PERSONAGENS: Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria, kunai limpa na mão direita. CENÁRIO: quintal gramado da casa dos Uzumaki, arbustos redondos e muro baixo com telhas ao fundo, céu roxo escuro. COMPOSIÇÃO: plano de corpo inteiro, câmera baixa, estacas em primeiro plano. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena44_46092_1000639440.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena44_46092_1000639440.jpg",
    "falta": "Imagem da cena 44",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena44.jpg"
    ],
-   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
+   "ok": true
   },
   {
    "n": 45,
