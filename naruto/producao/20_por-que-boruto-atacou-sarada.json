@@ -2,8 +2,8 @@
  "id": "20_por-que-boruto-atacou-sarada",
  "num": "20",
  "formato": "short",
- "titulo": "[SHORT] Por que Boruto atacou Sarada?",
- "capaTexto": "ELE FOI AVISADO!",
+ "titulo": "[SHORT] Boruto salvou Sarada… e depois a atacou",
+ "capaTexto": "POR QUE ELE FEZ ISSO?",
  "comentarioFixado": "Eu teria ido salvar a Sarada do mesmo jeito. E você, arriscaria?",
  "tags": [
   "boruto",
@@ -26,7 +26,7 @@
  "aguardando": "Faltam imagens das cenas 40 a 50: envie para eu gerar a prévia",
  "pendencias": [
   {
-   "texto": "Falta: sua imagem das cenas 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50 (a cena 46 precisa de 3 imagens da sequência)",
+   "texto": "Falta: a capa",
    "ok": false
   }
  ],
@@ -1667,6 +1667,25 @@
    ],
    "contexto": "📎 REFERÊNCIA: é a SUA imagem da cena 1. Anexe no GPT para ficar igual. Não envie ela de volta.",
    "ok": true
+  },
+  {
+   "n": 51,
+   "cena": 51,
+   "tempo": "capa",
+   "trecho": "CAPA: POR QUE ELE FEZ ISSO?",
+   "tipo": "imagem",
+   "midia": "Capa do Short",
+   "titulo_cena": "CAPA · POR QUE ELE FEZ ISSO?",
+   "efeitos": "",
+   "prompt": "Anexe junto, como referência dos rostos, as imagens das cenas 38 e 1 deste vídeo. Crie a CAPA vertical 9:16 (1080x1920), ilustração estilo anime Boruto Two Blue Vortex, cores vivas e muito contraste. LAYOUT: faixa laranja fina bem no topo e outra na base. Imagem grande de cima (cerca de 65% da capa): close enorme do rosto do Boruto, cerca de 16 anos, olhando direto para quem vê, assustado e chorando. METADE humana: olho azul aberto com lágrima. METADE possuída pelo Momoshiki: um chifre claro na testa, olho todo branco Byakugan com a cicatriz vertical, linhas azuis do Karma descendo pelo rosto, fogo azul atrás. Bandana de Konoha RISCADA. Quadro menor na base (cerca de 35%), separado por uma linha DIAGONAL ciano brilhante: Sarada, cerca de 16 anos, cabelo preto curto, óculos, jaqueta preta fechada, sendo abraçada, olhos arregalados; atrás dela a mão do Boruto segurando uma kunai erguida, SEM encostar nela. TEXTO no topo, sem tapar os olhos, em letras enormes, pesadas e em itálico, contorno preto grosso e brilho: linha 1 em branco: POR QUE ELE — linha 2 em gradiente amarelo para laranja: FEZ ISSO? Escreva exatamente esse texto em português, sem nenhuma outra palavra. NÃO PODE: sangue, ferida, beijo, vermelho no texto, marca d'água, logo.",
+   "imgs": [],
+   "img": "",
+   "falta": "Capa do Short",
+   "faltaOk": false,
+   "status": "falta sua imagem",
+   "ok": false,
+   "letra": "POR QUE ELE FEZ ISSO?",
+   "cor": "\"POR QUE ELE\" em branco e \"FEZ ISSO?\" em amarelo para laranja, contorno preto grosso"
   }
  ],
  "frames": [],
@@ -1677,7 +1696,7 @@
  "pedirPublicar": false,
  "publicar7h": false,
  "prontoParaVideo": true,
- "observacao": "Estilo mangá: quadros que entram e se encaixam. Voz e vídeo só depois das imagens. Capa: Vertical YouTube Shorts cover, 9:16, 1080x1920, bright vibrant anime-style illustration, high contrast, clean, original characters, NOT a copy of official artwork. STORY IN ONE SECOND: a boy hugs the girl he just saved, crying, while something evil takes over half of his face and his hand raises a blade behind her back. The instant BEFORE the strike. LAYOUT: the frame is split into two panels by a bold DIAGONAL cut, marked by a thin glowing CYAN neon line. Thin ORANGE border strips along the very top and bottom edges. The top quarter is kept simple and darker for the text. UPPER PANEL (about 60% of the image): huge close-up of a teenage boy with messy short BLOND hair, looking straight at the viewer. The side of his face on the viewer's RIGHT is human: open bright blue eye, a big shining tear, trembling mouth. The side on the viewer's LEFT is possessed: one flat pale horn curving back from the forehead, a glowing pure white eye with a thin vertical scar across it, thin dark blue lines spreading over the cheek. His eyes sit on the upper third line. Background: golden sunset on the human side, electric violet and blue storm on the possessed side, strong cyan glow behind his head. LOWER PANEL (about 40%): seen from behind, a teenage girl with short BLACK hair and an oversized black jacket being hugged; the boy's black-sleeved hand behind her holds a dark ninja kunai, raised and NOT touching her, with a crisp cyan rim light on the blade. The hand sits on the left vertical third. Background: warm golden grass fading into violet. TEXT (top, never covering the face): two huge lines in a heavy italic condensed font, Anton/Impact style, thick black outline, soft orange outer glow. Line 1 \"ELE FOI\" in white. Line 2 \"AVISADO!\" in a yellow-to-orange gradient. COLOR PALETTE: golden yellow, orange, electric blue, violet, cyan. Bright, saturated, cinematic light behind the characters. NEGATIVE PROMPT: red, red eyes, red lettering, blood, wounds, blade touching the girl, romantic kiss, smiling, dark muddy image, low contrast, extra text, misspelled text, watermark, logo, signature, deformed hands, extra fingers, two horns, cluttered background, more than two characters.",
+ "observacao": "Estilo mangá: quadros que entram e se encaixam. Capa: ver o item CAPA no fim das cenas.",
  "criado": "2026-12-31T12:31:10.110855+00:00",
  "prontoEm": "2027-01-01T10:42:04.903Z"
 }

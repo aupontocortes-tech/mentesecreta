@@ -3,7 +3,7 @@ import json,sys,glob,subprocess,re,os,math,random,wave
 import numpy as np, cv2
 from PIL import Image
 ID,AUD,OUT=sys.argv[1:4]
-d=json.load(open(f'naruto/producao/{ID}.json'));sb=d['storyboard']
+d=json.load(open(f'naruto/producao/{ID}.json'));sb=[x for x in d['storyboard'] if not x['trecho'].startswith('CAPA')]   # capa não entra no vídeo
 W,H,FPS,SR=1080,1920,30,44100
 TOPO,ALT=192,1536          # PADRÃO dos Shorts: imagem = 80% da altura
 T='/tmp/rs';os.makedirs(T,exist_ok=True)
