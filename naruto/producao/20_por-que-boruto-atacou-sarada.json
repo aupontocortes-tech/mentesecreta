@@ -294,6 +294,11 @@
    "txt": "Imagem da cena 28 recebida",
    "ok": true,
    "hora": "19:27"
+  },
+  {
+   "txt": "Imagem da cena 29 recebida",
+   "ok": true,
+   "hora": "22:34"
   }
  ],
  "storyboard": [
@@ -948,14 +953,17 @@
    "titulo_cena": "CENA 29 · NINGUÉM LEMBRAVA",
    "efeitos": "Destaque: NINGUÉM LEMBRAVA. Vento e fogueira baixinha",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto mais novo dorme encolhido no chão, sobre um pano, com uma faixa cobrindo o olho direito e a mão sobre a faixa; mais atrás, Sasuke Uchiha adulto, cabelo preto cobrindo o olho esquerdo e capa preta, sentado numa pedra, vigia em silêncio. PERSONAGENS: Boruto no exílio: cerca de 14 anos, cabelo loiro mais comprido, franja cobrindo o lado esquerdo do rosto, faixa branca cobrindo o olho direito, jaqueta preta; Sasuke Uchiha adulto, capa preta comprida. CENÁRIO: clareira de floresta com pedras grandes e árvores, noite azulada. COMPOSIÇÃO: plano aberto, Boruto pequeno embaixo, Sasuke ao fundo; clima de solidão. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena29_62064_1000639178.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena29_62064_1000639178.jpg",
    "falta": "Imagem da cena 29",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena29.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 30,
