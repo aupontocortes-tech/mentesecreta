@@ -135,6 +135,8 @@ def area(i,tg):
             prev=cheia(n,L[q-1],1,dur/m,True);cur=cv2.addWeighted(cur,tv/fade,prev,1-tv/fade,0)
         return cur
     p=L[0]
+    if n==5:                     # câmera sobe do Boruto até o Momoshiki
+        v=min(max((u-.2)/.6,0),1);return janela(p,W,ALT,1.0,.5,1-v*v*(3-2*v))
     if n in FORTE: return janela(p,W,ALT,1.32-.25*ease(tl/.35)+.05*u,.5,FOCO.get(n,.22))
     if n==4: return janela(p,W,ALT,1.05+.3*ease(u),.5,.12)
     if dur>3.6:                  # segundo enquadramento, mais perto
