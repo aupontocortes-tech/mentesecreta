@@ -464,6 +464,11 @@
    "txt": "Imagem da cena 46 recebida",
    "ok": true,
    "hora": "07:24"
+  },
+  {
+   "txt": "Imagem da cena 6 recebida",
+   "ok": true,
+   "hora": "07:32"
   }
  ],
  "storyboard": [
@@ -579,12 +584,14 @@
    "titulo_cena": "CENA 6 · POR QUE O ABRAÇO?",
    "efeitos": "Destaque: POR QUE O ABRAÇO?. Uma nota de piano",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: abraço carinhoso e apertado, visto por trás da Sarada. A mão de Boruto, aberta, repousa nas costas dela sobre o leque Uchiha; o rosto dele apoiado no ombro dela, olho fechado, aliviado. Sem agarrar a roupa. Boruto (Two Blue Vortex, cerca de 16 anos): loiro, bandana de Konoha riscada, olho DIREITO fechado com cicatriz em cruz, olho esquerdo azul, capa preta com forro rosa, camisa branca, calça preta, cintos amarelos. Sarada (cerca de 16 anos): cabelo preto curto, óculos de armação fina, bandana de Konoha como tiara, um só brinco, JAQUETA PRETA larga e fechada com forro vermelho, leque do clã Uchiha nas costas. Nada de roupa vermelha. CENÁRIO: Quintal gramado da casa dos Uzumaki, fim de tarde dourado. COMPOSIÇÃO: plano próximo nas costas dela e na mão. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais. A primeira imagem anexada é só referência da pose do abraço: não copie o preto e branco nem a moldura. A segunda é referência de cores, rostos, roupas e estilo anime. Faça um desenho novo, mais de perto.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena06_70244_1000639460.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena06_70244_1000639460.jpg",
    "falta": "Imagem da cena 6",
-   "faltaOk": false,
-   "status": "refazer: prompt novo",
-   "ok": null,
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true,
    "contexto": "📎 TEM REFERÊNCIA (2): a primeira é o abraço no mangá (pose) e a segunda é a SUA imagem da cena 1 (cores e estilo). Anexe as duas no GPT com o prompt. Envie no app só a imagem nova.",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena33_4.jpg",
