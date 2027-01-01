@@ -299,6 +299,11 @@
    "txt": "Imagem da cena 29 recebida",
    "ok": true,
    "hora": "22:34"
+  },
+  {
+   "txt": "Imagem da cena 30 recebida",
+   "ok": true,
+   "hora": "23:06"
   }
  ],
  "storyboard": [
@@ -975,14 +980,17 @@
    "titulo_cena": "CENA 30 · A CICATRIZ",
    "efeitos": "Destaque: A CICATRIZ. O vento some, uma nota de piano + [ZOOM] lento",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto com o cabelo loiro mais comprido caindo no rosto passa o polegar de leve sobre a cicatriz em forma de cruz do olho direito fechado, expressão calma e triste. PERSONAGENS: Boruto no exílio: cerca de 14 anos, cabelo loiro mais comprido, olho direito fechado com cicatriz vertical. CENÁRIO: alto de um penhasco de pedra, céu com nuvens. COMPOSIÇÃO: close extremo no polegar e na cicatriz. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, ferida aberta. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena30_64345_1000639244.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena30_64345_1000639244.jpg",
    "falta": "Imagem da cena 30",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena30.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 31,
