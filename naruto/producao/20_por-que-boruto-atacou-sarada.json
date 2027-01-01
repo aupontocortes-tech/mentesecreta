@@ -444,6 +444,11 @@
    "txt": "Imagem da cena 41 recebida",
    "ok": true,
    "hora": "06:50"
+  },
+  {
+   "txt": "Imagem da cena 42 recebida",
+   "ok": true,
+   "hora": "06:53"
   }
  ],
  "storyboard": [
@@ -1402,15 +1407,18 @@
    "titulo_cena": "CENA 42 · FOI O ALÍVIO",
    "efeitos": "Destaque: FOI O ALÍVIO. Tudo abaixa, uma gota + nota de piano",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: uma única lágrima escorre do olho esquerdo de Boruto e se solta do rosto, brilhando no ar. PERSONAGENS: só parte do rosto de Boruto, cabelo loiro, olho direito fechado com cicatriz em forma de cruz. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada. COMPOSIÇÃO: close extremo no olho e na gota. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena42_24063_1000639438.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena42_24063_1000639438.jpg",
    "falta": "Imagem da cena 42",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena42_7.jpg"
    ],
-   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
+   "ok": true
   },
   {
    "n": 43,
