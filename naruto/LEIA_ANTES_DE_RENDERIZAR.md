@@ -33,3 +33,6 @@ Tudo isso está implementado em naruto/render_longo.py. Ao mexer no montador, n�
 ## PADRÃO OFICIAL (aprovado 20/12/2026, trecho v8 do vídeo 09) — "agora você acertou"
 Este é o padrão de edição de TODOS os vídeos longos daqui pra frente: regras 1–22 acima, como estão em naruto/render_longo.py (commit "render: marcações...").
 23. Quando a cena tiver VÍDEO (clipe) em vez de imagem: usar o clipe no mesmo padrão (tela cheia ou quadrinho entrando/encaixando), câmera acompanhando o movimento do personagem, mesma legenda, mesmos efeitos e trilha. Clipe com fala do personagem entra junto com a voz.
+
+## REGRA (Thiago, 01/01/2027) — vale para todo vídeo, longo ou Short
+Se ainda há imagem para trocar, NÃO renderizar: esperar as imagens e juntar todos os ajustes num render só. Na dúvida, perguntar antes.

@@ -20,3 +20,6 @@ Só fazer Short quando ele pedir.
 17. TEM QUE DAR PARA ENTENDER SOZINHO (correção do Thiago, 25/12): quem não viu o longo precisa entender. Nos primeiros 3 s dizer quem é e o que aconteceu; uma ideia só por Short. Hipótese começa FALANDO "E se..."; NÃO deixar "TEORIA"/"HIPÓTESE" escrito na tela. Se o trecho for confuso, gravar uma frase de abertura nova (avisar o gasto de crédito antes).
 18. PROMPTS DE IMAGEM (Thiago, 25/12): sempre bem detalhados, dizendo a ÉPOCA/arco do anime e o episódio, a idade e a roupa dos personagens naquele período, o cenário da época e o que NÃO pode aparecer (ex.: rostos na montanha antes de existirem).
 19. PADRÃO DE LETRAS (Thiago, 01/01/2027: "edição é regra"). Antes de entregar QUALQUER Short, comparar um quadro com os Shorts já feitos (painel/prev) e deixar igual: imagem em 1080x1536 a partir de y=192 (80%); título em 2 linhas no topo, Anton, 1ª branca e 2ª ciano, contorno preto, grande (a linha maior com ~65% da largura; PIL 112); legenda Anton 215, contorno 10, MarginV 400, até 3 palavras / 15 letras, palavra falada em amarelo; SEM textos extras no meio da tela, sem faixas coloridas.
+
+## REGRA (Thiago, 01/01/2027) — vale para todo vídeo, longo ou Short
+Se ainda há imagem para trocar, NÃO renderizar: esperar as imagens e juntar todos os ajustes num render só. Na dúvida, perguntar antes.
