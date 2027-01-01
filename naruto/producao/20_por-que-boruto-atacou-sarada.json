@@ -429,6 +429,11 @@
    "txt": "Imagem da cena 34 recebida",
    "ok": true,
    "hora": "06:30"
+  },
+  {
+   "txt": "Imagem da cena 38 recebida",
+   "ok": true,
+   "hora": "06:48"
   }
  ],
  "storyboard": [
@@ -1298,17 +1303,19 @@
    "titulo_cena": "CENA 38 · TOMOU O CORPO",
    "efeitos": "Destaque: TOMOU O CORPO. [STINGER] máximo + clarão violeta + tremor",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Momoshiki toma o corpo de Boruto. Close de baixo para cima: um chifre grande e achatado com listras azuis cresce do lado direito da testa, olho direito aberto e totalmente branco, marcas azuis no rosto e pescoço, olho esquerdo fechado com uma lágrima, chamas azuis em volta. Boruto loiro, capa preta com forro rosa. CENÁRIO: Quintal gramado da casa dos Uzumaki, fim de tarde dourado. com o céu ficando roxo. Use a imagem anexada só para o chifre e as marcas; faça outro ângulo. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena38_79361_1000639434.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena38_79361_1000639434.jpg",
    "falta": "Imagem da cena 38",
-   "faltaOk": false,
-   "status": "refazer: prompt novo",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena38.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena38_ref.jpg"
    ],
    "contexto": "📎 TEM REFERÊNCIA (2): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
-   "ok": null
+   "ok": true
   },
   {
    "n": 39,
