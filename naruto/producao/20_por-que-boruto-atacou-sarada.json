@@ -304,6 +304,11 @@
    "txt": "Imagem da cena 30 recebida",
    "ok": true,
    "hora": "23:06"
+  },
+  {
+   "txt": "Imagem da cena 31 recebida",
+   "ok": true,
+   "hora": "23:10"
   }
  ],
  "storyboard": [
@@ -1002,11 +1007,14 @@
    "titulo_cena": "CENA 31 · ALGUÉM SABIA",
    "efeitos": "Destaque: ALGUÉM SABIA. Corda quente entra",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto sentado sozinho no alto do penhasco, com a mão perto da cicatriz, e no céu, feita de luz suave, a lembrança de Sarada de perfil, séria e firme. PERSONAGENS: Boruto no exílio: cerca de 14 anos, cabelo loiro mais comprido, olho direito fechado com cicatriz, capa preta; Sarada Uchiha do Two Blue Vortex: cerca de 16 anos, cabelo preto curto jogado pro lado, óculos sem aro, gargantilha escura, jaqueta preta larga fechada com forro vermelho, bandana de Konoha usada como tiara (transparente, feita de luz dourada). CENÁRIO: penhasco de pedra, céu com nuvens, luz quente. COMPOSIÇÃO: plano aberto, Boruto pequeno à esquerda, a lembrança grande à direita. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DA SARADA: cabelo preto curto com pontas para o lado, óculos de armação fina, gargantilha preta com argola, brinco comprido, jaqueta preta larga com forro vermelho sempre FECHADA, símbolo de Konoha na manga e leque do clã Uchiha nas costas. Depois do resgate: só um brinco.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena31_33057_1000639248.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena31_33057_1000639248.jpg",
    "falta": "Imagem da cena 31",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 32,
