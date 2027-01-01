@@ -1,5 +1,5 @@
 {
-"total": 1427,
+"total": 1428,
 "imagens": [
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/midia/03_o-naruto-foi-um-pai-ausente/mensagem_1.jpg",
@@ -7340,6 +7340,21 @@
 "video": "20_por-que-boruto-atacou-sarada",
 "titulo": "[SHORT] Por que Boruto atacou Sarada?",
 "cena": 49
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena50_99022_1000639477.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto"
+],
+"desc": "Imagem da cena 50",
+"usos": [
+{
+"video": "20_por-que-boruto-atacou-sarada",
+"titulo": "[SHORT] Por que Boruto atacou Sarada?",
+"cena": 50
 }
 ]
 },
