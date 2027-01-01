@@ -474,6 +474,11 @@
    "txt": "Imagem da cena 45 recebida",
    "ok": true,
    "hora": "07:35"
+  },
+  {
+   "txt": "Você terminou as imagens: pode fazer o vídeo",
+   "ok": true,
+   "hora": "07:42"
   }
  ],
  "storyboard": [
@@ -1651,7 +1656,8 @@
  "aprovadoFinal": false,
  "pedirPublicar": false,
  "publicar7h": false,
- "prontoParaVideo": false,
+ "prontoParaVideo": true,
  "observacao": "Estilo mangá: quadros que entram e se encaixam. Voz e vídeo só depois das imagens. Capa: Vertical YouTube Shorts cover, 9:16, 1080x1920, bright vibrant anime-style illustration, high contrast, clean, original characters, NOT a copy of official artwork. STORY IN ONE SECOND: a boy hugs the girl he just saved, crying, while something evil takes over half of his face and his hand raises a blade behind her back. The instant BEFORE the strike. LAYOUT: the frame is split into two panels by a bold DIAGONAL cut, marked by a thin glowing CYAN neon line. Thin ORANGE border strips along the very top and bottom edges. The top quarter is kept simple and darker for the text. UPPER PANEL (about 60% of the image): huge close-up of a teenage boy with messy short BLOND hair, looking straight at the viewer. The side of his face on the viewer's RIGHT is human: open bright blue eye, a big shining tear, trembling mouth. The side on the viewer's LEFT is possessed: one flat pale horn curving back from the forehead, a glowing pure white eye with a thin vertical scar across it, thin dark blue lines spreading over the cheek. His eyes sit on the upper third line. Background: golden sunset on the human side, electric violet and blue storm on the possessed side, strong cyan glow behind his head. LOWER PANEL (about 40%): seen from behind, a teenage girl with short BLACK hair and an oversized black jacket being hugged; the boy's black-sleeved hand behind her holds a dark ninja kunai, raised and NOT touching her, with a crisp cyan rim light on the blade. The hand sits on the left vertical third. Background: warm golden grass fading into violet. TEXT (top, never covering the face): two huge lines in a heavy italic condensed font, Anton/Impact style, thick black outline, soft orange outer glow. Line 1 \"ELE FOI\" in white. Line 2 \"AVISADO!\" in a yellow-to-orange gradient. COLOR PALETTE: golden yellow, orange, electric blue, violet, cyan. Bright, saturated, cinematic light behind the characters. NEGATIVE PROMPT: red, red eyes, red lettering, blood, wounds, blade touching the girl, romantic kiss, smiling, dark muddy image, low contrast, extra text, misspelled text, watermark, logo, signature, deformed hands, extra fingers, two horns, cluttered background, more than two characters.",
- "criado": "2026-12-31T12:31:10.110855+00:00"
+ "criado": "2026-12-31T12:31:10.110855+00:00",
+ "prontoEm": "2027-01-01T10:42:04.903Z"
 }
