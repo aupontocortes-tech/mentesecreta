@@ -434,6 +434,11 @@
    "txt": "Imagem da cena 38 recebida",
    "ok": true,
    "hora": "06:48"
+  },
+  {
+   "txt": "Imagem da cena 40 recebida",
+   "ok": true,
+   "hora": "06:49"
   }
  ],
  "storyboard": [
@@ -1346,15 +1351,18 @@
    "titulo_cena": "CENA 40 · O AVISO...",
    "efeitos": "Destaque: O AVISO.... Um sino grave, a trilha some",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: o sapo do trevo de olhos fechados, cabeça baixa. PERSONAGENS: sapo pequeno e sério com símbolo de trevo de quatro folhas. O sapo é pequeno, preto, com o rosto claro e listras escuras em volta dos olhos. CENÁRIO: quintal da casa dos Uzumaki, grama, fim de tarde, luz dourada já escuro. COMPOSIÇÃO: close, sapo à direita. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena40_69761_1000639435.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena40_69761_1000639435.jpg",
    "falta": "Imagem da cena 40",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena40_6.jpg"
    ],
-   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
+   "ok": true
   },
   {
    "n": 41,
