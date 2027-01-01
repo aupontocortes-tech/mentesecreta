@@ -439,6 +439,11 @@
    "txt": "Imagem da cena 40 recebida",
    "ok": true,
    "hora": "06:49"
+  },
+  {
+   "txt": "Imagem da cena 41 recebida",
+   "ok": true,
+   "hora": "06:50"
   }
  ],
  "storyboard": [
@@ -1374,15 +1379,18 @@
    "titulo_cena": "CENA 41 · AGUENTOU TUDO",
    "efeitos": "Destaque: AGUENTOU TUDO. Vento forte + trilha volta baixa",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Boruto com o cabelo loiro mais comprido caindo no rosto avança curvado contra o vento, mão no cabo da espada, capa voando para trás, cansado, mas com um leve sorriso. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: penhascos de pedra, nuvens grandes, vento forte com poeira. COMPOSIÇÃO: plano médio, de frente, corpo em diagonal. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena41_40935_1000639436.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena41_40935_1000639436.jpg",
    "falta": "Imagem da cena 41",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena41.jpg"
    ],
-   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar."
+   "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
+   "ok": true
   },
   {
    "n": 42,
