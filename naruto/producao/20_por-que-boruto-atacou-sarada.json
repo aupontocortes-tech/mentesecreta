@@ -344,6 +344,11 @@
    "txt": "Imagem da cena 37 recebida",
    "ok": true,
    "hora": "23:37"
+  },
+  {
+   "txt": "Imagem da cena 39 recebida",
+   "ok": true,
+   "hora": "23:52"
   }
  ],
  "storyboard": [
@@ -1216,11 +1221,14 @@
    "titulo_cena": "CENA 39 · PELAS COSTAS",
    "efeitos": "Destaque: PELAS COSTAS. Som seco e abafado, sem exagero",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: no chão do quintal, as sombras compridas dos dois ainda abraçados, de joelhos; a sombra da mão com a kunai se ergue atrás da nuca da sombra da menina, e a sombra da cabeça dele ganha a ponta de um chifre. O instante antes do golpe. PERSONAGENS: só as sombras; nenhum rosto. CENÁRIO: grama do quintal dos Uzumaki, luz dourada virando roxo escuro. COMPOSIÇÃO: câmera de cima, sombras no centro, ocupando quase todo o quadro. NÃO PODE APARECER: sangue, ferimento, lâmina encostando, pessoas de verdade em cena, texto.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena39_27295_1000639284.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena39_27295_1000639284.jpg",
    "falta": "Imagem da cena 39",
-   "faltaOk": false,
-   "status": "falta sua imagem"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 40,
