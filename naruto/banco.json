@@ -7046,12 +7046,12 @@
 "Boruto",
 "Sasuke"
 ],
-"desc": "Imagem da cena 29",
+"desc": "Imagem da cena 32",
 "usos": [
 {
 "video": "20_por-que-boruto-atacou-sarada",
 "titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 29
+"cena": 32
 }
 ]
 },
@@ -7061,99 +7061,17 @@
 "tags": [
 "Boruto"
 ],
-"desc": "Imagem da cena 30",
+"desc": "Imagem da cena 33",
 "usos": [
 {
 "video": "20_por-que-boruto-atacou-sarada",
 "titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 30
+"cena": 33
 }
 ]
 },
 {
 "url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena31_33057_1000639248.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Boruto",
-"Sarada"
-],
-"desc": "Imagem da cena 31",
-"usos": [
-{
-"video": "20_por-que-boruto-atacou-sarada",
-"titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 31
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_49610_1000639424.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Boruto",
-"Kawaki",
-"Sarada"
-],
-"desc": "Imagem da cena 32",
-"usos": [
-{
-"video": "20_por-que-boruto-atacou-sarada",
-"titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 32
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_82989_1000639423.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Boruto",
-"Kawaki",
-"Sarada"
-],
-"desc": "Imagem da cena 32",
-"usos": [
-{
-"video": "20_por-que-boruto-atacou-sarada",
-"titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 32
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena33_82084_1000639428.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Boruto",
-"Sarada"
-],
-"desc": "Imagem da cena 33",
-"usos": [
-{
-"video": "20_por-que-boruto-atacou-sarada",
-"titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 33
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena33_92925_1000639426.jpg",
-"tipo": "enviada por você",
-"tags": [
-"Boruto",
-"Sarada"
-],
-"desc": "Imagem da cena 33",
-"usos": [
-{
-"video": "20_por-que-boruto-atacou-sarada",
-"titulo": "[SHORT] Por que Boruto atacou Sarada?",
-"cena": 33
-}
-]
-},
-{
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_32121_1000639429.jpg",
 "tipo": "enviada por você",
 "tags": [
 "Boruto",
@@ -7169,10 +7087,11 @@
 ]
 },
 {
-"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena35_37682_1000639260.jpg",
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_49610_1000639424.jpg",
 "tipo": "enviada por você",
 "tags": [
 "Boruto",
+"Kawaki",
 "Sarada"
 ],
 "desc": "Imagem da cena 35",
@@ -7181,6 +7100,87 @@
 "video": "20_por-que-boruto-atacou-sarada",
 "titulo": "[SHORT] Por que Boruto atacou Sarada?",
 "cena": 35
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena32_82989_1000639423.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Kawaki",
+"Sarada"
+],
+"desc": "Imagem da cena 35",
+"usos": [
+{
+"video": "20_por-que-boruto-atacou-sarada",
+"titulo": "[SHORT] Por que Boruto atacou Sarada?",
+"cena": 35
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena33_82084_1000639428.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Imagem da cena 29",
+"usos": [
+{
+"video": "20_por-que-boruto-atacou-sarada",
+"titulo": "[SHORT] Por que Boruto atacou Sarada?",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena33_92925_1000639426.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Imagem da cena 29",
+"usos": [
+{
+"video": "20_por-que-boruto-atacou-sarada",
+"titulo": "[SHORT] Por que Boruto atacou Sarada?",
+"cena": 29
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_32121_1000639429.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Imagem da cena 30",
+"usos": [
+{
+"video": "20_por-que-boruto-atacou-sarada",
+"titulo": "[SHORT] Por que Boruto atacou Sarada?",
+"cena": 30
+}
+]
+},
+{
+"url": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena35_37682_1000639260.jpg",
+"tipo": "enviada por você",
+"tags": [
+"Boruto",
+"Sarada"
+],
+"desc": "Imagem da cena 31",
+"usos": [
+{
+"video": "20_por-que-boruto-atacou-sarada",
+"titulo": "[SHORT] Por que Boruto atacou Sarada?",
+"cena": 31
 }
 ]
 },
