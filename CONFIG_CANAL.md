@@ -23,6 +23,7 @@ Motivo: os vídeos 38-43 saíram todos no MESMO molde ("Você..." → citação 
 - Voz: tts.py usa Antonio com tom natural (-6Hz). Não force tom grave (deixa robótico).
 
 ## SUGESTÕES DE VÍDEO
+- [ ] Assunto em alta no nicho: Sabe (6 vídeos, 3,6x o normal). Fazer com ângulo e título próprios, sem copiar. | fonte: https://youtu.be/em9V48dBkBI (01/01/2027)
 - [ ] Assunto em alta no nicho: Absurdo (3 vídeos, 5,1x o normal). Fazer com ângulo e título próprios, sem copiar. | fonte: https://youtu.be/ZTY9ISkMaGM (01/01/2027)
 - [ ] Tema em alta no nicho: "POUCA GENTE SABE, mas o pai do Itachi tinha o Mangekyou Sharingan 👁️ #naruto" (Shinoob Animes). Fazer com ângulo e título próprios, sem copiar. | fonte: https://youtu.be/em9V48dBkBI (01/01/2027)
 - [ ] Tema em alta no nicho: "O que as técnicas da Ino permitem fazer?" (Eclipse Uchiha). Fazer com ângulo e título próprios, sem copiar. | fonte: https://youtu.be/axPNxX5NZbw (31/12/2026)
