@@ -424,6 +424,11 @@
    "txt": "Imagem da cena 33 recebida",
    "ok": true,
    "hora": "06:28"
+  },
+  {
+   "txt": "Imagem da cena 34 recebida",
+   "ok": true,
+   "hora": "06:30"
   }
  ],
  "storyboard": [
@@ -1202,17 +1207,19 @@
    "titulo_cena": "CENA 34 · PAVOR DE PERDER ELA",
    "efeitos": "Destaque: PAVOR DE PERDER ELA. Cordas emocionantes + [ZOOM] lento pra dentro",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: close do rosto de Sarada por cima do ombro de Boruto, olhos bem abertos de surpresa, boca entreaberta, enquanto ele a abraça; dele aparecem o cabelo loiro e o ombro com a capa preta. Sarada (cerca de 16 anos): cabelo preto curto, óculos de armação fina, bandana de Konoha como tiara, um só brinco, JAQUETA PRETA larga e fechada com forro vermelho, leque do clã Uchiha nas costas. Nada de roupa vermelha. CENÁRIO: Quintal gramado da casa dos Uzumaki, fim de tarde dourado. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_32121_1000639429.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_32121_1000639429.jpg",
    "falta": "Imagem da cena 34",
-   "faltaOk": false,
-   "status": "refazer: prompt novo",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena34.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena34_ref.jpg"
    ],
    "contexto": "📎 TEM REFERÊNCIA (2): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
-   "ok": null
+   "ok": true
   },
   {
    "n": 35,
