@@ -324,6 +324,11 @@
    "txt": "Imagem excluída da cena 32",
    "ok": true,
    "hora": "23:18"
+  },
+  {
+   "txt": "Imagem da cena 33 recebida",
+   "ok": true,
+   "hora": "23:20"
   }
  ],
  "storyboard": [
@@ -1064,15 +1069,18 @@
    "titulo_cena": "CENA 33 · ELE DESABOU",
    "efeitos": "Destaque: ELE DESABOU. A trilha sobe um pouco",
    "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: Boruto desaba de joelhos e se joga nos braços de Sarada, a capa preta voando com o movimento, o rosto escondido no ombro dela. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa. CENÁRIO: grama do quintal, sombra comprida dos dois no chão, fim de tarde dourado. COMPOSIÇÃO: plano aberto visto de cima, os dois no centro, a capa abrindo para o lado. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral. Use o quadro do mangá anexado só como referência de pose e momento: crie um desenho novo, colorido, com outro ângulo e fundo mais detalhado, sem balões, letras nem onomatopeias.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena33_19095_1000639254.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena33_19095_1000639254.jpg",
    "falta": "Imagem da cena 33",
-   "faltaOk": false,
-   "status": "falta sua imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref_cena33.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/ref2_cena33_4.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 34,
