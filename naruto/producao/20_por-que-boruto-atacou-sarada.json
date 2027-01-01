@@ -1507,12 +1507,13 @@
    "efeitos": "Destaque: KAWAKI!. [WHOOSH] da queda + [STINGER] · SEQUÊNCIA EM MOVIMENTO: as imagens emendam rápido, com zoom, câmera seguindo a ação e tremor no impacto, como um vídeo.",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: visto de cima, Kawaki cai do céu com um bastão preto nas mãos e a capa aberta; lá embaixo, pequenos no gramado, Boruto possuído e Sarada. PERSONAGENS: Kawaki do Two Blue Vortex: jovem alto, cabelo preto volumoso com as laterais raspadas e loiras, olhos cinza, número romano IX tatuado embaixo do olho esquerdo, sobretudo preto sem mangas, roupa branca; Boruto possuído por Momoshiki: mesmo cabelo loiro e mesma roupa do Boruto do Two Blue Vortex, UM chifre grande e achatado, com listras azuis, subindo do lado direito da testa, olho direito aberto, branco (Byakugan), linhas azuis grossas do Karma no lado direito do rosto e no braço direito, expressão fria. Sarada Uchiha, cerca de 16 anos, cabelo preto curto, óculos de armação fina, jaqueta preta larga FECHADA com forro vermelho, ferida, sem sangue. CENÁRIO: quintal gramado da casa dos Uzumaki, arbustos redondos e muro baixo com telhas ao fundo, céu escurecendo, grama e poeira voando. COMPOSIÇÃO: câmera do alto, atrás de Kawaki, que ocupa a parte de cima do quadro; os dois pequenos embaixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta. VISUAL POSSUÍDO PELO MOMOSHIKI: um único chifre grande e achatado, cor de pele com listras azuis, subindo do lado direito da testa; olho direito aberto e totalmente branco; linhas azuis grossas do olho direito até o pescoço e o peito; chamas azuis de chakra em volta. A imagem anexada é só referência de pose: não copie a página, o traço preto e branco nem a moldura; faça um desenho novo e colorido. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena46_chat.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena46_chat.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena46_2_chat.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena46_chat.jpg",
    "falta": "Imagem da cena 46",
-   "faltaOk": false,
-   "status": "falta a imagem 2",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "sequencia": [
     {
      "pt": "Kawaki cai do céu, visto de cima",
