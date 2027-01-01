@@ -488,6 +488,11 @@
    "txt": "Imagem da cena 50 recebida",
    "ok": true,
    "hora": "08:05"
+  },
+  {
+   "txt": "Imagem da cena 5 recebida",
+   "ok": true,
+   "hora": "09:03"
   }
  ],
  "storyboard": [
@@ -584,12 +589,14 @@
    "titulo_cena": "CENA 5 · QUEM MORA NELE?",
    "efeitos": "Destaque: QUEM MORA NELE?. [WHOOSH] transição do canal + [TRILHA] de mistério",
    "prompt": "Anexe o quadro do mangá como referência do rosto e do cabelo do Momoshiki. Crie uma ilustração vertical 9:16, uma cena só, estilo anime de Boruto Two Blue Vortex, colorida, luz de cinema, sem bordas e sem faixas borradas. CENA: dentro da mente de Boruto. Embaixo, Boruto de meio perfil, olhando para trás por cima do ombro, desconfiado. Atrás e acima dele, gigante, o espírito do Momoshiki Otsutsuki olhando de cima com leve sorriso de deboche. MOMOSHIKI (igual à referência): homem adulto, rosto masculino e anguloso, pele muito clara, cabelo longo, liso e claro com mechas caindo dos lados do rosto, duas marquinhas redondas no lugar das sobrancelhas, dois chifres ACHATADOS curvados como de touro (não finos e em pé), o chifre direito dele quebrado e mais curto, olhos brancos Byakugan, roupa branca de gola alta. NÃO é a Kaguya: sem rosto feminino e sem olho vermelho na testa. BORUTO: cerca de 16 anos, cabelo loiro, olho DIREITO fechado com cicatriz, olho esquerdo azul, bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca. CENÁRIO: vazio azul-escuro com nuvens. Rostos longe das bordas. Sem texto, sem letras, sem marca d'água.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena05_98251_1000639497.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena05_98251_1000639497.jpg",
    "falta": "Imagem da cena 5",
-   "faltaOk": false,
-   "status": "gerar de novo",
-   "ok": false,
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true,
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q4.jpg"
    ]
