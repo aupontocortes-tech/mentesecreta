@@ -364,6 +364,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "05:41"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "05:42"
   }
  ],
  "storyboard": [
@@ -791,16 +796,18 @@
    "titulo_cena": "CENA 19 · O PODER",
    "efeitos": "Destaque: O PODER. Energia crescendo",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: o Karma acende. Boruto estende o braço direito para a frente, e marcas azuis brilhantes sobem da mão pelo braço, pescoço e lado direito do rosto, com faíscas azuis. Sem chifre. Boruto (Two Blue Vortex, cerca de 16 anos): loiro, bandana de Konoha riscada, olho DIREITO fechado com cicatriz em cruz, olho esquerdo azul, capa preta com forro rosa, camisa branca, calça preta, cintos amarelos. CENÁRIO: fundo escuro com energia azul. COMPOSIÇÃO: braço em primeiro plano, rosto atrás. Use a imagem anexada só para o desenho das marcas; NÃO use o fundo azul liso. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena19_56399_1000639410.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena19_56399_1000639410.jpg",
    "falta": "Imagem da cena 19",
-   "faltaOk": false,
-   "status": "refazer: prompt novo",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena19_ref.jpg"
    ],
    "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
-   "ok": null
+   "ok": true
   },
   {
    "n": 20,
