@@ -5,7 +5,7 @@ from PIL import Image
 ID,AUD,OUT=sys.argv[1:4]
 d=json.load(open(f'naruto/producao/{ID}.json'));sb=d['storyboard']
 W,H,FPS,SR=1080,1920,30,44100
-TOPO,ALT=250,1600          # área da imagem (~83%)
+TOPO,ALT=192,1536          # PADRÃO dos Shorts: imagem = 80% da altura
 T='/tmp/rs';os.makedirs(T,exist_ok=True)
 rnd=random.Random(20)
 # ---------- voz e tempo das palavras ----------
@@ -68,15 +68,15 @@ def poli(canvas,tile,pts,dx,dy):
     canvas[:]=(canvas*(1-a)+full*a).astype(np.uint8)
     cv2.polylines(canvas,[q],True,(255,255,255),10,cv2.LINE_AA)
     cv2.polylines(canvas,[q],True,(10,10,14),3,cv2.LINE_AA)
-CIMA=[(0,0),(W,0),(W,860),(0,720)];BAIXO=[(0,740),(W,880),(W,ALT),(0,ALT)]
+CIMA=[(0,0),(W,0),(W,830),(0,690)];BAIXO=[(0,710),(W,850),(W,ALT),(0,ALT)]
 def pagina(a,b,tl,tb,u):
     """a entra da esquerda em cima; no instante tb b entra da direita embaixo e encaixa"""
     (na,pa),(nb,pb)=a,b
     can=(janela(pa,W,ALT,1.3,.5,.3)*0.22).astype(np.uint8)
-    ta=janela(pa,W,860,1.02+.07*u,.5,FOCO.get(('p',na),.18))
+    ta=janela(pa,W,830,1.02+.07*u,.5,FOCO.get(('p',na),.18))
     poli(can,ta,CIMA,int(-W*(1-ease(tl/0.28))),0)
     if tl>=tb:
-        t2=janela(pb,W,ALT-740,1.09-.07*u,.5,FOCO.get(('p',nb),.18))
+        t2=janela(pb,W,ALT-710,1.09-.07*u,.5,FOCO.get(('p',nb),.18))
         poli(can,t2,BAIXO,int(W*(1-ease((tl-tb)/0.28))),0)
     return can
 FOCO.update({('p',12):.35,('p',13):.5,('p',17):.05,('p',18):.2,('p',21):.15,('p',22):.9,('p',35):.4,('p',47):.15,('p',48):.55,('p',5):.3,('p',6):.25})
@@ -125,6 +125,19 @@ def area(i,tg):
         if u<.55: return cheia(n,p,u/.55,dur,i%2==0)
         v=(u-.55)/.45;return janela(p,W,ALT,1.28+.06*v,.5,FOCO.get(n,.16))
     return cheia(n,p,u,dur,i%2==0)
+from PIL import ImageDraw,ImageFont
+FT=ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf',112)
+TIT={}
+def titulo(can,tg):   # PADRÃO: 2 linhas no topo, 1ª branca e 2ª ciano, contorno preto
+    fim=tg>=t[S[49]]
+    if fim not in TIT:
+        im=Image.new('RGBA',(W,300),(0,0,0,0));dd=ImageDraw.Draw(im)
+        for tx,y,c in zip(('E VOCÊ?','ABRAÇARIA?') if fim else ('POR QUE BORUTO','ATACOU SARADA?'),(68,186),((255,255,255),(0,230,255))):
+            dd.text((540,y),tx,font=FT,fill=c,anchor='mm',stroke_width=9,stroke_fill=(0,0,0))
+        TIT[fim]=np.array(im)
+    o=TIT[fim];a=o[...,3:].astype(np.float32)/255;can=can.copy()
+    can[:300]=(can[:300]*(1-a)+o[...,:3]*a).astype(np.uint8)
+    return can
 def quadro(f):
     tg=f/FPS;i=max(k for k in range(len(sb)) if t[k]<=tg);n=sb[i]['n'];tl=tg-t[i]
     a=area(i,tg)
@@ -136,7 +149,6 @@ def quadro(f):
         dx=int(W*(1-ease(tl/.22)));prev=area(i-1,t[i]-.01)
         c=prev.copy();c[:,dx:]=a[:,:W-dx];cv2.line(c,(dx,0),(dx,ALT),(255,255,255),8);a=c
     can=fundo(IM[n][0]);can[TOPO:TOPO+ALT]=a
-    cv2.line(can,(0,TOPO-3),(W,TOPO-3),(245,150,30),6);cv2.line(can,(0,TOPO+ALT+2),(W,TOPO+ALT+2),(245,150,30),6)
     for t0,du,amp in TREME:
         if t0<=tg<t0+du:
             k=amp*(1-(tg-t0)/du);M=np.float32([[1.04,0,rnd.uniform(-k,k)-W*.02],[0,1.04,rnd.uniform(-k,k)-H*.02]])
@@ -150,13 +162,13 @@ def quadro(f):
     if n==39:                    # corta pro preto antes de encostar
         v=(tg-(t[i+1]-.45))/.3
         if v>0: can=(can*max(0,1-v)).astype(np.uint8)
-    return can
+    return titulo(can,tg)
 # ---------- legendas ----------
 def ts(x): return f"0:{int(x//60):02d}:{x%60:05.2f}"
 Y='{\\c&H00E6FF&}';B='{\\c&HFFFFFF&}'
 grupos=[];g=[]
 for k,w in enumerate(legs):
-    if g and (len(g)==3 or len(' '.join(legs[j] for j in g+[k]))>17): grupos.append(g);g=[]
+    if g and (len(g)==3 or len(' '.join(legs[j] for j in g+[k]))>15): grupos.append(g);g=[]
     g.append(k)
     if w[-1] in '.,?!:': grupos.append(g);g=[]
 if g: grupos.append(g)
@@ -168,11 +180,6 @@ for gi,g in enumerate(grupos):
         txt=' '.join((Y+legs[j].upper().rstrip('.,:')+B) if j==k else legs[j].upper().rstrip('.,:') for j in g)
         mv=720 if t[S[32]]<=a<t[S[33]] else 0   # cena 32: rosto embaixo, legenda sobe
         ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},C,,0,0,{mv},,{txt}")
-fim_t=t[S[49]]
-ev.append(f"Dialogue: 0,{ts(0)},{ts(fim_t)},T,,0,0,0,,POR QUE BORUTO\\N{Y}ATACOU SARADA?")
-ev.append(f"Dialogue: 0,{ts(fim_t)},{ts(TOTAL)},T,,0,0,0,,E VOCÊ?\\N{Y}ABRAÇARIA?")
-for n,tx in ((3,'UMA KUNAI?'),(15,'SARADA LEMBRA'),(24,'ELE FOI!'),(37,'ELE ACORDOU'),(44,'LÂMINA'),(46,'KAWAKI!')):
-    a=t[S[n]];ev.append(f"Dialogue: 2,{ts(a)},{ts(min(a+1.4,t[S[n]+1]))},I,,0,0,0,,{{\\fad(40,120)\\fscx55\\fscy55\\t(0,140,\\fscx100\\fscy100)}}{tx}")
 head="""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -180,9 +187,7 @@ PlayResY: 1920
 WrapStyle: 2
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
-Style: C,Anton,205,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,10,3,2,30,30,370,1
-Style: T,Anton,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,8,3,8,30,30,14,1
-Style: I,Anton,170,&H00FFE600,&H00FFFFFF,&H00000000,&H64000000,0,-1,0,0,100,100,2,0,1,10,4,2,30,30,720,1
+Style: C,Anton,215,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,10,2,2,30,30,400,1
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """

@@ -583,15 +583,16 @@
    "midia": "Dentro da mente de Boruto: ele parado e, atrás, a sombra enorme de Momoshiki",
    "titulo_cena": "CENA 5 · QUEM MORA NELE?",
    "efeitos": "Destaque: QUEM MORA NELE?. [WHOOSH] transição do canal + [TRILHA] de mistério",
-   "prompt": "Ilustração vertical 9:16 em estilo de quadro de mangá colorido do universo Boruto: contorno de nanquim forte, hachuras nas sombras, linhas de movimento quando houver ação, cores vivas, luz de cinema. Desenho original, um quadro só, com sobra em cima e embaixo, sem balões, sem letras e sem onomatopeias. CENA: dentro da mente de Boruto: ele parado e, atrás, a sombra enorme de Momoshiki. PERSONAGENS: Boruto Uzumaki do Two Blue Vortex: cerca de 16 anos, cabelo loiro curto e rebelde, olho esquerdo azul, olho DIREITO fechado com uma cicatriz em forma de cruz, bandana de Konoha riscada, camisa branca, casaco preto e capa preta com forro rosa; Momoshiki Otsutsuki: pele muito branca, cabelo branco longo, chifres claros, olhos brancos (Byakugan), roupa branca larga (só silhueta e olhos brancos). CENÁRIO: vazio azul-escuro com nuvens. COMPOSIÇÃO: plano aberto, Boruto pequeno embaixo, silhueta gigante em cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens. VISUAL DO BORUTO: bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca de gola aberta, jaqueta preta, dois cintos amarelos, katana na cintura, colar com pingente de espiral.",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena05_51978_1000638744.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena05_51978_1000638744.jpg",
+   "prompt": "Anexe o quadro do mangá como referência do rosto e do cabelo do Momoshiki. Crie uma ilustração vertical 9:16, uma cena só, estilo anime de Boruto Two Blue Vortex, colorida, luz de cinema, sem bordas e sem faixas borradas. CENA: dentro da mente de Boruto. Embaixo, Boruto de meio perfil, olhando para trás por cima do ombro, desconfiado. Atrás e acima dele, gigante, o espírito do Momoshiki Otsutsuki olhando de cima com leve sorriso de deboche. MOMOSHIKI (igual à referência): homem adulto, rosto masculino e anguloso, pele muito clara, cabelo longo, liso e claro com mechas caindo dos lados do rosto, duas marquinhas redondas no lugar das sobrancelhas, dois chifres ACHATADOS curvados como de touro (não finos e em pé), o chifre direito dele quebrado e mais curto, olhos brancos Byakugan, roupa branca de gola alta. NÃO é a Kaguya: sem rosto feminino e sem olho vermelho na testa. BORUTO: cerca de 16 anos, cabelo loiro, olho DIREITO fechado com cicatriz, olho esquerdo azul, bandana de Konoha riscada, capa preta de gola alta com forro rosa, camisa branca. CENÁRIO: vazio azul-escuro com nuvens. Rostos longe das bordas. Sem texto, sem letras, sem marca d'água.",
+   "imgs": [],
+   "img": "",
    "falta": "Imagem da cena 5",
-   "faltaOk": true,
-   "status": "imagem sua recebida",
-   "ok": true
+   "faltaOk": false,
+   "status": "gerar de novo",
+   "ok": false,
+   "quadros": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/04_como-o-boruto-perdeu-o-olho/cap78_p42_q4.jpg"
+   ]
   },
   {
    "n": 6,
