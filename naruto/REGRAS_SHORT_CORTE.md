@@ -23,3 +23,6 @@ Só fazer Short quando ele pedir.
 
 ## REGRA (Thiago, 01/01/2027) — vale para todo vídeo, longo ou Short
 Se ainda há imagem para trocar, NÃO renderizar: esperar as imagens e juntar todos os ajustes num render só. Na dúvida, perguntar antes.
+
+## TÍTULOS (Thiago, 01/01/2027)
+Sempre revisar o título antes de fechar: o mais chamativo possível, sem afirmar o que o vídeo não mostra (dúvida vai com interrogação).
