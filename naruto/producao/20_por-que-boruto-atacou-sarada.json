@@ -359,6 +359,11 @@
    "txt": "Faltam 11 cenas com imagem (40 a 50); aguardando seus uploads antes de gerar voz e prévia",
    "ok": false,
    "hora": "05:05"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "05:41"
   }
  ],
  "storyboard": [
@@ -725,16 +730,18 @@
    "titulo_cena": "CENA 16 · ELE VOLTOU",
    "efeitos": "Destaque: ELE VOLTOU. Passos + katana saindo da bainha",
    "prompt": "Ilustração vertical 9:16 no estilo anime colorido do universo Boruto: contorno forte, sombras marcadas, luz de cinema. Uma única cena ocupando a tela inteira. CENA: Boruto volta para a vila, caminhando de frente, capa ao vento, katana na cintura, olhar sério. Boruto (Two Blue Vortex, cerca de 16 anos): loiro, bandana de Konoha riscada, olho DIREITO fechado com cicatriz em cruz, olho esquerdo azul, capa preta com forro rosa, camisa branca, calça preta, cintos amarelos. CENÁRIO: estrada de terra ao amanhecer, Konoha e o monumento dos Hokages ao fundo. COMPOSIÇÃO: corpo inteiro, câmera baixa. Use a imagem anexada só para a roupa e o jeito de andar; NÃO use o fundo branco. PROIBIDO: dividir em quadrinhos, bordas, moldura, fundo branco, faixas borradas, balões, letras, sangue, personagens a mais, dedos a mais.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena16_64123_1000639409.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena16_64123_1000639409.jpg",
    "falta": "Imagem da cena 16",
-   "faltaOk": false,
-   "status": "refazer: prompt novo",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "quadros": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/20_por-que-boruto-atacou-sarada/cena16_ref.jpg"
    ],
    "contexto": "📎 TEM REFERÊNCIA (1): salve, anexe no GPT junto com o prompt. Ela não vai para o vídeo; envie só a imagem que o GPT criar.",
-   "ok": null
+   "ok": true
   },
   {
    "n": 17,
