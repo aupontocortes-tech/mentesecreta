@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 1, 3, 6, 12, 14, 16, 17, 18, 19, 22, 25, 31 e a capa",
+ "aguardando": "Faltam as cenas 1, 3, 6, 12, 14, 16, 17, 19, 22, 25, 31, as sequências das cenas 4, 8, 18 e 29, e a capa",
  "pendencias": [],
  "log": [
   {
@@ -89,19 +89,43 @@
    "cena": 4,
    "tempo": "5,6 a 8,2",
    "trecho": "pode ter sido o maior traidor da vila.",
-   "tipo": "anime",
+   "tipo": "imagem",
    "midia": "Itachi vira o rosto e os olhos Sharingan acendem",
    "titulo_cena": "CENA 4 · O TRAIDOR",
-   "efeitos": "Destaque: O TRAIDOR. O [RISER] corta + [STINGER] grave. [ZOOM] no olho",
+   "efeitos": "Destaque: O TRAIDOR. O [RISER] corta + [STINGER] grave. [ZOOM] no olho · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi vira o rosto e os olhos Sharingan acendem. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: a mesma floresta escura, a vila ao fundo. COMPOSIÇÃO: close, olhos no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sorriso.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg",
-   "falta": "Imagem da cena 4",
-   "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Itachi Sharingan close up episode 82"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+   "falta": "Gerar: imagem 2, 3",
+   "faltaOk": false,
+   "status": "sequência em movimento",
+   "busca": "Itachi Sharingan close up episode 82",
+   "sequencia": [
+    {
+     "pt": "Itachi parado, olhos normais (já está pronta, não precisa gerar)",
+     "prompt": "Imagem base pronta. Salve esta imagem e anexe no GPT para fazer as próximas.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+     ]
+    },
+    {
+     "pt": "Itachi de olhos fechados",
+     "prompt": "Anexe a imagem 1. Crie a MESMA imagem: mesmo desenho, mesmo traço, mesmos personagens e roupas, mesmo cenário, mesmo enquadramento, mesmas cores e o MESMO formato e tamanho. Não mude a câmera. Sem texto, letras, números ou sangue. Mude SOMENTE isto: os dois olhos do Itachi ficam FECHADOS e a cabeça abaixa só um pouco.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+     ]
+    },
+    {
+     "pt": "Abre os olhos com o Sharingan aceso",
+     "prompt": "Anexe a imagem 1. Crie a MESMA imagem: mesmo desenho, mesmo traço, mesmos personagens e roupas, mesmo cenário, mesmo enquadramento, mesmas cores e o MESMO formato e tamanho. Não mude a câmera. Sem texto, letras, números ou sangue. Mude SOMENTE isto: o Itachi abre os olhos com o Sharingan vermelho aceso e brilhando, encarando quem vê; um leve brilho vermelho nos olhos.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+     ]
+    }
+   ],
+   "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo."
   },
   {
    "n": 5,
@@ -166,19 +190,39 @@
    "cena": 8,
    "tempo": "15,9 a 18,3",
    "trecho": "Duvida? Anos depois, Pain destruiu a vila",
-   "tipo": "anime",
+   "tipo": "imagem",
    "midia": "Pain flutua sobre Konoha com os braços abertos e a onda de choque desce",
    "titulo_cena": "CENA 8 · PAIN DESTRUIU",
-   "efeitos": "Destaque: PAIN DESTRUIU. Meio segundo de grave, depois [STINGER] forte e tremor",
+   "efeitos": "Destaque: PAIN DESTRUIU. Meio segundo de grave, depois [STINGER] forte e tremor · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Pain flutua sobre Konoha com os braços abertos e a onda de choque desce. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki com nuvens vermelhas. CENÁRIO: céu claro acima de Konoha. COMPOSIÇÃO: plano aberto, Pain pequeno no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, outros membros da Akatsuki.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
-   "falta": "Imagem da cena 8",
-   "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Pain Shinra Tensei over Konoha episode 162"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg",
+   "falta": "Gerar: imagem 2",
+   "faltaOk": false,
+   "status": "sequência em movimento",
+   "busca": "Pain Shinra Tensei over Konoha episode 162",
+   "sequencia": [
+    {
+     "pt": "Pain sobre a vila, braços abertos (já está pronta, não precisa gerar)",
+     "prompt": "Imagem base pronta. Salve esta imagem e anexe no GPT para fazer as próximas.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg"
+     ]
+    },
+    {
+     "pt": "A onda começa a sair dele",
+     "prompt": "Anexe a imagem 1. Crie a MESMA imagem: mesmo desenho, mesmo traço, mesmos personagens e roupas, mesmo cenário, mesmo enquadramento, mesmas cores e o MESMO formato e tamanho. Não mude a câmera. Sem texto, letras, números ou sangue. Mude SOMENTE isto: uma onda de choque redonda e transparente, com anéis de energia e poeira, começa a sair do corpo do Pain e a descer sobre os telhados; o manto balança para cima.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg"
+     ]
+    }
+   ],
+   "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo. No fim eu emendo uma imagem que já temos.",
+   "fimSeq": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena02_60776_1000635278.jpg"
+   ]
   },
   {
    "n": 9,
@@ -347,17 +391,32 @@
    "cena": 18,
    "tempo": "39,5 a 41,5",
    "trecho": "Só pede: \"Cuida de Sasuke.\"",
-   "tipo": "anime",
+   "tipo": "imagem",
    "midia": "Close de Itachi jovem chorando, mordendo o choro, com a espada tremendo",
    "titulo_cena": "CENA 18 · CUIDA DE SASUKE",
-   "efeitos": "Destaque: CUIDA DE SASUKE. Piano triste, uma nota de cada vez. Sem som de golpe",
+   "efeitos": "Destaque: CUIDA DE SASUKE. Piano triste, uma nota de cada vez. Sem som de golpe · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: close de Itachi jovem chorando, mordendo o choro, com a espada tremendo. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta. CENÁRIO: sala da casa dos Uchiha no escuro, piso de tatame, luz da lua entrando pela porta. COMPOSIÇÃO: close, lágrima no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, golpe, Sasuke na sala.",
    "imgs": [],
    "img": "",
-   "falta": "Imagem da cena 18 · ⚠️ NÃO CONFERIDA no anime (ANIME 339 ou 455 Shippuden). Mande o print do episódio, se tiver. Cena delicada: confira o print ANTES de gerar.",
+   "falta": "⚠️ Mande o print do episódio antes de gerar. Gerar: imagem 1, 2, 3",
    "faltaOk": false,
-   "status": "",
-   "busca": "Itachi crying massacre night Shippuden"
+   "status": "sequência em movimento",
+   "busca": "Itachi crying massacre night Shippuden",
+   "sequencia": [
+    {
+     "pt": "Itachi jovem segurando o choro",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: close de Itachi jovem chorando, mordendo o choro, com a espada tremendo. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta. CENÁRIO: sala da casa dos Uchiha no escuro, piso de tatame, luz da lua entrando pela porta. COMPOSIÇÃO: close, lágrima no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, golpe, Sasuke na sala. Olhos abertos, cheios de água, nenhuma lágrima caindo ainda."
+    },
+    {
+     "pt": "A lágrima começa a cair",
+     "prompt": "Anexe a imagem 1. Crie a MESMA imagem: mesmo desenho, mesmo traço, mesmos personagens e roupas, mesmo cenário, mesmo enquadramento, mesmas cores e o MESMO formato e tamanho. Não mude a câmera. Sem texto, letras, números ou sangue. Mude SOMENTE isto: os olhos enchem e UMA lágrima começa a descer pela bochecha; a boca aperta."
+    },
+    {
+     "pt": "Fecha os olhos chorando",
+     "prompt": "Anexe a imagem 1. Crie a MESMA imagem: mesmo desenho, mesmo traço, mesmos personagens e roupas, mesmo cenário, mesmo enquadramento, mesmas cores e o MESMO formato e tamanho. Não mude a câmera. Sem texto, letras, números ou sangue. Mude SOMENTE isto: o Itachi fecha os olhos com força, a lágrima chega no queixo e o queixo treme."
+    }
+   ],
+   "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo."
   },
   {
    "n": 19,
@@ -459,12 +518,12 @@
    "efeitos": "Destaque: POR ÚLTIMO!. A música para um instante, fica o grave + [STINGER]",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi adulto, calmo, de olhos semicerrados, sem olhar pra Kisame. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: close, terço direito, olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, expressão de raiva.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg",
    "falta": "Imagem da cena 24",
    "faltaOk": true,
-   "status": "do nosso banco (já usada no Short da Akatsuki)",
+   "status": "do nosso banco",
    "busca": "Itachi Akatsuki calm eyes episode 121"
   },
   {
@@ -545,19 +604,39 @@
    "cena": 29,
    "tempo": "64,5 a 66,9",
    "trecho": "Só que Naruto já tinha o Modo Sábio!",
-   "tipo": "anime",
+   "tipo": "imagem",
    "midia": "Naruto em Modo Sábio, de pé sobre um sapo gigante, capa ao vento",
    "titulo_cena": "CENA 29 · MODO SÁBIO!",
-   "efeitos": "Destaque: MODO SÁBIO!. [RISER] curto + [STINGER] máximo. [ZOOM] pra dentro",
+   "efeitos": "Destaque: MODO SÁBIO!. [RISER] curto + [STINGER] máximo. [ZOOM] pra dentro · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Naruto em Modo Sábio, de pé sobre um sapo gigante, capa ao vento. PERSONAGENS: Naruto Uzumaki com 16 anos em Modo Sábio: cabelo loiro espetado, três marcas de bigode em cada bochecha, olhos amarelos com pupila horizontal, contorno laranja em volta dos olhos, bandana de faixa preta, jaqueta laranja e preta, capa vermelha comprida com chamas pretas na barra. CENÁRIO: cratera gigante no lugar de Konoha, poeira no ar, céu azul. COMPOSIÇÃO: câmera baixa, Naruto no centro, ocupa 70% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, raposa, manto de chakra laranja.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg",
-   "falta": "Imagem da cena 29",
-   "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Naruto Sage Mode arrives on toad episode 163"
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg",
+   "falta": "Gerar: imagem 2",
+   "faltaOk": false,
+   "status": "sequência em movimento",
+   "busca": "Naruto Sage Mode arrives on toad episode 163",
+   "sequencia": [
+    {
+     "pt": "Naruto Sábio em cima do sapo (já está pronta, não precisa gerar)",
+     "prompt": "Imagem base pronta. Salve esta imagem e anexe no GPT para fazer as próximas.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg"
+     ]
+    },
+    {
+     "pt": "O vento bate e a poeira sobe",
+     "prompt": "Anexe a imagem 1. Crie a MESMA imagem: mesmo desenho, mesmo traço, mesmos personagens e roupas, mesmo cenário, mesmo enquadramento, mesmas cores e o MESMO formato e tamanho. Não mude a câmera. Sem texto, letras, números ou sangue. Mude SOMENTE isto: o vento fica forte: o casaco vermelho e as pontas da bandana voam para o lado, e uma nuvem de poeira sobe em volta do sapo.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg"
+     ]
+    }
+   ],
+   "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo. No fim eu emendo uma imagem que já temos.",
+   "fimSeq": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg"
+   ]
   },
   {
    "n": 30,

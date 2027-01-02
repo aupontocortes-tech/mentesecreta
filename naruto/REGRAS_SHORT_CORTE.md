@@ -26,3 +26,6 @@ Se ainda há imagem para trocar, NÃO renderizar: esperar as imagens e juntar to
 
 ## TÍTULOS (Thiago, 01/01/2027)
 Sempre revisar o título antes de fechar: o mais chamativo possível, sem afirmar o que o vídeo não mostra (dúvida vai com interrogação).
+
+## MOVIMENTO NO MOMENTO IMPORTANTE (regra do Thiago, 02/01/2027)
+Nos momentos mais importantes de cada vídeo (não só em olho), montar sequência de imagens quase iguais que viram movimento. Escolher as melhores cenas e deixar no app: a imagem 1 (base) pronta quando der e o prompt de cada imagem seguinte (campo "sequencia" do storyboard).
