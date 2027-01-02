@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as suas imagens (cenas 1 a 33 e a capa)",
+ "aguardando": "Faltam as cenas 1, 2, 3, 6, 7, 12, 14, 16, 17, 18, 19, 22, 25, 28, 30, 31, 32 e a capa",
  "pendencias": [],
  "log": [
   {
@@ -92,11 +92,13 @@
    "titulo_cena": "CENA 4 · O TRAIDOR",
    "efeitos": "Destaque: O TRAIDOR. O [RISER] corta + [STINGER] grave. [ZOOM] no olho",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi vira o rosto e os olhos Sharingan acendem. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: a mesma floresta escura, a vila ao fundo. COMPOSIÇÃO: close, olhos no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sorriso.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 4 · ⚠️ NÃO CONFERIDA no anime (ANIME 82 a 85 clássico (close de Itachi), ou GERAR). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_049.jpg",
+   "falta": "Imagem da cena 4",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Itachi Sharingan close up episode 82"
   },
   {
@@ -109,11 +111,13 @@
    "titulo_cena": "CENA 5 · KONOHA SEM HOKAGE",
    "efeitos": "Destaque: KONOHA SEM HOKAGE. Chuva. Uma nota triste de piano",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto clássico, colorida, traço limpo, luz de cinema. CENA: retrato do Terceiro Hokage cercado de flores brancas, ninjas de preto na chuva. PERSONAGENS: Hiruzen Sarutobi, o Terceiro Hokage: homem idoso de cavanhaque branco, chapéu e roupa de Hokage, só no retrato do funeral; ninjas de Konoha de roupa preta, de costas. CENÁRIO: terraço de Konoha, céu cinza, chuva. COMPOSIÇÃO: plano médio, retrato no centro; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, corpo, caixão aberto.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 5 · ⚠️ NÃO CONFERIDA no anime (ANIME 80 clássico (funeral)). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
+   "falta": "Imagem da cena 5",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Third Hokage funeral rain Naruto episode 80"
   },
   {
@@ -158,11 +162,13 @@
    "titulo_cena": "CENA 8 · PAIN DESTRUIU",
    "efeitos": "Destaque: PAIN DESTRUIU. Meio segundo de grave, depois [STINGER] forte e tremor",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Pain flutua sobre Konoha com os braços abertos e a onda de choque desce. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki com nuvens vermelhas. CENÁRIO: céu claro acima de Konoha. COMPOSIÇÃO: plano aberto, Pain pequeno no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, outros membros da Akatsuki.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 8 · ⚠️ NÃO CONFERIDA no anime (ANIME 162 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_130.jpg",
+   "falta": "Imagem da cena 8",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Pain Shinra Tensei over Konoha episode 162"
   },
   {
@@ -175,11 +181,13 @@
    "titulo_cena": "CENA 9 · SEM O GRUPO TODO",
    "efeitos": "Destaque: SEM O GRUPO TODO. [ZOOM] lento pra fora. Só vento e grave",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a cratera enorme no lugar da vila. PERSONAGENS: nenhum personagem em destaque. CENÁRIO: cratera gigante no lugar de Konoha, poeira no ar, céu azul. COMPOSIÇÃO: plano muito aberto, de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, pessoas caídas.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 9 · ⚠️ NÃO CONFERIDA no anime (ANIME 162 ou 163 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w076.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w076.jpg",
+   "falta": "Imagem da cena 9",
+   "faltaOk": true,
+   "status": "do nosso banco (já usada no Short da Akatsuki)",
    "busca": "Konoha crater after Pain Shippuden"
   },
   {
@@ -192,11 +200,13 @@
    "titulo_cena": "CENA 10 · POR QUE ESPEROU?",
    "efeitos": "Destaque: POR QUE ESPEROU?. Tique-taque baixo",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: os mantos da Akatsuki parados no escuro, sem avançar. PERSONAGENS: membros da Akatsuki: só silhuetas de mantos pretos com nuvens vermelhas, rostos na sombra. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: plano médio, de baixo pra cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, rostos detalhados.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 10 · ⚠️ NÃO CONFERIDA no anime (ANIME 121 Shippuden (reunião), ou GERAR). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg",
+   "falta": "Imagem da cena 10",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Akatsuki meeting statue Shippuden episode 121"
   },
   {
@@ -209,11 +219,13 @@
    "titulo_cena": "CENA 11 · A NOITE DO CLÃ",
    "efeitos": "Destaque: A NOITE DO CLÃ. [WHOOSH] com a transição do canal. A trilha vira mistério",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi jovem em pé no alto de um poste, com a lua cheia atrás. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta. CENÁRIO: bairro dos Uchiha à noite, lua cheia enorme, ruas vazias, luz azul. COMPOSIÇÃO: plano aberto, Itachi no terço de cima, contra a lua; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, corpos, sangue, manto da Akatsuki.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 11 · ⚠️ NÃO CONFERIDA no anime (ANIME 455 Shippuden (conferir; há flashback no 84 clássico)). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena22_5651_1000635382.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena22_5651_1000635382.jpg",
+   "falta": "Imagem da cena 11",
+   "faltaOk": true,
+   "status": "do nosso banco (já usada no Short da Akatsuki)",
    "busca": "Itachi Anbu full moon Uchiha massacre episode 455"
   },
   {
@@ -242,11 +254,13 @@
    "titulo_cena": "CENA 13 · FUGAKU, O PAI",
    "efeitos": "Destaque: FUGAKU, O PAI. O [RISER] corta + batida grave",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a luz revela o rosto sério de Fugaku. PERSONAGENS: Fugaku Uchiha, pai de Itachi: homem de uns 40 anos, rosto sério, cabelo castanho-escuro até perto dos ombros, sem barba, roupa escura simples de casa. CENÁRIO: interior da casa dos Uchiha, luz quente fraca. COMPOSIÇÃO: close, rosto no terço direito, olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Sharingan aceso, Itachi.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 13 · ⚠️ NÃO CONFERIDA no anime (ANIME 455 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_148.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_148.jpg",
+   "falta": "Imagem da cena 13",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Fugaku Uchiha face Shippuden episode 455"
   },
   {
@@ -276,11 +290,13 @@
    "titulo_cena": "CENA 15 · A NOVE-CAUDAS!",
    "efeitos": "Destaque: A NOVE-CAUDAS!. Rugido grave + [STINGER]",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a raposa gigante e, em primeiro plano, a silhueta de Fugaku pequena diante dela. PERSONAGENS: a Nove-Caudas: raposa gigante laranja, com nove caudas e olhos vermelhos ferozes; Fugaku Uchiha, pai de Itachi: homem de uns 40 anos, rosto sério, cabelo castanho-escuro até perto dos ombros, sem barba, roupa escura simples de casa (pequeno, de costas). CENÁRIO: céu noturno roxo e laranja. COMPOSIÇÃO: plano aberto, raposa ocupa dois terços da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Naruto, destruição da vila.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 15 · ⚠️ NÃO CONFERIDA no anime (ANIME 455 Shippuden, se houver; senão GERAR (simbólica)). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
+   "falta": "Imagem da cena 15",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Fugaku Nine Tails Shippuden episode 455"
   },
   {
@@ -360,11 +376,13 @@
    "titulo_cena": "CENA 20 · O ACORDO",
    "efeitos": "Destaque: O ACORDO. [WHOOSH] com a transição do canal. Trilha de mistério",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi jovem frente a frente com a silhueta mascarada. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta; Obito, o mascarado: só a silhueta de um homem de capa escura com capuz, rosto coberto por uma máscara com UM só buraco, no olho direito, por onde brilha um Sharingan. CENÁRIO: bairro dos Uchiha à noite, lua cheia enorme, ruas vazias, luz azul. COMPOSIÇÃO: plano médio, Obito à esquerda, Itachi à direita, lua no meio; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, aperto de mão, o rosto de Obito, a máscara branca da guerra.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 20 · ⚠️ NÃO CONFERIDA no anime (ANIME 140 ou 141 Shippuden (relato), ou 455). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg",
+   "falta": "Imagem da cena 20",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Itachi and Tobi deal before massacre Shippuden"
   },
   {
@@ -377,11 +395,13 @@
    "titulo_cena": "CENA 21 · CONTRA O CLÃ",
    "efeitos": "Destaque: CONTRA O CLÃ. Batida seca e grave",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: close do olho de Obito brilhando no buraco da máscara. PERSONAGENS: Obito, o mascarado: só a silhueta de um homem de capa escura com capuz, rosto coberto por uma máscara com UM só buraco, no olho direito, por onde brilha um Sharingan. CENÁRIO: escuro, luz azul da lua. COMPOSIÇÃO: close extremo no buraco da máscara; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, dois buracos na máscara, corpos.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 21 · ⚠️ NÃO CONFERIDA no anime (ANIME 140 ou 141 Shippuden, ou GERAR). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena21_mascara.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena21_mascara.jpg",
+   "falta": "Imagem da cena 21",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Tobi one eye mask Sharingan Shippuden flashback"
   },
   {
@@ -410,11 +430,13 @@
    "titulo_cena": "CENA 23 · KISAME QUER IR JÁ",
    "efeitos": "Destaque: KISAME QUER IR JÁ. A trilha aperta. Metal da espada",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Kisame sorri, com a mão no cabo da espada. PERSONAGENS: Kisame Hoshigaki: homem enorme de pele azul-acinzentada, rosto de tubarão com guelras, dentes pontudos, cabelo azul-escuro espetado pra cima, manto da Akatsuki, espada Samehada enfaixada nas costas. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: close médio, terço esquerdo, olhando pra direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Naruto presente.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 23 · ⚠️ NÃO CONFERIDA no anime (ANIME 121 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_098.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_098.jpg",
+   "falta": "Imagem da cena 23",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Kisame smile Akatsuki episode 121"
   },
   {
@@ -427,11 +449,13 @@
    "titulo_cena": "CENA 24 · POR ÚLTIMO!",
    "efeitos": "Destaque: POR ÚLTIMO!. A música para um instante, fica o grave + [STINGER]",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi adulto, calmo, de olhos semicerrados, sem olhar pra Kisame. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: close, terço direito, olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, expressão de raiva.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 24 · ⚠️ NÃO CONFERIDA no anime (ANIME 121 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+   "falta": "Imagem da cena 24",
+   "faltaOk": true,
+   "status": "do nosso banco (já usada no Short da Akatsuki)",
    "busca": "Itachi Akatsuki calm eyes episode 121"
   },
   {
@@ -461,11 +485,13 @@
    "titulo_cena": "CENA 26 · OBRIGADO, REGRA!",
    "efeitos": "Destaque: OBRIGADO, REGRA!. PIADA: a trilha para, ronco curto, meio segundo só",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto clássico, colorida, traço limpo, luz de cinema. CENA: Naruto de 12 anos dormindo tranquilo, com comida derramada do lado, sem ideia do perigo. PERSONAGENS: Naruto Uzumaki com 12 anos, sem bandana: cabelo loiro espetado, três marcas de bigode em cada bochecha, olhos fechados, pijama simples. CENÁRIO: quarto bagunçado de Naruto, luz clara da manhã. COMPOSIÇÃO: plano médio, cômico e leve; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, inimigos, clima triste.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797800961.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797800961.jpg",
    "falta": "Imagem da cena 26",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "do nosso banco"
   },
   {
    "n": 27,
@@ -477,11 +503,13 @@
    "titulo_cena": "CENA 27 · PAIN ATACA",
    "efeitos": "Destaque: PAIN ATACA. [WHOOSH]. A trilha volta tensa",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: os pés de Pain chegando no alto da vila, manto ao vento. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki com nuvens vermelhas. CENÁRIO: Konoha em paz, telhados coloridos, o monte com os rostos dos Hokages ao fundo. COMPOSIÇÃO: plano baixo, de trás; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, outros membros da Akatsuki.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 27 · ⚠️ NÃO CONFERIDA no anime (ANIME 157 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w522.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w522.jpg",
+   "falta": "Imagem da cena 27",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Pain arrives at Konoha episode 157"
   },
   {
@@ -511,11 +539,13 @@
    "titulo_cena": "CENA 29 · MODO SÁBIO!",
    "efeitos": "Destaque: MODO SÁBIO!. [RISER] curto + [STINGER] máximo. [ZOOM] pra dentro",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Naruto em Modo Sábio, de pé sobre um sapo gigante, capa ao vento. PERSONAGENS: Naruto Uzumaki com 16 anos em Modo Sábio: cabelo loiro espetado, três marcas de bigode em cada bochecha, olhos amarelos com pupila horizontal, contorno laranja em volta dos olhos, bandana de faixa preta, jaqueta laranja e preta, capa vermelha comprida com chamas pretas na barra. CENÁRIO: cratera gigante no lugar de Konoha, poeira no ar, céu azul. COMPOSIÇÃO: câmera baixa, Naruto no centro, ocupa 70% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, raposa, manto de chakra laranja.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 29 · ⚠️ NÃO CONFERIDA no anime (ANIME 163 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg",
+   "falta": "Imagem da cena 29",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Naruto Sage Mode arrives on toad episode 163"
   },
   {
@@ -577,11 +607,13 @@
    "titulo_cena": "CENA 33 · OU SORTE?",
    "efeitos": "Destaque: OU SORTE?. Batida seca. Segurar o quadro",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: close no olho de Itachi adulto, com a vila refletida. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: fundo escuro com brilho ciano. COMPOSIÇÃO: close extremo em um olho; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sorriso, resposta na cena.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w098.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w098.jpg",
    "falta": "Imagem da cena 33",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "do nosso banco"
   },
   {
    "n": 34,
