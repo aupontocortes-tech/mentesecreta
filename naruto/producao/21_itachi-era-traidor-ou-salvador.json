@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 14, 22 e 24, a Kurenai na cena 7, a imagem 2 da cena 29 e a capa",
+ "aguardando": "Faltam as cenas 14, 22 e 24, os 7 ninjas novos da cena 7, a imagem 2 da cena 29 e a capa",
  "pendencias": [],
  "log": [
   {
@@ -264,9 +264,9 @@
    "tempo": "12,7 a 15,9",
    "trecho": "nem todos os ninjas da aldeia juntos dariam conta!",
    "tipo": "imagem",
-   "midia": "Sequência rápida dos mais fortes de Konoha na época: Kakashi, Guy, Asuma, Kurenai, Danzo e Jiraiya",
+   "midia": "Os mais fortes de Konoha na época, um a um, e no fim todos juntos num quadro",
    "titulo_cena": "CENA 7 · KONOHA CAI?",
-   "efeitos": "SEQUÊNCIA: 6 imagens, cerca de 0,5 s cada, com o nome de cada ninja e batida em cada troca. Última imagem segura no fim. Destaque: KONOHA CAI?. A trilha cresce, batida seca no fim",
+   "efeitos": "SEQUÊNCIA: os ninjas passam um a um, bem rápido, com o nome e batida em cada troca. NO FIM: um quadro montado na edição com todos juntos, cada um num pedaço da tela. Destaque: KONOHA CAI?. A trilha cresce, batida seca no fim",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: retrato de Kurenai Yuhi, jounin de Konoha, em pose de combate, olhar firme. PERSONAGEM: só a Kurenai: cabelo preto longo, ondulado e volumoso, olhos vermelhos com anéis, batom vermelho, bandana da Folha na testa, roupa de faixas brancas cruzadas com uma manga vermelha. CENÁRIO: Konoha de dia, telhados coloridos ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
@@ -277,10 +277,64 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_45177_1000640070.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
-   "falta": "Gerar a Kurenai (copie o prompt e adicione aqui na cena 7)",
-   "faltaOk": true,
-   "status": "imagem sua recebida",
-   "ok": true
+   "falta": "Gerar: Hiashi, Shikaku, Inoichi, Choza, Shibi, Tsume e Anko (imagens 7 a 13)",
+   "faltaOk": false,
+   "status": "sequência + quadro final",
+   "ok": true,
+   "sequencia": [
+    {
+     "pt": "Kakashi (já está pronta)",
+     "prompt": "Imagem pronta, não precisa gerar."
+    },
+    {
+     "pt": "Guy (já está pronta)",
+     "prompt": "Imagem pronta, não precisa gerar."
+    },
+    {
+     "pt": "Asuma (já está pronta)",
+     "prompt": "Imagem pronta, não precisa gerar."
+    },
+    {
+     "pt": "Danzo (já está pronta)",
+     "prompt": "Imagem pronta, não precisa gerar."
+    },
+    {
+     "pt": "Jiraiya (já está pronta)",
+     "prompt": "Imagem pronta, não precisa gerar."
+    },
+    {
+     "pt": "Kurenai (já está pronta)",
+     "prompt": "Imagem pronta, não precisa gerar."
+    },
+    {
+     "pt": "Hiashi Hyuga",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Hiashi Hyuga, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Hiashi Hyuga: pai da Hinata, cabelo castanho escuro longo e liso, olhos brancos sem pupila (Byakugan), roupa tradicional clara do clã Hyuga, sério e imponente. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    },
+    {
+     "pt": "Shikaku Nara",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Shikaku Nara, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Shikaku Nara: pai do Shikamaru, cabelo preto preso em rabo espetado para cima, duas cicatrizes no rosto, cavanhaque, colete verde de jounin. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    },
+    {
+     "pt": "Inoichi Yamanaka",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Inoichi Yamanaka, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Inoichi Yamanaka: pai da Ino, cabelo loiro muito claro, longo, preso em rabo de cavalo, olhos claros sem pupila, colete verde de jounin. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    },
+    {
+     "pt": "Choza Akimichi",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Choza Akimichi, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Choza Akimichi: pai do Choji, homem muito grande e forte, cabelo ruivo longo e cheio, marcas de redemoinho nas bochechas, armadura do clã Akimichi, bandana na testa. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    },
+    {
+     "pt": "Shibi Aburame",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Shibi Aburame, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Shibi Aburame: pai do Shino, cabelo escuro espetado, óculos escuros redondos, casaco de gola muito alta cobrindo a boca. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    },
+    {
+     "pt": "Tsume Inuzuka",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Tsume Inuzuka, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Tsume Inuzuka: mãe do Kiba, cabelo castanho rebelde, marcas vermelhas em forma de presa nas bochechas, caninos afiados, colete de jounin, expressão feroz. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    },
+    {
+     "pt": "Anko Mitarashi",
+     "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto (época clássica, quando Naruto tinha 12 anos), colorida, traço limpo, luz de cinema. CENA: retrato de Anko Mitarashi, de Konoha, olhar sério, pronto para lutar. PERSONAGEM: só Anko Mitarashi: cabelo roxo escuro preso num coque espetado, olhos castanho claro, sobretudo bege aberto sobre blusa de rede, bandana na testa. CENÁRIO: Konoha de dia, telhados ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue."
+    }
+   ]
   },
   {
    "n": 8,
