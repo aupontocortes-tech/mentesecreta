@@ -66,6 +66,11 @@
    "txt": "Imagem da cena 16 recebida",
    "ok": true,
    "hora": "06:59"
+  },
+  {
+   "txt": "Imagem da cena 17 recebida",
+   "ok": true,
+   "hora": "07:01"
   }
  ],
  "storyboard": [
@@ -433,12 +438,15 @@
    "titulo_cena": "CENA 17 · ELE NÃO LUTA",
    "efeitos": "Destaque: ELE NÃO LUTA. Pausa: só a respiração e o grave. [ZOOM] bem lento",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Fugaku sentado, calmo, mãos paradas sobre os joelhos. PERSONAGENS: Fugaku Uchiha, pai de Itachi: homem de uns 40 anos, rosto sério, cabelo castanho-escuro até perto dos ombros, sem barba, roupa escura simples de casa. CENÁRIO: sala da casa dos Uchiha no escuro, piso de tatame, luz da lua entrando pela porta. COMPOSIÇÃO: plano médio, de frente, Itachi só como vulto desfocado atrás; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Sharingan, arma na mão de Fugaku, sangue.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena17_15410_1000640001.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena17_15410_1000640001.jpg",
    "falta": "Imagem da cena 17 · ⚠️ NÃO CONFERIDA no anime (ANIME 339 ou 455 Shippuden). Mande o print do episódio, se tiver. Cena delicada: confira o print ANTES de gerar.",
-   "faltaOk": false,
-   "status": "",
-   "busca": "Fugaku sitting Uchiha massacre night Shippuden"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "busca": "Fugaku sitting Uchiha massacre night Shippuden",
+   "ok": true
   },
   {
    "n": 18,
