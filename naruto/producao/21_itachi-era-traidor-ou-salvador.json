@@ -81,6 +81,11 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "07:12"
+  },
+  {
+   "txt": "Imagem da cena 18 recebida",
+   "ok": true,
+   "hora": "07:13"
   }
  ],
  "storyboard": [
@@ -470,11 +475,12 @@
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: close de Itachi jovem chorando, mordendo o choro, com a espada tremendo. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta. CENÁRIO: sala da casa dos Uchiha no escuro, piso de tatame, luz da lua entrando pela porta. COMPOSIÇÃO: close, lágrima no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, golpe, Sasuke na sala.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_49078_1000640003.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_60903_1000640002.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_60903_1000640002.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_95896_1000640004.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_49078_1000640003.jpg",
    "falta": "⚠️ Mande o print do episódio antes de gerar. Gerar: imagem 1, 2, 3",
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "busca": "Itachi crying massacre night Shippuden",
    "sequencia": [
