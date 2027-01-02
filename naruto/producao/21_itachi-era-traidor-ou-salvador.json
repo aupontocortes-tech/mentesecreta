@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 14, 22 e 24, a imagem 2 da cena 29 e a capa",
+ "aguardando": "Faltam as cenas 14, 22 e 24, a Kurenai na cena 7, a imagem 2 da cena 29 e a capa",
  "pendencias": [],
  "log": [
   {
@@ -262,19 +262,18 @@
    "midia": "Sequência rápida dos mais fortes de Konoha na época: Kakashi, Guy, Asuma, Kurenai, Danzo e Jiraiya",
    "titulo_cena": "CENA 7 · KONOHA CAI?",
    "efeitos": "SEQUÊNCIA: 6 imagens, cerca de 0,5 s cada, com o nome de cada ninja e batida em cada troca. Última imagem segura no fim. Destaque: KONOHA CAI?. A trilha cresce, batida seca no fim",
-   "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: dezenas de ninjas de Konoha em posição, pequenos diante de uma sombra enorme. PERSONAGENS: ninjas de Konoha adultos, com colete verde e bandana azul. CENÁRIO: muralha e portão de Konoha. COMPOSIÇÃO: plano aberto por trás dos ninjas; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, gente caída, Naruto.",
+   "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: retrato de Kurenai Yuhi, jounin de Konoha, em pose de combate, olhar firme. PERSONAGEM: só a Kurenai: cabelo preto longo, ondulado e volumoso, olhos vermelhos com anéis, batom vermelho, bandana da Folha na testa, roupa de faixas brancas cruzadas com uma manga vermelha. CENÁRIO: Konoha de dia, telhados coloridos ao fundo. COMPOSIÇÃO: close do peito para cima, rosto no centro. NÃO PODE APARECER: outros personagens, texto, letras, números, sangue.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_106.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_kurenai_close.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
-   "falta": "Imagem da cena 7",
-   "faltaOk": true,
-   "status": "sequência: Kakashi, Guy, Asuma, Kurenai, Danzo, Jiraiya"
+   "falta": "Gerar a Kurenai (copie o prompt e adicione aqui na cena 7)",
+   "faltaOk": false,
+   "status": "falta 1 imagem (Kurenai)"
   },
   {
    "n": 8,
