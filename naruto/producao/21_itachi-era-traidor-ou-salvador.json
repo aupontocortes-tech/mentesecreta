@@ -101,6 +101,11 @@
    "txt": "Imagem excluída da cena 25",
    "ok": true,
    "hora": "07:28"
+  },
+  {
+   "txt": "Imagem da cena 25 recebida",
+   "ok": true,
+   "hora": "07:36"
   }
  ],
  "storyboard": [
@@ -639,13 +644,15 @@
    "titulo_cena": "CENA 25 · A REGRA",
    "efeitos": "Destaque: A REGRA. Som de pedra. Grave",
    "prompt": "Anexe as duas imagens de referência. Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: o Gedo Mazo, a Estátua Demoníaca da Akatsuki, no esconderijo, durante o ritual de selamento. ESTÁTUA: copie o corpo e a cabeça da referência 1: monstro gigante, corpo seco e claro, cinza rosado, magro, com pontas grossas saindo das costas, boca escancarada cheia de dentes, cara bestial. NÃO é uma mulher, NÃO tem cabelo, coroa nem manto. OLHOS: sem a faixa no rosto, mostrando EXATAMENTE nove olhos redondos: três abertos e brilhando, seis fechados. CENÁRIO: copie a caverna e as duas mãos enormes levantadas com correntes da referência 2, luz azul e roxa. COMPOSIÇÃO: de baixo para cima, estátua gigante no centro, rosto no meio da tela. SEM pessoas, texto, números ou sangue.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena25_92241_1000640009.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena25_92241_1000640009.jpg",
    "falta": "Gerar a imagem do Gedo Mazo (use as 2 referências)",
-   "faltaOk": false,
-   "status": "falta imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "busca": "Gedo Mazo statue nine eyes Shippuden",
-   "ok": false,
+   "ok": true,
    "sequencia": [
     {
      "pt": "Gedo Mazo com três dos nove olhos abertos",
