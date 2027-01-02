@@ -20,11 +20,11 @@
   "teoria naruto",
   "análise shinobi"
  ],
- "descricao": "Konoha podia ter caído quando Naruto tinha só 12 anos. Por que a Akatsuki esperou? Uma teoria sobre Itachi, o acordo com Obito e a regra da Nove-Caudas. O Mangekyō de Fugaku aparece no anime.\n\nNaruto pertence a Masashi Kishimoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens e voz feitas com IA.\n\n#naruto #itachi #akatsuki #konoha #narutoshippuden",
+ "descricao": "Konoha podia ter caído quando Naruto tinha só 12 anos. Por que a Akatsuki esperou? Uma teoria sobre Itachi, o acordo com Obito e a regra da Nove-Caudas. O Mangekyō de Fugaku aparece no anime.\n\nNaruto pertence a Masashi Kishimoto, Shueisha e Studio Pierrot. Conteúdo de fã, com imagens e voz feitas com IA. Música: \"Mechanolith\" by Kevin MacLeod (incompetech.com), CC BY 4.0.\n\n#naruto #itachi #akatsuki #konoha #narutoshippuden",
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
- "etapa": "storyboard",
- "aguardando": "Imagens das cenas prontas. Falta a capa e o OK para gerar a voz",
+ "etapa": "pronto",
+ "aguardando": "",
  "pendencias": [],
  "log": [
   {
@@ -188,9 +188,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena04_5053_1000635238.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena04_5053_1000635238.jpg",
-   "falta": "Imagem da cena 1",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco"
+   "status": "pronto",
+   "ok": true
   },
   {
    "n": 2,
@@ -206,9 +207,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena35_64336_1000631009.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena35_64336_1000631009.jpg",
-   "falta": "Imagem da cena 2",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco"
+   "status": "pronto",
+   "ok": true
   },
   {
    "n": 3,
@@ -224,9 +226,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena03_24791_1000639976.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena03_24791_1000639976.jpg",
-   "falta": "Imagem da cena 3",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "ok": true
   },
   {
@@ -245,9 +247,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena04_94411_1000639989.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
-   "falta": "Gerar: imagem 2, 3",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Itachi Sharingan close up episode 82",
    "sequencia": [
     {
@@ -289,10 +291,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_031.jpg",
-   "falta": "Imagem da cena 5",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Third Hokage funeral rain Naruto episode 80"
+   "status": "pronto",
+   "busca": "Third Hokage funeral rain Naruto episode 80",
+   "ok": true
   },
   {
    "n": 6,
@@ -308,9 +311,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena06_59695_1000639991.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena06_59695_1000639991.jpg",
-   "falta": "Imagem da cena 6",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "ok": true
   },
   {
@@ -341,7 +344,7 @@
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
    "falta": "",
    "faltaOk": true,
-   "status": "imagens recebidas",
+   "status": "pronto",
    "ok": true,
    "sequencia": [
     {
@@ -413,9 +416,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena08_63178_1000639998.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg",
-   "falta": "Gerar: imagem 2",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Pain Shinra Tensei over Konoha episode 162",
    "sequencia": [
     {
@@ -453,10 +456,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w076.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w076.jpg",
-   "falta": "Imagem da cena 9",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco (já usada no Short da Akatsuki)",
-   "busca": "Konoha crater after Pain Shippuden"
+   "status": "pronto",
+   "busca": "Konoha crater after Pain Shippuden",
+   "ok": true
   },
   {
    "n": 10,
@@ -472,10 +476,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg",
-   "falta": "Imagem da cena 10",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Akatsuki meeting statue Shippuden episode 121"
+   "status": "pronto",
+   "busca": "Akatsuki meeting statue Shippuden episode 121",
+   "ok": true
   },
   {
    "n": 11,
@@ -491,10 +496,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena22_5651_1000635382.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena22_5651_1000635382.jpg",
-   "falta": "Imagem da cena 11",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco (já usada no Short da Akatsuki)",
-   "busca": "Itachi Anbu full moon Uchiha massacre episode 455"
+   "status": "pronto",
+   "busca": "Itachi Anbu full moon Uchiha massacre episode 455",
+   "ok": true
   },
   {
    "n": 12,
@@ -510,9 +516,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_16676_1000639999.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_16676_1000639999.jpg",
-   "falta": "Imagem da cena 12",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "ok": true
   },
   {
@@ -529,10 +535,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_148.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_148.jpg",
-   "falta": "Imagem da cena 13",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Fugaku Uchiha face Shippuden episode 455"
+   "status": "pronto",
+   "busca": "Fugaku Uchiha face Shippuden episode 455",
+   "ok": true
   },
   {
    "n": 14,
@@ -548,9 +555,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_73209_1000640102.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_73209_1000640102.jpg",
-   "falta": "Gerar o close do olho do Fugaku (mande o print do episódio se tiver)",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Fugaku Mangekyou Sharingan episode 455",
    "ok": true
   },
@@ -568,10 +575,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_029.jpg",
-   "falta": "Imagem da cena 15",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Fugaku Nine Tails Shippuden episode 455"
+   "status": "pronto",
+   "busca": "Fugaku Nine Tails Shippuden episode 455",
+   "ok": true
   },
   {
    "n": 16,
@@ -587,9 +595,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena16_70896_1000640000.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena16_70896_1000640000.jpg",
-   "falta": "Imagem da cena 16 · ⚠️ NÃO CONFERIDA no anime (ANIME 339 ou 455 Shippuden). Mande o print do episódio, se tiver. Cena delicada: confira o print ANTES de gerar.",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Itachi behind parents sword Shippuden episode 455",
    "ok": true
   },
@@ -607,9 +615,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena17_15410_1000640001.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena17_15410_1000640001.jpg",
-   "falta": "Imagem da cena 17 · ⚠️ NÃO CONFERIDA no anime (ANIME 339 ou 455 Shippuden). Mande o print do episódio, se tiver. Cena delicada: confira o print ANTES de gerar.",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Fugaku sitting Uchiha massacre night Shippuden",
    "ok": true
   },
@@ -629,9 +637,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_95896_1000640004.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena18_49078_1000640003.jpg",
-   "falta": "⚠️ Mande o print do episódio antes de gerar. Gerar: imagem 1, 2, 3",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Itachi crying massacre night Shippuden",
    "sequencia": [
     {
@@ -664,9 +672,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena19_33866_1000640005.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena19_33866_1000640005.jpg",
-   "falta": "Imagem da cena 19",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "ok": true
   },
   {
@@ -683,10 +691,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_063.jpg",
-   "falta": "Imagem da cena 20",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Itachi and Tobi deal before massacre Shippuden"
+   "status": "pronto",
+   "busca": "Itachi and Tobi deal before massacre Shippuden",
+   "ok": true
   },
   {
    "n": 21,
@@ -702,10 +711,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena21_mascara.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena21_mascara.jpg",
-   "falta": "Imagem da cena 21",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Tobi one eye mask Sharingan Shippuden flashback"
+   "status": "pronto",
+   "busca": "Tobi one eye mask Sharingan Shippuden flashback",
+   "ok": true
   },
   {
    "n": 22,
@@ -721,9 +731,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena22_29457_1000640103.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena22_29457_1000640103.jpg",
-   "falta": "Gerar: a mão do Itachi barrando o caminho (a que veio era igual à da cena 19)",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "ok": true
   },
   {
@@ -740,10 +750,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg",
-   "falta": "Imagem da cena 23",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Kisame smile Akatsuki episode 121"
+   "status": "pronto",
+   "busca": "Kisame smile Akatsuki episode 121",
+   "ok": true
   },
   {
    "n": 24,
@@ -759,9 +770,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena24_63478_1000640107.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena24_63478_1000640107.jpg",
-   "falta": "Gerar: Itachi calmo, sem olhar para o Kisame",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Itachi Akatsuki calm eyes episode 121",
    "ok": true
   },
@@ -779,9 +790,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena25_92241_1000640009.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena25_92241_1000640009.jpg",
-   "falta": "Gerar a imagem do Gedo Mazo (use as 2 referências)",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Gedo Mazo statue nine eyes Shippuden",
    "ok": true,
    "sequencia": [
@@ -809,9 +820,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797800961.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/grok_cen04_1797800961.jpg",
-   "falta": "Imagem da cena 26",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco"
+   "status": "pronto",
+   "ok": true
   },
   {
    "n": 27,
@@ -827,10 +839,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w522.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w522.jpg",
-   "falta": "Imagem da cena 27",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Pain arrives at Konoha episode 157"
+   "status": "pronto",
+   "busca": "Pain arrives at Konoha episode 157",
+   "ok": true
   },
   {
    "n": 28,
@@ -846,10 +859,11 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena25_62613_1000636277.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena25_62613_1000636277.jpg",
-   "falta": "Imagem da cena 28",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Itachi death lying rain episode 138"
+   "status": "pronto",
+   "busca": "Itachi death lying rain episode 138",
+   "ok": true
   },
   {
    "n": 29,
@@ -866,9 +880,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena29_65970_1000640127.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg",
-   "falta": "Gerar: imagem 2",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "busca": "Naruto Sage Mode arrives on toad episode 163",
    "sequencia": [
     {
@@ -906,9 +920,10 @@
    "img": "",
    "falta": "",
    "faltaOk": true,
-   "status": "Claude faz na edição",
+   "status": "pronto",
    "busca": "Itachi and Naruto Sage Mode",
-   "textoEdicao": "Montagem na edição: tela dividida na diagonal, Itachi em cima e Naruto em Modo Sábio embaixo"
+   "textoEdicao": "Montagem na edição: tela dividida na diagonal, Itachi em cima e Naruto em Modo Sábio embaixo",
+   "ok": true
   },
   {
    "n": 31,
@@ -924,9 +939,9 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena31_70309_1000640010.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena31_70309_1000640010.jpg",
-   "falta": "Imagem da cena 31",
+   "falta": "",
    "faltaOk": true,
-   "status": "imagem sua recebida",
+   "status": "pronto",
    "ok": true
   },
   {
@@ -943,9 +958,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg",
-   "falta": "Imagem da cena 32",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco"
+   "status": "pronto",
+   "ok": true
   },
   {
    "n": 33,
@@ -961,9 +977,10 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w098.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/w098.jpg",
-   "falta": "Imagem da cena 33",
+   "falta": "",
    "faltaOk": true,
-   "status": "do nosso banco"
+   "status": "pronto",
+   "ok": true
   },
   {
    "n": 34,
@@ -977,13 +994,14 @@
    "prompt": "Crie a CAPA vertical 9:16 (1080x1920) para YouTube Shorts, ilustração estilo anime Naruto, cores vivas, muito contraste, desenho original. HISTÓRIA EM UM SEGUNDO: um ninja de manto entre uma fila de inimigos sombrios e uma vila ensolarada, segurando todos. LAYOUT: faixa laranja fina bem no topo e outra na base; imagem dividida por uma linha DIAGONAL ciano brilhante; o quarto de cima mais escuro e simples para o texto. PAINEL DE CIMA (cerca de 60%): close enorme de Itachi Uchiha adulto, cabelo preto longo preso, franja solta, duas linhas no rosto, olhos DOURADOS brilhantes olhando para quem vê, expressão calma e triste, gola alta preta com nuvens VIOLETA, metade do rosto em luz dourada e metade em sombra azul; atrás, céu azul e violeta e silhuetas de mantos ao longe. PAINEL DE BAIXO (cerca de 40%): vila ninja ensolarada num vale e Naruto com 12 anos, cabelo loiro espetado, marcas de bigode, jaqueta laranja, olhando para cima, preocupado; a sombra dos inimigos para pouco antes dele. TEXTO no topo, sem tapar rostos, letras enormes, pesadas, em itálico, contorno preto grosso e brilho laranja: linha 1 em branco: PLANO OU — linha 2 em gradiente amarelo para laranja: SORTE? Escreva exatamente esse texto em português, sem nenhuma outra palavra. NÃO PODE: vermelho (olhos, nuvens ou letras), sangue, ferida, vilão sorrindo, imagem escura, marca d'água, logo, assinatura, mãos deformadas.",
    "imgs": [],
    "img": "",
-   "falta": "Capa do Short",
-   "faltaOk": false,
-   "status": ""
+   "falta": "",
+   "faltaOk": true,
+   "status": "pronto",
+   "ok": true
   }
  ],
  "frames": [],
- "previewVideo": "",
+ "previewVideo": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/21_itachi-era-traidor-ou-salvador/preview.mp4",
  "feedback": [],
  "liberado": false,
  "aprovadoFinal": false,
@@ -992,5 +1010,7 @@
  "prontoParaVideo": false,
  "observacao": "Voz e vídeo só depois das imagens. Nas cenas com ⚠️ a cena do anime não foi conferida.",
  "link": "",
- "criado": "2027-01-01T23:40:26.471634+00:00"
+ "criado": "2027-01-01T23:40:26.471634+00:00",
+ "capa": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/producao/21_itachi-era-traidor-ou-salvador/capa.jpg",
+ "shortId": "84"
 }
