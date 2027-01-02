@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 3, 6, 12, 14, 16, 17, 19, 22, 25, 31, as sequências das cenas 4, 8, 18 e 29, e a capa",
+ "aguardando": "Faltam as cenas 14, 22 e 24, a imagem 2 da cena 29 e a capa",
  "pendencias": [],
  "log": [
   {
@@ -267,7 +267,7 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_106.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_kurenai.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_kurenai_close.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg"
    ],
@@ -384,11 +384,14 @@
    "titulo_cena": "CENA 12 · QUEM PODIA?",
    "efeitos": "Destaque: QUEM PODIA?. [RISER] baixo começa",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: silhueta de um homem parado dentro da casa escura, rosto na sombra. PERSONAGENS: Fugaku Uchiha, pai de Itachi: homem de uns 40 anos, rosto sério, cabelo castanho-escuro até perto dos ombros, sem barba, roupa escura simples de casa (só a silhueta). CENÁRIO: sala da casa dos Uchiha no escuro, piso de tatame, luz da lua entrando pela porta. COMPOSIÇÃO: plano médio, contra a luz da porta; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, rosto visível, Itachi.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_16676_1000639999.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_16676_1000639999.jpg",
    "falta": "Imagem da cena 12",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 13,
@@ -414,20 +417,18 @@
    "cena": 14,
    "tempo": "30,5 a 32,5",
    "trecho": "No anime, ele escondia um Mangekyō",
-   "tipo": "anime",
+   "tipo": "imagem",
    "midia": "Close nos olhos de Fugaku, que mudam pra Mangekyō Sharingan",
    "titulo_cena": "CENA 14 · MANGEKYŌ SECRETO",
    "efeitos": "Destaque: MANGEKYŌ SECRETO. Som de energia. [ZOOM] no olho",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: close nos olhos de Fugaku, que mudam pra Mangekyō Sharingan. PERSONAGENS: Fugaku Uchiha, pai de Itachi: homem de uns 40 anos, rosto sério, cabelo castanho-escuro até perto dos ombros, sem barba, roupa escura simples de casa. CENÁRIO: fundo escuro e azul. COMPOSIÇÃO: close extremo só nos olhos; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, forma do Mangekyō inventada (copiar o print do episódio).",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_16676_1000639999.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena14_16676_1000639999.jpg",
-   "falta": "Imagem da cena 14 · ⚠️ NÃO CONFERIDA no anime (ANIME 455 Shippuden). Mande o print do episódio, se tiver. Cena delicada: confira o print ANTES de gerar.",
-   "faltaOk": true,
-   "status": "imagem sua recebida",
+   "imgs": [],
+   "img": "",
+   "falta": "Gerar o close do olho do Fugaku (mande o print do episódio se tiver)",
+   "faltaOk": false,
+   "status": "falta imagem",
    "busca": "Fugaku Mangekyou Sharingan episode 455",
-   "ok": true
+   "ok": false
   },
   {
    "n": 15,
@@ -592,14 +593,12 @@
    "titulo_cena": "CENA 22 · NINGUÉM TOCA!",
    "efeitos": "Destaque: NINGUÉM TOCA!. [STINGER] limpo",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a mão de Itachi jovem aberta, barrando o caminho, com a vila iluminada atrás. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta (só o braço e a mão). CENÁRIO: Konoha iluminada à noite ao fundo. COMPOSIÇÃO: plano detalhe na mão, no terço direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, golpe, sangue.",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena22_33068_1000640005.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena22_33068_1000640005.jpg",
-   "falta": "Imagem da cena 22",
-   "faltaOk": true,
-   "status": "imagem sua recebida",
-   "ok": true
+   "imgs": [],
+   "img": "",
+   "falta": "Gerar: a mão do Itachi barrando o caminho (a que veio era igual à da cena 19)",
+   "faltaOk": false,
+   "status": "falta imagem",
+   "ok": false
   },
   {
    "n": 23,
@@ -625,19 +624,18 @@
    "cena": 24,
    "tempo": "53,2 a 56,6",
    "trecho": "E Itachi responde: a Nove-Caudas tem que ser a última!",
-   "tipo": "anime",
+   "tipo": "imagem",
    "midia": "Itachi adulto, calmo, de olhos semicerrados, sem olhar pra Kisame",
    "titulo_cena": "CENA 24 · POR ÚLTIMO!",
    "efeitos": "Destaque: POR ÚLTIMO!. A música para um instante, fica o grave + [STINGER]",
-   "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi adulto, calmo, de olhos semicerrados, sem olhar pra Kisame. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: close, terço direito, olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, expressão de raiva.",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena63_30479_1000631520.jpg",
-   "falta": "Imagem da cena 24",
-   "faltaOk": true,
-   "status": "do nosso banco",
-   "busca": "Itachi Akatsuki calm eyes episode 121"
+   "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi responde ao parceiro sem olhar para ele. PERSONAGENS: em primeiro plano Itachi Uchiha adulto, manto da Akatsuki, bandana da Folha riscada na testa, olhos semicerrados, calmo, rosto de três quartos olhando para o lado oposto. Atrás, desfocado, só Kisame Hoshigaki: pele azulada, manto da Akatsuki, a espada Samehada enfaixada no ombro, olhando para Itachi. CENÁRIO: estrada de floresta no fim de tarde. COMPOSIÇÃO: close médio, rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: outros membros da Akatsuki, texto, letras, números, sangue.",
+   "imgs": [],
+   "img": "",
+   "falta": "Gerar: Itachi calmo, sem olhar para o Kisame",
+   "faltaOk": false,
+   "status": "falta imagem",
+   "busca": "Itachi Akatsuki calm eyes episode 121",
+   "ok": false
   },
   {
    "n": 25,
@@ -809,7 +807,7 @@
    "tipo": "imagem",
    "midia": "Itachi adulto de costas, andando à frente dos mantos da Akatsuki, que ficam pra trás",
    "titulo_cena": "CENA 32 · DE PROPÓSITO?",
-   "efeitos": "Destaque: DE PROPÓSITO?. Suspense baixo. Coração Riscar a bandana do Itachi na edição.",
+   "efeitos": "Destaque: DE PROPÓSITO?. Suspense baixo. Coração",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi adulto de costas, andando à frente dos mantos da Akatsuki, que ficam pra trás. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas; membros da Akatsuki: só silhuetas de mantos pretos com nuvens vermelhas, rostos na sombra. CENÁRIO: estrada na floresta, fim de tarde, Konoha longe ao fundo. COMPOSIÇÃO: plano aberto, Itachi no terço direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, ataque, rostos dos outros.",
    "imgs": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
