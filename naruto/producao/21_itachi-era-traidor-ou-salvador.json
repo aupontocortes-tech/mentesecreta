@@ -96,6 +96,11 @@
    "txt": "Imagem da cena 22 recebida",
    "ok": true,
    "hora": "07:25"
+  },
+  {
+   "txt": "Imagem excluída da cena 25",
+   "ok": true,
+   "hora": "07:28"
   }
  ],
  "storyboard": [
@@ -634,15 +639,13 @@
    "titulo_cena": "CENA 25 · A REGRA",
    "efeitos": "Destaque: A REGRA. Som de pedra. Grave",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a estátua demoníaca com nove olhos: só alguns abertos, os outros fechados. PERSONAGENS: nenhum personagem em destaque. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: plano de baixo pra cima, estátua gigante; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Naruto, texto na estátua.",
-   "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena25_estatua.jpg"
-   ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena25_estatua.jpg",
+   "imgs": [],
+   "img": "",
    "falta": "Imagem da cena 25 · ⚠️ NÃO CONFERIDA no anime (ANIME 121 Shippuden + edição). Mande o print do episódio, se tiver.",
-   "faltaOk": true,
-   "status": "imagem sua recebida",
+   "faltaOk": false,
+   "status": "🟨 falta imagem",
    "busca": "Gedo Mazo statue nine eyes Shippuden",
-   "ok": true
+   "ok": null
   },
   {
    "n": 26,
