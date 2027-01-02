@@ -51,6 +51,11 @@
    "txt": "Imagem da cena 6 recebida",
    "ok": true,
    "hora": "06:54"
+  },
+  {
+   "txt": "Imagem da cena 8 recebida",
+   "ok": true,
+   "hora": "06:57"
   }
  ],
  "storyboard": [
@@ -227,12 +232,13 @@
    "efeitos": "Destaque: PAIN DESTRUIU. Meio segundo de grave, depois [STINGER] forte e tremor · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Pain flutua sobre Konoha com os braços abertos e a onda de choque desce. PERSONAGENS: Pain (corpo principal, Caminho Deva): homem jovem, cabelo laranja espetado, piercings pretos no nariz, orelhas e queixo, olhos Rinnegan roxos com anéis, manto preto da Akatsuki com nuvens vermelhas. CENÁRIO: céu claro acima de Konoha. COMPOSIÇÃO: plano aberto, Pain pequeno no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, outros membros da Akatsuki.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena08_63178_1000639998.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena01_8044_1000635282.jpg",
    "falta": "Gerar: imagem 2",
-   "faltaOk": false,
-   "status": "sequência em movimento",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "busca": "Pain Shinra Tensei over Konoha episode 162",
    "sequencia": [
     {
@@ -253,7 +259,8 @@
    "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo. No fim eu emendo uma imagem que já temos.",
    "fimSeq": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena02_60776_1000635278.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 9,
