@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 1, 2, 3, 6, 7, 12, 14, 16, 17, 18, 19, 22, 25, 28, 30, 31, 32 e a capa",
+ "aguardando": "Faltam as cenas 1, 3, 6, 12, 14, 16, 17, 18, 19, 22, 25, 31 e a capa",
  "pendencias": [],
  "log": [
   {
@@ -60,11 +60,13 @@
    "titulo_cena": "CENA 2 · SÓ 12 ANOS",
    "efeitos": "Destaque: SÓ 12 ANOS. [STINGER] no corte",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto clássico, colorida, traço limpo, luz de cinema. CENA: Naruto olha pra cima, assustado, e uma sombra cobre metade do rosto dele. PERSONAGENS: Naruto Uzumaki com 12 anos: cabelo loiro espetado, três marcas de bigode em cada bochecha, olhos azuis, jaqueta e calça laranja com partes azuis, bandana de Konoha de faixa azul na testa. CENÁRIO: rua de Konoha, fim de tarde. COMPOSIÇÃO: close, rosto no terço direito, olhando pra esquerda; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Naruto adolescente.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena35_64336_1000631009.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/cena35_64336_1000631009.jpg",
    "falta": "Imagem da cena 2",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "do nosso banco"
   },
   {
    "n": 3,
@@ -142,15 +144,22 @@
    "tempo": "12,7 a 15,9",
    "trecho": "nem todos os ninjas da aldeia juntos dariam conta!",
    "tipo": "imagem",
-   "midia": "Dezenas de ninjas de Konoha em posição, pequenos diante de uma sombra enorme",
+   "midia": "Sequência rápida dos mais fortes de Konoha na época: Kakashi, Guy, Asuma, Kurenai, Danzo e Jiraiya",
    "titulo_cena": "CENA 7 · KONOHA CAI?",
-   "efeitos": "Destaque: KONOHA CAI?. A trilha cresce, batida seca no fim",
+   "efeitos": "SEQUÊNCIA: 6 imagens, cerca de 0,5 s cada, com o nome de cada ninja e batida em cada troca. Última imagem segura no fim. Destaque: KONOHA CAI?. A trilha cresce, batida seca no fim",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: dezenas de ninjas de Konoha em posição, pequenos diante de uma sombra enorme. PERSONAGENS: ninjas de Konoha adultos, com colete verde e bandana azul. CENÁRIO: muralha e portão de Konoha. COMPOSIÇÃO: plano aberto por trás dos ninjas; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, gente caída, Naruto.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena25_86024_1000631494.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_106.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_kurenai.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena84_37437_1000631538.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_087.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
    "falta": "Imagem da cena 7",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "sequência: Kakashi, Guy, Asuma, Kurenai, Danzo, Jiraiya"
   },
   {
    "n": 8,
@@ -431,9 +440,9 @@
    "efeitos": "Destaque: KISAME QUER IR JÁ. A trilha aperta. Metal da espada",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Kisame sorri, com a mão no cabo da espada. PERSONAGENS: Kisame Hoshigaki: homem enorme de pele azul-acinzentada, rosto de tubarão com guelras, dentes pontudos, cabelo azul-escuro espetado pra cima, manto da Akatsuki, espada Samehada enfaixada nas costas. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: close médio, terço esquerdo, olhando pra direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Naruto presente.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_098.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg"
    ],
-   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_098.jpg",
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena33_69410_1000631510.jpg",
    "falta": "Imagem da cena 23",
    "faltaOk": true,
    "status": "do nosso banco",
@@ -522,11 +531,13 @@
    "titulo_cena": "CENA 28 · ITACHI SE FOI",
    "efeitos": "Destaque: ITACHI SE FOI. Uma nota de piano, chuva",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi caído de costas no chão de pedra, olhos fechados, quase em paz, sob a chuva. PERSONAGENS: Itachi Uchiha adulto sem o manto: cabelo preto longo solto, duas linhas marcadas no rosto, olhos fechados, blusa escura de gola larga com malha por baixo. CENÁRIO: ruínas do esconderijo Uchiha, chuva. COMPOSIÇÃO: plano médio, de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, ferida, Sasuke em destaque.",
-   "imgs": [],
-   "img": "",
-   "falta": "Imagem da cena 28 · ⚠️ NÃO CONFERIDA no anime (ANIME 138 Shippuden). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena25_62613_1000636277.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/17_3-da-akatsuki-contra-os-5-kages/cena25_62613_1000636277.jpg",
+   "falta": "Imagem da cena 28",
+   "faltaOk": true,
+   "status": "do nosso banco",
    "busca": "Itachi death lying rain episode 138"
   },
   {
@@ -560,10 +571,11 @@
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: tela dividida na diagonal por uma linha ciano: Itachi adulto em cima, Naruto em Modo Sábio embaixo. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas; Naruto Uzumaki com 16 anos em Modo Sábio: cabelo loiro espetado, três marcas de bigode em cada bochecha, olhos amarelos com pupila horizontal, contorno laranja em volta dos olhos, bandana de faixa preta, jaqueta laranja e preta, capa vermelha comprida com chamas pretas na barra. CENÁRIO: fundo azul em cima e dourado embaixo. COMPOSIÇÃO: dois closes, olhares em direções opostas; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, outros personagens.",
    "imgs": [],
    "img": "",
-   "falta": "Imagem da cena 30 · ⚠️ NÃO CONFERIDA no anime (Montagem na edição com ANIME 138 e 163, ou GERAR). Mande o print do episódio, se tiver.",
-   "faltaOk": false,
-   "status": "",
-   "busca": "Itachi and Naruto Sage Mode"
+   "falta": "",
+   "faltaOk": true,
+   "status": "Claude faz na edição",
+   "busca": "Itachi and Naruto Sage Mode",
+   "textoEdicao": "Montagem na edição: tela dividida na diagonal, Itachi em cima e Naruto em Modo Sábio embaixo"
   },
   {
    "n": 31,
@@ -589,13 +601,15 @@
    "tipo": "imagem",
    "midia": "Itachi adulto de costas, andando à frente dos mantos da Akatsuki, que ficam pra trás",
    "titulo_cena": "CENA 32 · DE PROPÓSITO?",
-   "efeitos": "Destaque: DE PROPÓSITO?. Suspense baixo. Coração",
+   "efeitos": "Destaque: DE PROPÓSITO?. Suspense baixo. Coração Riscar a bandana do Itachi na edição.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi adulto de costas, andando à frente dos mantos da Akatsuki, que ficam pra trás. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas; membros da Akatsuki: só silhuetas de mantos pretos com nuvens vermelhas, rostos na sombra. CENÁRIO: estrada na floresta, fim de tarde, Konoha longe ao fundo. COMPOSIÇÃO: plano aberto, Itachi no terço direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, ataque, rostos dos outros.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena76_55528_1000631535.jpg",
    "falta": "Imagem da cena 32",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "do nosso banco"
   },
   {
    "n": 33,
