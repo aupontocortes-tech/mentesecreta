@@ -161,6 +161,11 @@
    "txt": "Imagem da cena 22 recebida",
    "ok": true,
    "hora": "08:57"
+  },
+  {
+   "txt": "Imagem da cena 24 recebida",
+   "ok": true,
+   "hora": "09:01"
   }
  ],
  "storyboard": [
@@ -745,13 +750,15 @@
    "titulo_cena": "CENA 24 · POR ÚLTIMO!",
    "efeitos": "Destaque: POR ÚLTIMO!. A música para um instante, fica o grave + [STINGER]",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi responde ao parceiro sem olhar para ele. PERSONAGENS: em primeiro plano Itachi Uchiha adulto, manto da Akatsuki, bandana da Folha riscada na testa, olhos semicerrados, calmo, rosto de três quartos olhando para o lado oposto. Atrás, desfocado, só Kisame Hoshigaki: pele azulada, manto da Akatsuki, a espada Samehada enfaixada no ombro, olhando para Itachi. CENÁRIO: estrada de floresta no fim de tarde. COMPOSIÇÃO: close médio, rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: outros membros da Akatsuki, texto, letras, números, sangue.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena24_63478_1000640107.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena24_63478_1000640107.jpg",
    "falta": "Gerar: Itachi calmo, sem olhar para o Kisame",
-   "faltaOk": false,
-   "status": "falta imagem",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "busca": "Itachi Akatsuki calm eyes episode 121",
-   "ok": false
+   "ok": true
   },
   {
    "n": 25,
