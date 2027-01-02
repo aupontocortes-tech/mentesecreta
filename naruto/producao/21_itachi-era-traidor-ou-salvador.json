@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 1, 3, 6, 12, 14, 16, 17, 19, 22, 25, 31, as sequências das cenas 4, 8, 18 e 29, e a capa",
+ "aguardando": "Faltam as cenas 3, 6, 12, 14, 16, 17, 19, 22, 25, 31, as sequências das cenas 4, 8, 18 e 29, e a capa",
  "pendencias": [],
  "log": [
   {
@@ -42,13 +42,15 @@
    "tipo": "imagem",
    "midia": "Sombras enormes de mantos da Akatsuki se estendem sobre a vila inteira, um instante antes do ataque",
    "titulo_cena": "CENA 1 · KONOHA ACABAVA?",
-   "efeitos": "Destaque: KONOHA ACABAVA?. [TRILHA] grave desde o 1º quadro + [ZOOM] rápido pra dentro",
+   "efeitos": "Destaque: KONOHA ACABAVA?. [TRILHA] grave desde o 1º quadro + [ZOOM] rápido pra dentro · Imagem deitada: a câmera passa de um lado ao outro mostrando a Akatsuki inteira.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: sombras enormes de mantos da Akatsuki se estendem sobre a vila inteira, um instante antes do ataque. PERSONAGENS: membros da Akatsuki: só silhuetas de mantos pretos com nuvens vermelhas, rostos na sombra. CENÁRIO: Konoha em paz, telhados coloridos, o monte com os rostos dos Hokages ao fundo, fim de tarde. COMPOSIÇÃO: plano bem aberto, de cima, as sombras entram pela parte de baixo da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, destruição, fogo.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena04_5053_1000635238.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena04_5053_1000635238.jpg",
    "falta": "Imagem da cena 1",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "do nosso banco"
   },
   {
    "n": 2,
