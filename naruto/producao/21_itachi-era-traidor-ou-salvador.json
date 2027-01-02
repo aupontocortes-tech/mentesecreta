@@ -36,6 +36,11 @@
    "txt": "Imagem da cena 3 recebida",
    "ok": true,
    "hora": "06:42"
+  },
+  {
+   "txt": "Imagem da cena 4 recebida",
+   "ok": true,
+   "hora": "06:44"
   }
  ],
  "storyboard": [
@@ -105,12 +110,13 @@
    "efeitos": "Destaque: O TRAIDOR. O [RISER] corta + [STINGER] grave. [ZOOM] no olho · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi vira o rosto e os olhos Sharingan acendem. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas. CENÁRIO: a mesma floresta escura, a vila ao fundo. COMPOSIÇÃO: close, olhos no terço de cima; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sorriso.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena04_71199_1000639980.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_058.jpg",
    "falta": "Gerar: imagem 2, 3",
    "faltaOk": false,
-   "status": "sequência em movimento",
+   "status": "imagem sua recebida",
    "busca": "Itachi Sharingan close up episode 82",
    "sequencia": [
     {
@@ -135,7 +141,8 @@
      ]
     }
    ],
-   "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo."
+   "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo.",
+   "ok": true
   },
   {
    "n": 5,
