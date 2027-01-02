@@ -86,6 +86,11 @@
    "txt": "Imagem da cena 18 recebida",
    "ok": true,
    "hora": "07:13"
+  },
+  {
+   "txt": "Imagem da cena 19 recebida",
+   "ok": true,
+   "hora": "07:13"
   }
  ],
  "storyboard": [
@@ -510,11 +515,14 @@
    "titulo_cena": "CENA 19 · E DA VILA TAMBÉM",
    "efeitos": "Destaque: E DA VILA TAMBÉM. O piano abre, um pouco de esperança",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi jovem de costas, no alto, olhando Konoha acordar. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta. CENÁRIO: Konoha em paz, telhados coloridos, o monte com os rostos dos Hokages ao fundo, amanhecer. COMPOSIÇÃO: plano aberto, Itachi no terço esquerdo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, manto da Akatsuki.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena19_33866_1000640005.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena19_33866_1000640005.jpg",
    "falta": "Imagem da cena 19",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 20,
