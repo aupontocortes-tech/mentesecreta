@@ -166,6 +166,11 @@
    "txt": "Imagem da cena 24 recebida",
    "ok": true,
    "hora": "09:01"
+  },
+  {
+   "txt": "Imagem da cena 29 recebida",
+   "ok": true,
+   "hora": "09:04"
   }
  ],
  "storyboard": [
@@ -857,12 +862,13 @@
    "efeitos": "Destaque: MODO SÁBIO!. [RISER] curto + [STINGER] máximo. [ZOOM] pra dentro · SEQUÊNCIA EM MOVIMENTO: imagens emendadas rápido, com zoom e tremor.",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Naruto em Modo Sábio, de pé sobre um sapo gigante, capa ao vento. PERSONAGENS: Naruto Uzumaki com 16 anos em Modo Sábio: cabelo loiro espetado, três marcas de bigode em cada bochecha, olhos amarelos com pupila horizontal, contorno laranja em volta dos olhos, bandana de faixa preta, jaqueta laranja e preta, capa vermelha comprida com chamas pretas na barra. CENÁRIO: cratera gigante no lugar de Konoha, poeira no ar, céu azul. COMPOSIÇÃO: câmera baixa, Naruto no centro, ocupa 70% da tela; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, raposa, manto de chakra laranja.",
    "imgs": [
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena29_65970_1000640127.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/14_e-se-toda-a-akatsuki-atacasse/cena19.jpg",
    "falta": "Gerar: imagem 2",
-   "faltaOk": false,
-   "status": "sequência em movimento",
+   "faltaOk": true,
+   "status": "imagem sua recebida",
    "busca": "Naruto Sage Mode arrives on toad episode 163",
    "sequencia": [
     {
@@ -883,7 +889,8 @@
    "contexto": "🎬 MOMENTO IMPORTANTE: essas imagens viram movimento, como um vídeo. No fim eu emendo uma imagem que já temos.",
    "fimSeq": [
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_112.jpg"
-   ]
+   ],
+   "ok": true
   },
   {
    "n": 30,
