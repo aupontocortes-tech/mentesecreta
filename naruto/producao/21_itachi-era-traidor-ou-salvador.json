@@ -61,6 +61,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "06:58"
+  },
+  {
+   "txt": "Imagem da cena 16 recebida",
+   "ok": true,
+   "hora": "06:59"
   }
  ],
  "storyboard": [
@@ -408,12 +413,15 @@
    "titulo_cena": "CENA 16 · POR TRÁS",
    "efeitos": "Destaque: POR TRÁS. A música some, ficam o coração e um grave",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: Itachi jovem em pé atrás do pai e da mãe, sentados de costas pra ele; a espada aponta pro chão. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta; Fugaku Uchiha, pai de Itachi: homem de uns 40 anos, rosto sério, cabelo castanho-escuro até perto dos ombros, sem barba, roupa escura simples de casa (de costas); Mikoto Uchiha, mãe de Itachi: mulher de cabelo preto comprido, roupa escura simples (de costas). CENÁRIO: sala da casa dos Uchiha no escuro, piso de tatame, luz da lua entrando pela porta. COMPOSIÇÃO: plano médio, Itachi no fundo à esquerda, os pais na frente à direita; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, sangue, golpe, espada encostando em alguém.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena16_70896_1000640000.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena16_70896_1000640000.jpg",
    "falta": "Imagem da cena 16 · ⚠️ NÃO CONFERIDA no anime (ANIME 339 ou 455 Shippuden). Mande o print do episódio, se tiver. Cena delicada: confira o print ANTES de gerar.",
-   "faltaOk": false,
-   "status": "",
-   "busca": "Itachi behind parents sword Shippuden episode 455"
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "busca": "Itachi behind parents sword Shippuden episode 455",
+   "ok": true
   },
   {
    "n": 17,
