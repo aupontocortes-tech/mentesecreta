@@ -31,6 +31,11 @@
    "txt": "Roteiro recebido, sem mudanças. Faltam as suas imagens.",
    "ok": true,
    "hora": "20:45"
+  },
+  {
+   "txt": "Imagem da cena 3 recebida",
+   "ok": true,
+   "hora": "06:42"
   }
  ],
  "storyboard": [
@@ -80,11 +85,14 @@
    "titulo_cena": "CENA 3 · QUEM SEGUROU?",
    "efeitos": "Destaque: QUEM SEGUROU?. A música abaixa, fica só o grave. [RISER] começa",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: um homem de manto da Akatsuki visto de costas, parado entre a câmera e a vila. PERSONAGENS: Itachi Uchiha adulto: cabelo preto longo preso atrás, duas linhas marcadas no rosto, olhos Sharingan, bandana de Konoha com um risco no símbolo, manto preto da Akatsuki de gola alta com nuvens vermelhas (de costas, rosto escondido). CENÁRIO: floresta escura na beira de Konoha, a vila iluminada ao fundo. COMPOSIÇÃO: plano médio, ele no terço esquerdo; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, rosto visível, outras pessoas.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena03_24791_1000639976.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena03_24791_1000639976.jpg",
    "falta": "Imagem da cena 3",
-   "faltaOk": false,
-   "status": ""
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 4,
