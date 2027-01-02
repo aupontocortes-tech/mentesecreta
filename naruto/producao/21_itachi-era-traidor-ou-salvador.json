@@ -146,6 +146,11 @@
    "txt": "Imagem da cena 7 recebida",
    "ok": true,
    "hora": "08:54"
+  },
+  {
+   "txt": "Imagem da cena 7 recebida",
+   "ok": true,
+   "hora": "08:55"
   }
  ],
  "storyboard": [
@@ -310,11 +315,12 @@
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_23771_1000640097.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_65996_1000640098.jpg",
     "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_39952_1000640099.jpg",
-    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_74403_1000640100.jpg"
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_74403_1000640100.jpg",
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena07_8903_1000640101.jpg"
    ],
    "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/n_kakashi.jpg",
    "falta": "Gerar: Hiashi, Shikaku, Inoichi, Choza, Shibi, Tsume e Anko (imagens 7 a 13)",
-   "faltaOk": false,
+   "faltaOk": true,
    "status": "imagem sua recebida",
    "ok": true,
    "sequencia": [
