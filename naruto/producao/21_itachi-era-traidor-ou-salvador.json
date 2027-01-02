@@ -24,7 +24,7 @@
  "roteiro": "Konoha podia ter acabado quando Naruto tinha só 12 anos! E quem segurou isso... pode ter sido o maior traidor da vila.\n\nO Terceiro Hokage tinha acabado de morrer. Se a Akatsuki viesse inteira, nem todos os ninjas da aldeia juntos dariam conta!\n\nDuvida? Anos depois, Pain destruiu a vila sem precisar do grupo todo.\n\nEntão por que ela esperou? Volta pra noite em que Itachi eliminou o próprio clã.\n\nUm homem podia ter impedido Itachi, e quase ninguém lembra dele: Fugaku, o pai. No anime, ele escondia um Mangekyō capaz de controlar a Nove-Caudas!\n\nItachi chega por trás, com a espada na mão. E o pai... não luta. Só pede: \"Cuida de Sasuke.\"\n\nMas Itachi cuidou da vila também. Ele já tinha um acordo com Obito, o mascarado: ajuda contra o clã... e ninguém toca em Konoha!\n\nAnos depois, Kisame quer buscar Naruto na hora. E Itachi responde: a Nove-Caudas tem que ser a última!\n\nEra regra do ritual. Mas nunca uma regra ajudou tanto Naruto!\n\nQuando Pain finalmente atacou, Itachi já estava morto. Só que Naruto já tinha o Modo Sábio!\n\nO traidor de Konoha talvez tenha dado a Naruto o tempo que faltava.\n\nE pra você: Itachi atrasou a Akatsuki de propósito... ou foi sorte?",
  "aprovado": true,
  "etapa": "storyboard",
- "aguardando": "Faltam as cenas 3, 6, 12, 14, 16, 17, 19, 22, 31, as sequências das cenas 4, 8, 18 e 29, e a capa",
+ "aguardando": "Faltam as cenas 3, 6, 12, 14, 16, 17, 19, 22, 25, 31, as sequências das cenas 4, 8, 18 e 29, e a capa",
  "pendencias": [],
  "log": [
   {
@@ -638,14 +638,24 @@
    "midia": "A estátua demoníaca com nove olhos: só alguns abertos, os outros fechados",
    "titulo_cena": "CENA 25 · A REGRA",
    "efeitos": "Destaque: A REGRA. Som de pedra. Grave",
-   "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a estátua demoníaca com nove olhos: só alguns abertos, os outros fechados. PERSONAGENS: nenhum personagem em destaque. CENÁRIO: caverna escura da Akatsuki, com a estátua demoníaca gigante ao fundo, luz roxa. COMPOSIÇÃO: plano de baixo pra cima, estátua gigante; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, Naruto, texto na estátua.",
+   "prompt": "Anexe as duas imagens de referência. Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: o Gedo Mazo, a Estátua Demoníaca da Akatsuki, no esconderijo, durante o ritual de selamento. ESTÁTUA: copie o corpo e a cabeça da referência 1: monstro gigante, corpo seco e claro, cinza rosado, magro, com pontas grossas saindo das costas, boca escancarada cheia de dentes, cara bestial. NÃO é uma mulher, NÃO tem cabelo, coroa nem manto. OLHOS: sem a faixa no rosto, mostrando EXATAMENTE nove olhos redondos: três abertos e brilhando, seis fechados. CENÁRIO: copie a caverna e as duas mãos enormes levantadas com correntes da referência 2, luz azul e roxa. COMPOSIÇÃO: de baixo para cima, estátua gigante no centro, rosto no meio da tela. SEM pessoas, texto, números ou sangue.",
    "imgs": [],
    "img": "",
-   "falta": "Imagem da cena 25 · ⚠️ NÃO CONFERIDA no anime (ANIME 121 Shippuden + edição). Mande o print do episódio, se tiver.",
+   "falta": "Gerar a imagem do Gedo Mazo (use as 2 referências)",
    "faltaOk": false,
-   "status": "🟨 falta imagem",
+   "status": "falta imagem",
    "busca": "Gedo Mazo statue nine eyes Shippuden",
-   "ok": null
+   "ok": false,
+   "sequencia": [
+    {
+     "pt": "Gedo Mazo com três dos nove olhos abertos",
+     "prompt": "Anexe as duas imagens de referência. Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: o Gedo Mazo, a Estátua Demoníaca da Akatsuki, no esconderijo, durante o ritual de selamento. ESTÁTUA: copie o corpo e a cabeça da referência 1: monstro gigante, corpo seco e claro, cinza rosado, magro, com pontas grossas saindo das costas, boca escancarada cheia de dentes, cara bestial. NÃO é uma mulher, NÃO tem cabelo, coroa nem manto. OLHOS: sem a faixa no rosto, mostrando EXATAMENTE nove olhos redondos: três abertos e brilhando, seis fechados. CENÁRIO: copie a caverna e as duas mãos enormes levantadas com correntes da referência 2, luz azul e roxa. COMPOSIÇÃO: de baixo para cima, estátua gigante no centro, rosto no meio da tela. SEM pessoas, texto, números ou sangue.",
+     "ref": [
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/09_por-que-a-akatsuki-nao-pegou-o-naruto-antes/wiki_011.jpg",
+      "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/10_akatsuki-pegaria-o-naruto-crianca/cena29_66887_1000631498.jpg"
+     ]
+    }
+   ]
   },
   {
    "n": 26,
