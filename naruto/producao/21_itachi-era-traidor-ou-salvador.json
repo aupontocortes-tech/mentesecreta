@@ -156,6 +156,11 @@
    "txt": "Imagem da cena 14 recebida",
    "ok": true,
    "hora": "08:56"
+  },
+  {
+   "txt": "Imagem da cena 22 recebida",
+   "ok": true,
+   "hora": "08:57"
   }
  ],
  "storyboard": [
@@ -702,12 +707,14 @@
    "titulo_cena": "CENA 22 · NINGUÉM TOCA!",
    "efeitos": "Destaque: NINGUÉM TOCA!. [STINGER] limpo",
    "prompt": "Ilustração vertical 9:16 no estilo do anime Naruto Shippuden, colorida, traço limpo, luz de cinema. CENA: a mão de Itachi jovem aberta, barrando o caminho, com a vila iluminada atrás. PERSONAGENS: Itachi Uchiha com 13 anos: cabelo preto preso atrás, duas linhas marcadas no rosto, uniforme da ANBU com colete cinza, blusa preta sem mangas, protetores de braço e espada curta (só o braço e a mão). CENÁRIO: Konoha iluminada à noite ao fundo. COMPOSIÇÃO: plano detalhe na mão, no terço direito; rostos longe das bordas de cima e de baixo. NÃO PODE APARECER: texto, letras, números, sangue, ferida aberta, outros personagens, golpe, sangue.",
-   "imgs": [],
-   "img": "",
+   "imgs": [
+    "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena22_29457_1000640103.jpg"
+   ],
+   "img": "https://raw.githubusercontent.com/aupontocortes-tech/mentesecreta/main/naruto/uploads/21_itachi-era-traidor-ou-salvador/cena22_29457_1000640103.jpg",
    "falta": "Gerar: a mão do Itachi barrando o caminho (a que veio era igual à da cena 19)",
-   "faltaOk": false,
-   "status": "falta imagem",
-   "ok": false
+   "faltaOk": true,
+   "status": "imagem sua recebida",
+   "ok": true
   },
   {
    "n": 23,
